@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T18:29Z",
+ "scanned": "2026-12-28T18:35Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
-  "stars": 39147,
+  "stars": 39146,
   "archived": false,
   "last_commit": "2026-12-28T17:21:59Z",
   "days_since_commit": 0
@@ -345,19 +345,19 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0338",
+     "id": "RUSTSEC-2026-0523",
      "ids": [
-      "GHSA-465w-v9q3-7j98",
-      "RUSTSEC-2026-0338"
+      "GHSA-53rm-773f-4q8c",
+      "RUSTSEC-2026-0523"
      ],
      "severity": null,
-     "summary": "Remote peer can panic quinn-proto with zero-length STREAM frames during unordered reads",
+     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
      "packages": [
       "quinn-proto@0.11.17"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0338",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
      "kev": null,
      "epss": null
     },
@@ -381,19 +381,19 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0523",
+     "id": "RUSTSEC-2026-0338",
      "ids": [
-      "GHSA-53rm-773f-4q8c",
-      "RUSTSEC-2026-0523"
+      "GHSA-465w-v9q3-7j98",
+      "RUSTSEC-2026-0338"
      ],
      "severity": null,
-     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
+     "summary": "Remote peer can panic quinn-proto with zero-length STREAM frames during unordered reads",
      "packages": [
       "quinn-proto@0.11.17"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0338",
      "kev": null,
      "epss": null
     },
