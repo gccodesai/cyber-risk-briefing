@@ -3,15 +3,15 @@
  "repo": "milvus-io/milvus",
  "group": "Data and operations",
  "basis": "release",
- "score": 51,
+ "score": 50,
  "range": [
-  51,
-  51
+  50,
+  50
  ],
  "band": "High",
  "parts": {
   "vulnerabilities": 100,
-  "exploitation": 10.9,
+  "exploitation": 7.5,
   "practices": 61.9,
   "maintenance": 0
  },
@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T22:15Z",
+ "scanned": "2026-12-28T22:28Z",
  "errors": [],
  "info": {
   "full_name": "milvus-io/milvus",
@@ -452,17 +452,17 @@
    ]
   },
   "release": {
-   "score": 51,
+   "score": 50,
    "band": "High",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 10.9,
+    "exploitation": 7.5,
     "practices": 61.9,
     "maintenance": 0
    },
    "confidence": "High",
-   "dependencies": 291,
-   "exact": 291,
+   "dependencies": 290,
+   "exact": 290,
    "vulnerabilities": [
     {
      "status": "fixed",
@@ -495,8 +495,7 @@
      "severity": null,
      "summary": "Excessive CPU consumption in IDNA processing in net/http",
      "packages": [
-      "golang.org/x/net@v0.60.0",
-      "stdlib@1.26.9"
+      "golang.org/x/net@v0.60.0"
      ],
      "fix": true,
      "own": false,
@@ -515,52 +514,13 @@
      "severity": null,
      "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
      "packages": [
-      "golang.org/x/net@v0.60.0",
-      "stdlib@1.26.9"
+      "golang.org/x/net@v0.60.0"
      ],
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7052",
      "kev": null,
      "epss": 0.01254
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-97048",
-     "ids": [
-      "BIT-golang-2026-97048",
-      "CVE-2026-97048",
-      "GO-2026-7037"
-     ],
-     "severity": null,
-     "summary": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart",
-     "packages": [
-      "stdlib@1.26.9"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7037",
-     "kev": null,
-     "epss": 0.01142
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-97049",
-     "ids": [
-      "BIT-golang-2026-97049",
-      "CVE-2026-97049",
-      "GO-2026-7039"
-     ],
-     "severity": null,
-     "summary": "Small field names can pin large Content-Disposition headers in memory in mime/multipart",
-     "packages": [
-      "stdlib@1.26.9"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7039",
-     "kev": null,
-     "epss": 0.00967
     },
     {
      "status": "fixed",
@@ -581,25 +541,6 @@
      "url": "https://osv.dev/vulnerability/GO-2025-4114",
      "kev": null,
      "epss": 0.00911
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-97053",
-     "ids": [
-      "BIT-golang-2026-97053",
-      "CVE-2026-97053",
-      "GO-2026-7049"
-     ],
-     "severity": null,
-     "summary": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http",
-     "packages": [
-      "stdlib@1.26.9"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7049",
-     "kev": null,
-     "epss": 0.00704
     },
     {
      "status": "affected",
@@ -699,28 +640,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-111943",
-     "ids": [
-      "BIT-golang-2026-111943",
-      "CVE-2026-111943",
-      "GO-2026-6809",
-      "RUSTSEC-2026-0381",
-      "RUSTSEC-2026-0382",
-      "RUSTSEC-2026-0383"
-     ],
-     "severity": null,
-     "summary": "Distrust compromised intermediate certificates in crypto/x509",
-     "packages": [
-      "stdlib@1.26.9"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-6809",
-     "kev": null,
-     "epss": 0.00501
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-78661",
      "ids": [
       "CVE-2026-78661",
@@ -737,25 +656,6 @@
      "url": "https://osv.dev/vulnerability/GO-2026-6860",
      "kev": null,
      "epss": 0.00481
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-97054",
-     "ids": [
-      "BIT-golang-2026-97054",
-      "CVE-2026-97054",
-      "GO-2026-6859"
-     ],
-     "severity": null,
-     "summary": "HTTP/1 server crash due to MaxBytesReader header race in net/http",
-     "packages": [
-      "stdlib@1.26.9"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-6859",
-     "kev": null,
-     "epss": 0.00479
     },
     {
      "status": "affected",

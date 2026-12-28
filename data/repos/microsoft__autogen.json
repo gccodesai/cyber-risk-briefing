@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T22:15Z",
+ "scanned": "2026-12-28T22:28Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
@@ -1672,25 +1672,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-102276",
-     "ids": [
-      "CVE-2026-102276",
-      "GHSA-6j4f-fj2g-mc7p"
-     ],
-     "severity": "high",
-     "summary": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
-     "packages": [
-      "brace-expansion@1.1.12",
-      "brace-expansion@2.0.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6j4f-fj2g-mc7p",
-     "kev": null,
-     "epss": 0.00491
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-102278",
      "ids": [
       "CVE-2026-102278",
@@ -1705,6 +1686,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-qhr7-859c-m2p7",
+     "kev": null,
+     "epss": 0.00491
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-102276",
+     "ids": [
+      "CVE-2026-102276",
+      "GHSA-6j4f-fj2g-mc7p"
+     ],
+     "severity": "high",
+     "summary": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6j4f-fj2g-mc7p",
      "kev": null,
      "epss": 0.00491
     },
@@ -2278,24 +2278,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-42034",
-     "ids": [
-      "CVE-2026-42034",
-      "GHSA-5c9x-8gcm-mpgx"
-     ],
-     "severity": "medium",
-     "summary": "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
-     "packages": [
-      "axios@1.9.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5c9x-8gcm-mpgx",
-     "kev": null,
-     "epss": 0.00383
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-42036",
      "ids": [
       "CVE-2026-42036",
@@ -2314,21 +2296,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-42038",
+     "id": "CVE-2026-42034",
      "ids": [
-      "CVE-2026-42038",
-      "GHSA-m7pr-hjqh-92cm"
+      "CVE-2026-42034",
+      "GHSA-5c9x-8gcm-mpgx"
      ],
      "severity": "medium",
-     "summary": "Axios: no_proxy bypass via IP alias allows SSRF",
+     "summary": "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
      "packages": [
       "axios@1.9.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
+     "url": "https://osv.dev/vulnerability/GHSA-5c9x-8gcm-mpgx",
      "kev": null,
-     "epss": 0.00379
+     "epss": 0.00383
     },
     {
      "status": "affected",
@@ -2345,6 +2327,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
+     "kev": null,
+     "epss": 0.00379
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-42038",
+     "ids": [
+      "CVE-2026-42038",
+      "GHSA-m7pr-hjqh-92cm"
+     ],
+     "severity": "medium",
+     "summary": "Axios: no_proxy bypass via IP alias allows SSRF",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
      "kev": null,
      "epss": 0.00379
     },
@@ -3040,24 +3040,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2025-68157",
-     "ids": [
-      "CVE-2025-68157",
-      "GHSA-38r7-794h-5758"
-     ],
-     "severity": "low",
-     "summary": "webpack buildHttp HttpUriPlugin allowedUris bypass via HTTP redirects \u2192 SSRF + cache persistence",
-     "packages": [
-      "webpack@5.98.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-38r7-794h-5758",
-     "kev": null,
-     "epss": 0.0023
-    },
-    {
-     "status": "affected",
      "id": "CVE-2025-68458",
      "ids": [
       "CVE-2025-68458",
@@ -3071,6 +3053,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8fgc-7cc6-rx7x",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2025-68157",
+     "ids": [
+      "CVE-2025-68157",
+      "GHSA-38r7-794h-5758"
+     ],
+     "severity": "low",
+     "summary": "webpack buildHttp HttpUriPlugin allowedUris bypass via HTTP redirects \u2192 SSRF + cache persistence",
+     "packages": [
+      "webpack@5.98.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-38r7-794h-5758",
      "kev": null,
      "epss": 0.0023
     },
