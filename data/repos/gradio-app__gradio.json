@@ -18,7 +18,8 @@
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
- "scanned": "2026-12-28T17:28Z",
+ "unconfirmed": 0,
+ "scanned": "2026-12-28T17:34Z",
  "errors": [],
  "info": {
   "full_name": "gradio-app/gradio",
@@ -548,6 +549,23 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140244",
+     "ids": [
+      "CVE-2026-140244",
+      "GHSA-mhqm-9wj8-w7r4"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+     "packages": [
+      "tar@7.5.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140246",
      "ids": [
       "CVE-2026-140246",
@@ -577,23 +595,6 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140244",
-     "ids": [
-      "CVE-2026-140244",
-      "GHSA-mhqm-9wj8-w7r4"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-     "packages": [
-      "tar@7.5.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
      "kev": null,
      "epss": 0.00929
     },
@@ -667,23 +668,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140242",
-     "ids": [
-      "CVE-2026-140242",
-      "GHSA-ph3c-p786-j4rp"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
-     "packages": [
-      "tar@7.5.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-ph3c-p786-j4rp",
-     "kev": null,
-     "epss": 0.00877
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140230",
      "ids": [
       "CVE-2026-140230",
@@ -696,6 +680,23 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9",
+     "kev": null,
+     "epss": 0.00877
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140242",
+     "ids": [
+      "CVE-2026-140242",
+      "GHSA-ph3c-p786-j4rp"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+     "packages": [
+      "tar@7.5.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-ph3c-p786-j4rp",
      "kev": null,
      "epss": 0.00877
     },
@@ -787,18 +788,18 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140118",
+     "id": "CVE-2026-140119",
      "ids": [
-      "CVE-2026-140118",
-      "GHSA-343g-5v7x-x325"
+      "CVE-2026-140119",
+      "GHSA-5qxq-cgm8-6j7r"
      ],
      "severity": "high",
-     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
      "packages": [
       "tar@7.5.4"
      ],
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
      "kev": null,
      "epss": 0.00826
     },
@@ -821,18 +822,18 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140119",
+     "id": "CVE-2026-140118",
      "ids": [
-      "CVE-2026-140119",
-      "GHSA-5qxq-cgm8-6j7r"
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
      ],
      "severity": "high",
-     "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
      "packages": [
       "tar@7.5.4"
      ],
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
      "kev": null,
      "epss": 0.00826
     },
@@ -1017,23 +1018,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140234",
-     "ids": [
-      "CVE-2026-140234",
-      "GHSA-wpwg-r92p-fjjh"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
-     "packages": [
-      "tar@7.5.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
-     "kev": null,
-     "epss": 0.00691
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140231",
      "ids": [
       "CVE-2026-140231",
@@ -1046,6 +1030,23 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140234",
+     "ids": [
+      "CVE-2026-140234",
+      "GHSA-wpwg-r92p-fjjh"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+     "packages": [
+      "tar@7.5.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
      "kev": null,
      "epss": 0.00691
     },
@@ -1385,25 +1386,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112402",
-     "ids": [
-      "BIT-pillow-2026-112402",
-      "CVE-2026-112402",
-      "GHSA-7mwm-ghpf-9vrm",
-      "PYSEC-2026-4331"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-7mwm-ghpf-9vrm",
-     "kev": null,
-     "epss": 0.00594
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-112400",
      "ids": [
       "BIT-pillow-2026-112400",
@@ -1435,6 +1417,25 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-p4wg-p73j-c528",
+     "kev": null,
+     "epss": 0.00594
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-112402",
+     "ids": [
+      "BIT-pillow-2026-112402",
+      "CVE-2026-112402",
+      "GHSA-7mwm-ghpf-9vrm",
+      "PYSEC-2026-4331"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7mwm-ghpf-9vrm",
      "kev": null,
      "epss": 0.00594
     },
@@ -1581,24 +1582,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112406",
-     "ids": [
-      "BIT-pillow-2026-112406",
-      "CVE-2026-112406",
-      "GHSA-f2g6-542v-9j58"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f2g6-542v-9j58",
-     "kev": null,
-     "epss": 0.00573
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-112399",
      "ids": [
       "BIT-pillow-2026-112399",
@@ -1612,6 +1595,24 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5xm2-6676-qcp9",
+     "kev": null,
+     "epss": 0.00573
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-112406",
+     "ids": [
+      "BIT-pillow-2026-112406",
+      "CVE-2026-112406",
+      "GHSA-f2g6-542v-9j58"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f2g6-542v-9j58",
      "kev": null,
      "epss": 0.00573
     },
@@ -1809,6 +1810,25 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-112397",
+     "ids": [
+      "BIT-pillow-2026-112397",
+      "CVE-2026-112397",
+      "GHSA-58r4-6rv3-gfh8",
+      "PYSEC-2026-4329"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8",
+     "kev": null,
+     "epss": 0.00532
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-112405",
      "ids": [
       "BIT-pillow-2026-112405",
@@ -1842,25 +1862,6 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xgh8-jp6q-p5x8",
-     "kev": null,
-     "epss": 0.00532
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-112397",
-     "ids": [
-      "BIT-pillow-2026-112397",
-      "CVE-2026-112397",
-      "GHSA-58r4-6rv3-gfh8",
-      "PYSEC-2026-4329"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8",
      "kev": null,
      "epss": 0.00532
     },
@@ -2553,23 +2554,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-83608",
-     "ids": [
-      "CVE-2026-83608",
-      "GHSA-27p8-2357-5qqv"
-     ],
-     "severity": "high",
-     "summary": "xmldom: DocType `name` Injection Bypasses requireWellFormed",
-     "packages": [
-      "@xmldom/xmldom@0.8.11"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-27p8-2357-5qqv",
-     "kev": null,
-     "epss": 0.00459
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-83616",
      "ids": [
       "CVE-2026-83616",
@@ -2582,6 +2566,23 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-c7q8-3ch8-vqpv",
+     "kev": null,
+     "epss": 0.00459
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-83608",
+     "ids": [
+      "CVE-2026-83608",
+      "GHSA-27p8-2357-5qqv"
+     ],
+     "severity": "high",
+     "summary": "xmldom: DocType `name` Injection Bypasses requireWellFormed",
+     "packages": [
+      "@xmldom/xmldom@0.8.11"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-27p8-2357-5qqv",
      "kev": null,
      "epss": 0.00459
     },
@@ -3292,6 +3293,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-96638",
+     "ids": [
+      "BIT-pillow-2026-96638",
+      "CVE-2026-96638",
+      "GHSA-24rc-8hj2-v98c"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-24rc-8hj2-v98c",
+     "kev": null,
+     "epss": 0.00364
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-96636",
      "ids": [
       "BIT-pillow-2026-96636",
@@ -3306,24 +3325,6 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-p8hx-v2p6-rp84",
-     "kev": null,
-     "epss": 0.00364
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-96638",
-     "ids": [
-      "BIT-pillow-2026-96638",
-      "CVE-2026-96638",
-      "GHSA-24rc-8hj2-v98c"
-     ],
-     "severity": "medium",
-     "summary": "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-24rc-8hj2-v98c",
      "kev": null,
      "epss": 0.00364
     },
@@ -3433,23 +3434,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-83607",
-     "ids": [
-      "CVE-2026-83607",
-      "GHSA-w2rr-34g9-rvrj"
-     ],
-     "severity": "high",
-     "summary": "xmldom: Element name injection via createElement() bypasses requireWellFormed",
-     "packages": [
-      "@xmldom/xmldom@0.8.11"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-w2rr-34g9-rvrj",
-     "kev": null,
-     "epss": 0.00348
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-83605",
      "ids": [
       "CVE-2026-83605",
@@ -3462,6 +3446,23 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4w3w-2rp5-g8jm",
+     "kev": null,
+     "epss": 0.00348
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-83607",
+     "ids": [
+      "CVE-2026-83607",
+      "GHSA-w2rr-34g9-rvrj"
+     ],
+     "severity": "high",
+     "summary": "xmldom: Element name injection via createElement() bypasses requireWellFormed",
+     "packages": [
+      "@xmldom/xmldom@0.8.11"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w2rr-34g9-rvrj",
      "kev": null,
      "epss": 0.00348
     },
@@ -3896,18 +3897,18 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144336",
+     "id": "CVE-2026-144338",
      "ids": [
-      "CVE-2026-144336",
-      "GHSA-qg3h-xpfc-449f"
+      "CVE-2026-144338",
+      "GHSA-5qxg-3g64-7g62"
      ],
      "severity": "low",
-     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+     "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
      "packages": [
       "filelock@3.32.2"
      ],
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
+     "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
      "kev": null,
      "epss": 0.00277
     },
@@ -3930,6 +3931,23 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-144336",
+     "ids": [
+      "CVE-2026-144336",
+      "GHSA-qg3h-xpfc-449f"
+     ],
+     "severity": "low",
+     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+     "packages": [
+      "filelock@3.32.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-144333",
      "ids": [
       "CVE-2026-144333",
@@ -3942,23 +3960,6 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-144338",
-     "ids": [
-      "CVE-2026-144338",
-      "GHSA-5qxg-3g64-7g62"
-     ],
-     "severity": "low",
-     "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
-     "packages": [
-      "filelock@3.32.2"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
      "kev": null,
      "epss": 0.00277
     },
@@ -3981,23 +3982,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144383",
-     "ids": [
-      "CVE-2026-144383",
-      "GHSA-8gxc-gmm5-cjc4"
-     ],
-     "severity": "low",
-     "summary": "filelock: Failed async release can unlock under a later holder",
-     "packages": [
-      "filelock@3.32.2"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
-     "kev": null,
-     "epss": 0.0027
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144339",
      "ids": [
       "CVE-2026-144339",
@@ -4010,6 +3994,23 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144383",
+     "ids": [
+      "CVE-2026-144383",
+      "GHSA-8gxc-gmm5-cjc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Failed async release can unlock under a later holder",
+     "packages": [
+      "filelock@3.32.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
      "kev": null,
      "epss": 0.0027
     },
@@ -4646,23 +4647,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144386",
-     "ids": [
-      "CVE-2026-144386",
-      "GHSA-x3f4-g3q6-f985"
-     ],
-     "severity": "low",
-     "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
-     "packages": [
-      "filelock@3.32.2"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
-     "kev": null,
-     "epss": 0.00205
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144384",
      "ids": [
       "CVE-2026-144384",
@@ -4680,20 +4664,20 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144352",
+     "id": "CVE-2026-144386",
      "ids": [
-      "CVE-2026-144352",
-      "GHSA-v72p-9mx4-gh3c"
+      "CVE-2026-144386",
+      "GHSA-x3f4-g3q6-f985"
      ],
      "severity": "low",
-     "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+     "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
      "packages": [
       "filelock@3.32.2"
      ],
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
+     "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
      "kev": null,
-     "epss": 0.00204
+     "epss": 0.00205
     },
     {
      "status": "affected",
@@ -4709,6 +4693,23 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144352",
+     "ids": [
+      "CVE-2026-144352",
+      "GHSA-v72p-9mx4-gh3c"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+     "packages": [
+      "filelock@3.32.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
      "kev": null,
      "epss": 0.00204
     },

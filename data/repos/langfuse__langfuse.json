@@ -18,13 +18,14 @@
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
- "scanned": "2026-12-28T17:28Z",
+ "unconfirmed": 0,
+ "scanned": "2026-12-28T17:34Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
   "stars": 39146,
   "archived": false,
-  "last_commit": "2026-12-28T16:41:50Z",
+  "last_commit": "2026-12-28T17:21:59Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -329,23 +330,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0523",
-     "ids": [
-      "GHSA-53rm-773f-4q8c",
-      "RUSTSEC-2026-0523"
-     ],
-     "severity": null,
-     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
-     "packages": [
-      "quinn-proto@0.11.17"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0524",
      "ids": [
       "GHSA-wppq-2f6r-wfvm",
@@ -380,6 +364,23 @@
     },
     {
      "status": "affected",
+     "id": "RUSTSEC-2026-0523",
+     "ids": [
+      "GHSA-53rm-773f-4q8c",
+      "RUSTSEC-2026-0523"
+     ],
+     "severity": null,
+     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0650",
      "ids": [
       "RUSTSEC-2026-0650"
@@ -396,22 +397,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0649",
-     "ids": [
-      "RUSTSEC-2026-0649"
-     ],
-     "severity": null,
-     "summary": "Deserializing RawValue from Map skips JSON validation",
-     "packages": [
-      "serde_json@1.0.151"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0659",
      "ids": [
       "RUSTSEC-2026-0659"
@@ -423,6 +408,22 @@
      ],
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0649",
+     "ids": [
+      "RUSTSEC-2026-0649"
+     ],
+     "severity": null,
+     "summary": "Deserializing RawValue from Map skips JSON validation",
+     "packages": [
+      "serde_json@1.0.151"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
      "kev": null,
      "epss": null
     }
