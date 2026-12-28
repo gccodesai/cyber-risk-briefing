@@ -12,7 +12,7 @@ def flaw(sev="high", epss=.01, **k):
 def project(vulns=(), **k):
     return {"name": "App", "repo": "o/app", "score": 20, "range": [20, 20], "band": "Low", "unconfirmed": 0, "release_version": "v1.2",
             "info": {"archived": False}, "scorecard": {"checks": {"Fuzzing": 0}},
-            "parts": {"exploitation": 26.2, "practices": 10}, "views": {"release": {"dependencies": 3, "vulnerabilities": list(vulns)}}, **k}
+            "parts": {"vulnerabilities": 9, "exploitation": 26.2, "practices": 10}, "views": {"release": {"dependencies": 3, "vulnerabilities": list(vulns)}}, **k}
 
 
 def test_risks_are_grouped_and_ordered():
@@ -25,7 +25,7 @@ def test_risks_are_grouped_and_ordered():
 
 
 def test_archived_and_weak_practices_show_up():
-    d = project(info={"archived": True}, parts={"exploitation": 0, "practices": 60})
+    d = project(info={"archived": True}, parts={"vulnerabilities": 0, "exploitation": 0, "practices": 60})
     assert [r["title"] for r in site.risks(d, [])] == ["The project is archived", "Weak security practices"]
     assert "archived" in site.summary(d, [], d["views"]["release"])[-1]
 
@@ -43,3 +43,10 @@ def test_change_needs_a_week_old_scan():
     assert site.change("r", row, {"2026-01-10": {"r": 5}, "2026-01-13": {"r": 20}, "2026-01-19": {"r": 1}}, today) == 10
     assert site.change("r", row, {"2026-01-13": {"r": None}}, today) is None
     assert site.change("r", {"score": None}, {"2026-01-13": {"r": 20}}, today) is None
+
+
+def test_missing_flaw_data_is_not_no_flaws():
+    d = project(score=None, range=[11, 76], parts={"vulnerabilities": None, "exploitation": None, "practices": 54}, views={})
+    assert site.driver(d, [], None) == "Flaw data missing today"
+    assert "couldn't be checked" in site.summary(d, [], None)[1]
+    assert site.driver(project(), [], {}) == "No known flaws"

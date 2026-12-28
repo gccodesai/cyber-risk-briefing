@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["briefing/writeup.py", "evals/*.py", ".github/workflows/evals.yml"]
+    paths: ["evals/run-request.txt"]  # each run uses most of the free daily quota, so only on request
 permissions:
   contents: write
 concurrency: writeup-evals

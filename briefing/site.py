@@ -43,11 +43,14 @@ def tally(vulns):
     return {s: sum((v["severity"] or "medium") == s for v in vulns) for s in SEVERITIES}
 
 
-def driver(d, vulns):
+def driver(d, vulns, view):
+    """`view` is None when it couldn't be worked out what gets installed: unknown, never "no flaws"."""
     if d["info"] and d["info"]["archived"]:
         return "Archived by its owners"
     if d["unconfirmed"]:
         return f"{count(d['unconfirmed'], 'flaw')} not confirmed"
+    if d["parts"].get("vulnerabilities") is None:
+        return "Flaw data missing today"
     if not vulns:
         return "No known flaws"
     crit = tally(vulns)["critical"]
@@ -61,7 +64,9 @@ def summary(d, vulns, view):
         out.append(f"{name} falls between {lo} and {hi} out of 100, because the evidence doesn't settle on one score.")
     else:
         out.append(f"{name} scores {d['score']} out of 100, which is {d['band'].lower()} risk.")
-    if view:
+    if d["parts"].get("vulnerabilities") is None:
+        out.append("Its flaws couldn't be checked in the latest scan, so the range covers everything from none to many.")
+    elif view:
         text = f"Installing version {d['release_version'].lstrip('v')} brings in {count(view['dependencies'], 'package')}"
         if vulns:
             t = tally(vulns)
@@ -154,7 +159,7 @@ def export(root):
         every = sorted(view["vulnerabilities"], key=expected, reverse=True) if view else []
         vulns = [v for v in every if v["status"] == "affected"]
         row = {"slug": slug(r["repo"]), "name": r["name"], "repo": r["repo"], "group": r["group"], "score": r["score"],
-               "range": r["range"], "band": r["band"], "confidence": r["confidence"], "driver": driver(d, vulns),
+               "range": r["range"], "band": r["band"], "confidence": r["confidence"], "driver": driver(d, vulns, view),
                "change": change(r["repo"], r, history, today)}
         rows.append(row)
         card = d["scorecard"]

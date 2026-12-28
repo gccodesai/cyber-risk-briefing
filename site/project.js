@@ -29,7 +29,7 @@ function risks(p) {
   if (!p.risks.length) {
     $("risks").hidden = true;
     $("norisks").hidden = false;
-    $("norisks").textContent = "Nothing stands out in the public data. Keep it up to date.";
+    $("norisks").textContent = p.parts.vulnerabilities === null ? "Known flaws couldn't be checked in the latest scan." : "Nothing stands out in the public data. Keep it up to date.";
   }
 }
 
@@ -93,6 +93,11 @@ function parts(p) {
 }
 
 function flaws(p) {
+  if (p.parts.vulnerabilities === null) {
+    $("flawsnote").textContent = "Known flaws couldn't be checked in the latest scan. That doesn't mean there are none.";
+    $("flawsbox").hidden = true;
+    return;
+  }
   if (!p.flaws.length) {
     $("flawsnote").textContent = "No known flaws were found in what the latest release installs.";
     $("flawsbox").hidden = true;

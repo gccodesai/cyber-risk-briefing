@@ -44,7 +44,7 @@ The model gets only the scored findings and writes a three-sentence summary, why
 A rejected draft gets up to two corrections. If those fail too, the page shows the rule-written version. Advisory text comes from
 outsiders, so it is treated as data, and the evals include advisories that try to give the model instructions.
 
-**Evals** ([`evals/`](evals)): 30 cases (the 20 projects plus 10 difficult ones), and planted errors that test the checks themselves.
+**Evals** ([`evals/`](evals)): 31 cases (the 20 projects plus 11 difficult ones), and planted errors that test the checks themselves, including mistakes a real model made.
 Run with **Actions → Write-up evals**. The write-ups need two free keys as repository secrets: `GEMINI_API_KEY` and `GROQ_API_KEY`.
 
 ## What phase 1 taught

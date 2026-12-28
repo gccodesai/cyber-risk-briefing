@@ -3,6 +3,7 @@ import json
 import os
 import re
 import sys
+import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -18,8 +19,15 @@ NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9._-]{1,100}$")
 
 
 def attempt(errors, label, fn, *args):
+    # Two tries: a passing network fault shouldn't leave a project without data for a day.
     try:
-        return fn(*args)
+        try:
+            return fn(*args)
+        except NotFound:
+            raise
+        except Exception:
+            time.sleep(20)
+            return fn(*args)
     except NotFound:
         errors.append(f"{label}: not found")
     except Exception as err:

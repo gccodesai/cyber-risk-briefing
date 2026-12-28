@@ -112,3 +112,14 @@ def test_advisories_that_address_the_model_are_withheld():
         assert detail(text) == w.WITHHELD, text
     for text in ("Prompt injection in chat endpoint", "Operating system command injection", "Improper instruction handling in parser"):
         assert detail(text) == text
+
+
+def test_missing_or_disputed_flaw_data_is_never_called_clean():
+    empty = {**PAGE, "tally": dict.fromkeys(PAGE["tally"], 0), "risks": []}
+    missing = w.facts({**empty, "parts": {**PAGE["parts"], "vulnerabilities": None, "exploitation": None}})
+    disputed = w.facts({**empty, "risks": [{"kind": "unconfirmed", "count": 9, "title": "t", "detail": "d"}]})
+    assert missing["known_flaws"] is None and "9 more" in disputed["note"]
+    for f in (missing, disputed):
+        for text in ("There are currently zero known flaws.", "It has no known security flaws.", "There are 0 known flaws."):
+            assert w.check_text(text, f), text
+    assert w.check_text("It has no known security flaws.", w.facts(empty)) == []

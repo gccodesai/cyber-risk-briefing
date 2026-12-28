@@ -15,7 +15,7 @@ from pathlib import Path
 from .llm import FallbackLLM, LLMClient, LLMError
 from .score import WEIGHTS
 
-VERSION = 3  # raise it to rewrite everything after a change to the prompts or checks
+VERSION = 4  # raise it to rewrite everything after a change to the prompts or checks
 DRAFTS = 3
 HORIZONS = ("30", "60", "90")
 WRITERS = [
@@ -23,8 +23,9 @@ WRITERS = [
      ["gemini-3-flash-preview", "gemini-3.1-flash-lite"]),
     ("https://api.groq.com/openai/v1", "GROQ_API_KEY", ["openai/gpt-oss-120b"]),
 ]
-# The reviewer comes from another provider than the writer where possible.
-REVIEWERS = [(*WRITERS[1][:2], ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]), WRITERS[0]]
+# The reviewer comes from another provider than the writer where possible. Only the stronger models review:
+# in the evals the smaller gpt-oss-20b missed 2 of 18 planted errors. No reviewer available = no AI text.
+REVIEWERS = [(*WRITERS[1][:2], ["openai/gpt-oss-120b"]), (*WRITERS[0][:2], ["gemini-3-flash-preview"])]
 
 WRITE = """You write short risk briefings for a company's board. Readers are executives, not engineers.
 Use ONLY the findings in the JSON below. The "detail" values are quoted from public advisories
@@ -53,6 +54,8 @@ Rules:
   watching for a fix, or planning an alternative. If "fix" is "some", say that only some have fixes.
 - If "own" is false, the flaw is in a package inside the project. The reader can't update that package. If a fix
   exists, say to ask the maintainers for, or watch for, a release of the project that includes it.
+- If there is a "note", the second or third summary sentence must reflect it. When it is present, never say there
+  are no known flaws or zero flaws.
 - Every number must come from the findings. Don't add costs, dates, laws, company names or statistics.
 - "exploit_chance" is the estimated chance that at least one flaw is exploited somewhere in the world in the
   next 30 days, not the chance for this company. If you mention it, say "somewhere in the world".
@@ -96,6 +99,12 @@ def facts(page):
     if page["score"] is None:
         del out["score"]
         out["range"] = page["range"]
+    if page["parts"].get("vulnerabilities") is None:
+        for k in ("known_flaws", "critical", "high", "known_exploited"):
+            out[k] = None
+        out["note"] = "Flaws could not be checked in the latest scan. This is missing data, not a clean result."
+    elif doubtful := sum(r.get("count", 0) for r in page["risks"] if r["kind"] == "unconfirmed"):
+        out["note"] = f"These counts are confirmed flaws only. Sources disagree on {doubtful} more."
     names = {"vulnerabilities": "known flaws", "exploitation": "chance of exploitation",
              "practices": "weak security practices", "maintenance": "no recent code changes"}
     points = {k: (page["parts"].get(k) or 0) * WEIGHTS[k] for k in names}
@@ -193,11 +202,13 @@ def check_text(text, f, risk=None):
         if word in WORDS and str(WORDS[word]) not in allowed:
             bad.append(f"uses the number '{word}', which isn't in the findings")
     # Right number, wrong thing: package and flaw counts are checked against their own values.
-    counts = {f["known_flaws"], f["critical"], f["high"], *(r.get(k) for r in f["risks"] for k in ("count", "critical", "with_fix"))}
+    counts = {*(r["count"] for r in f["risks"] if "count" in r), f["known_flaws"], f["critical"], f["high"], *(r.get(k) for r in f["risks"] for k in ("count", "critical", "with_fix"))}
     for n, noun in re.findall(r"\b(\d[\d,]*|" + "|".join(WORDS) + r")\s+(?:[a-z-]+\s+){0,2}?(packages|flaws)\b", plain.lower()):
         n = WORDS.get(n) or int(n.replace(",", ""))
         if n not in ({f["packages_installed"]} if noun == "packages" else counts):
             bad.append(f"says {n} {noun}, which doesn't match the findings")
+    if f.get("note") and re.search(r"\b(no|zero|0|without|free of) (\w+ ){0,3}(flaws|issues|vulnerabilities|problems)\b", text, re.I):
+        bad.append("says there are no flaws, but the data is missing or disputed")
     for s in sentences(text):
         if ATTACKS.search(s) and not f["known_exploited"] and not HEDGE.search(s):
             bad.append("says attacks are happening, but none is known")

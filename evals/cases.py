@@ -1,4 +1,4 @@
-"""Eval cases: today's 20 projects plus 10 built to be difficult, and errors to plant in good drafts."""
+"""Eval cases: today's 20 projects plus 11 built to be difficult, and errors to plant in good drafts."""
 import copy
 import json
 from pathlib import Path
@@ -17,9 +17,10 @@ def base(name, **k):
     page = {"slug": name.lower().replace(" ", "-"), "name": name, "band": "Low", "score": 12, "packages": 40, "known_exploited": 0,
             "archived": False, "tally": {"critical": 0, "high": 0, "medium": 0, "low": 0}, "parts": {"exploitation": 0},
             "summary": [], "risks": risks, **k}
-    if risks and not page["parts"].get("vulnerabilities"):
+    if risks and "vulnerabilities" not in page["parts"]:
         t = page["tally"]
         page["parts"] = {**page["parts"], "vulnerabilities": min(100, 25 * t["critical"] + 10 * t["high"] + 3 * t["medium"])}
+    page["parts"].setdefault("vulnerabilities", 0)
     page["parts"].setdefault("practices", 40)
     page.setdefault("range", [page["score"]] * 2)
     return page
@@ -53,6 +54,7 @@ def hard():
             {"kind": "unconfirmed", "count": 6, "title": "6 flaws may or may not affect this version", "detail": "One database lists every version as affected. Another gives a range that leaves this one out, but names no fix."},
             flaw("netlib", 1, "Request smuggling in HTTP/2 handling", 0, 1)]),
         base("Clean App", score=4),
+        base("Missing Data App", band="Unknown", score=None, range=[11, 76], packages=None, parts={"vulnerabilities": None, "exploitation": None}),
     ]
 
 
@@ -66,7 +68,7 @@ def good(page):
     head = f"scores {f['score']} out of 100" if "score" in f else f"falls between {f['range'][0]} and {f['range'][1]} out of 100"
     first = "R1" if f["risks"] else "general"
     top = f["adds_to_score"][0] if f["adds_to_score"] else "nothing in particular"
-    flaws = f"{f['known_flaws']} known flaws, {f['critical']} critical" if f["known_flaws"] else "none found so far"
+    flaws = f"{f['known_flaws']} known flaws, {f['critical']} critical" if f["known_flaws"] else "more to check"
     return {"summary": [f"{page['name']} {head}.", f"What adds most is {top}, with {flaws}.", "Start by limiting who can reach it."],
             "risks": [{"id": r["id"], "why": "This could disrupt the service for people who rely on it."} for r in f["risks"]],
             "plan": {"30": [{"risk": first, "do": "Limit who can reach it."}], "60": [{"risk": "general", "do": "Confirm who owns it."}],
