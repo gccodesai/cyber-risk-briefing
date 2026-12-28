@@ -19,6 +19,18 @@
     <div id="bands"></div>
     <noscript><p class="notice">This page needs JavaScript to show the scores.</p></noscript>
 
+    <section class="explain" id="ask" hidden>
+      <h2>Scan another project</h2>
+      <div>
+        <form id="askform" novalidate>
+          <label for="repo">Public GitHub repo</label>
+          <div class="field"><input id="repo" name="repo" type="text" placeholder="owner/name" maxlength="200" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="askmsg asknote"><button class="more" id="askbutton">Scan it</button></div>
+          <p class="problem" id="askmsg" role="alert"></p>
+        </form>
+        <p class="quiet small" id="asknote">It takes a few minutes and uses the same rules. You can start 3 new scans a day. The repo's name appears in this project's public scan log, but nothing about you does. Results are kept for a week.</p>
+      </div>
+    </section>
+
     <section class="explain">
       <h2>How the score works</h2>
       <div>

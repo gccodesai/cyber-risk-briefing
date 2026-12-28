@@ -63,6 +63,14 @@ h2 { font-size: 24px; line-height: 1.2; font-weight: 650; font-stretch: 112%; }
 .weights b { display: block; font-size: 24px; font-stretch: 112%; margin-bottom: 4px; }
 .w35 { flex: 35; } .w30 { flex: 30; } .w20 { flex: 20; } .w15 { flex: 15; }
 
+.field { display: flex; gap: 8px; margin-top: 6px; max-width: 560px; }
+.field input { flex: 1; min-width: 0; font: inherit; font-size: 18px; padding: 10px 12px; color: var(--ink); background: var(--page); border: 1px solid var(--quiet); border-radius: 0; }
+.field .more { margin: 0; }
+.more:disabled { opacity: .6; cursor: default; }
+#askform label { font-weight: 600; }
+.problem { margin-top: 8px; font-weight: 600; } .problem:empty { display: none; }
+#asknote { margin-top: 14px; }
+
 /* Briefing */
 .name { font-size: clamp(36px, 6vw, 64px); line-height: 1.02; font-weight: 700; font-stretch: 122%; letter-spacing: -.015em; margin: 44px 0 8px; overflow-wrap: anywhere; }
 .ruler { position: relative; margin: 78px 0 14px; }

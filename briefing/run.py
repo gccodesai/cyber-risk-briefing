@@ -130,12 +130,7 @@ def sensitivity(projects):
     return {"top5": top(base), "tests": tests}
 
 
-def main():
-    token = os.environ.get("GITHUB_TOKEN")
-    portfolio = json.loads((ROOT / "data/portfolio.json").read_text())
-    with ThreadPoolExecutor(4) as pool:
-        raws = list(pool.map(lambda i: gather(i, token), portfolio))
-    reuse_release(raws, ROOT / "data/installs.json", datetime.now(timezone.utc).date())
+def find_flaws(raws):
     cache, projects = {}, []
     for raw in raws:
         vs = views(raw)
@@ -151,7 +146,11 @@ def main():
         raw["errors"] = list(dict.fromkeys(raw["errors"]))
         projects.append({"name": raw["name"], "raw": raw, "views": vs, "basis": choose(vs)})
         print(raw["repo"], {k: (v["exact"], v["total"], len(v["vulns"])) for k, v in vs.items()}, raw["errors"])
+    return projects
 
+
+def add_odds(projects):
+    """Mark flaws known to be exploited, and add the chance of exploitation to the rest."""
     # KEV and EPSS are needed for every score, so a failure here stops the run.
     known, kev_version = collect.kev()
     every = [v for p in projects for view in p["views"].values() for v in view["vulns"]]
@@ -161,28 +160,46 @@ def main():
         v["kev"] = next((known[c] for c in cve_ids(v) if c in known), None)
         v["epss"] = max((odds[c] for c in cve_ids(v) if c in odds), default=None)
         v["rank"] = [bool(v["kev"]), v["epss"] or 0, collect.RANK[v["severity"]]]
+    return kev_version
 
+
+def describe(p, now):
+    """Score one project. Returns its row in the overall list and everything behind it."""
+    raw = p["raw"]
+    results = {k: evaluate(raw, v) for k, v in p["views"].items()}
+    main_result = results.get(p["basis"]) or evaluate(raw, None)
+    row = {"name": p["name"], "repo": raw["repo"], "group": raw.get("group"), "basis": p["basis"],
+           **{k: v for k, v in main_result.items() if k != "exact"}}
+    detail = {**row, "scanned": now, "errors": raw["errors"], "info": raw["info"],
+              "scorecard": raw["scorecard"], "installs": raw.get("installs"),
+              "release_version": (raw["release"] or {}).get("version"),
+              "installs_from": (raw["release"] or {}).get("date"),
+              "source": (raw["release"] or {}).get("source"),
+              "views": {k: {"score": results[k]["score"], "band": results[k]["band"],
+                            "parts": results[k]["parts"], "confidence": results[k]["confidence"],
+                            "dependencies": v["total"], "exact": v["exact"],
+                            "vulnerabilities": [{a: b for a, b in x.items() if a != "rank"} for x in
+                                                sorted(v["vulns"], key=lambda x: x["rank"], reverse=True)]}
+                        for k, v in p["views"].items()}}
+    return row, detail
+
+
+def main():
+    token = os.environ.get("GITHUB_TOKEN")
+    portfolio = json.loads((ROOT / "data/portfolio.json").read_text())
+    with ThreadPoolExecutor(4) as pool:
+        raws = list(pool.map(lambda i: gather(i, token), portfolio))
+    reuse_release(raws, ROOT / "data/installs.json", datetime.now(timezone.utc).date())
+    projects = find_flaws(raws)
+    kev_version = add_odds(projects)
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     (ROOT / "data/repos").mkdir(exist_ok=True)
     (ROOT / "reports").mkdir(exist_ok=True)
     rows = []
     for p in projects:
         raw = p["raw"]
-        results = {k: evaluate(raw, v) for k, v in p["views"].items()}
-        main_result = results.get(p["basis"]) or evaluate(raw, None)
-        row = {"name": p["name"], "repo": raw["repo"], "group": raw["group"], "basis": p["basis"],
-               **{k: v for k, v in main_result.items() if k != "exact"}}
+        row, detail = describe(p, now)
         rows.append(row)
-        detail = {**row, "scanned": now, "errors": raw["errors"], "info": raw["info"],
-                  "scorecard": raw["scorecard"], "installs": raw["installs"],
-                  "release_version": (raw["release"] or {}).get("version"),
-                  "installs_from": (raw["release"] or {}).get("date"),
-                  "views": {k: {"score": results[k]["score"], "band": results[k]["band"],
-                                "parts": results[k]["parts"], "confidence": results[k]["confidence"],
-                                "dependencies": v["total"], "exact": v["exact"],
-                                "vulnerabilities": [{a: b for a, b in x.items() if a != "rank"} for x in
-                                                    sorted(v["vulns"], key=lambda x: x["rank"], reverse=True)]}
-                            for k, v in p["views"].items()}}
         path = ROOT / "data/repos" / f"{raw['repo'].replace('/', '__').lower()}.json"
         path.write_text(json.dumps(detail, indent=1) + "\n")
         p["detail"] = detail

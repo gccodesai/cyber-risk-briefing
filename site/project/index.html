@@ -14,9 +14,15 @@
   <main>
     <p class="notice" id="notice" role="status" hidden></p>
     <noscript><p class="notice">This page needs JavaScript to show the briefing.</p></noscript>
+    <section id="wait" hidden>
+      <h1 class="name" id="waitname"></h1>
+      <p class="lede" id="waittext" role="status"></p>
+      <button class="more" id="again" type="button" hidden>Scan it</button>
+    </section>
     <div id="page" hidden>
       <h1 class="name" id="name"></h1>
       <p class="quiet" id="about"></p>
+      <p class="quiet" id="basis" hidden></p>
       <div class="ruler" id="ruler" role="img">
         <div class="segs"><div class="seg low">Low</div><div class="seg moderate">Moderate</div><div class="seg high">High</div><div class="seg critical">Critical</div></div>
       </div>

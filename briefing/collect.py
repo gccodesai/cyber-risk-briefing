@@ -11,6 +11,7 @@ from . import cvss
 from .http import NotFound, fetch
 
 SCORECARD_IMAGE = "ghcr.io/ossf/scorecard:v5.7.0"
+SCORECARD_TIMEOUT = 900
 GH = "https://api.github.com"
 OSV = "https://api.osv.dev/v1"
 KEV_URLS = (
@@ -275,7 +276,7 @@ def run_scorecard(name):
     out = subprocess.run(["docker", "run", "--rm", "-e", "GITHUB_AUTH_TOKEN", SCORECARD_IMAGE,
                           f"--repo=github.com/{name}", f"--checks={checks}", "--format=json"],
                          env={**os.environ, "GITHUB_AUTH_TOKEN": os.environ.get("GITHUB_TOKEN", "")},
-                         capture_output=True, text=True, timeout=900)
+                         capture_output=True, text=True, timeout=SCORECARD_TIMEOUT)
     try:
         return card(json.loads(out.stdout), "own run")
     except ValueError:

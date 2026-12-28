@@ -1,10 +1,14 @@
 import { $, day, el, link, load, notice, showDate, shown } from "./common.js";
 import { QUESTIONS, verdict } from "./priority.js";
+import { ask, look, message, parseRepo } from "./request.js";
 
 const PARTS = [["vulnerabilities", "Known flaws"], ["exploitation", "Chance of exploitation"],
   ["practices", "Security practices"], ["maintenance", "Maintenance"]];
 const FIRST = 10;
-const slug = new URLSearchParams(location.search).get("p") ?? "";
+const EVERY = 10_000; // how often to ask whether a requested scan is done
+const params = new URLSearchParams(location.search);
+const requested = parseRepo(params.get("r") ?? "");
+const slug = requested ? requested.toLowerCase().replace("/", "__") : params.get("p") ?? "";
 
 function ruler(p) {
   const [lo, hi] = p.range;
@@ -98,12 +102,14 @@ function flaws(p) {
     $("flawsbox").hidden = true;
     return;
   }
+  const where = p.source?.kind === "files" ? "the packages named in the repo's files" : "what the latest release installs";
   if (!p.flaws.length) {
-    $("flawsnote").textContent = "No known flaws were found in what the latest release installs.";
+    $("flawsnote").textContent = `No known flaws were found in ${where}.`;
     $("flawsbox").hidden = true;
     return;
   }
-  $("flawsnote").textContent = "In what the latest release installs, most pressing first: severity combined with the chance of exploitation.";
+  $("flawsnote").textContent = `In ${where}, most pressing first: severity combined with the chance of exploitation.`;
+  if (p.flaws_total > p.flaws.length) $("flawsnote").textContent += ` These are the first ${p.flaws.length} of ${p.flaws_total}.`;
   const doubt = p.flaws.filter((v) => v.status === "unconfirmed").length;
   if (doubt) $("flawsnote").textContent += ` Sources disagree on whether ${doubt === p.flaws.length ? "these" : `${doubt} of these`} affect this version.`;
   const row = (v) => {
@@ -131,11 +137,16 @@ function practices(p) {
 
 function render(p) {
   document.title = `${p.name} | Cyber Risk Briefing`;
-  showDate(p.scanned);
+  showDate(p.scanned, !p.requested);
   $("name").textContent = p.name;
   $("about").append(p.version ? `Version ${p.version.replace(/^v/, "")}, from ` : "From ", link(`https://github.com/${p.repo}`, p.repo),
     p.installs_from ? `. Package list from ${day(p.installs_from)}, because today's couldn't be worked out` : "",
     p.last_commit ? `. Last code change ${day(p.last_commit)}.` : ".");
+  if (p.requested) {
+    $("basis").hidden = false;
+    $("basis").textContent = p.source ? `Scanned on request, using ${p.source.label}.` : "Scanned on request. What it installs couldn't be worked out.";
+    if (p.source?.kind === "files") $("basis").textContent += " That includes any used only for tests and examples, so the score may be too high.";
+  }
   ruler(p);
   let conf = p.score === null ? "No single score yet, because sources disagree or data is missing."
     : `${p.confidence} confidence in the data behind this score.`;
@@ -147,7 +158,46 @@ function render(p) {
   $("page").hidden = false;
 }
 
-if (/^[a-z0-9._-]+__[a-z0-9._-]+$/.test(slug)) {
+function waiting(text, button) {
+  $("wait").hidden = false;
+  $("waitname").textContent = requested;
+  $("waittext").textContent = text;
+  $("again").hidden = !button;
+  $("again").textContent = button ?? "";
+}
+
+/** Follow a requested scan until it is done. The address can be shared or reopened at any time. */
+async function follow() {
+  let row;
+  try { row = await look(requested); } catch {
+    waiting("The scan's progress didn't load. Trying again shortly.");
+    return setTimeout(follow, EVERY);
+  }
+  if (row.state === "done") {
+    $("wait").hidden = true;
+    return render(row.page);
+  }
+  if (row.state === "queued") {
+    const minutes = Math.floor((Date.now() - row.at) / 60_000);
+    waiting(`Scanning. This usually takes a few minutes${minutes ? `, and it has been ${minutes} so far` : ""}. This page updates by itself, or you can come back to this address later.`);
+    return setTimeout(follow, EVERY);
+  }
+  waiting(row.state === "failed" ? "The scan didn't finish. This can happen with very large repos or when a data source is down."
+    : "There is no recent scan of this repo.", row.state === "failed" ? "Try again" : "Scan it");
+}
+
+$("again").onclick = async () => {
+  $("again").disabled = true;
+  const got = await ask(requested);
+  $("again").disabled = false;
+  if (got.error) waiting(message(got.error), $("again").textContent);
+  else follow();
+};
+
+if (requested) {
+  document.title = `${requested} | Cyber Risk Briefing`;
+  follow();
+} else if (/^[a-z0-9._-]+__[a-z0-9._-]+$/.test(slug)) {
   load(`/data/projects/${slug}.json`).then(render).catch((e) => notice(e.message === "404"
     ? "There is no briefing for that project. Choose one from the full list." : "The briefing didn't load. Check your connection and reload the page."));
 } else notice("Choose a project from the full list to see its briefing.");

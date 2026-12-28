@@ -2,8 +2,20 @@
 {
   "name": "cyber-risk-briefing",
   "compatibility_date": "2026-12-01",
-  // A static site: the daily scan on GitHub commits new data here, and each commit redeploys it.
+  // Serves site/ and handles scan requests (/api/...). The daily scan on GitHub commits new data
+  // to site/, and each commit redeploys it.
+  "main": "worker/index.js",
   "assets": {
-    "directory": "./site"
+    "directory": "./site",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  // Requested scans, their results and the daily limits, see worker/scans.js
+  "durable_objects": {
+    "bindings": [{ "name": "SCANS", "class_name": "Scans" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Scans"] }],
+  "observability": {
+    "enabled": true
   }
 }

@@ -4,6 +4,7 @@ No project code is run: uv only accepts prebuilt packages, npm has install scrip
 off, and the other formats are dependency files that are just read.
 """
 import json
+import os
 import re
 import subprocess
 import tempfile
@@ -27,7 +28,9 @@ def norm(name):
 
 
 def run(cmd, cwd):
-    out = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=600)
+    # Package tools read files written by strangers, so they never see our tokens.
+    env = {k: v for k, v in os.environ.items() if not re.search(r"TOKEN|SECRET|_KEY|^ACTIONS_", k)}
+    out = subprocess.run(cmd, cwd=cwd, env=env, capture_output=True, text=True, timeout=300)
     if out.returncode:
         raise RuntimeError(f"{cmd[0]} failed: {out.stderr.strip()[-300:]}")
     return out.stdout
@@ -43,6 +46,32 @@ def uv_compile(requirements, own=None):
         (Path(tmp) / "in.txt").write_text(requirements)
         return parse_pins(run(["uv", "pip", "compile", "in.txt", "--python-version", "3.12", "--python-platform",
                                "x86_64-manylinux_2_39", "--only-binary", ":all:", "--no-header", "--no-annotate", "-q"], tmp), own)
+
+
+REQUIREMENT = re.compile(r"([A-Za-z0-9][\w.-]*)\s*(\[[\w,. -]*\])?\s*(\(?[\w.*+!,<>=~ -]*\)?)\s*(;[\w .'\"<>=!()-]*)?")
+
+
+def clean_requirements(lines):
+    """Keep plain "name version" lines. Options, web addresses, file paths and git links could point the
+    resolver anywhere, so they are left out. Returns (safe lines, names left out)."""
+    safe, left_out = [], []
+    for line in lines:
+        line = re.split(r"\s#|^#|\s--hash", line)[0].strip().rstrip("\\").strip()
+        if not line or line.startswith("--hash"):
+            continue
+        if REQUIREMENT.fullmatch(line):
+            safe.append(line)
+        elif not re.match(r"-(r|c|i|f|-(?!editable))", line):
+            m = re.match(r"([A-Za-z0-9][\w.-]*)\s*(\[[^\]]*\])?\s*@", line)
+            left_out.append(m[1] if m else line[:60])
+    return safe, left_out
+
+
+def requirements(lines):
+    safe, left_out = clean_requirements(lines)
+    if not safe:
+        raise ValueError("no plain requirements")
+    return uv_compile("\n".join(safe) + "\n") + [dep("PyPI", n, None) for n in left_out]
 
 
 def pypi(name):
@@ -66,7 +95,8 @@ def npm(name):
     with tempfile.TemporaryDirectory() as tmp:
         (Path(tmp) / "package.json").write_text(json.dumps(
             {"name": "scan", "version": "1.0.0", "dependencies": {name: version}}))
-        run(["npm", "install", "--package-lock-only", "--ignore-scripts", "--no-audit", "--no-fund"], tmp)
+        run(["npm", "install", "--package-lock-only", "--ignore-scripts", "--no-audit", "--no-fund",
+             "--git=/bin/false"], tmp)  # a dependency that points at a git repo fails instead of being fetched
         return version, parse_npm_lock(json.loads((Path(tmp) / "package-lock.json").read_text()), name)
 
 
@@ -137,6 +167,6 @@ def release(repo, how, token):
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=60) as resp:
         text = resp.read().decode()
     deps = {"go": lambda: parse_go_mod(text, tag), "cargo": lambda: parse_cargo_lock(text),
-            "requirements": lambda: uv_compile(text),
+            "requirements": lambda: requirements(text.splitlines()),
             "pnpm": lambda: parse_pnpm_lock(text, how.get("apps", []))}[kind]()
     return {"version": tag, "dependencies": deps}

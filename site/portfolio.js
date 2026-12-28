@@ -1,4 +1,5 @@
 import { $, el, load, notice, showDate, shown } from "./common.js";
+import { address, ask, message, parseRepo } from "./request.js";
 
 const BANDS = [
   ["Critical", "75 to 100", "None right now."],
@@ -38,6 +39,26 @@ function render(data) {
     : "The weights are a judgment, but shifting any one of them by 10 points moves no project to another band.";
 }
 
+async function form(projects) {
+  const on = await fetch("/api/scan").then((r) => r.json()).then((r) => r.on).catch(() => false);
+  if (!on) return;
+  $("ask").hidden = false;
+  $("askform").onsubmit = async (e) => {
+    e.preventDefault();
+    const repo = parseRepo($("repo").value);
+    $("askmsg").textContent = repo ? "" : message("name");
+    $("repo").setAttribute("aria-invalid", String(!repo));
+    if (!repo) return $("repo").focus();
+    const listed = projects.find((p) => p.repo.toLowerCase() === repo.toLowerCase());
+    if (listed) return location.assign(`/project/?p=${encodeURIComponent(listed.slug)}`);
+    $("askbutton").disabled = true;
+    const got = await ask(repo);
+    $("askbutton").disabled = false;
+    if (got.error) $("askmsg").textContent = message(got.error);
+    else location.assign(address(repo));
+  };
+}
+
 if (typeof document !== "undefined") {
-  load("/data/portfolio.json").then(render).catch(() => notice("The scores didn't load. Check your connection and reload the page."));
+  load("/data/portfolio.json").then((data) => { render(data); form(data.projects); }).catch(() => notice("The scores didn't load. Check your connection and reload the page."));
 }

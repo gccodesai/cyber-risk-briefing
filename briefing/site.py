@@ -67,7 +67,13 @@ def summary(d, vulns, view):
     if d["parts"].get("vulnerabilities") is None:
         out.append("Its flaws couldn't be checked in the latest scan, so the range covers everything from none to many.")
     elif view:
-        text = f"Installing version {d['release_version'].lstrip('v')} brings in {count(view['dependencies'], 'package')}"
+        packages = count(view["dependencies"], "package")
+        if (d.get("source") or {}).get("kind") == "files":
+            text = f"Its files name {packages}, including any used only for tests and examples,"
+        elif d["release_version"]:
+            text = f"Installing version {d['release_version'].lstrip('v')} brings in {packages}"
+        else:
+            text = f"Installing its latest code brings in {packages}"
         if vulns:
             t = tally(vulns)
             text += f" with {count(len(vulns), 'known flaw')}"
@@ -140,6 +146,25 @@ def change(repo, row, history, today):
     return None if before is None or row["score"] is None else row["score"] - before
 
 
+def build_page(d, r, moved=None):
+    """One project's row in the portfolio, and its briefing page."""
+    view = d["views"].get("release")
+    every = sorted(view["vulnerabilities"], key=expected, reverse=True) if view else []
+    vulns = [v for v in every if v["status"] == "affected"]
+    row = {"slug": slug(r["repo"]), "name": r["name"], "repo": r["repo"], "group": r["group"], "score": r["score"],
+           "range": r["range"], "band": r["band"], "confidence": r["confidence"], "driver": driver(d, vulns, view),
+           "change": moved}
+    card = d["scorecard"]
+    page = {**row, "scanned": d["scanned"], "version": d["release_version"], "installs_from": d.get("installs_from"), "archived": bool(d["info"] and d["info"]["archived"]),
+            "parts": d["parts"], "weights": WEIGHTS, "summary": summary(d, vulns, view), "risks": risks(d, vulns),
+            "tally": tally(vulns), "packages": view and view["dependencies"], "known_exploited": sum(bool(v["kev"]) for v in vulns), "last_commit": d["info"] and d["info"]["last_commit"][:10],
+            "practices": card and {"date": card["date"], "own_run": card["source"] == "own run", "checks": sorted(
+                ({"name": CHECKS[c], "score": s} for c, s in card["checks"].items() if c in CHECKS), key=lambda c: (c["score"] < 0, c["score"], c["name"]))},
+            "flaws": [{k: v[k] for k in ("id", "severity", "summary", "packages", "epss", "kev", "fix", "status", "url")}
+                      for v in every if v["status"] != "fixed"]}
+    return row, page
+
+
 def export(root):
     root = Path(root)
     scores = json.loads((root / "data/scores.json").read_text())
@@ -155,21 +180,8 @@ def export(root):
     rows = []
     for r in scores["projects"]:
         d = json.loads((root / "data/repos" / f"{slug(r['repo'])}.json").read_text())
-        view = d["views"].get("release")
-        every = sorted(view["vulnerabilities"], key=expected, reverse=True) if view else []
-        vulns = [v for v in every if v["status"] == "affected"]
-        row = {"slug": slug(r["repo"]), "name": r["name"], "repo": r["repo"], "group": r["group"], "score": r["score"],
-               "range": r["range"], "band": r["band"], "confidence": r["confidence"], "driver": driver(d, vulns, view),
-               "change": change(r["repo"], r, history, today)}
+        row, page = build_page(d, r, change(r["repo"], r, history, today))
         rows.append(row)
-        card = d["scorecard"]
-        page = {**row, "scanned": d["scanned"], "version": d["release_version"], "installs_from": d.get("installs_from"), "archived": bool(d["info"] and d["info"]["archived"]),
-                "parts": d["parts"], "weights": WEIGHTS, "summary": summary(d, vulns, view), "risks": risks(d, vulns),
-                "tally": tally(vulns), "packages": view and view["dependencies"], "known_exploited": sum(bool(v["kev"]) for v in vulns), "last_commit": d["info"] and d["info"]["last_commit"][:10],
-                "practices": card and {"date": card["date"], "own_run": card["source"] == "own run", "checks": sorted(
-                    ({"name": CHECKS[c], "score": s} for c, s in card["checks"].items() if c in CHECKS), key=lambda c: (c["score"] < 0, c["score"], c["name"]))},
-                "flaws": [{k: v[k] for k in ("id", "severity", "summary", "packages", "epss", "kev", "fix", "status", "url")}
-                          for v in every if v["status"] != "fixed"]}
         page["writeup"] = writeup.current(page, saved) or writeup.by_rules(page)
         (out / "projects" / f"{row['slug']}.json").write_text(json.dumps(page, separators=(",", ":")) + "\n")
     keep = {f"{r['slug']}.json" for r in rows}

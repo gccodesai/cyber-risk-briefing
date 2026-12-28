@@ -28,10 +28,10 @@ export async function load(path) {
   return resp.json();
 }
 
-export function showDate(scanned) {
+export function showDate(scanned, daily = true) {
   $("scanned").textContent = `Scanned ${day(scanned)}`;
   const days = (Date.now() - Date.parse(scanned.replace("Z", ":00Z"))) / 864e5;
-  if (days > 3) notice(`These scores are ${Math.floor(days)} days old. The daily scan hasn't finished since then.`);
+  if (daily && days > 3) notice(`These scores are ${Math.floor(days)} days old. The daily scan hasn't finished since then.`);
 }
 
 export const shown = (p) => (p.score === null ? `${p.range[0]} to ${p.range[1]}` : String(p.score));

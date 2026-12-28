@@ -1,0 +1,44 @@
+name: Requested scan
+run-name: Scan ${{ inputs.repo }}
+on:
+  workflow_dispatch:
+    inputs:
+      repo: {description: "Public repo, as owner/name", required: true, type: string}
+      id: {description: "Set by the website", required: false, type: string}
+permissions: {}
+jobs:
+  scan:  # reads files written by strangers, so it can't deliver results or change anything
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python -m briefing.request
+        env:
+          REPO: ${{ inputs.repo }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@v4
+        with: {name: result, path: result.json, retention-days: 1}
+  deliver:
+    needs: scan
+    if: ${{ !cancelled() && inputs.id != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      id-token: write  # lets the website check that the result comes from this workflow
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        continue-on-error: true  # nothing to download when the scan failed: the website is told so
+        with: {name: result}
+      - run: python3 -m briefing.deliver
+        env:
+          REPO: ${{ inputs.repo }}
+          ID: ${{ inputs.id }}
