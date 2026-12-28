@@ -3,47 +3,47 @@
  "repo": "tensorflow/tensorflow",
  "group": "Model building and serving",
  "basis": "release",
- "score": 4,
+ "score": 3,
  "range": [
-  4,
-  4
+  3,
+  3
  ],
  "band": "Low",
  "parts": {
   "vulnerabilities": 0,
   "exploitation": 0,
-  "practices": 19.1,
+  "practices": 16.5,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T19:45Z",
+ "scanned": "2026-12-28T19:55Z",
  "errors": [],
  "info": {
   "full_name": "tensorflow/tensorflow",
-  "stars": 200411,
+  "stars": 200412,
   "archived": false,
   "last_commit": "2026-12-28T19:39:09Z",
   "days_since_commit": 0
  },
  "scorecard": {
   "date": "2026-12-28",
-  "score": 7.8,
+  "score": 8,
   "source": "published",
   "checks": {
-   "Maintained": 10,
-   "Dangerous-Workflow": 10,
    "Code-Review": 8,
-   "Security-Policy": 10,
-   "Dependency-Update-Tool": 10,
+   "Maintained": 10,
    "Packaging": -1,
+   "Dangerous-Workflow": 10,
+   "Dependency-Update-Tool": 10,
+   "Security-Policy": 10,
    "Token-Permissions": 9,
    "CII-Best-Practices": 5,
-   "Signed-Releases": -1,
    "Binary-Artifacts": 8,
-   "SAST": 7,
+   "SAST": 10,
+   "Signed-Releases": -1,
    "License": 10,
    "Branch-Protection": -1,
    "CI-Tests": 10,
@@ -65,7 +65,7 @@
    "parts": {
     "vulnerabilities": 17,
     "exploitation": 1.6,
-    "practices": 19.1,
+    "practices": 16.5,
     "maintenance": 0
    },
    "confidence": "Medium",
@@ -149,12 +149,12 @@
    ]
   },
   "release": {
-   "score": 4,
+   "score": 3,
    "band": "Low",
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 19.1,
+    "practices": 16.5,
     "maintenance": 0
    },
    "confidence": "High",

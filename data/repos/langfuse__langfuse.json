@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T19:45Z",
+ "scanned": "2026-12-28T19:55Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
@@ -363,24 +363,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0524",
-     "ids": [
-      "GHSA-wppq-2f6r-wfvm",
-      "RUSTSEC-2026-0524"
-     ],
-     "severity": null,
-     "summary": "Long Retry token can panic or exhaust memory in a QUIC client",
-     "packages": [
-      "quinn-proto@0.11.17"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0523",
      "ids": [
       "GHSA-53rm-773f-4q8c",
@@ -399,18 +381,36 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0650",
+     "id": "RUSTSEC-2026-0524",
      "ids": [
-      "RUSTSEC-2026-0650"
+      "GHSA-wppq-2f6r-wfvm",
+      "RUSTSEC-2026-0524"
      ],
      "severity": null,
-     "summary": "Parsing Value from untrusted input can overflow stack",
+     "summary": "Long Retry token can panic or exhaust memory in a QUIC client",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0659",
+     "ids": [
+      "RUSTSEC-2026-0659"
+     ],
+     "severity": null,
+     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
      "packages": [
       "serde_json@1.0.151"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
      "kev": null,
      "epss": null
     },
@@ -433,18 +433,18 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0659",
+     "id": "RUSTSEC-2026-0650",
      "ids": [
-      "RUSTSEC-2026-0659"
+      "RUSTSEC-2026-0650"
      ],
      "severity": null,
-     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+     "summary": "Parsing Value from untrusted input can overflow stack",
      "packages": [
       "serde_json@1.0.151"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
      "kev": null,
      "epss": null
     }

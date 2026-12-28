@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T19:45Z",
+ "scanned": "2026-12-28T19:55Z",
  "errors": [],
  "info": {
   "full_name": "gradio-app/gradio",
-  "stars": 44440,
+  "stars": 44441,
   "archived": false,
   "last_commit": "2026-12-17T23:21:35Z",
   "days_since_commit": 10
@@ -594,24 +594,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140246",
-     "ids": [
-      "CVE-2026-140246",
-      "GHSA-hqgx-p3r3-2cfg"
-     ],
-     "severity": "high",
-     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
-     "packages": [
-      "tar@7.5.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140247",
      "ids": [
       "CVE-2026-140247",
@@ -625,6 +607,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140246",
+     "ids": [
+      "CVE-2026-140246",
+      "GHSA-hqgx-p3r3-2cfg"
+     ],
+     "severity": "high",
+     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+     "packages": [
+      "tar@7.5.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
      "kev": null,
      "epss": 0.00929
     },
@@ -702,24 +702,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140242",
-     "ids": [
-      "CVE-2026-140242",
-      "GHSA-ph3c-p786-j4rp"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
-     "packages": [
-      "tar@7.5.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-ph3c-p786-j4rp",
-     "kev": null,
-     "epss": 0.00877
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140230",
      "ids": [
       "CVE-2026-140230",
@@ -738,21 +720,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140240",
+     "id": "CVE-2026-140242",
      "ids": [
-      "CVE-2026-140240",
-      "GHSA-7c32-79xj-j3jp"
+      "CVE-2026-140242",
+      "GHSA-ph3c-p786-j4rp"
      ],
      "severity": "high",
-     "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+     "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
      "packages": [
       "tar@7.5.4"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
+     "url": "https://osv.dev/vulnerability/GHSA-ph3c-p786-j4rp",
      "kev": null,
-     "epss": 0.00854
+     "epss": 0.00877
     },
     {
      "status": "affected",
@@ -769,6 +751,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140240",
+     "ids": [
+      "CVE-2026-140240",
+      "GHSA-7c32-79xj-j3jp"
+     ],
+     "severity": "high",
+     "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+     "packages": [
+      "tar@7.5.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
      "kev": null,
      "epss": 0.00854
     },
@@ -829,19 +829,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140119",
+     "id": "CVE-2026-140118",
      "ids": [
-      "CVE-2026-140119",
-      "GHSA-5qxq-cgm8-6j7r"
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
      ],
      "severity": "high",
-     "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
      "packages": [
       "tar@7.5.4"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
      "kev": null,
      "epss": 0.00826
     },
@@ -865,19 +865,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140118",
+     "id": "CVE-2026-140119",
      "ids": [
-      "CVE-2026-140118",
-      "GHSA-343g-5v7x-x325"
+      "CVE-2026-140119",
+      "GHSA-5qxq-cgm8-6j7r"
      ],
      "severity": "high",
-     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
      "packages": [
       "tar@7.5.4"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
      "kev": null,
      "epss": 0.00826
     },
@@ -1072,24 +1072,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140234",
-     "ids": [
-      "CVE-2026-140234",
-      "GHSA-wpwg-r92p-fjjh"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
-     "packages": [
-      "tar@7.5.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
-     "kev": null,
-     "epss": 0.00691
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140231",
      "ids": [
       "CVE-2026-140231",
@@ -1103,6 +1085,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140234",
+     "ids": [
+      "CVE-2026-140234",
+      "GHSA-wpwg-r92p-fjjh"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+     "packages": [
+      "tar@7.5.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
      "kev": null,
      "epss": 0.00691
     },
@@ -1461,20 +1461,20 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112894",
+     "id": "CVE-2026-112895",
      "ids": [
-      "BIT-pillow-2026-112894",
-      "CVE-2026-112894",
-      "GHSA-jg86-v3jv-hrpm"
+      "BIT-pillow-2026-112895",
+      "CVE-2026-112895",
+      "GHSA-p4wg-p73j-c528"
      ],
      "severity": "high",
-     "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
+     "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
      "packages": [
       "pillow@12.3.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-jg86-v3jv-hrpm",
+     "url": "https://osv.dev/vulnerability/GHSA-p4wg-p73j-c528",
      "kev": null,
      "epss": 0.00594
     },
@@ -1500,20 +1500,20 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112895",
+     "id": "CVE-2026-112894",
      "ids": [
-      "BIT-pillow-2026-112895",
-      "CVE-2026-112895",
-      "GHSA-p4wg-p73j-c528"
+      "BIT-pillow-2026-112894",
+      "CVE-2026-112894",
+      "GHSA-jg86-v3jv-hrpm"
      ],
      "severity": "high",
-     "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
+     "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
      "packages": [
       "pillow@12.3.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-p4wg-p73j-c528",
+     "url": "https://osv.dev/vulnerability/GHSA-jg86-v3jv-hrpm",
      "kev": null,
      "epss": 0.00594
     },
@@ -1668,25 +1668,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112406",
-     "ids": [
-      "BIT-pillow-2026-112406",
-      "CVE-2026-112406",
-      "GHSA-f2g6-542v-9j58"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f2g6-542v-9j58",
-     "kev": null,
-     "epss": 0.00573
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-112399",
      "ids": [
       "BIT-pillow-2026-112399",
@@ -1701,6 +1682,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5xm2-6676-qcp9",
+     "kev": null,
+     "epss": 0.00573
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-112406",
+     "ids": [
+      "BIT-pillow-2026-112406",
+      "CVE-2026-112406",
+      "GHSA-f2g6-542v-9j58"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f2g6-542v-9j58",
      "kev": null,
      "epss": 0.00573
     },
@@ -1909,6 +1909,26 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-112397",
+     "ids": [
+      "BIT-pillow-2026-112397",
+      "CVE-2026-112397",
+      "GHSA-58r4-6rv3-gfh8",
+      "PYSEC-2026-4329"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8",
+     "kev": null,
+     "epss": 0.00532
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-112405",
      "ids": [
       "BIT-pillow-2026-112405",
@@ -1944,26 +1964,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xgh8-jp6q-p5x8",
-     "kev": null,
-     "epss": 0.00532
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-112397",
-     "ids": [
-      "BIT-pillow-2026-112397",
-      "CVE-2026-112397",
-      "GHSA-58r4-6rv3-gfh8",
-      "PYSEC-2026-4329"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8",
      "kev": null,
      "epss": 0.00532
     },
@@ -2583,24 +2583,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-111755",
-     "ids": [
-      "CVE-2026-111755",
-      "GHSA-8r9p-f939-6h3c"
-     ],
-     "severity": "high",
-     "summary": "follow-redirects sensitiveHeaders regex escaping can expose credential headers",
-     "packages": [
-      "follow-redirects@1.16.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8r9p-f939-6h3c",
-     "kev": null,
-     "epss": 0.00471
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-111756",
      "ids": [
       "CVE-2026-111756",
@@ -2614,6 +2596,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-q3jh-wrc6-jgq8",
+     "kev": null,
+     "epss": 0.00471
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-111755",
+     "ids": [
+      "CVE-2026-111755",
+      "GHSA-8r9p-f939-6h3c"
+     ],
+     "severity": "high",
+     "summary": "follow-redirects sensitiveHeaders regex escaping can expose credential headers",
+     "packages": [
+      "follow-redirects@1.16.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8r9p-f939-6h3c",
      "kev": null,
      "epss": 0.00471
     },
@@ -2695,24 +2695,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-83616",
-     "ids": [
-      "CVE-2026-83616",
-      "GHSA-c7q8-3ch8-vqpv"
-     ],
-     "severity": "high",
-     "summary": "xmldom: Processing Instruction Target Injection Bypasses requireWellFormed",
-     "packages": [
-      "@xmldom/xmldom@0.8.11"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-c7q8-3ch8-vqpv",
-     "kev": null,
-     "epss": 0.00459
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-83608",
      "ids": [
       "CVE-2026-83608",
@@ -2726,6 +2708,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-27p8-2357-5qqv",
+     "kev": null,
+     "epss": 0.00459
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-83616",
+     "ids": [
+      "CVE-2026-83616",
+      "GHSA-c7q8-3ch8-vqpv"
+     ],
+     "severity": "high",
+     "summary": "xmldom: Processing Instruction Target Injection Bypasses requireWellFormed",
+     "packages": [
+      "@xmldom/xmldom@0.8.11"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c7q8-3ch8-vqpv",
      "kev": null,
      "epss": 0.00459
     },
@@ -3344,26 +3344,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-96637",
-     "ids": [
-      "BIT-pillow-2026-96637",
-      "CVE-2026-96637",
-      "GHSA-g842-9rc4-69pw",
-      "PYSEC-2026-4338"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-g842-9rc4-69pw",
-     "kev": null,
-     "epss": 0.00373
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-96643",
      "ids": [
       "BIT-pillow-2026-96643",
@@ -3379,6 +3359,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-g4qv-2jxx-769h",
+     "kev": null,
+     "epss": 0.00373
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-96637",
+     "ids": [
+      "BIT-pillow-2026-96637",
+      "CVE-2026-96637",
+      "GHSA-g842-9rc4-69pw",
+      "PYSEC-2026-4338"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g842-9rc4-69pw",
      "kev": null,
      "epss": 0.00373
     },
@@ -3625,24 +3625,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-83605",
-     "ids": [
-      "CVE-2026-83605",
-      "GHSA-4w3w-2rp5-g8jm"
-     ],
-     "severity": "high",
-     "summary": "xmldom: Attribute name injection via setAttribute() bypasses requireWellFormed",
-     "packages": [
-      "@xmldom/xmldom@0.8.11"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-4w3w-2rp5-g8jm",
-     "kev": null,
-     "epss": 0.00348
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-83607",
      "ids": [
       "CVE-2026-83607",
@@ -3656,6 +3638,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-w2rr-34g9-rvrj",
+     "kev": null,
+     "epss": 0.00348
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-83605",
+     "ids": [
+      "CVE-2026-83605",
+      "GHSA-4w3w-2rp5-g8jm"
+     ],
+     "severity": "high",
+     "summary": "xmldom: Attribute name injection via setAttribute() bypasses requireWellFormed",
+     "packages": [
+      "@xmldom/xmldom@0.8.11"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4w3w-2rp5-g8jm",
      "kev": null,
      "epss": 0.00348
     },
@@ -4151,24 +4151,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144333",
-     "ids": [
-      "CVE-2026-144333",
-      "GHSA-f65c-c2qh-wf3m"
-     ],
-     "severity": "low",
-     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
-     "packages": [
-      "filelock@3.32.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144387",
      "ids": [
       "CVE-2026-144387",
@@ -4182,6 +4164,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144333",
+     "ids": [
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
+     ],
+     "severity": "low",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+     "packages": [
+      "filelock@3.32.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
      "kev": null,
      "epss": 0.00277
     },
@@ -4205,24 +4205,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144383",
-     "ids": [
-      "CVE-2026-144383",
-      "GHSA-8gxc-gmm5-cjc4"
-     ],
-     "severity": "low",
-     "summary": "filelock: Failed async release can unlock under a later holder",
-     "packages": [
-      "filelock@3.32.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
-     "kev": null,
-     "epss": 0.0027
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144339",
      "ids": [
       "CVE-2026-144339",
@@ -4236,6 +4218,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144383",
+     "ids": [
+      "CVE-2026-144383",
+      "GHSA-8gxc-gmm5-cjc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Failed async release can unlock under a later holder",
+     "packages": [
+      "filelock@3.32.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
      "kev": null,
      "epss": 0.0027
     },
@@ -4909,24 +4909,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144386",
-     "ids": [
-      "CVE-2026-144386",
-      "GHSA-x3f4-g3q6-f985"
-     ],
-     "severity": "low",
-     "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
-     "packages": [
-      "filelock@3.32.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
-     "kev": null,
-     "epss": 0.00205
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144384",
      "ids": [
       "CVE-2026-144384",
@@ -4945,21 +4927,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144352",
+     "id": "CVE-2026-144386",
      "ids": [
-      "CVE-2026-144352",
-      "GHSA-v72p-9mx4-gh3c"
+      "CVE-2026-144386",
+      "GHSA-x3f4-g3q6-f985"
      ],
      "severity": "low",
-     "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+     "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
      "packages": [
       "filelock@3.32.2"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
+     "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
      "kev": null,
-     "epss": 0.00204
+     "epss": 0.00205
     },
     {
      "status": "affected",
@@ -4976,6 +4958,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144352",
+     "ids": [
+      "CVE-2026-144352",
+      "GHSA-v72p-9mx4-gh3c"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+     "packages": [
+      "filelock@3.32.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
      "kev": null,
      "epss": 0.00204
     },

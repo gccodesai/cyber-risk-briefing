@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T19:45Z",
+ "scanned": "2026-12-28T19:55Z",
  "errors": [],
  "info": {
   "full_name": "BerriAI/litellm",
@@ -701,20 +701,20 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112894",
+     "id": "CVE-2026-112895",
      "ids": [
-      "BIT-pillow-2026-112894",
-      "CVE-2026-112894",
-      "GHSA-jg86-v3jv-hrpm"
+      "BIT-pillow-2026-112895",
+      "CVE-2026-112895",
+      "GHSA-p4wg-p73j-c528"
      ],
      "severity": "high",
-     "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
+     "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
      "packages": [
       "pillow@12.3.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-jg86-v3jv-hrpm",
+     "url": "https://osv.dev/vulnerability/GHSA-p4wg-p73j-c528",
      "kev": null,
      "epss": 0.00594
     },
@@ -740,20 +740,20 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112895",
+     "id": "CVE-2026-112894",
      "ids": [
-      "BIT-pillow-2026-112895",
-      "CVE-2026-112895",
-      "GHSA-p4wg-p73j-c528"
+      "BIT-pillow-2026-112894",
+      "CVE-2026-112894",
+      "GHSA-jg86-v3jv-hrpm"
      ],
      "severity": "high",
-     "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
+     "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
      "packages": [
       "pillow@12.3.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-p4wg-p73j-c528",
+     "url": "https://osv.dev/vulnerability/GHSA-jg86-v3jv-hrpm",
      "kev": null,
      "epss": 0.00594
     },
@@ -835,25 +835,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112406",
-     "ids": [
-      "BIT-pillow-2026-112406",
-      "CVE-2026-112406",
-      "GHSA-f2g6-542v-9j58"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f2g6-542v-9j58",
-     "kev": null,
-     "epss": 0.00573
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-112399",
      "ids": [
       "BIT-pillow-2026-112399",
@@ -868,6 +849,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5xm2-6676-qcp9",
+     "kev": null,
+     "epss": 0.00573
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-112406",
+     "ids": [
+      "BIT-pillow-2026-112406",
+      "CVE-2026-112406",
+      "GHSA-f2g6-542v-9j58"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f2g6-542v-9j58",
      "kev": null,
      "epss": 0.00573
     },
@@ -946,6 +946,26 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-112397",
+     "ids": [
+      "BIT-pillow-2026-112397",
+      "CVE-2026-112397",
+      "GHSA-58r4-6rv3-gfh8",
+      "PYSEC-2026-4329"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8",
+     "kev": null,
+     "epss": 0.00532
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-112405",
      "ids": [
       "BIT-pillow-2026-112405",
@@ -981,26 +1001,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xgh8-jp6q-p5x8",
-     "kev": null,
-     "epss": 0.00532
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-112397",
-     "ids": [
-      "BIT-pillow-2026-112397",
-      "CVE-2026-112397",
-      "GHSA-58r4-6rv3-gfh8",
-      "PYSEC-2026-4329"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8",
      "kev": null,
      "epss": 0.00532
     },
@@ -1312,24 +1312,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-116577",
-     "ids": [
-      "CVE-2026-116577",
-      "GHSA-pcg2-g6cj-q92c"
-     ],
-     "severity": "medium",
-     "summary": "Tornado: Quadratic CPU usage when parsing HTTP headers with line folding",
-     "packages": [
-      "tornado@6.5.10"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-pcg2-g6cj-q92c",
-     "kev": null,
-     "epss": 0.00469
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-115927",
      "ids": [
       "CVE-2026-115927",
@@ -1343,6 +1325,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-r4j5-9xpp-3985",
+     "kev": null,
+     "epss": 0.00469
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-116577",
+     "ids": [
+      "CVE-2026-116577",
+      "GHSA-pcg2-g6cj-q92c"
+     ],
+     "severity": "medium",
+     "summary": "Tornado: Quadratic CPU usage when parsing HTTP headers with line folding",
+     "packages": [
+      "tornado@6.5.10"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pcg2-g6cj-q92c",
      "kev": null,
      "epss": 0.00469
     },
@@ -1610,26 +1610,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-96637",
-     "ids": [
-      "BIT-pillow-2026-96637",
-      "CVE-2026-96637",
-      "GHSA-g842-9rc4-69pw",
-      "PYSEC-2026-4338"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-g842-9rc4-69pw",
-     "kev": null,
-     "epss": 0.00373
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-96643",
      "ids": [
       "BIT-pillow-2026-96643",
@@ -1645,6 +1625,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-g4qv-2jxx-769h",
+     "kev": null,
+     "epss": 0.00373
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-96637",
+     "ids": [
+      "BIT-pillow-2026-96637",
+      "CVE-2026-96637",
+      "GHSA-g842-9rc4-69pw",
+      "PYSEC-2026-4338"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g842-9rc4-69pw",
      "kev": null,
      "epss": 0.00373
     },
@@ -2002,24 +2002,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144333",
-     "ids": [
-      "CVE-2026-144333",
-      "GHSA-f65c-c2qh-wf3m"
-     ],
-     "severity": "low",
-     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
-     "packages": [
-      "filelock@3.20.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144387",
      "ids": [
       "CVE-2026-144387",
@@ -2033,6 +2015,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144333",
+     "ids": [
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
+     ],
+     "severity": "low",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+     "packages": [
+      "filelock@3.20.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
      "kev": null,
      "epss": 0.00277
     },
@@ -2056,24 +2056,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144383",
-     "ids": [
-      "CVE-2026-144383",
-      "GHSA-8gxc-gmm5-cjc4"
-     ],
-     "severity": "low",
-     "summary": "filelock: Failed async release can unlock under a later holder",
-     "packages": [
-      "filelock@3.20.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
-     "kev": null,
-     "epss": 0.0027
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144339",
      "ids": [
       "CVE-2026-144339",
@@ -2087,6 +2069,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144383",
+     "ids": [
+      "CVE-2026-144383",
+      "GHSA-8gxc-gmm5-cjc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Failed async release can unlock under a later holder",
+     "packages": [
+      "filelock@3.20.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
      "kev": null,
      "epss": 0.0027
     },
@@ -2472,24 +2472,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144386",
-     "ids": [
-      "CVE-2026-144386",
-      "GHSA-x3f4-g3q6-f985"
-     ],
-     "severity": "low",
-     "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
-     "packages": [
-      "filelock@3.20.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
-     "kev": null,
-     "epss": 0.00205
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144384",
      "ids": [
       "CVE-2026-144384",
@@ -2508,21 +2490,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144352",
+     "id": "CVE-2026-144386",
      "ids": [
-      "CVE-2026-144352",
-      "GHSA-v72p-9mx4-gh3c"
+      "CVE-2026-144386",
+      "GHSA-x3f4-g3q6-f985"
      ],
      "severity": "low",
-     "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+     "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
      "packages": [
       "filelock@3.20.3"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
+     "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
      "kev": null,
-     "epss": 0.00204
+     "epss": 0.00205
     },
     {
      "status": "affected",
@@ -2539,6 +2521,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144352",
+     "ids": [
+      "CVE-2026-144352",
+      "GHSA-v72p-9mx4-gh3c"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+     "packages": [
+      "filelock@3.20.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
      "kev": null,
      "epss": 0.00204
     },
@@ -2831,19 +2831,19 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0524",
+     "id": "RUSTSEC-2026-0523",
      "ids": [
-      "GHSA-wppq-2f6r-wfvm",
-      "RUSTSEC-2026-0524"
+      "GHSA-53rm-773f-4q8c",
+      "RUSTSEC-2026-0523"
      ],
      "severity": null,
-     "summary": "Long Retry token can panic or exhaust memory in a QUIC client",
+     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
      "packages": [
       "quinn-proto@0.11.16"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
      "kev": null,
      "epss": null
     },
@@ -2867,19 +2867,19 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0523",
+     "id": "RUSTSEC-2026-0524",
      "ids": [
-      "GHSA-53rm-773f-4q8c",
-      "RUSTSEC-2026-0523"
+      "GHSA-wppq-2f6r-wfvm",
+      "RUSTSEC-2026-0524"
      ],
      "severity": null,
-     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
+     "summary": "Long Retry token can panic or exhaust memory in a QUIC client",
      "packages": [
       "quinn-proto@0.11.16"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
      "kev": null,
      "epss": null
     },
@@ -2921,18 +2921,18 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0650",
+     "id": "RUSTSEC-2026-0659",
      "ids": [
-      "RUSTSEC-2026-0650"
+      "RUSTSEC-2026-0659"
      ],
      "severity": null,
-     "summary": "Parsing Value from untrusted input can overflow stack",
+     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
      "packages": [
       "serde_json@1.0.150"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
      "kev": null,
      "epss": null
     },
@@ -2955,18 +2955,18 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0659",
+     "id": "RUSTSEC-2026-0650",
      "ids": [
-      "RUSTSEC-2026-0659"
+      "RUSTSEC-2026-0650"
      ],
      "severity": null,
-     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+     "summary": "Parsing Value from untrusted input can overflow stack",
      "packages": [
       "serde_json@1.0.150"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
      "kev": null,
      "epss": null
     },

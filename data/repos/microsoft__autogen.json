@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T19:45Z",
+ "scanned": "2026-12-28T19:55Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
@@ -884,24 +884,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-2359",
-     "ids": [
-      "CVE-2026-2359",
-      "GHSA-v52c-386h-88mc"
-     ],
-     "severity": "high",
-     "summary": "Multer vulnerable to Denial of Service via resource exhaustion",
-     "packages": [
-      "multer@2.0.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
-     "kev": null,
-     "epss": 0.00727
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-3304",
      "ids": [
       "CVE-2026-3304",
@@ -915,6 +897,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
+     "kev": null,
+     "epss": 0.00727
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-2359",
+     "ids": [
+      "CVE-2026-2359",
+      "GHSA-v52c-386h-88mc"
+     ],
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via resource exhaustion",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
      "kev": null,
      "epss": 0.00727
     },
@@ -2312,24 +2312,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-67313",
-     "ids": [
-      "CVE-2026-67313",
-      "GHSA-42h9-826w-cgv3"
-     ],
-     "severity": "medium",
-     "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
-     "packages": [
-      "axios@1.9.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
-     "kev": null,
-     "epss": 0.00379
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-42038",
      "ids": [
       "CVE-2026-42038",
@@ -2343,6 +2325,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
+     "kev": null,
+     "epss": 0.00379
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-67313",
+     "ids": [
+      "CVE-2026-67313",
+      "GHSA-42h9-826w-cgv3"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
      "kev": null,
      "epss": 0.00379
     },
@@ -3038,24 +3038,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2025-68157",
-     "ids": [
-      "CVE-2025-68157",
-      "GHSA-38r7-794h-5758"
-     ],
-     "severity": "low",
-     "summary": "webpack buildHttp HttpUriPlugin allowedUris bypass via HTTP redirects \u2192 SSRF + cache persistence",
-     "packages": [
-      "webpack@5.98.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-38r7-794h-5758",
-     "kev": null,
-     "epss": 0.0023
-    },
-    {
-     "status": "affected",
      "id": "CVE-2025-68458",
      "ids": [
       "CVE-2025-68458",
@@ -3069,6 +3051,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8fgc-7cc6-rx7x",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2025-68157",
+     "ids": [
+      "CVE-2025-68157",
+      "GHSA-38r7-794h-5758"
+     ],
+     "severity": "low",
+     "summary": "webpack buildHttp HttpUriPlugin allowedUris bypass via HTTP redirects \u2192 SSRF + cache persistence",
+     "packages": [
+      "webpack@5.98.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-38r7-794h-5758",
      "kev": null,
      "epss": 0.0023
     },

@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T19:45Z",
+ "scanned": "2026-12-28T19:55Z",
  "errors": [],
  "info": {
   "full_name": "chroma-core/chroma",
@@ -1018,26 +1018,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140246",
-     "ids": [
-      "CVE-2026-140246",
-      "GHSA-hqgx-p3r3-2cfg"
-     ],
-     "severity": "high",
-     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.4.3",
-      "tar@7.5.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140247",
      "ids": [
       "CVE-2026-140247",
@@ -1053,6 +1033,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140246",
+     "ids": [
+      "CVE-2026-140246",
+      "GHSA-hqgx-p3r3-2cfg"
+     ],
+     "severity": "high",
+     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.4.3",
+      "tar@7.5.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
      "kev": null,
      "epss": 0.00929
     },
@@ -1362,26 +1362,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140240",
-     "ids": [
-      "CVE-2026-140240",
-      "GHSA-7c32-79xj-j3jp"
-     ],
-     "severity": "high",
-     "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.4.3",
-      "tar@7.5.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
-     "kev": null,
-     "epss": 0.00854
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140229",
      "ids": [
       "CVE-2026-140229",
@@ -1397,6 +1377,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140240",
+     "ids": [
+      "CVE-2026-140240",
+      "GHSA-7c32-79xj-j3jp"
+     ],
+     "severity": "high",
+     "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.4.3",
+      "tar@7.5.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
      "kev": null,
      "epss": 0.00854
     },
@@ -1495,26 +1495,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140119",
-     "ids": [
-      "CVE-2026-140119",
-      "GHSA-5qxq-cgm8-6j7r"
-     ],
-     "severity": "high",
-     "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.4.3",
-      "tar@7.5.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
-     "kev": null,
-     "epss": 0.00826
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140118",
      "ids": [
       "CVE-2026-140118",
@@ -1530,6 +1510,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140119",
+     "ids": [
+      "CVE-2026-140119",
+      "GHSA-5qxq-cgm8-6j7r"
+     ],
+     "severity": "high",
+     "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.4.3",
+      "tar@7.5.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
      "kev": null,
      "epss": 0.00826
     },
@@ -2041,26 +2041,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140234",
-     "ids": [
-      "CVE-2026-140234",
-      "GHSA-wpwg-r92p-fjjh"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.4.3",
-      "tar@7.5.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
-     "kev": null,
-     "epss": 0.00691
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140231",
      "ids": [
       "CVE-2026-140231",
@@ -2076,6 +2056,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140234",
+     "ids": [
+      "CVE-2026-140234",
+      "GHSA-wpwg-r92p-fjjh"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.4.3",
+      "tar@7.5.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
      "kev": null,
      "epss": 0.00691
     },
@@ -7499,23 +7499,6 @@
     },
     {
      "status": "affected",
-     "id": "GHSA-673q-mjm6-r5xr",
-     "ids": [
-      "GHSA-673q-mjm6-r5xr"
-     ],
-     "severity": "critical",
-     "summary": "Next.js: Unauthenticated Remote Code Execution in `use cache` functions returning typed arrays",
-     "packages": [
-      "next@16.0.10"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-673q-mjm6-r5xr",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "GHSA-2xp9-vwfh-vxw4",
      "ids": [
       "GHSA-2xp9-vwfh-vxw4"
@@ -7545,6 +7528,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-2464-fhr4-w9xw",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "GHSA-673q-mjm6-r5xr",
+     "ids": [
+      "GHSA-673q-mjm6-r5xr"
+     ],
+     "severity": "critical",
+     "summary": "Next.js: Unauthenticated Remote Code Execution in `use cache` functions returning typed arrays",
+     "packages": [
+      "next@16.0.10"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-673q-mjm6-r5xr",
      "kev": null,
      "epss": null
     },
@@ -7586,23 +7586,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0433",
-     "ids": [
-      "RUSTSEC-2026-0433"
-     ],
-     "severity": "high",
-     "summary": "Quadratic parsing of nested image wikilinks with `ENABLE_WIKILINKS`",
-     "packages": [
-      "pulldown-cmark@0.13.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0433",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0414",
      "ids": [
       "RUSTSEC-2026-0414"
@@ -7615,6 +7598,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0414",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0433",
+     "ids": [
+      "RUSTSEC-2026-0433"
+     ],
+     "severity": "high",
+     "summary": "Quadratic parsing of nested image wikilinks with `ENABLE_WIKILINKS`",
+     "packages": [
+      "pulldown-cmark@0.13.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0433",
      "kev": null,
      "epss": null
     },
@@ -7638,24 +7638,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0194",
-     "ids": [
-      "RUSTSEC-2026-0194"
-     ],
-     "severity": "high",
-     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
-     "packages": [
-      "quick-xml@0.38.4",
-      "quick-xml@0.39.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0195",
      "ids": [
       "RUSTSEC-2026-0195"
@@ -7669,6 +7651,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0195",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0194",
+     "ids": [
+      "RUSTSEC-2026-0194"
+     ],
+     "severity": "high",
+     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
+     "packages": [
+      "quick-xml@0.38.4",
+      "quick-xml@0.39.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
      "kev": null,
      "epss": null
     },
@@ -7712,6 +7712,23 @@
     },
     {
      "status": "affected",
+     "id": "GHSA-8h8q-6873-q5fj",
+     "ids": [
+      "GHSA-8h8q-6873-q5fj"
+     ],
+     "severity": "high",
+     "summary": "Next.js Vulnerable to Denial of Service with Server Components",
+     "packages": [
+      "next@16.0.10"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8h8q-6873-q5fj",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "GHSA-q4gf-8mx6-v5v3",
      "ids": [
       "GHSA-q4gf-8mx6-v5v3"
@@ -7741,23 +7758,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-h25m-26qc-wcjf",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "GHSA-8h8q-6873-q5fj",
-     "ids": [
-      "GHSA-8h8q-6873-q5fj"
-     ],
-     "severity": "high",
-     "summary": "Next.js Vulnerable to Denial of Service with Server Components",
-     "packages": [
-      "next@16.0.10"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8h8q-6873-q5fj",
      "kev": null,
      "epss": null
     },
@@ -7818,23 +7818,6 @@
     },
     {
      "status": "affected",
-     "id": "GHSA-c9xm-49cp-xcr9",
-     "ids": [
-      "GHSA-c9xm-49cp-xcr9"
-     ],
-     "severity": "medium",
-     "summary": "rmcp OAuth client fetches server-controlled resource_metadata URLs",
-     "packages": [
-      "rmcp@1.8.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-c9xm-49cp-xcr9",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0462",
      "ids": [
       "GHSA-c9f9-cp8h-jcj5",
@@ -7848,6 +7831,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0462",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "GHSA-c9xm-49cp-xcr9",
+     "ids": [
+      "GHSA-c9xm-49cp-xcr9"
+     ],
+     "severity": "medium",
+     "summary": "rmcp OAuth client fetches server-controlled resource_metadata URLs",
+     "packages": [
+      "rmcp@1.8.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c9xm-49cp-xcr9",
      "kev": null,
      "epss": null
     },
@@ -8169,19 +8169,19 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0524",
+     "id": "RUSTSEC-2026-0523",
      "ids": [
-      "GHSA-wppq-2f6r-wfvm",
-      "RUSTSEC-2026-0524"
+      "GHSA-53rm-773f-4q8c",
+      "RUSTSEC-2026-0523"
      ],
      "severity": null,
-     "summary": "Long Retry token can panic or exhaust memory in a QUIC client",
+     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
      "packages": [
       "quinn-proto@0.11.14"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
      "kev": null,
      "epss": null
     },
@@ -8205,19 +8205,19 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0523",
+     "id": "RUSTSEC-2026-0524",
      "ids": [
-      "GHSA-53rm-773f-4q8c",
-      "RUSTSEC-2026-0523"
+      "GHSA-wppq-2f6r-wfvm",
+      "RUSTSEC-2026-0524"
      ],
      "severity": null,
-     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
+     "summary": "Long Retry token can panic or exhaust memory in a QUIC client",
      "packages": [
       "quinn-proto@0.11.14"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
      "kev": null,
      "epss": null
     },
@@ -8293,18 +8293,18 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0650",
+     "id": "RUSTSEC-2026-0659",
      "ids": [
-      "RUSTSEC-2026-0650"
+      "RUSTSEC-2026-0659"
      ],
      "severity": null,
-     "summary": "Parsing Value from untrusted input can overflow stack",
+     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
      "packages": [
       "serde_json@1.0.149"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
      "kev": null,
      "epss": null
     },
@@ -8327,18 +8327,18 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0659",
+     "id": "RUSTSEC-2026-0650",
      "ids": [
-      "RUSTSEC-2026-0659"
+      "RUSTSEC-2026-0650"
      ],
      "severity": null,
-     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+     "summary": "Parsing Value from untrusted input can overflow stack",
      "packages": [
       "serde_json@1.0.149"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
      "kev": null,
      "epss": null
     },
@@ -8433,6 +8433,23 @@
     },
     {
      "status": "affected",
+     "id": "RUSTSEC-2026-0397",
+     "ids": [
+      "RUSTSEC-2026-0397"
+     ],
+     "severity": null,
+     "summary": "`OutBuffer::around_pos` exposes uninitialized memory",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0397",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0398",
      "ids": [
       "RUSTSEC-2026-0398"
@@ -8450,6 +8467,23 @@
     },
     {
      "status": "affected",
+     "id": "RUSTSEC-2026-0403",
+     "ids": [
+      "RUSTSEC-2026-0403"
+     ],
+     "severity": null,
+     "summary": "Uninitialized memory exposed when streaming decompression of a legacy frame fails",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0403",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0400",
      "ids": [
       "RUSTSEC-2026-0400"
@@ -8462,40 +8496,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0400",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0401",
-     "ids": [
-      "RUSTSEC-2026-0401"
-     ],
-     "severity": null,
-     "summary": "Out-of-bounds read in `train_from_buffer` when sample sizes overflow",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0401",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0405",
-     "ids": [
-      "RUSTSEC-2026-0405"
-     ],
-     "severity": null,
-     "summary": "Out-of-bounds read with an out-of-range `InBuffer::pos`",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0405",
      "kev": null,
      "epss": null
     },
@@ -8535,6 +8535,23 @@
     },
     {
      "status": "affected",
+     "id": "RUSTSEC-2026-0401",
+     "ids": [
+      "RUSTSEC-2026-0401"
+     ],
+     "severity": null,
+     "summary": "Out-of-bounds read in `train_from_buffer` when sample sizes overflow",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0401",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0395",
      "ids": [
       "RUSTSEC-2026-0395"
@@ -8552,52 +8569,18 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0403",
+     "id": "RUSTSEC-2026-0405",
      "ids": [
-      "RUSTSEC-2026-0403"
+      "RUSTSEC-2026-0405"
      ],
      "severity": null,
-     "summary": "Uninitialized memory exposed when streaming decompression of a legacy frame fails",
+     "summary": "Out-of-bounds read with an out-of-range `InBuffer::pos`",
      "packages": [
       "zstd-safe@7.2.4"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0403",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0402",
-     "ids": [
-      "RUSTSEC-2026-0402"
-     ],
-     "severity": null,
-     "summary": "Heap buffer overflow in `CCtx::try_clone` on a multithreaded context",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0402",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0397",
-     "ids": [
-      "RUSTSEC-2026-0397"
-     ],
-     "severity": null,
-     "summary": "`OutBuffer::around_pos` exposes uninitialized memory",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0397",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0405",
      "kev": null,
      "epss": null
     },
@@ -8615,6 +8598,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0399",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0402",
+     "ids": [
+      "RUSTSEC-2026-0402"
+     ],
+     "severity": null,
+     "summary": "Heap buffer overflow in `CCtx::try_clone` on a multithreaded context",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0402",
      "kev": null,
      "epss": null
     },
