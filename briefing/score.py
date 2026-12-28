@@ -7,13 +7,14 @@ KEV_FLOOR = 75
 MIN_EXACT = 0.5  # below this share of exact versions, vulnerability parts are unknown
 
 # Scorecard's own risk weights. Vulnerabilities and Maintained are left out on
-# purpose: other parts of this score already cover them.
+# purpose: other parts of this score already cover them. CI-Tests, Contributors and
+# Dependency-Update-Tool are left out because the weekly public scan doesn't run them.
 CHECK_WEIGHTS = {
     "Dangerous-Workflow": 10,
     "Binary-Artifacts": 7.5, "Branch-Protection": 7.5, "Code-Review": 7.5,
-    "Dependency-Update-Tool": 7.5, "Signed-Releases": 7.5, "Token-Permissions": 7.5,
+    "Signed-Releases": 7.5, "Token-Permissions": 7.5,
     "Fuzzing": 5, "Packaging": 5, "Pinned-Dependencies": 5, "SAST": 5, "Security-Policy": 5,
-    "CI-Tests": 2.5, "CII-Best-Practices": 2.5, "Contributors": 2.5, "License": 2.5,
+    "CII-Best-Practices": 2.5, "License": 2.5,
 }
 
 
@@ -59,23 +60,19 @@ def confidence(exact_share, has_scorecard, has_activity):
 def combine(parts, kev=False, weights=WEIGHTS):
     """parts: name -> 0-100, or None when unknown.
 
-    Unknown parts give a best-to-worst range. The single score is the average of the
-    known parts, and is withheld when they carry less than half the weight.
+    Any unknown part means no single score, only a best-to-worst range. A band is still
+    given when both ends of the range fall in the same one.
     """
     total = sum(weights.values())
-    known = {k: v for k, v in parts.items() if v is not None}
-    base = sum(weights[k] * v for k, v in known.items())
-    known_weight = sum(weights[k] for k in known)
-    low = base / total
-    high = low + 100 * (total - known_weight) / total
-    score = base / known_weight if known_weight * 2 >= total else None
+    low = sum(weights[k] * (v or 0) for k, v in parts.items()) / total
+    high = low + 100 * sum(weights[k] for k, v in parts.items() if v is None) / total
     if kev:
         low, high = max(low, KEV_FLOOR), max(high, KEV_FLOOR)
-        score = max(score or 0, KEV_FLOOR)
+    complete = None not in parts.values()
     # Bands are read off the rounded score, so the number and its label always agree.
-    rnd = lambda x: None if x is None else math.floor(x + 0.5)
-    return {"score": rnd(score), "exact": score, "range": [rnd(low), rnd(high)],
-            "band": band(rnd(score)) if score is not None else "Unknown"}
+    lo, hi = math.floor(low + 0.5), math.floor(high + 0.5)
+    return {"score": lo if complete else None, "exact": low if complete else None, "range": [lo, hi],
+            "band": band(lo) if band(lo) == band(hi) else "Unknown"}
 
 
 def shifted_weights(name, by):

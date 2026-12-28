@@ -55,7 +55,8 @@ def views(raw):
 
 def evaluate(raw, view, weights=score.WEIGHTS):
     share = view["exact"] / view["total"] if view else 0
-    vulns = view["vulns"] if view and share >= score.MIN_EXACT else None
+    vulns = ([v for v in view["vulns"] if v["status"] == "affected"]
+             if view and share >= score.MIN_EXACT else None)
     card, info = raw["scorecard"], raw["info"]
     parts = {
         "vulnerabilities": None if vulns is None else score.vulnerabilities(vulns),
@@ -137,7 +138,7 @@ def main():
         path = ROOT / "data/repos" / f"{raw['repo'].replace('/', '__').lower()}.json"
         path.write_text(json.dumps(detail, indent=1) + "\n")
         p["detail"] = detail
-    rows.sort(key=lambda r: (-(r["score"] if r["score"] is not None else -1), r["name"]))
+    rows.sort(key=lambda r: (-sum(r["range"]), r["name"]))
     out = {"scanned": now, "kev_version": kev_version, "weights": score.WEIGHTS,
            "projects": rows, "sensitivity": sensitivity(projects)}
     (ROOT / "data/scores.json").write_text(json.dumps(out, indent=1) + "\n")

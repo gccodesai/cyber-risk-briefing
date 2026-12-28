@@ -2,12 +2,25 @@
 
 
 def sev(vulns):
+    vulns = [v for v in vulns if v["status"] == "affected"]
     return "/".join(str(sum((v["severity"] or "medium") == s for v in vulns))
                     for s in ("critical", "high", "medium", "low"))
 
 
 def show(x):
     return "?" if x is None else f"{x:.0f}"
+
+
+def note(d):
+    out = []
+    if d["info"] and d["info"]["archived"]:
+        out.append("archived")
+    own = sum(v["own"] and v["status"] == "affected" for v in (d["views"].get("release") or {}).get("vulnerabilities", []))
+    if own:
+        out.append(f"{own} open in the project itself")
+    if d["scorecard"] and d["scorecard"]["source"] == "own run":
+        out.append("practices: own scan")
+    return ", ".join(out)
 
 
 def write_report(out, details, path):
@@ -23,13 +36,19 @@ def write_report(out, details, path):
         f"- **Weight sensitivity:** at least {worst} of the top 5 stay when any weight moves by "
         f"10 points (needs 4): **{'pass' if worst >= 4 else 'fail'}**", "",
         "## Scores", "",
-        "| Project | Score | Band | Confidence | Range | Vulns | Exploit | Practices | Maint. | Release |",
-        "|---|---|---|---|---|---|---|---|---|---|"]
+        "| Project | Score | Band | Confidence | Range | Vulns | Exploit | Practices | Maint. | Release | Notes |",
+        "|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         p = r["parts"]
         lines.append(f"| {r['name']} | {show(r['score'])} | {r['band']} | {r['confidence']} | "
                      f"{r['range'][0]}–{r['range'][1]} | {show(p['vulnerabilities'])} | "
-                     f"{show(p['exploitation'])} | {show(p['practices'])} | {show(p['maintenance'])} | {by_name[r['name']]['release_version'] or '?'} |")
+                     f"{show(p['exploitation'])} | {show(p['practices'])} | {show(p['maintenance'])} | {by_name[r['name']]['release_version'] or '?'} | {note(by_name[r['name']])} |")
+    lines += ["", "## Flaws left out of the score", "",
+              "The Go database marks every version as affected, but GitHub's advisory gives a range that "
+              "excludes this release. *Fixed* means a fix is listed; *unconfirmed* means none is.", "",
+              "| Project | Flaw | Status |", "|---|---|---|"]
+    lines += [f"| {d['name']} | [{v['id']}]({v['url']}) | {v['status']} |" for d in details
+              for v in (d["views"].get("release") or {}).get("vulnerabilities", []) if v["status"] != "affected"]
     lines += ["", "## What the release installs, compared with everything in the repo", "",
               "Vulnerabilities are critical/high/medium/low.", "",
               "| Project | Repo: exact versions | Repo: vulns | Repo score | Release: deps | Release: vulns | Release score |",

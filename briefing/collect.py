@@ -1,5 +1,8 @@
 """Collectors for the free public sources. Each returns plain data, no judgments."""
+import json
+import os
 import re
+import subprocess
 import time
 from datetime import datetime, timezone
 from urllib.parse import quote, unquote
@@ -7,6 +10,7 @@ from urllib.parse import quote, unquote
 from . import cvss
 from .http import NotFound, fetch
 
+SCORECARD_IMAGE = "ghcr.io/ossf/scorecard:v5.7.0"
 GH = "https://api.github.com"
 OSV = "https://api.osv.dev/v1"
 KEV_URLS = (
@@ -68,7 +72,6 @@ def fetch_redirect(url, headers):
     try:
         with urllib.request.build_opener(NoFollow).open(
                 urllib.request.Request(url, headers=headers), timeout=60) as resp:
-            import json
             raw = resp.read()
             return resp.status, json.loads(raw) if raw.strip() else None
     except urllib.error.HTTPError as err:
@@ -146,6 +149,31 @@ def record_severity(rec):
 RANK = {None: 0, "low": 1, "medium": 2, "high": 3, "critical": 4}
 
 
+def is_notice(rec):
+    """Rust advisories such as "no longer maintained" are notices, not vulnerabilities."""
+    kinds = {(a.get("database_specific") or {}).get("informational") for a in rec.get("affected", [])}
+    return bool(kinds) and kinds <= {"unmaintained", "notice"}
+
+
+def events(rec, package):
+    return [[e for e in r.get("events", [])] for a in rec.get("affected", [])
+            if a.get("package", {}).get("name") == package for r in a.get("ranges", []) if r.get("type") != "GIT"]
+
+
+def go_status(rec, twins, package):
+    """The Go database can't express some projects' version numbers, so it marks every version
+    as affected. When GitHub's advisory for the same flaw gives a real range that leaves this
+    version out, return "fixed" or "unconfirmed" (no fix listed). None = the match stands."""
+    mine = events(rec, package)
+    if not rec["id"].startswith("GO-") or not any(r and "introduced" in r[-1] for r in mine):
+        return None
+    for twin in twins:
+        ranges = events(twin, package)
+        if ranges and all("fixed" in r[-1] or "last_affected" in r[-1] for r in ranges if r):
+            return "fixed" if any("fixed" in e for r in ranges for e in r) else "unconfirmed"
+    return None
+
+
 def merge_vulns(deps, hits, cache):
     """One entry per real-world vulnerability. The same flaw often has a GHSA, a CVE and a
     PyPI or Go ID; those are joined through their aliases."""
@@ -161,7 +189,7 @@ def merge_vulns(deps, hits, cache):
     for i, ids in hits.items():
         for vid in ids:
             rec = osv_record(vid, cache)
-            if rec is None or rec.get("withdrawn"):
+            if rec is None or rec.get("withdrawn") or is_notice(rec):
                 continue
             live.setdefault(vid, set()).add(i)
             for alias in rec.get("aliases", []):
@@ -180,7 +208,10 @@ def merge_vulns(deps, hits, cache):
                             if n in live or n.startswith("GHSA-")) if r and not r.get("withdrawn")]
         severity = max((record_severity(r) for r in recs), key=RANK.get)
         users = sorted({i for n in hit for i in live[n]})
+        twins = [r for r in recs if r["id"].startswith("GHSA-") and r["id"] not in live]
+        doubts = {go_status(osv_record(n, cache), twins, deps[i]["name"]) for n in hit for i in live[n]}
         out.append({
+            "status": "affected" if None in doubts else "unconfirmed" if "unconfirmed" in doubts else "fixed",
             "id": next((n for n in sorted(names) if n.startswith("CVE-")), sorted(hit)[0]),
             "ids": sorted(names), "severity": severity,
             "summary": next((r["summary"] for r in recs if r.get("summary")), ""),
@@ -211,12 +242,34 @@ def epss(cves):
     return out
 
 
-def scorecard(*names):
+def scorecard(*names, max_age=60):
+    """Published result, or our own run of the same tool when that is missing or old."""
+    old = None
     for name in dict.fromkeys(names):
         try:
             _, doc = fetch(f"https://api.scorecard.dev/projects/github.com/{name}")
-            return {"date": doc["date"][:10], "score": doc["score"],
-                    "checks": {c["name"]: c["score"] for c in doc["checks"]}}
         except NotFound:
             continue
-    return None
+        old = card(doc, "published")
+        if (datetime.now(timezone.utc).date() - datetime.fromisoformat(old["date"]).date()).days <= max_age:
+            return old
+    return run_scorecard(names[0])
+
+
+def card(doc, source):
+    return {"date": doc["date"][:10], "score": doc["score"], "source": source,
+            "checks": {c["name"]: c["score"] for c in doc["checks"]}}
+
+
+def run_scorecard(name):
+    # The same checks as the weekly public scan, minus the two this score leaves out.
+    checks = ("Binary-Artifacts,Branch-Protection,CII-Best-Practices,Code-Review,Dangerous-Workflow,Fuzzing,"
+              "License,Packaging,Pinned-Dependencies,SAST,Security-Policy,Signed-Releases,Token-Permissions")
+    out = subprocess.run(["docker", "run", "--rm", "-e", "GITHUB_AUTH_TOKEN", SCORECARD_IMAGE,
+                          f"--repo=github.com/{name}", f"--checks={checks}", "--format=json"],
+                         env={**os.environ, "GITHUB_AUTH_TOKEN": os.environ.get("GITHUB_TOKEN", "")},
+                         capture_output=True, text=True, timeout=900)
+    try:
+        return card(json.loads(out.stdout), "own run")
+    except ValueError:
+        raise RuntimeError(f"scorecard run failed: {out.stderr.strip()[-200:]}") from None

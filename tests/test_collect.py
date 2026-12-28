@@ -49,3 +49,29 @@ def test_repo_names():
     assert NAME.match("run-llama/llama_index")
     for bad in ("a", "a/b/c", "../x", "a/b?x=1", "a/b\n", "a b/c"):
         assert not NAME.fullmatch(bad)
+
+
+def go_record(rid, rng, **extra):
+    return {"id": rid, "affected": [{"package": {"name": "m"}, "ranges": [{"type": "SEMVER", "events": rng}]}], **extra}
+
+
+def test_open_ended_go_matches_defer_to_github():
+    deps = [{"name": "m", "version": "v3.0.8", "ecosystem": "Go"}]
+    def status(go, ghsa, hits=("GO-1",)):
+        cache = {"GO-1": go_record("GO-1", go, aliases=["GHSA-a"]), "GHSA-a": go_record("GHSA-a", ghsa)}
+        return collect.merge_vulns(deps, {0: set(hits)}, cache)[0]["status"]
+    zero = [{"introduced": "0"}]
+    assert status(zero, zero + [{"fixed": "2.5.27"}]) == "fixed"
+    assert status(zero + [{"fixed": "0.1"}, {"introduced": "0.2"}], zero + [{"fixed": "2.4"}]) == "fixed"
+    assert status(zero, zero + [{"last_affected": "0.3.3"}]) == "unconfirmed"
+    assert status(zero, zero) == "affected"
+    assert status(zero + [{"fixed": "4.0"}], zero + [{"fixed": "2.0"}]) == "affected"
+    assert status(zero, zero + [{"fixed": "4.0"}], ("GO-1", "GHSA-a")) == "affected"
+
+
+def test_unmaintained_notices_are_not_vulnerabilities():
+    deps = [{"name": "m", "version": "1", "ecosystem": "crates.io"}]
+    rec = go_record("RUSTSEC-1", [{"introduced": "0"}])
+    assert len(collect.merge_vulns(deps, {0: {"RUSTSEC-1"}}, {"RUSTSEC-1": rec})) == 1
+    rec["affected"][0]["database_specific"] = {"informational": "unmaintained"}
+    assert collect.merge_vulns(deps, {0: {"RUSTSEC-1"}}, {"RUSTSEC-1": rec}) == []

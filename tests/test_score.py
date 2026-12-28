@@ -50,6 +50,9 @@ def test_unknown_is_a_range_not_safe():
     out = score.combine({"vulnerabilities": None, "exploitation": None, "practices": 50, "maintenance": 0})
     assert out["score"] is None and out["band"] == "Unknown"
     assert out["range"] == [10, 75]
+    # A missing part must never make a project look safer than a complete one.
+    gap = score.combine({"vulnerabilities": 0, "exploitation": 0, "practices": None, "maintenance": 0})
+    assert gap["score"] is None and gap["range"] == [0, 20] and gap["band"] == "Low"
 
 
 def test_band_matches_rounded_score():
