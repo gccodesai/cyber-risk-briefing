@@ -9,7 +9,6 @@ from .http import NotFound, fetch
 
 GH = "https://api.github.com"
 OSV = "https://api.osv.dev/v1"
-DEPS = "https://api.deps.dev/v3"
 KEV_URLS = (
     "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
     "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
@@ -36,6 +35,11 @@ def repo_info(repo, token, now=None):
     age = now - datetime.fromisoformat(last.replace("Z", "+00:00"))
     return {"full_name": meta["full_name"], "stars": meta["stargazers_count"],
             "archived": meta["archived"], "last_commit": last, "days_since_commit": max(0, age.days)}
+
+
+def latest_release(repo, token):
+    _, rel = fetch(f"{GH}/repos/{repo}/releases/latest", headers=gh_headers(token))
+    return rel["tag_name"]
 
 
 def sbom(repo, token, wait=300):
@@ -97,26 +101,6 @@ def parse_sbom(doc):
         version = version if EXACT.match(version) else None
         found[(m[1], name, version)] = {"ecosystem": ECOSYSTEMS[m[1]], "name": name, "version": version}
     return sorted(found.values(), key=lambda d: (d["ecosystem"], d["name"], d["version"] or ""))
-
-
-# --- deps.dev -------------------------------------------------------------------------
-
-DEPS_TO_OSV = {"PYPI": "PyPI", "NPM": "npm", "GO": "Go", "CARGO": "crates.io", "MAVEN": "Maven"}
-
-
-def published(package):
-    """What someone gets when they install the latest release: the package itself plus
-    every dependency, with versions resolved by deps.dev."""
-    system, name = package.split("/", 1)
-    base = f"{DEPS}/systems/{system}/packages/{quote(name, safe='')}"
-    _, info = fetch(base)
-    versions = info["versions"]
-    pick = next((v for v in versions if v.get("isDefault")), versions[-1])["versionKey"]["version"]
-    _, graph = fetch(f"{base}/versions/{quote(pick, safe='')}:dependencies")
-    deps = [{"ecosystem": DEPS_TO_OSV[n["versionKey"]["system"]], "name": n["versionKey"]["name"],
-             "version": n["versionKey"]["version"], "direct": n.get("relation") == "DIRECT",
-             "self": n.get("relation") == "SELF"} for n in graph.get("nodes", [])]
-    return {"version": pick, "dependencies": deps, "error": graph.get("error") or None}
 
 
 # --- OSV ------------------------------------------------------------------------------

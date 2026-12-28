@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import collect, score
+from . import collect, resolve, score
 from .http import NotFound
 from .report import write_report
 
@@ -35,21 +35,21 @@ def gather(item, token):
     doc = attempt(errors, "sbom", collect.sbom, name, token)
     return {**item, "errors": errors, "info": info, "repo": name,
             "repo_deps": collect.parse_sbom(doc) if doc else [],
-            "published": attempt(errors, "deps.dev", collect.published, item["package"])
-            if item.get("package") else None,
+            "release": attempt(errors, "release", resolve.release, name, item["installs"], token),
             "scorecard": attempt(errors, "scorecard", collect.scorecard, name, item["repo"])}
 
 
 def views(raw):
-    """The two ways to list what a project is built on."""
+    """Two dependency lists: what the latest release installs (scored), and everything named
+    in the repo's files, including examples, tests and demos (background only)."""
     out = {}
     if raw["repo_deps"]:
         exact = sum(d["version"] is not None for d in raw["repo_deps"])
         out["repo"] = {"deps": raw["repo_deps"], "total": len(raw["repo_deps"]), "exact": exact}
-    pub = raw["published"]
-    if pub and len(pub["dependencies"]) > 1:
-        out["published"] = {"deps": pub["dependencies"], "total": len(pub["dependencies"]),
-                            "exact": len(pub["dependencies"])}
+    rel = raw["release"]
+    if rel and rel["dependencies"]:
+        exact = sum(d["version"] is not None for d in rel["dependencies"])
+        out["release"] = {"deps": rel["dependencies"], "total": len(rel["dependencies"]), "exact": exact}
     return out
 
 
@@ -70,8 +70,7 @@ def evaluate(raw, view, weights=score.WEIGHTS):
 
 
 def choose(vs):
-    """Prefer the released package: it is what users install, with exact versions."""
-    return "published" if "published" in vs else "repo" if "repo" in vs else None
+    return "release" if "release" in vs else None
 
 
 def sensitivity(projects):
@@ -101,6 +100,7 @@ def main():
             with ThreadPoolExecutor(8) as pool:
                 list(pool.map(lambda v: collect.osv_record(v, cache), sorted(need)))
             vs[label]["vulns"] = collect.merge_vulns(vs[label]["deps"], hits, cache)
+        raw["errors"] = list(dict.fromkeys(raw["errors"]))
         projects.append({"name": raw["name"], "raw": raw, "views": vs, "basis": choose(vs)})
         print(raw["repo"], {k: (v["exact"], v["total"], len(v["vulns"])) for k, v in vs.items()}, raw["errors"])
 
@@ -116,6 +116,7 @@ def main():
 
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     (ROOT / "data/repos").mkdir(exist_ok=True)
+    (ROOT / "reports").mkdir(exist_ok=True)
     rows = []
     for p in projects:
         raw = p["raw"]
@@ -125,8 +126,8 @@ def main():
                **{k: v for k, v in main_result.items() if k != "exact"}}
         rows.append(row)
         detail = {**row, "scanned": now, "errors": raw["errors"], "info": raw["info"],
-                  "scorecard": raw["scorecard"], "package": raw["package"],
-                  "package_version": (raw["published"] or {}).get("version"),
+                  "scorecard": raw["scorecard"], "installs": raw["installs"],
+                  "release_version": (raw["release"] or {}).get("version"),
                   "views": {k: {"score": results[k]["score"], "band": results[k]["band"],
                                 "parts": results[k]["parts"], "confidence": results[k]["confidence"],
                                 "dependencies": v["total"], "exact": v["exact"],

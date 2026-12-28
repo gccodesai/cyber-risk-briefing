@@ -23,20 +23,20 @@ def write_report(out, details, path):
         f"- **Weight sensitivity:** at least {worst} of the top 5 stay when any weight moves by "
         f"10 points (needs 4): **{'pass' if worst >= 4 else 'fail'}**", "",
         "## Scores", "",
-        "| Project | Score | Band | Confidence | Range | Vulns | Exploit | Practices | Maint. | Basis |",
+        "| Project | Score | Band | Confidence | Range | Vulns | Exploit | Practices | Maint. | Release |",
         "|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         p = r["parts"]
         lines.append(f"| {r['name']} | {show(r['score'])} | {r['band']} | {r['confidence']} | "
                      f"{r['range'][0]}–{r['range'][1]} | {show(p['vulnerabilities'])} | "
-                     f"{show(p['exploitation'])} | {show(p['practices'])} | {show(p['maintenance'])} | {r['basis']} |")
-    lines += ["", "## Repo files compared with the released package", "",
+                     f"{show(p['exploitation'])} | {show(p['practices'])} | {show(p['maintenance'])} | {by_name[r['name']]['release_version'] or '?'} |")
+    lines += ["", "## What the release installs, compared with everything in the repo", "",
               "Vulnerabilities are critical/high/medium/low.", "",
-              "| Project | Repo: exact versions | Repo: vulns | Repo score | Package: deps | Package: vulns | Package score |",
+              "| Project | Repo: exact versions | Repo: vulns | Repo score | Release: deps | Release: vulns | Release score |",
               "|---|---|---|---|---|---|---|"]
     for r in rows:
         v = by_name[r["name"]]["views"]
-        a, b = v.get("repo"), v.get("published")
+        a, b = v.get("repo"), v.get("release")
         lines.append(f"| {r['name']} | " + (f"{a['exact']}/{a['dependencies']} | {sev(a['vulnerabilities'])} | {show(a['score'])}"
                                              if a else "– | – | –") + " | " +
                      (f"{b['dependencies']} | {sev(b['vulnerabilities'])} | {show(b['score'])}" if b else "– | – | –") + " |")

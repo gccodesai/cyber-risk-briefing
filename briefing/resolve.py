@@ -1,0 +1,142 @@
+"""Work out what someone gets when they install a project's latest release.
+
+No project code is run: uv only accepts prebuilt packages, npm has install scripts turned
+off, and the other formats are dependency files that are just read.
+"""
+import json
+import re
+import subprocess
+import tempfile
+import tomllib
+import urllib.request
+from pathlib import Path
+from urllib.parse import quote
+
+import yaml
+
+from . import collect
+from .http import AGENT, fetch
+
+
+def dep(ecosystem, name, version, own=False):
+    return {"ecosystem": ecosystem, "name": name, "version": version, "self": own}
+
+
+def norm(name):
+    return re.sub(r"[-_.]+", "-", name).lower()
+
+
+def run(cmd, cwd):
+    out = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=600)
+    if out.returncode:
+        raise RuntimeError(f"{cmd[0]} failed: {out.stderr.strip()[-300:]}")
+    return out.stdout
+
+
+def parse_pins(text, own=None):
+    found = re.findall(r"^([A-Za-z0-9._-]+)(?:\[[^\]]*\])?==([^\s;]+)", text, re.M)
+    return [dep("PyPI", n, v, norm(n) == own) for n, v in found]
+
+
+def uv_compile(requirements, own=None):
+    with tempfile.TemporaryDirectory() as tmp:
+        (Path(tmp) / "in.txt").write_text(requirements)
+        return parse_pins(run(["uv", "pip", "compile", "in.txt", "--python-version", "3.12", "--python-platform",
+                               "x86_64-manylinux_2_39", "--only-binary", ":all:", "--no-header", "--no-annotate", "-q"], tmp), own)
+
+
+def pypi(name):
+    # Pinned to the newest version, so the resolver can't quietly settle on an older one.
+    version = fetch(f"https://pypi.org/pypi/{quote(name)}/json")[1]["info"]["version"]
+    return version, uv_compile(f"{name}=={version}\n", norm(name))
+
+
+def parse_npm_lock(lock, own=None):
+    found = {}
+    for path, p in lock["packages"].items():
+        if not path or p.get("dev") or p.get("link") or not p.get("version"):
+            continue
+        name = p.get("name") or path.rsplit("node_modules/", 1)[-1]
+        found[(name, p["version"])] = dep("npm", name, p["version"], name == own)
+    return list(found.values())
+
+
+def npm(name):
+    version = fetch(f"https://registry.npmjs.org/{quote(name, safe='')}/latest")[1]["version"]
+    with tempfile.TemporaryDirectory() as tmp:
+        (Path(tmp) / "package.json").write_text(json.dumps(
+            {"name": "scan", "version": "1.0.0", "dependencies": {name: version}}))
+        run(["npm", "install", "--package-lock-only", "--ignore-scripts", "--no-audit", "--no-fund"], tmp)
+        return version, parse_npm_lock(json.loads((Path(tmp) / "package-lock.json").read_text()), name)
+
+
+def parse_go_mod(text, version):
+    module = re.search(r"^module\s+(\S+)", text, re.M)[1]
+    replaced, deps = {}, {}
+    for old, new, ver in re.findall(r"^\s*(?:replace\s+)?(\S+)(?:\s+v\S+)?\s+=>\s+(\S+)(?:\s+(v\S+))?", text, re.M):
+        replaced[old] = (new, ver)
+    for name, ver in re.findall(r"^\s*(?:require\s+)?([\w.-]+\.[\w-]+/\S+|go\.\S+|\w[\w.-]*\.\w+)\s+(v\d\S*)(?!.*=>)", text, re.M):
+        name, ver = replaced.get(name, (name, ver))
+        if ver:  # no version = a folder inside the project
+            deps[name] = dep("Go", name, ver)
+    go = re.search(r"^toolchain\s+go(\S+)", text, re.M) or re.search(r"^go\s+(\S+)", text, re.M)
+    if go:
+        deps["stdlib"] = dep("Go", "stdlib", go[1])
+    return [dep("Go", module, version, True), *deps.values()]
+
+
+def parse_cargo_lock(text):
+    return [dep("crates.io", p["name"], p["version"]) for p in tomllib.loads(text)["package"]
+            if p.get("source", "").startswith("registry+")]
+
+
+def parse_pnpm_lock(text, apps):
+    """Follow only runtime dependencies from the deployed apps, so dev tools are left out."""
+    lock = yaml.load(text, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+    seen, todo, done = {}, [], set()
+
+    def importer(path):
+        if path in done:
+            return
+        done.add(path)
+        entry = lock["importers"][path]
+        for kind in ("dependencies", "optionalDependencies"):
+            for name, d in (entry.get(kind) or {}).items():
+                if d["version"].startswith("link:"):
+                    parts = []
+                    for step in f"{path}/{d['version'][5:]}".split("/"):
+                        parts = parts[:-1] if step == ".." else parts + [step]
+                    importer("/".join(parts))
+                else:
+                    todo.append((name, d["version"]))
+
+    for app in apps:
+        importer(app)
+    while todo:
+        name, ref = todo.pop()
+        key = ref if re.match(r"@?[^@(]+@", ref) else f"{name}@{ref}"
+        if key in seen:
+            continue
+        bare = key.split("(")[0]
+        at = bare.rfind("@")
+        version = bare[at + 1:]
+        seen[key] = dep("npm", bare[:at], version if collect.EXACT.match(version) else None)
+        snap = lock["snapshots"][key]
+        for kind in ("dependencies", "optionalDependencies"):
+            todo.extend((snap.get(kind) or {}).items())
+    return list({(d["name"], d["version"]): d for d in seen.values()}.values())
+
+
+def release(repo, how, token):
+    kind = how["type"]
+    if kind in ("pypi", "npm"):
+        version, deps = (pypi if kind == "pypi" else npm)(how["name"])
+        return {"version": version, "dependencies": deps}
+    tag = collect.latest_release(repo, token)
+    url = f"https://raw.githubusercontent.com/{repo}/{quote(tag)}/{how['path']}"
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=60) as resp:
+        text = resp.read().decode()
+    deps = {"go": lambda: parse_go_mod(text, tag), "cargo": lambda: parse_cargo_lock(text),
+            "requirements": lambda: uv_compile(text),
+            "pnpm": lambda: parse_pnpm_lock(text, how.get("apps", []))}[kind]()
+    return {"version": tag, "dependencies": deps}
