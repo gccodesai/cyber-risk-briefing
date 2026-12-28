@@ -299,6 +299,12 @@ def load(root):
     return json.loads(path.read_text()) if path.exists() else {}
 
 
+def approved(root):
+    """evals/approved.json names the VERSION whose eval results a person has read."""
+    path = Path(root) / "evals/approved.json"
+    return path.exists() and json.loads(path.read_text())["version"] == VERSION
+
+
 def current(page, saved):
     """The saved write-up, only if the findings are exactly the ones it was written from."""
     w = saved.get(page["slug"])
@@ -307,6 +313,9 @@ def current(page, saved):
 
 def main(root=Path(__file__).resolve().parent.parent):
     from .site import export
+    if not approved(root):
+        print("AI text is off until the evals for this version have been read and approved.")
+        return 0
     if not clients(WRITERS):
         print("No GEMINI_API_KEY or GROQ_API_KEY: keeping the rule-written text.")
         return 0

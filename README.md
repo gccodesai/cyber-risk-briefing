@@ -3,15 +3,15 @@
 A one-page risk view of a GitHub project for a CISO: how exposed it is, what matters most and
 what to do first. An AI app prototype built to learn.
 
-**Status:** phase 2 of 4 · **Cost to run:** $0
+**Live site:** [cyber-risk-briefing.gccodesai.workers.dev](https://cyber-risk-briefing.gccodesai.workers.dev/) · **Status:** phase 3 of 4 · **Cost to run:** $0
 
 ![CI](https://github.com/gccodesai/cyber-risk-briefing/actions/workflows/ci.yml/badge.svg)
 
 | Phase | What it adds | Status |
 |---|---|---|
 | 1. Prove the data | Collects public security data for 20 AI projects, scores them, tests the scoring | ✅ [Report](reports/phase1.md) |
-| 2. Portfolio site | Portfolio and briefing pages, daily refresh, business questions | ✅ Built |
-| 3. AI write-up | Board summary and action plan, with guardrails and evals | Planned |
+| 2. Portfolio site | Portfolio and briefing pages, daily refresh, business questions | ✅ [Live](https://cyber-risk-briefing.gccodesai.workers.dev/) |
+| 3. AI write-up | Board summary and action plan, with guardrails and evals | Built; AI text stays off until the evals on real models are run and read |
 | 4. Any repo | Scans on request, with daily limits | Planned |
 
 ## How the score works
@@ -31,6 +31,21 @@ what to do first. An AI app prototype built to learn.
 - Four yes/no business questions set how soon to act. They never change the score, and the answers stay in
   the visitor's browser.
 - Unknown never counts as safe: missing data gives a best-to-worst range instead of a score.
+
+## AI write-up
+
+The model gets only the scored findings and writes a three-sentence summary, why each top risk matters, and a
+30/60/90-day plan. It never sets a score. Its text is published only after two checks:
+
+1. **Fixed rules** ([`briefing/writeup.py`](briefing/writeup.py)): every number and flaw ID must be in the findings, the risk
+   level and order must match, and it can't claim attacks, fixes, costs, laws or safety that the findings don't show.
+2. **A second model** from another provider looks for statements the findings don't support.
+
+A rejected draft gets one correction. If that fails too, the page shows the rule-written version. Advisory text comes from
+outsiders, so it is treated as data, and the evals include advisories that try to give the model instructions.
+
+**Evals** ([`evals/`](evals)): 30 cases (the 20 projects plus 10 difficult ones), and planted errors that test the checks themselves.
+Run with **Actions → Write-up evals**. The write-ups need two free keys as repository secrets: `GEMINI_API_KEY` and `GROQ_API_KEY`.
 
 ## What phase 1 taught
 
@@ -61,13 +76,14 @@ In Cloudflare: **Workers & Pages → Create → Import a repository → cyber-ri
 
 The scan runs daily at about 07:23 UTC (GitHub may start it late), or by hand with
 **Actions → Portfolio scan → Run workflow**. It writes [`data/scores.json`](data/scores.json), one file per
-project in [`data/repos/`](data/repos) and the [report](reports/latest.md). No keys are needed.
+project in [`data/repos/`](data/repos) and the [report](reports/latest.md). The scores need no keys.
 
 ```
 briefing/resolve.py   # what the latest release installs (PyPI, npm, Go, Rust, pnpm)
 briefing/collect.py   # GitHub, OSV, KEV, EPSS, Scorecard
 briefing/score.py     # the scoring rules
 briefing/run.py       # runs the scan and the weight-sensitivity test
+briefing/writeup.py   # AI write-up, its checks, and the rule-written version
 briefing/report.py    # writes the report
 briefing/site.py      # turns results into the site's data, with rule-written wording
 site/                 # the website: plain HTML, CSS and JavaScript, no framework

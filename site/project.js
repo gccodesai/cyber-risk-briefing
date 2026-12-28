@@ -42,7 +42,7 @@ function writeup(p) {
   for (const days of ["30", "60", "90"]) {
     $("plan").append(el("div", {}, el("h3", {}, `By day ${days}`), el("ul", {}, ...w.plan[days].map((s) => {
       const n = Number(s.risk.slice(1));
-      return el("li", {}, s.do, p.risks[n - 1] ? el("span", { class: "quiet small" }, ` For risk ${n}.`) : null);
+      return el("li", {}, s.do, p.risks[n - 1] ? el("span", { class: "quiet small" }, ` For risk\u00a0${n}.`) : null);
     }))));
   }
 }

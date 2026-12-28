@@ -16,7 +16,7 @@ from .cases import ROOT, SUBTLE, cases
 def main():
     if not writeup.clients(writeup.WRITERS):
         print("Add GEMINI_API_KEY and GROQ_API_KEY as repository secrets, then run this again.")
-        return 1
+        return 0
     rows, errors = [], []
     for page in cases():
         log = []

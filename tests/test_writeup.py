@@ -75,3 +75,12 @@ def test_saved_text_is_dropped_when_findings_change():
     saved = {"o__app": {"key": w.key(PAGE)}}
     assert w.current(PAGE, saved)
     assert w.current({**copy.deepcopy(PAGE), "score": 54}, saved) is None
+
+
+def test_ai_text_stays_off_until_the_evals_are_approved(tmp_path):
+    (tmp_path / "evals").mkdir()
+    assert not w.approved(tmp_path)
+    (tmp_path / "evals/approved.json").write_text('{"version": -1}')
+    assert not w.approved(tmp_path)
+    (tmp_path / "evals/approved.json").write_text(json.dumps({"version": w.VERSION}))
+    assert w.approved(tmp_path)
