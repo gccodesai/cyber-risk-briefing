@@ -31,8 +31,8 @@ what to do first. An AI app prototype built to learn.
 ## What phase 1 taught
 
 - **Score what gets installed, not what's in the repo.** Repo files also list packages used only for
-  examples, tests and demos: MLflow's name hundreds of vulnerabilities, while the released package installs
-  1. Dependencies are now worked out from the latest release, without running any project code.
+  examples, tests and demos: MLflow's repo files match hundreds of vulnerabilities, but the released
+  package installs only one. Dependencies are now worked out from the latest release, without running any project code.
 - **One database isn't enough.** The Go database can't express some projects' version numbers and marks
   every version as affected. Milvus first ranked riskiest because of a flaw it had already fixed.
   Matches like that are now checked against GitHub's advisory.
