@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T17:34Z",
+ "scanned": "2026-12-28T18:11Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
@@ -83,6 +83,7 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
      "kev": null,
@@ -100,6 +101,7 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
      "kev": null,
@@ -118,6 +120,7 @@
      "packages": [
       "quinn-udp@0.5.15"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0538",
      "kev": null,
@@ -135,6 +138,7 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
      "kev": null,
@@ -153,27 +157,11 @@
      "packages": [
       "quinn-proto@0.11.17"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0340",
      "kev": null,
      "epss": 0.01077
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-145166",
-     "ids": [
-      "CVE-2026-145166",
-      "GHSA-5pwf-qwq7-cwxj"
-     ],
-     "severity": "medium",
-     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
-     "packages": [
-      "domutils@3.2.2"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
-     "kev": null,
-     "epss": 0.01069
     },
     {
      "status": "affected",
@@ -187,8 +175,27 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-145166",
+     "ids": [
+      "CVE-2026-145166",
+      "GHSA-5pwf-qwq7-cwxj"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
      "kev": null,
      "epss": 0.01069
     },
@@ -204,6 +211,7 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
      "kev": null,
@@ -221,6 +229,7 @@
      "packages": [
       "cron-parser@4.9.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-r9w7-75q6-r884",
      "kev": null,
@@ -238,6 +247,7 @@
      "packages": [
       "css-what@6.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-2xp8-p559-r942",
      "kev": null,
@@ -255,6 +265,7 @@
      "packages": [
       "css-what@6.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9j36-46c5-8qff",
      "kev": null,
@@ -272,6 +283,7 @@
      "packages": [
       "css-what@6.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4x64-245j-54h4",
      "kev": null,
@@ -289,6 +301,7 @@
      "packages": [
       "parse5@7.3.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-wp8c-jm64-5g84",
      "kev": null,
@@ -306,6 +319,7 @@
      "packages": [
       "deepmerge-ts@7.1.5"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-ggr8-5vv4-36mx",
      "kev": null,
@@ -323,25 +337,9 @@
      "packages": [
       "quinn-proto@0.11.17"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0343",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0524",
-     "ids": [
-      "GHSA-wppq-2f6r-wfvm",
-      "RUSTSEC-2026-0524"
-     ],
-     "severity": null,
-     "summary": "Long Retry token can panic or exhaust memory in a QUIC client",
-     "packages": [
-      "quinn-proto@0.11.17"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
      "kev": null,
      "epss": null
     },
@@ -357,6 +355,7 @@
      "packages": [
       "quinn-proto@0.11.17"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0338",
      "kev": null,
@@ -374,8 +373,44 @@
      "packages": [
       "quinn-proto@0.11.17"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0524",
+     "ids": [
+      "GHSA-wppq-2f6r-wfvm",
+      "RUSTSEC-2026-0524"
+     ],
+     "severity": null,
+     "summary": "Long Retry token can panic or exhaust memory in a QUIC client",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0649",
+     "ids": [
+      "RUSTSEC-2026-0649"
+     ],
+     "severity": null,
+     "summary": "Deserializing RawValue from Map skips JSON validation",
+     "packages": [
+      "serde_json@1.0.151"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
      "kev": null,
      "epss": null
     },
@@ -390,6 +425,7 @@
      "packages": [
       "serde_json@1.0.151"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
      "kev": null,
@@ -406,24 +442,9 @@
      "packages": [
       "serde_json@1.0.151"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0649",
-     "ids": [
-      "RUSTSEC-2026-0649"
-     ],
-     "severity": null,
-     "summary": "Deserializing RawValue from Map skips JSON validation",
-     "packages": [
-      "serde_json@1.0.151"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
      "kev": null,
      "epss": null
     }
@@ -454,6 +475,7 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
      "kev": null,
@@ -471,6 +493,7 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
      "kev": null,
@@ -488,27 +511,11 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
      "kev": null,
      "epss": 0.01083
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-145166",
-     "ids": [
-      "CVE-2026-145166",
-      "GHSA-5pwf-qwq7-cwxj"
-     ],
-     "severity": "medium",
-     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
-     "packages": [
-      "domutils@3.2.2"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
-     "kev": null,
-     "epss": 0.01069
     },
     {
      "status": "affected",
@@ -522,8 +529,27 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-145166",
+     "ids": [
+      "CVE-2026-145166",
+      "GHSA-5pwf-qwq7-cwxj"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
      "kev": null,
      "epss": 0.01069
     },
@@ -539,6 +565,7 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
      "kev": null,
@@ -556,6 +583,7 @@
      "packages": [
       "cron-parser@4.9.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-r9w7-75q6-r884",
      "kev": null,

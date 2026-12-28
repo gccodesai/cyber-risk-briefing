@@ -12,45 +12,45 @@
  "parts": {
   "vulnerabilities": 0,
   "exploitation": 0,
-  "practices": 16.5,
+  "practices": 15.2,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T17:34Z",
+ "scanned": "2026-12-28T18:11Z",
  "errors": [],
  "info": {
   "full_name": "tensorflow/tensorflow",
   "stars": 200409,
   "archived": false,
-  "last_commit": "2026-12-28T17:22:40Z",
+  "last_commit": "2026-12-28T17:52:46Z",
   "days_since_commit": 0
  },
  "scorecard": {
   "date": "2026-12-28",
-  "score": 8,
+  "score": 8.1,
   "source": "published",
   "checks": {
-   "Code-Review": 8,
    "Packaging": -1,
    "Maintained": 10,
-   "Dangerous-Workflow": 10,
    "Dependency-Update-Tool": 10,
-   "Token-Permissions": 9,
+   "Code-Review": 9,
+   "Dangerous-Workflow": 10,
    "Security-Policy": 10,
-   "CII-Best-Practices": 5,
-   "Binary-Artifacts": 8,
-   "SAST": 10,
-   "Branch-Protection": -1,
-   "Signed-Releases": -1,
-   "Fuzzing": 10,
    "License": 10,
+   "Token-Permissions": 9,
+   "CII-Best-Practices": 5,
+   "Signed-Releases": -1,
+   "Binary-Artifacts": 8,
+   "Fuzzing": 10,
+   "Branch-Protection": -1,
+   "SAST": 10,
    "CI-Tests": 10,
    "Pinned-Dependencies": 1,
-   "Contributors": 10,
-   "Vulnerabilities": 0
+   "Vulnerabilities": 0,
+   "Contributors": 10
   }
  },
  "installs": {
@@ -60,12 +60,12 @@
  "release_version": "2.22.1",
  "views": {
   "repo": {
-   "score": 10,
+   "score": 9,
    "band": "Low",
    "parts": {
     "vulnerabilities": 17,
     "exploitation": 1.6,
-    "practices": 16.5,
+    "practices": 15.2,
     "maintenance": 0
    },
    "confidence": "Medium",
@@ -85,6 +85,7 @@
      "packages": [
       "markdown@3.8"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5wmx-573v-2qwq",
      "kev": null,
@@ -104,6 +105,7 @@
      "packages": [
       "setuptools@78.1.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-h35f-9h28-mq5c",
      "kev": null,
@@ -121,6 +123,7 @@
      "packages": [
       "pillow@13.0.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
      "kev": null,
@@ -137,6 +140,7 @@
      "packages": [
       "setuptools@78.1.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xmj3-9gf7-h52w",
      "kev": null,
@@ -150,7 +154,7 @@
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 16.5,
+    "practices": 15.2,
     "maintenance": 0
    },
    "confidence": "High",

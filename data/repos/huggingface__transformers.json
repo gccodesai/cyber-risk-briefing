@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T17:34Z",
+ "scanned": "2026-12-28T18:11Z",
  "errors": [],
  "info": {
   "full_name": "huggingface/transformers",
   "stars": 170458,
   "archived": false,
-  "last_commit": "2026-12-28T17:06:41Z",
+  "last_commit": "2026-12-28T17:24:56Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -81,6 +81,7 @@
      "packages": [
       "datasets@1.8.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-379c-qx7v-6h59",
      "kev": null,

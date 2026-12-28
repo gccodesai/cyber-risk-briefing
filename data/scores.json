@@ -1,5 +1,5 @@
 {
- "scanned": "2026-12-28T17:34Z",
+ "scanned": "2026-12-28T18:11Z",
  "kev_version": "2026.12.23",
  "weights": {
   "vulnerabilities": 35,
@@ -97,6 +97,28 @@
    "unconfirmed": 0
   },
   {
+   "name": "AutoGen",
+   "repo": "microsoft/autogen",
+   "group": "App and agent frameworks",
+   "basis": "release",
+   "score": 50,
+   "range": [
+    50,
+    50
+   ],
+   "band": "High",
+   "parts": {
+    "vulnerabilities": 3,
+    "exploitation": 0.2,
+    "practices": 40.4,
+    "maintenance": 100
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0,
+   "unconfirmed": 0
+  },
+  {
    "name": "Ollama",
    "repo": "ollama/ollama",
    "group": "Model building and serving",
@@ -117,28 +139,6 @@
    "confidence_points": 100,
    "exact_share": 1.0,
    "unconfirmed": 9
-  },
-  {
-   "name": "AutoGen",
-   "repo": "microsoft/autogen",
-   "group": "App and agent frameworks",
-   "basis": "release",
-   "score": 24,
-   "range": [
-    24,
-    24
-   ],
-   "band": "Low",
-   "parts": {
-    "vulnerabilities": 3,
-    "exploitation": 0.2,
-    "practices": 40.4,
-    "maintenance": 100
-   },
-   "confidence": "High",
-   "confidence_points": 100,
-   "exact_share": 1.0,
-   "unconfirmed": 0
   },
   {
    "name": "Qdrant",
@@ -440,7 +440,7 @@
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 16.5,
+    "practices": 15.2,
     "maintenance": 0
    },
    "confidence": "High",
@@ -461,42 +461,67 @@
    {
     "weight": "vulnerabilities",
     "change": 10,
-    "kept": 4
+    "kept": 5,
+    "band_changes": []
    },
    {
     "weight": "vulnerabilities",
     "change": -10,
-    "kept": 5
+    "kept": 5,
+    "band_changes": [
+     "Chroma",
+     "Milvus",
+     "Open WebUI"
+    ]
    },
    {
     "weight": "exploitation",
     "change": 10,
-    "kept": 5
+    "kept": 5,
+    "band_changes": [
+     "Chroma",
+     "Milvus",
+     "Open WebUI"
+    ]
    },
    {
     "weight": "exploitation",
     "change": -10,
-    "kept": 5
+    "kept": 5,
+    "band_changes": []
    },
    {
     "weight": "practices",
     "change": 10,
-    "kept": 5
+    "kept": 5,
+    "band_changes": [
+     "Open WebUI",
+     "Qdrant"
+    ]
    },
    {
     "weight": "practices",
     "change": -10,
-    "kept": 5
+    "kept": 5,
+    "band_changes": [
+     "Milvus"
+    ]
    },
    {
     "weight": "maintenance",
     "change": 10,
-    "kept": 5
+    "kept": 5,
+    "band_changes": [
+     "Chroma",
+     "Milvus",
+     "Open WebUI"
+    ]
    },
    {
     "weight": "maintenance",
     "change": -10,
-    "kept": 4
+    "kept": 5,
+    "band_changes": []
    }
   ]
  }

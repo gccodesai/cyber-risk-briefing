@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T17:34Z",
+ "scanned": "2026-12-28T18:11Z",
  "errors": [],
  "info": {
   "full_name": "open-webui/open-webui",
-  "stars": 162344,
+  "stars": 162345,
   "archived": false,
   "last_commit": "2026-12-19T01:35:28Z",
   "days_since_commit": 9
@@ -79,6 +79,7 @@
      "packages": [
       "vite@5.4.21"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7",
      "kev": "2026-12-11",
@@ -97,6 +98,7 @@
      "packages": [
       "chromadb@1.5.9"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-f4j7-r4q5-qw2c",
      "kev": null,
@@ -115,6 +117,7 @@
      "packages": [
       "orjson@3.11.9"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-x24x-6cph-g679",
      "kev": null,
@@ -132,6 +135,7 @@
      "packages": [
       "vite@5.4.21"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-587h-7wmj-h5pm",
      "kev": null,
@@ -149,6 +153,7 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
      "kev": null,
@@ -166,6 +171,7 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
      "kev": null,
@@ -184,6 +190,7 @@
       "postcss-selector-parser@6.0.10",
       "postcss-selector-parser@6.1.5"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
      "kev": null,
@@ -201,6 +208,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mpg7-vg3p-wc3m",
      "kev": null,
@@ -218,6 +226,7 @@
      "packages": [
       "dompurify@3.4.17"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-hrxw-jjj6-2g2j",
      "kev": null,
@@ -235,6 +244,7 @@
      "packages": [
       "cross-spawn@7.0.6"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-w3gc-668g-rf8f",
      "kev": null,
@@ -252,6 +262,7 @@
      "packages": [
       "cross-spawn@7.0.6"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-ghv9-86vm-4v8m",
      "kev": null,
@@ -269,6 +280,7 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
      "kev": null,
@@ -286,27 +298,11 @@
      "packages": [
       "vite@5.4.21"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4w7w-66w2-5vf9",
      "kev": null,
      "epss": 0.0107
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-145166",
-     "ids": [
-      "CVE-2026-145166",
-      "GHSA-5pwf-qwq7-cwxj"
-     ],
-     "severity": "medium",
-     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
-     "packages": [
-      "domutils@3.2.2"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
-     "kev": null,
-     "epss": 0.01069
     },
     {
      "status": "affected",
@@ -320,8 +316,27 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-145166",
+     "ids": [
+      "CVE-2026-145166",
+      "GHSA-5pwf-qwq7-cwxj"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
      "kev": null,
      "epss": 0.01069
     },
@@ -341,6 +356,7 @@
      "packages": [
       "mariadb@1.1.14"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/PYSEC-2026-217",
      "kev": null,
@@ -358,6 +374,7 @@
      "packages": [
       "vitest@1.6.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5xrq-8626-4rwp",
      "kev": null,
@@ -375,6 +392,7 @@
      "packages": [
       "ws@8.21.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
      "kev": null,
@@ -392,6 +410,7 @@
      "packages": [
       "xlsx@0.18.5"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4r6h-8v6p-xvw6",
      "kev": null,
@@ -409,6 +428,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-jmj2-9c5q-vw73",
      "kev": null,
@@ -426,6 +446,7 @@
      "packages": [
       "xlsx@0.18.5"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5pgg-2g8v-p4x9",
      "kev": null,
@@ -443,6 +464,7 @@
      "packages": [
       "domutils@3.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
      "kev": null,
@@ -460,6 +482,7 @@
      "packages": [
       "es-toolkit@1.47.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mc5p-3gj7-h877",
      "kev": null,
@@ -467,35 +490,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140249",
+     "id": "CVE-2026-140248",
      "ids": [
-      "CVE-2026-140249",
-      "GHSA-4pf9-5fpx-xmr6"
+      "CVE-2026-140248",
+      "GHSA-6wwr-g865-f46r"
      ],
      "severity": "high",
-     "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-4pf9-5fpx-xmr6",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140244",
-     "ids": [
-      "CVE-2026-140244",
-      "GHSA-mhqm-9wj8-w7r4"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
+     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
      "kev": null,
      "epss": 0.00929
     },
@@ -511,6 +518,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-3wwj-8j6r-q339",
      "kev": null,
@@ -518,18 +526,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140246",
+     "id": "CVE-2026-140244",
      "ids": [
-      "CVE-2026-140246",
-      "GHSA-hqgx-p3r3-2cfg"
+      "CVE-2026-140244",
+      "GHSA-mhqm-9wj8-w7r4"
      ],
      "severity": "high",
-     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
+     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
      "kev": null,
      "epss": 0.00929
     },
@@ -545,6 +554,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
      "kev": null,
@@ -552,18 +562,37 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140248",
+     "id": "CVE-2026-140249",
      "ids": [
-      "CVE-2026-140248",
-      "GHSA-6wwr-g865-f46r"
+      "CVE-2026-140249",
+      "GHSA-4pf9-5fpx-xmr6"
      ],
      "severity": "high",
-     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+     "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
+     "url": "https://osv.dev/vulnerability/GHSA-4pf9-5fpx-xmr6",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140246",
+     "ids": [
+      "CVE-2026-140246",
+      "GHSA-hqgx-p3r3-2cfg"
+     ],
+     "severity": "high",
+     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
      "kev": null,
      "epss": 0.00929
     },
@@ -579,27 +608,11 @@
      "packages": [
       "cross-spawn@7.0.6"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-m6qr-m48x-3xhh",
      "kev": null,
      "epss": 0.00904
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140230",
-     "ids": [
-      "CVE-2026-140230",
-      "GHSA-xm6h-2993-3ch9"
-     ],
-     "severity": "high",
-     "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9",
-     "kev": null,
-     "epss": 0.00877
     },
     {
      "status": "affected",
@@ -613,8 +626,27 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-ph3c-p786-j4rp",
+     "kev": null,
+     "epss": 0.00877
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140230",
+     "ids": [
+      "CVE-2026-140230",
+      "GHSA-xm6h-2993-3ch9"
+     ],
+     "severity": "high",
+     "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9",
      "kev": null,
      "epss": 0.00877
     },
@@ -630,6 +662,7 @@
      "packages": [
       "pypdf@6.21.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-vxwm-8m4v-3m2w",
      "kev": null,
@@ -647,6 +680,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
      "kev": null,
@@ -664,6 +698,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
      "kev": null,
@@ -681,6 +716,7 @@
      "packages": [
       "vite@5.4.21"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rq7h-c2jc-7f22",
      "kev": null,
@@ -699,6 +735,7 @@
      "packages": [
       "pyarrow@20.0.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rgxp-2hwp-jwgg",
      "kev": null,
@@ -716,10 +753,29 @@
      "packages": [
       "css-what@6.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-2xp8-p559-r942",
      "kev": null,
      "epss": 0.00844
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140118",
+     "ids": [
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "kev": null,
+     "epss": 0.00826
     },
     {
      "status": "affected",
@@ -733,25 +789,9 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-72fp-85cc-g945",
-     "kev": null,
-     "epss": 0.00826
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140119",
-     "ids": [
-      "CVE-2026-140119",
-      "GHSA-5qxq-cgm8-6j7r"
-     ],
-     "severity": "high",
-     "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
      "kev": null,
      "epss": 0.00826
     },
@@ -767,6 +807,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
      "kev": null,
@@ -774,18 +815,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140118",
+     "id": "CVE-2026-140119",
      "ids": [
-      "CVE-2026-140118",
-      "GHSA-343g-5v7x-x325"
+      "CVE-2026-140119",
+      "GHSA-5qxq-cgm8-6j7r"
      ],
      "severity": "high",
-     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
      "kev": null,
      "epss": 0.00826
     },
@@ -801,6 +843,7 @@
      "packages": [
       "cookie@0.6.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-pxg6-pf52-xh8x",
      "kev": null,
@@ -818,6 +861,7 @@
      "packages": [
       "css-what@6.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9j36-46c5-8qff",
      "kev": null,
@@ -835,6 +879,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-qv2w-fc3h-pm27",
      "kev": null,
@@ -853,6 +898,7 @@
      "packages": [
       "orjson@3.11.9"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8w9h-qcf8-jg86",
      "kev": null,
@@ -870,6 +916,7 @@
      "packages": [
       "transformers@5.5.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6",
      "kev": null,
@@ -887,6 +934,7 @@
      "packages": [
       "vite@5.4.21"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-r825-w8mm-5pxw",
      "kev": null,
@@ -904,6 +952,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
      "kev": null,
@@ -921,6 +970,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
      "kev": null,
@@ -938,6 +988,7 @@
      "packages": [
       "qs@6.14.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4mjr-xmp4-gh2g",
      "kev": null,
@@ -955,6 +1006,7 @@
      "packages": [
       "vite@5.4.21"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9jrq-w75r-8gcw",
      "kev": null,
@@ -972,6 +1024,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
      "kev": null,
@@ -989,6 +1042,7 @@
      "packages": [
       "css-what@6.2.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4x64-245j-54h4",
      "kev": null,
@@ -1006,6 +1060,7 @@
      "packages": [
       "parse5@7.3.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-wp8c-jm64-5g84",
      "kev": null,
@@ -1023,6 +1078,7 @@
      "packages": [
       "qs@6.14.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6pq8-jhm2-2vcw",
      "kev": null,
@@ -1040,6 +1096,7 @@
      "packages": [
       "opentelemetry-api@1.44.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xcq7-p3pf-p88h",
      "kev": null,
@@ -1057,6 +1114,7 @@
      "packages": [
       "vite@5.4.21"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-fx2h-pf6j-xcff",
      "kev": null,
@@ -1074,6 +1132,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-98v3-7xjr-fg83",
      "kev": null,
@@ -1091,6 +1150,7 @@
      "packages": [
       "soupsieve@2.8.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mmhr-3c5m-f64f",
      "kev": null,
@@ -1108,6 +1168,7 @@
      "packages": [
       "soupsieve@2.8.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6655-6qjp-jx7x",
      "kev": null,
@@ -1115,18 +1176,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-119194",
+     "id": "CVE-2026-119196",
      "ids": [
-      "CVE-2026-119194",
-      "GHSA-fm9c-5rcf-2q5p"
+      "CVE-2026-119196",
+      "GHSA-2qm8-x737-gmw5"
      ],
      "severity": "high",
-     "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
+     "summary": "pyasn1 has quadratic CPU consumption in constructed BIT STRING decoding",
      "packages": [
       "pyasn1@0.6.3"
      ],
+     "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-fm9c-5rcf-2q5p",
+     "url": "https://osv.dev/vulnerability/GHSA-2qm8-x737-gmw5",
      "kev": null,
      "epss": 0.0055
     },
@@ -1142,8 +1204,27 @@
      "packages": [
       "pyasn1@0.6.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mm57-4v3p-rchx",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-119194",
+     "ids": [
+      "CVE-2026-119194",
+      "GHSA-fm9c-5rcf-2q5p"
+     ],
+     "severity": "high",
+     "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
+     "packages": [
+      "pyasn1@0.6.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fm9c-5rcf-2q5p",
      "kev": null,
      "epss": 0.0055
     },
@@ -1159,25 +1240,9 @@
      "packages": [
       "pyasn1@0.6.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9m75-vc3g-4x39",
-     "kev": null,
-     "epss": 0.0055
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-119196",
-     "ids": [
-      "CVE-2026-119196",
-      "GHSA-2qm8-x737-gmw5"
-     ],
-     "severity": "high",
-     "summary": "pyasn1 has quadratic CPU consumption in constructed BIT STRING decoding",
-     "packages": [
-      "pyasn1@0.6.3"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-2qm8-x737-gmw5",
      "kev": null,
      "epss": 0.0055
     },
@@ -1194,6 +1259,7 @@
      "packages": [
       "datasets@4.0.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-379c-qx7v-6h59",
      "kev": null,
@@ -1211,6 +1277,7 @@
      "packages": [
       "qs@6.14.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-x5fp-wj9c-mxmx",
      "kev": null,
@@ -1228,6 +1295,7 @@
      "packages": [
       "opentelemetry-api@1.44.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mf5v-w3w3-f6cg",
      "kev": null,
@@ -1247,6 +1315,7 @@
      "packages": [
       "setuptools@81.0.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-h35f-9h28-mq5c",
      "kev": null,
@@ -1264,6 +1333,7 @@
      "packages": [
       "dompurify@3.4.17"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-qm7q-q8h9-jg8q",
      "kev": null,
@@ -1281,6 +1351,7 @@
      "packages": [
       "soupsieve@2.8.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-7g44-g9rc-x53w",
      "kev": null,
@@ -1298,6 +1369,7 @@
      "packages": [
       "tinypool@0.8.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5gmw-xhrv-c9v3",
      "kev": null,
@@ -1315,6 +1387,7 @@
      "packages": [
       "vite@5.4.21"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-v6wh-96g9-6wx3",
      "kev": null,
@@ -1332,6 +1405,7 @@
      "packages": [
       "tinypool@0.8.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-85c8-ppgw-ccpr",
      "kev": null,
@@ -1349,6 +1423,7 @@
      "packages": [
       "qs@6.14.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-q8mj-m7cp-5q26",
      "kev": null,
@@ -1367,6 +1442,7 @@
      "packages": [
       "multidict@6.7.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-54p9-h82j-f925",
      "kev": null,
@@ -1384,6 +1460,7 @@
      "packages": [
       "@sveltejs/kit@2.70.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-3r8g-jcqq-3p5j",
      "kev": null,
@@ -1401,6 +1478,7 @@
      "packages": [
       "soupsieve@2.8.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4j63-6c4x-wfg4",
      "kev": null,
@@ -1418,6 +1496,7 @@
      "packages": [
       "@sveltejs/kit@2.70.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mw6w-2fmv-pvw3",
      "kev": null,
@@ -1436,6 +1515,7 @@
      "packages": [
       "fsspec@2025.3.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-27vj-qcqg-25rc",
      "kev": null,
@@ -1453,6 +1533,7 @@
      "packages": [
       "glob@10.5.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-3g3m-2fjr-6pw4",
      "kev": null,
@@ -1470,6 +1551,7 @@
      "packages": [
       "extract-zip@2.0.1"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-jmr9-qjv8-65gv",
      "kev": null,
@@ -1488,6 +1570,7 @@
      "packages": [
       "certifi@2026.6.17"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2",
      "kev": null,
@@ -1506,6 +1589,7 @@
      "packages": [
       "h2@4.3.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6hr6-w5qg-qmwg",
      "kev": null,
@@ -1524,6 +1608,7 @@
      "packages": [
       "soupsieve@2.8.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-gjv8-xp57-g29c",
      "kev": null,
@@ -1542,6 +1627,7 @@
      "packages": [
       "pyasn1@0.6.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8ppf-4f7h-5ppj",
      "kev": null,
@@ -1560,6 +1646,7 @@
      "packages": [
       "pyasn1@0.6.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-hm4w-wwcw-mr6r",
      "kev": null,
@@ -1578,6 +1665,7 @@
      "packages": [
       "urllib3@2.7.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw",
      "kev": null,
@@ -1595,6 +1683,7 @@
      "packages": [
       "@sveltejs/adapter-static@3.0.10"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-jf9x-2fg2-hx4w",
      "kev": null,
@@ -1613,6 +1702,7 @@
      "packages": [
       "uuid@8.3.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-w5hq-g745-h8pq",
      "kev": null,
@@ -1630,6 +1720,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-ffhw-4r4q-5cwv",
      "kev": null,
@@ -1648,6 +1739,7 @@
      "packages": [
       "chromadb@1.5.9"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-36p7-vc44-83pf",
      "kev": null,
@@ -1666,6 +1758,7 @@
      "packages": [
       "orjson@3.11.9"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xx49-6mph-j9xm",
      "kev": null,
@@ -1684,6 +1777,7 @@
       "minimatch@10.2.4",
       "minimatch@9.0.9"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
      "kev": null,
@@ -1701,6 +1795,7 @@
      "packages": [
       "vite@5.4.21"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-698v-4r3x-3vcv",
      "kev": null,
@@ -1718,6 +1813,7 @@
      "packages": [
       "i18next@23.16.8"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6jcc-5g8w-32mx",
      "kev": null,
@@ -1736,6 +1832,7 @@
       "minimatch@10.2.4",
       "minimatch@9.0.9"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-g3hv-75wg-m249",
      "kev": null,
@@ -1753,6 +1850,7 @@
      "packages": [
       "@sveltejs/kit@2.70.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6cf5-gc4q-fm3x",
      "kev": null,
@@ -1770,6 +1868,7 @@
      "packages": [
       "postcss-selector-parser@6.0.10"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rj75-hqrm-r3gf",
      "kev": null,
@@ -1787,6 +1886,7 @@
      "packages": [
       "oauthlib@3.3.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-7984-qgvg-3j9c",
      "kev": null,
@@ -1804,6 +1904,7 @@
      "packages": [
       "@sveltejs/kit@2.70.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rqp5-r3wg-vg35",
      "kev": null,
@@ -1821,6 +1922,7 @@
      "packages": [
       "oauthlib@3.3.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-3jp2-3mrg-2vxc",
      "kev": null,
@@ -1839,6 +1941,7 @@
      "packages": [
       "transformers@5.5.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xrqw-3rrv-vx5w",
      "kev": null,
@@ -1857,6 +1960,7 @@
      "packages": [
       "mako@1.3.12"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5639-2j2p-m4mx",
      "kev": null,
@@ -1874,6 +1978,7 @@
      "packages": [
       "mammoth@1.12.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-fp33-4hh4-xjj5",
      "kev": null,
@@ -1892,6 +1997,7 @@
      "packages": [
       "soupsieve@2.8.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-j934-xhv5-fg8f",
      "kev": null,
@@ -1910,6 +2016,7 @@
      "packages": [
       "pyasn1@0.6.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-m4p7-r5rc-7g4j",
      "kev": null,
@@ -1928,6 +2035,7 @@
      "packages": [
       "chromadb@1.5.9"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-2wm9-hf6c-p5cr",
      "kev": null,
@@ -1945,6 +2053,7 @@
      "packages": [
       "tar@7.5.22"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-p96f-8xj2-g85p",
      "kev": null,
@@ -1962,6 +2071,7 @@
      "packages": [
       "semver@7.7.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6",
      "kev": null,
@@ -1979,6 +2089,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-qhq2-c99f-cqjv",
      "kev": null,
@@ -1997,6 +2108,7 @@
      "packages": [
       "hpack@4.1.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8v8h-hg4w-mvq2",
      "kev": null,
@@ -2014,6 +2126,7 @@
      "packages": [
       "katex@0.16.47"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-238p-pmpm-9mq7",
      "kev": null,
@@ -2032,6 +2145,7 @@
      "packages": [
       "urllib3@2.7.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-gh4c-6fx4-qh6g",
      "kev": null,
@@ -2050,6 +2164,7 @@
      "packages": [
       "anyio@4.14.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-82r6-8w77-94w6",
      "kev": null,
@@ -2067,6 +2182,7 @@
      "packages": [
       "extract-zip@2.0.1"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-7pqw-9j4j-h8q3",
      "kev": null,
@@ -2084,8 +2200,27 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-c7vg-7rqj-fjhq",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144333",
+     "ids": [
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
+     ],
+     "severity": "low",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
      "kev": null,
      "epss": 0.00277
     },
@@ -2101,6 +2236,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
      "kev": null,
@@ -2118,6 +2254,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
      "kev": null,
@@ -2135,25 +2272,9 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-144333",
-     "ids": [
-      "CVE-2026-144333",
-      "GHSA-f65c-c2qh-wf3m"
-     ],
-     "severity": "low",
-     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
-     "packages": [
-      "filelock@3.29.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
      "kev": null,
      "epss": 0.00277
     },
@@ -2169,6 +2290,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
      "kev": null,
@@ -2186,6 +2308,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
      "kev": null,
@@ -2203,6 +2326,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w",
      "kev": null,
@@ -2220,6 +2344,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
      "kev": null,
@@ -2237,6 +2362,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8f2v-28m2-26xx",
      "kev": null,
@@ -2255,6 +2381,7 @@
      "packages": [
       "cryptography@48.0.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-jwv3-5hgf-82ww",
      "kev": null,
@@ -2272,6 +2399,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-jcqr-c9r9-vgjh",
      "kev": null,
@@ -2289,6 +2417,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-j8f7-rjxc-mr56",
      "kev": null,
@@ -2306,6 +2435,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-hjx8-83j4-9x3q",
      "kev": null,
@@ -2324,6 +2454,7 @@
      "packages": [
       "urllib3@2.7.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8988-9cw3-xx77",
      "kev": null,
@@ -2342,6 +2473,7 @@
      "packages": [
       "cryptography@48.0.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-m2h6-j472-rp4c",
      "kev": null,
@@ -2359,6 +2491,7 @@
      "packages": [
       "sharp@0.34.5"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rgj7-g3m4-5g8c",
      "kev": null,
@@ -2377,6 +2510,7 @@
      "packages": [
       "oauthlib@3.3.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xpv3-w29h-x7cv",
      "kev": null,
@@ -2394,6 +2528,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-gqj6-5294-r46r",
      "kev": null,
@@ -2412,6 +2547,7 @@
      "packages": [
       "chromadb@1.5.9"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xph7-9rjv-w5fr",
      "kev": null,
@@ -2429,6 +2565,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-7mx6-8qvh-pvc4",
      "kev": null,
@@ -2446,6 +2583,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-69hj-f68j-2879",
      "kev": null,
@@ -2463,6 +2601,7 @@
      "packages": [
       "pillow@13.0.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
      "kev": null,
@@ -2481,6 +2620,7 @@
      "packages": [
       "oauthlib@3.3.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-hj66-6f7g-4r5v",
      "kev": null,
@@ -2498,27 +2638,11 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-cwqr-hh33-gh44",
      "kev": null,
      "epss": 0.00233
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-144403",
-     "ids": [
-      "CVE-2026-144403",
-      "GHSA-6w8w-m5rc-xhvp"
-     ],
-     "severity": "low",
-     "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
-     "packages": [
-      "filelock@3.29.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp",
-     "kev": null,
-     "epss": 0.0023
     },
     {
      "status": "affected",
@@ -2532,8 +2656,27 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144403",
+     "ids": [
+      "CVE-2026-144403",
+      "GHSA-6w8w-m5rc-xhvp"
+     ],
+     "severity": "low",
+     "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp",
      "kev": null,
      "epss": 0.0023
     },
@@ -2549,6 +2692,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf",
      "kev": null,
@@ -2566,6 +2710,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-f37p-fqrx-f498",
      "kev": null,
@@ -2583,6 +2728,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-fff3-xpx8-wvvv",
      "kev": null,
@@ -2600,6 +2746,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8mx5-7m5m-r77g",
      "kev": null,
@@ -2618,6 +2765,7 @@
      "packages": [
       "cryptography@48.0.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-g6cj-pr64-35w5",
      "kev": null,
@@ -2635,6 +2783,7 @@
      "packages": [
       "@sveltejs/kit@2.70.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-27mw-82g8-phjj",
      "kev": null,
@@ -2652,6 +2801,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-386w-3w6q-9c53",
      "kev": null,
@@ -2669,6 +2819,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6hxh-7x44-pwfg",
      "kev": null,
@@ -2686,6 +2837,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm",
      "kev": null,
@@ -2703,27 +2855,11 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
      "kev": null,
      "epss": 0.00205
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-144385",
-     "ids": [
-      "CVE-2026-144385",
-      "GHSA-vggp-mrgc-7g8j"
-     ],
-     "severity": "low",
-     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
-     "packages": [
-      "filelock@3.29.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
-     "kev": null,
-     "epss": 0.00204
     },
     {
      "status": "affected",
@@ -2737,8 +2873,27 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144385",
+     "ids": [
+      "CVE-2026-144385",
+      "GHSA-vggp-mrgc-7g8j"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
      "kev": null,
      "epss": 0.00204
     },
@@ -2756,6 +2911,7 @@
      "packages": [
       "torch@2.12.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rrmf-rvhw-rf47",
      "kev": null,
@@ -2773,6 +2929,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-22wc-j8c9-7gxg",
      "kev": null,
@@ -2790,6 +2947,7 @@
      "packages": [
       "@sveltejs/kit@2.70.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-pfhg-q3qv-9q6r",
      "kev": null,
@@ -2807,6 +2965,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9vhv-jxww-xfm5",
      "kev": null,
@@ -2824,6 +2983,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-fq56-3cx3-fjxp",
      "kev": null,
@@ -2841,6 +3001,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-567q-5qvw-pf92",
      "kev": null,
@@ -2859,6 +3020,7 @@
      "packages": [
       "pytest@8.4.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6w46-j5rx-g56g",
      "kev": null,
@@ -2876,6 +3038,7 @@
      "packages": [
       "sharp@0.34.5"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-wq5f-xc86-pv6w",
      "kev": null,
@@ -2894,6 +3057,7 @@
      "packages": [
       "anyio@4.14.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5p39-cfhj-2xmp",
      "kev": null,
@@ -2912,6 +3076,7 @@
      "packages": [
       "anthropic@0.86.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-w828-4qhx-vxx3",
      "kev": null,
@@ -2929,6 +3094,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rfpc-qcw5-3pc4",
      "kev": null,
@@ -2947,6 +3113,7 @@
      "packages": [
       "accelerate@1.13.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4j2p-28q2-5m79",
      "kev": null,
@@ -2964,6 +3131,7 @@
      "packages": [
       "filelock@3.29.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-v4x8-3wr5-3wq8",
      "kev": null,
@@ -2982,6 +3150,7 @@
      "packages": [
       "anthropic@0.86.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-q5f5-3gjm-7mfm",
      "kev": null,
@@ -2999,6 +3168,7 @@
      "packages": [
       "sharp@0.34.5"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-f88m-g3jw-g9cj",
      "kev": null,
@@ -3017,6 +3187,7 @@
      "packages": [
       "anyio@4.14.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-3w57-8xmc-8v26",
      "kev": null,
@@ -3035,6 +3206,7 @@
      "packages": [
       "transformers@5.5.4"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-x9r9-c232-4q39",
      "kev": null,
@@ -3051,6 +3223,7 @@
      "packages": [
       "esbuild@0.21.5"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-67mh-4wv8-2f99",
      "kev": null,
@@ -3067,6 +3240,7 @@
      "packages": [
       "setuptools@81.0.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xmj3-9gf7-h52w",
      "kev": null,
@@ -3083,6 +3257,7 @@
      "packages": [
       "crypto-bigint@0.5.5"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0387",
      "kev": null,
@@ -3099,6 +3274,7 @@
      "packages": [
       "ctutils@0.4.3"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0385",
      "kev": null,
@@ -3116,24 +3292,9 @@
       "curve25519-dalek@4.1.3",
       "curve25519-dalek@5.0.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0620",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0330",
-     "ids": [
-      "RUSTSEC-2026-0330"
-     ],
-     "severity": null,
-     "summary": "Hybrid Encapsulation from Seed Panics on Short Seed",
-     "packages": [
-      "libcrux-kem@0.0.9"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0330",
      "kev": null,
      "epss": null
     },
@@ -3148,8 +3309,43 @@
      "packages": [
       "libcrux-kem@0.0.9"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0331",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0330",
+     "ids": [
+      "RUSTSEC-2026-0330"
+     ],
+     "severity": null,
+     "summary": "Hybrid Encapsulation from Seed Panics on Short Seed",
+     "packages": [
+      "libcrux-kem@0.0.9"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0330",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0649",
+     "ids": [
+      "RUSTSEC-2026-0649"
+     ],
+     "severity": null,
+     "summary": "Deserializing RawValue from Map skips JSON validation",
+     "packages": [
+      "serde_json@1.0.154"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
      "kev": null,
      "epss": null
     },
@@ -3164,6 +3360,7 @@
      "packages": [
       "serde_json@1.0.154"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
      "kev": null,
@@ -3180,24 +3377,9 @@
      "packages": [
       "serde_json@1.0.154"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0649",
-     "ids": [
-      "RUSTSEC-2026-0649"
-     ],
-     "severity": null,
-     "summary": "Deserializing RawValue from Map skips JSON validation",
-     "packages": [
-      "serde_json@1.0.154"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
      "kev": null,
      "epss": null
     }
@@ -3229,6 +3411,7 @@
      "packages": [
       "chromadb@1.5.9"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-f4j7-r4q5-qw2c",
      "kev": null,
@@ -3247,6 +3430,7 @@
      "packages": [
       "orjson@3.13.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-x24x-6cph-g679",
      "kev": null,
@@ -3264,6 +3448,7 @@
      "packages": [
       "pypdf@6.21.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-vxwm-8m4v-3m2w",
      "kev": null,
@@ -3282,6 +3467,7 @@
      "packages": [
       "pyarrow@20.0.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rgxp-2hwp-jwgg",
      "kev": null,
@@ -3300,6 +3486,7 @@
      "packages": [
       "orjson@3.13.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8w9h-qcf8-jg86",
      "kev": null,
@@ -3317,6 +3504,7 @@
      "packages": [
       "transformers@5.5.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6",
      "kev": null,
@@ -3335,6 +3523,7 @@
      "packages": [
       "datasets@4.0.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-379c-qx7v-6h59",
      "kev": null,
@@ -3353,6 +3542,7 @@
      "packages": [
       "orjson@3.13.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-gxwc-9pfr-x84p",
      "kev": null,
@@ -3371,6 +3561,7 @@
      "packages": [
       "fsspec@2025.3.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-27vj-qcqg-25rc",
      "kev": null,
@@ -3389,6 +3580,7 @@
      "packages": [
       "chromadb@1.5.9"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-36p7-vc44-83pf",
      "kev": null,
@@ -3407,6 +3599,7 @@
      "packages": [
       "orjson@3.13.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xx49-6mph-j9xm",
      "kev": null,
@@ -3425,6 +3618,7 @@
      "packages": [
       "transformers@5.5.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xrqw-3rrv-vx5w",
      "kev": null,
@@ -3443,6 +3637,7 @@
      "packages": [
       "chromadb@1.5.9"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-2wm9-hf6c-p5cr",
      "kev": null,
@@ -3461,6 +3656,7 @@
      "packages": [
       "cryptography@48.0.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-jwv3-5hgf-82ww",
      "kev": null,
@@ -3479,6 +3675,7 @@
      "packages": [
       "cryptography@48.0.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-m2h6-j472-rp4c",
      "kev": null,
@@ -3497,6 +3694,7 @@
      "packages": [
       "chromadb@1.5.9"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xph7-9rjv-w5fr",
      "kev": null,
@@ -3514,6 +3712,7 @@
      "packages": [
       "pillow@13.0.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
      "kev": null,
@@ -3532,6 +3731,7 @@
      "packages": [
       "cryptography@48.0.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-g6cj-pr64-35w5",
      "kev": null,
@@ -3550,6 +3750,7 @@
      "packages": [
       "anthropic@0.86.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-w828-4qhx-vxx3",
      "kev": null,
@@ -3568,6 +3769,7 @@
      "packages": [
       "accelerate@1.13.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4j2p-28q2-5m79",
      "kev": null,
@@ -3586,6 +3788,7 @@
      "packages": [
       "anthropic@0.86.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-q5f5-3gjm-7mfm",
      "kev": null,
@@ -3604,6 +3807,7 @@
      "packages": [
       "transformers@5.5.4"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-x9r9-c232-4q39",
      "kev": null,

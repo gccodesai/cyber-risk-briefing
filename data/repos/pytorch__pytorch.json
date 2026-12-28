@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T17:34Z",
+ "scanned": "2026-12-28T18:11Z",
  "errors": [],
  "info": {
   "full_name": "pytorch/pytorch",
-  "stars": 106520,
+  "stars": 106522,
   "archived": false,
   "last_commit": "2026-12-28T16:55:53Z",
   "days_since_commit": 0
@@ -79,6 +79,7 @@
      "packages": [
       "transformers@5.14.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6",
      "kev": null,
@@ -96,6 +97,7 @@
      "packages": [
       "docutils@0.20"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-c3cf-rq9c-2hg9",
      "kev": null,
@@ -113,6 +115,7 @@
      "packages": [
       "docutils@0.20"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-v94f-35v7-v735",
      "kev": null,
@@ -130,6 +133,7 @@
      "packages": [
       "minimatch@11.0.9"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-3924-r96c-gp9w",
      "kev": null,
@@ -149,6 +153,7 @@
      "packages": [
       "setuptools@78.1.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-h35f-9h28-mq5c",
      "kev": null,
@@ -166,6 +171,7 @@
      "packages": [
       "semver@7.8.5"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6",
      "kev": null,
@@ -183,6 +189,7 @@
      "packages": [
       "pillow@13.0.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
      "kev": null,
@@ -201,6 +208,7 @@
      "packages": [
       "pytest@7.3.2"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6w46-j5rx-g56g",
      "kev": null,
@@ -218,6 +226,7 @@
       "setuptools@78.1.1",
       "setuptools@83.0.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xmj3-9gf7-h52w",
      "kev": null,

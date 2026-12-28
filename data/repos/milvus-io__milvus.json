@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T17:34Z",
+ "scanned": "2026-12-28T18:11Z",
  "errors": [],
  "info": {
   "full_name": "milvus-io/milvus",
@@ -82,6 +82,7 @@
      "packages": [
       "golang.org/x/sys@0.0.0-20201223074533-0d417f636930"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-p782-xgp4-8hr8",
      "kev": null,
@@ -99,28 +100,11 @@
      "packages": [
       "pyarrow@14.0.1"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/PYSEC-2024-161",
      "kev": null,
      "epss": 0.02326
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-97047",
-     "ids": [
-      "BIT-golang-2026-97047",
-      "CVE-2026-97047",
-      "GO-2026-7052"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
-     "packages": [
-      "golang.org/x/net@v0.58.0"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7052",
-     "kev": null,
-     "epss": 0.01254
     },
     {
      "status": "affected",
@@ -135,8 +119,28 @@
      "packages": [
       "golang.org/x/net@v0.58.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7051",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97047",
+     "ids": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047",
+      "GO-2026-7052"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7052",
      "kev": null,
      "epss": 0.01254
     },
@@ -153,6 +157,7 @@
      "packages": [
       "golang.org/x/net@v0.58.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6603",
      "kev": null,
@@ -171,6 +176,7 @@
      "packages": [
       "pyarrow@21.0.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-rgxp-2hwp-jwgg",
      "kev": null,
@@ -189,6 +195,7 @@
      "packages": [
       "golang.org/x/net@v0.58.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6612",
      "kev": null,
@@ -207,6 +214,7 @@
      "packages": [
       "golang.org/x/net@v0.58.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6611",
      "kev": null,
@@ -224,6 +232,7 @@
      "packages": [
       "ujson@5.10.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8g3h-c45c-7pg3",
      "kev": null,
@@ -242,6 +251,7 @@
      "packages": [
       "golang.org/x/net@v0.58.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6617",
      "kev": null,
@@ -260,6 +270,7 @@
      "packages": [
       "ujson@5.10.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-wgvc-ghv9-3pmm",
      "kev": null,
@@ -278,6 +289,7 @@
      "packages": [
       "golang.org/x/net@v0.58.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6610",
      "kev": null,
@@ -296,6 +308,7 @@
      "packages": [
       "ujson@5.10.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-c8rr-9gxc-jprv",
      "kev": null,
@@ -314,6 +327,7 @@
      "packages": [
       "golang.org/x/net@v0.58.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6860",
      "kev": null,
@@ -332,6 +346,7 @@
      "packages": [
       "ujson@5.10.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-c38f-wx89-p2xg",
      "kev": null,
@@ -349,6 +364,7 @@
      "packages": [
       "golang.org/x/net@v0.58.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6866",
      "kev": null,
@@ -367,6 +383,7 @@
      "packages": [
       "ujson@5.10.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-3j69-69wj-xqx2",
      "kev": null,
@@ -385,6 +402,7 @@
      "packages": [
       "github.com/cilium/ebpf@v0.11.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xhgw-qwwf-pg32",
      "kev": null,
@@ -404,6 +422,7 @@
       "pytest@7.2.0",
       "pytest@8.3.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6w46-j5rx-g56g",
      "kev": null,
@@ -422,6 +441,7 @@
      "packages": [
       "golang.org/x/sys@0.0.0-20201223074533-0d417f636930"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-5024",
      "kev": null,
@@ -456,29 +476,11 @@
      "packages": [
       "github.com/milvus-io/milvus@v3.0.8"
      ],
+     "fix": false,
      "own": true,
      "url": "https://osv.dev/vulnerability/GO-2026-4481",
      "kev": null,
      "epss": 0.4057
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-97044",
-     "ids": [
-      "BIT-golang-2026-97044",
-      "CVE-2026-97044",
-      "GO-2026-7051"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU consumption in IDNA processing in net/http",
-     "packages": [
-      "golang.org/x/net@v0.60.0",
-      "stdlib@1.26.9"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7051",
-     "kev": null,
-     "epss": 0.01254
     },
     {
      "status": "affected",
@@ -494,8 +496,29 @@
       "golang.org/x/net@v0.60.0",
       "stdlib@1.26.9"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7052",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97044",
+     "ids": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044",
+      "GO-2026-7051"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "packages": [
+      "golang.org/x/net@v0.60.0",
+      "stdlib@1.26.9"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7051",
      "kev": null,
      "epss": 0.01254
     },
@@ -512,6 +535,7 @@
      "packages": [
       "stdlib@1.26.9"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7037",
      "kev": null,
@@ -530,6 +554,7 @@
      "packages": [
       "stdlib@1.26.9"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7039",
      "kev": null,
@@ -549,6 +574,7 @@
      "packages": [
       "github.com/milvus-io/milvus@v3.0.8"
      ],
+     "fix": false,
      "own": true,
      "url": "https://osv.dev/vulnerability/GO-2025-4114",
      "kev": null,
@@ -567,6 +593,7 @@
      "packages": [
       "stdlib@1.26.9"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7049",
      "kev": null,
@@ -585,6 +612,7 @@
      "packages": [
       "github.com/hamba/avro/v2@v2.29.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-5046",
      "kev": null,
@@ -603,6 +631,7 @@
      "packages": [
       "github.com/go-jose/go-jose/v4@v4.1.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mgcc-cww5-fp2q",
      "kev": null,
@@ -621,6 +650,7 @@
      "packages": [
       "github.com/klauspost/compress@v1.18.7"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-fpmh-frq8-7rj8",
      "kev": null,
@@ -639,6 +669,7 @@
      "packages": [
       "github.com/hamba/avro/v2@v2.29.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-5047",
      "kev": null,
@@ -658,6 +689,7 @@
       "go.opentelemetry.io/otel/sdk@v1.45.0",
       "go.opentelemetry.io/otel/trace@v1.45.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-q7gw-24fr-5p69",
      "kev": null,
@@ -679,6 +711,7 @@
      "packages": [
       "stdlib@1.26.9"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6809",
      "kev": null,
@@ -697,6 +730,7 @@
      "packages": [
       "golang.org/x/net@v0.60.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6860",
      "kev": null,
@@ -715,6 +749,7 @@
      "packages": [
       "stdlib@1.26.9"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6859",
      "kev": null,
@@ -733,6 +768,7 @@
      "packages": [
       "go.opentelemetry.io/otel@v1.45.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6975",
      "kev": null,
@@ -750,6 +786,7 @@
      "packages": [
       "github.com/grpc-ecosystem/grpc-gateway@v1.16.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6gx8-r37x-4vw8",
      "kev": null,
@@ -768,6 +805,7 @@
      "packages": [
       "github.com/go-jose/go-jose/v4@v4.1.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-vvm8-gf78-28g4",
      "kev": null,
@@ -786,6 +824,7 @@
      "packages": [
       "github.com/go-jose/go-jose/v4@v4.1.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4w3g-jfj2-cw2q",
      "kev": null,
@@ -803,6 +842,7 @@
      "packages": [
       "golang.org/x/net@v0.60.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6866",
      "kev": null,
@@ -820,6 +860,7 @@
      "packages": [
       "github.com/hamba/avro/v2@v2.29.0"
      ],
+     "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-5048",
      "kev": null,
@@ -836,6 +877,7 @@
      "packages": [
       "golang.org/x/crypto@v0.57.0"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-5932",
      "kev": null,
@@ -853,6 +895,7 @@
      "packages": [
       "github.com/go-jose/go-jose/v4@v4.1.4"
      ],
+     "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-6813",
      "kev": null,
