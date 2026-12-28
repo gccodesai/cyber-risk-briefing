@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T20:03Z",
+ "scanned": "2026-12-28T22:15Z",
  "errors": [],
  "info": {
   "full_name": "qdrant/qdrant",
-  "stars": 36211,
+  "stars": 36214,
   "archived": false,
   "last_commit": "2026-12-21T14:47:44Z",
   "days_since_commit": 7
@@ -54,6 +54,7 @@
  },
  "release_version": "v1.21.0",
  "installs_from": null,
+ "source": null,
  "views": {
   "repo": {
    "score": 49,
@@ -106,37 +107,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144333",
+     "id": "CVE-2026-144336",
      "ids": [
-      "CVE-2026-144333",
-      "GHSA-f65c-c2qh-wf3m"
+      "CVE-2026-144336",
+      "GHSA-qg3h-xpfc-449f"
      ],
      "severity": "low",
-     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
      "packages": [
       "filelock@4.1.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-144338",
-     "ids": [
-      "CVE-2026-144338",
-      "GHSA-5qxg-3g64-7g62"
-     ],
-     "severity": "low",
-     "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
-     "packages": [
-      "filelock@4.1.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
+     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
      "kev": null,
      "epss": 0.00277
     },
@@ -160,39 +143,39 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144336",
+     "id": "CVE-2026-144338",
      "ids": [
-      "CVE-2026-144336",
-      "GHSA-qg3h-xpfc-449f"
+      "CVE-2026-144338",
+      "GHSA-5qxg-3g64-7g62"
      ],
      "severity": "low",
-     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+     "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
      "packages": [
       "filelock@4.1.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
+     "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
      "kev": null,
      "epss": 0.00277
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144383",
+     "id": "CVE-2026-144333",
      "ids": [
-      "CVE-2026-144383",
-      "GHSA-8gxc-gmm5-cjc4"
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
      ],
      "severity": "low",
-     "summary": "filelock: Failed async release can unlock under a later holder",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
      "packages": [
       "filelock@4.1.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
      "kev": null,
-     "epss": 0.0027
+     "epss": 0.00277
     },
     {
      "status": "affected",
@@ -214,21 +197,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144335",
+     "id": "CVE-2026-144383",
      "ids": [
-      "CVE-2026-144335",
-      "GHSA-cx2x-xp53-fq3w"
+      "CVE-2026-144383",
+      "GHSA-8gxc-gmm5-cjc4"
      ],
-     "severity": "medium",
-     "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+     "severity": "low",
+     "summary": "filelock: Failed async release can unlock under a later holder",
      "packages": [
       "filelock@4.1.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w",
+     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
      "kev": null,
-     "epss": 0.00268
+     "epss": 0.0027
     },
     {
      "status": "affected",
@@ -245,6 +228,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+     "kev": null,
+     "epss": 0.00268
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144335",
+     "ids": [
+      "CVE-2026-144335",
+      "GHSA-cx2x-xp53-fq3w"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w",
      "kev": null,
      "epss": 0.00268
     },
@@ -430,24 +431,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112912",
-     "ids": [
-      "CVE-2026-112912",
-      "GHSA-9j6q-wvj5-jgjg"
-     ],
-     "severity": "low",
-     "summary": "filelock: Symlink swap during SoftFileLock's writability check leaks whether a path exists and is writable by the lock taker",
-     "packages": [
-      "filelock@4.1.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9j6q-wvj5-jgjg",
-     "kev": null,
-     "epss": 0.00229
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144391",
      "ids": [
       "CVE-2026-144391",
@@ -461,6 +444,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf",
+     "kev": null,
+     "epss": 0.00229
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-112912",
+     "ids": [
+      "CVE-2026-112912",
+      "GHSA-9j6q-wvj5-jgjg"
+     ],
+     "severity": "low",
+     "summary": "filelock: Symlink swap during SoftFileLock's writability check leaks whether a path exists and is writable by the lock taker",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9j6q-wvj5-jgjg",
      "kev": null,
      "epss": 0.00229
     },
@@ -881,23 +882,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0194",
-     "ids": [
-      "RUSTSEC-2026-0194"
-     ],
-     "severity": "high",
-     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
-     "packages": [
-      "quick-xml@0.26.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0195",
      "ids": [
       "RUSTSEC-2026-0195"
@@ -910,6 +894,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0195",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0194",
+     "ids": [
+      "RUSTSEC-2026-0194"
+     ],
+     "severity": "high",
+     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
+     "packages": [
+      "quick-xml@0.26.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
      "kev": null,
      "epss": null
     },
@@ -965,23 +966,6 @@
    "vulnerabilities": [
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0194",
-     "ids": [
-      "RUSTSEC-2026-0194"
-     ],
-     "severity": "high",
-     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
-     "packages": [
-      "quick-xml@0.26.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0195",
      "ids": [
       "RUSTSEC-2026-0195"
@@ -994,6 +978,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0195",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0194",
+     "ids": [
+      "RUSTSEC-2026-0194"
+     ],
+     "severity": "high",
+     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
+     "packages": [
+      "quick-xml@0.26.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
      "kev": null,
      "epss": null
     },

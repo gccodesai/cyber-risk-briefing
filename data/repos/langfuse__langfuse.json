@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T20:03Z",
+ "scanned": "2026-12-28T22:15Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
-  "stars": 39148,
+  "stars": 39150,
   "archived": false,
   "last_commit": "2026-12-28T17:21:59Z",
   "days_since_commit": 0
@@ -58,6 +58,7 @@
  },
  "release_version": "v4.106.0",
  "installs_from": null,
+ "source": null,
  "views": {
   "repo": {
    "score": 42,
@@ -364,24 +365,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0524",
-     "ids": [
-      "GHSA-wppq-2f6r-wfvm",
-      "RUSTSEC-2026-0524"
-     ],
-     "severity": null,
-     "summary": "Long Retry token can panic or exhaust memory in a QUIC client",
-     "packages": [
-      "quinn-proto@0.11.17"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0523",
      "ids": [
       "GHSA-53rm-773f-4q8c",
@@ -395,6 +378,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0524",
+     "ids": [
+      "GHSA-wppq-2f6r-wfvm",
+      "RUSTSEC-2026-0524"
+     ],
+     "severity": null,
+     "summary": "Long Retry token can panic or exhaust memory in a QUIC client",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
      "kev": null,
      "epss": null
     },

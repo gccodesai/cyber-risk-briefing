@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T20:03Z",
+ "scanned": "2026-12-28T22:15Z",
  "errors": [],
  "info": {
   "full_name": "milvus-io/milvus",
-  "stars": 46962,
+  "stars": 46963,
   "archived": false,
   "last_commit": "2026-12-28T15:40:09Z",
   "days_since_commit": 0
@@ -55,6 +55,7 @@
  },
  "release_version": "v3.0.8",
  "installs_from": null,
+ "source": null,
  "views": {
   "repo": {
    "score": 48,
@@ -485,26 +486,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-97047",
-     "ids": [
-      "BIT-golang-2026-97047",
-      "CVE-2026-97047",
-      "GO-2026-7052"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
-     "packages": [
-      "golang.org/x/net@v0.60.0",
-      "stdlib@1.26.9"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7052",
-     "kev": null,
-     "epss": 0.01254
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-97044",
      "ids": [
       "BIT-golang-2026-97044",
@@ -520,6 +501,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7051",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97047",
+     "ids": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047",
+      "GO-2026-7052"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "packages": [
+      "golang.org/x/net@v0.60.0",
+      "stdlib@1.26.9"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7052",
      "kev": null,
      "epss": 0.01254
     },

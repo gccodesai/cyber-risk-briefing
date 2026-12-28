@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T20:03Z",
+ "scanned": "2026-12-28T22:15Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
-  "stars": 62048,
+  "stars": 62046,
   "archived": true,
   "last_commit": "2026-11-12T10:19:33Z",
   "days_since_commit": 46
@@ -55,6 +55,7 @@
  },
  "release_version": "0.7.5",
  "installs_from": null,
+ "source": null,
  "views": {
   "repo": {
    "score": 79,
@@ -885,24 +886,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-2359",
-     "ids": [
-      "CVE-2026-2359",
-      "GHSA-v52c-386h-88mc"
-     ],
-     "severity": "high",
-     "summary": "Multer vulnerable to Denial of Service via resource exhaustion",
-     "packages": [
-      "multer@2.0.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
-     "kev": null,
-     "epss": 0.00727
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-3304",
      "ids": [
       "CVE-2026-3304",
@@ -916,6 +899,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
+     "kev": null,
+     "epss": 0.00727
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-2359",
+     "ids": [
+      "CVE-2026-2359",
+      "GHSA-v52c-386h-88mc"
+     ],
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via resource exhaustion",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
      "kev": null,
      "epss": 0.00727
     },
@@ -2277,24 +2278,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-42036",
-     "ids": [
-      "CVE-2026-42036",
-      "GHSA-vf2m-468p-8v99"
-     ],
-     "severity": "medium",
-     "summary": "Axios: HTTP adapter streamed responses bypass maxContentLength",
-     "packages": [
-      "axios@1.9.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-vf2m-468p-8v99",
-     "kev": null,
-     "epss": 0.00383
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-42034",
      "ids": [
       "CVE-2026-42034",
@@ -2308,6 +2291,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5c9x-8gcm-mpgx",
+     "kev": null,
+     "epss": 0.00383
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-42036",
+     "ids": [
+      "CVE-2026-42036",
+      "GHSA-vf2m-468p-8v99"
+     ],
+     "severity": "medium",
+     "summary": "Axios: HTTP adapter streamed responses bypass maxContentLength",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vf2m-468p-8v99",
      "kev": null,
      "epss": 0.00383
     },
@@ -3039,24 +3040,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2025-68458",
-     "ids": [
-      "CVE-2025-68458",
-      "GHSA-8fgc-7cc6-rx7x"
-     ],
-     "severity": "low",
-     "summary": "webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior",
-     "packages": [
-      "webpack@5.98.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8fgc-7cc6-rx7x",
-     "kev": null,
-     "epss": 0.0023
-    },
-    {
-     "status": "affected",
      "id": "CVE-2025-68157",
      "ids": [
       "CVE-2025-68157",
@@ -3070,6 +3053,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-38r7-794h-5758",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2025-68458",
+     "ids": [
+      "CVE-2025-68458",
+      "GHSA-8fgc-7cc6-rx7x"
+     ],
+     "severity": "low",
+     "summary": "webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior",
+     "packages": [
+      "webpack@5.98.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8fgc-7cc6-rx7x",
      "kev": null,
      "epss": 0.0023
     },
