@@ -102,7 +102,7 @@ function flaws(p) {
     $("flawsbox").hidden = true;
     return;
   }
-  const where = p.source?.kind === "files" ? "the packages named in the repo's files" : "what the latest release installs";
+  const where = "what the latest release installs";
   if (!p.flaws.length) {
     $("flawsnote").textContent = `No known flaws were found in ${where}.`;
     $("flawsbox").hidden = true;
@@ -144,8 +144,7 @@ function render(p) {
     p.last_commit ? `. Last code change ${day(p.last_commit)}.` : ".");
   if (p.requested) {
     $("basis").hidden = false;
-    $("basis").textContent = p.source ? `Scanned on request, using ${p.source.label}.` : "Scanned on request. What it installs couldn't be worked out.";
-    if (p.source?.kind === "files") $("basis").textContent += " That includes any used only for tests and examples, so the score may be too high.";
+    $("basis").textContent = p.source ? `Scanned on request, using ${p.source.label}.` : "Scanned on request. It has no package or dependency file this site can read, so its known flaws couldn't be checked. That is common for C and C++ projects.";
   }
   ruler(p);
   let conf = p.score === null ? "No single score yet, because sources disagree or data is missing."
@@ -179,7 +178,7 @@ async function follow() {
   }
   if (row.state === "queued") {
     const minutes = Math.floor((Date.now() - row.at) / 60_000);
-    waiting(`Scanning. This usually takes a few minutes${minutes ? `, and it has been ${minutes} so far` : ""}. This page updates by itself, or you can come back to this address later.`);
+    waiting(`Scanning. This usually takes a minute or two${minutes ? `, and it has been ${minutes} so far` : ""}. This page updates by itself, or you can come back to this address later.`);
     return setTimeout(follow, EVERY);
   }
   waiting(row.state === "failed" ? "The scan didn't finish. This can happen with very large repos or when a data source is down."

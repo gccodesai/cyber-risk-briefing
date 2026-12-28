@@ -49,6 +49,13 @@ def repo(monkeypatch):
     monkeypatch.setattr(detect, "on_npm", lambda n, r: n in state["npm"])
     monkeypatch.setattr(resolve, "pypi", lambda n: ("1.0", [resolve.dep("PyPI", n, "1.0", True)]))
     monkeypatch.setattr(resolve, "npm", lambda n: ("3.0", [resolve.dep("npm", n, "3.0", True)]))
+    return state["tag"]
+    monkeypatch.setattr(collect, "latest_release", tag)
+    monkeypatch.setattr(detect, "read", lambda r, ref, path: state["files"].get(path))
+    monkeypatch.setattr(detect, "on_pypi", lambda n, r: n in state["pypi"])
+    monkeypatch.setattr(detect, "on_npm", lambda n, r: n in state["npm"])
+    monkeypatch.setattr(resolve, "pypi", lambda n: ("1.0", [resolve.dep("PyPI", n, "1.0", True)]))
+    monkeypatch.setattr(resolve, "npm", lambda n: ("3.0", [resolve.dep("npm", n, "3.0", True)]))
     monkeypatch.setattr(collect, "sbom", lambda *a, **k: {"packages": [{"versionInfo": "1.0", "externalRefs": [
         {"referenceType": "purl", "referenceLocator": "pkg:npm/x@1.0"}]}]})
     return state
@@ -79,11 +86,16 @@ def test_private_package_json_and_no_release(repo):
     assert label()[:2] == ("package-lock.json in the latest code", None)
 
 
-def test_broken_files_fall_through_to_the_file_list(repo):
+def test_scoped_npm_name(repo):
+    repo["npm"] = {"@app/app"}
+    assert label()[0] == "the @app/app package on npm"
+
+
+def test_unreadable_files_leave_the_flaws_unknown(repo):
     repo["files"] = {"pyproject.toml": "not toml [", "package.json": "[]", "go.mod": "nonsense", "Cargo.lock": "=", "pnpm-lock.yaml": "a: 1",
                      "package-lock.json": "{}", "requirements.txt": "--index-url http://evil.example"}
-    name, _, errors = label()
-    assert name == "every package named in the repo's files" and len(errors) == 5
+    errors = []
+    assert detect.release("o/app", None, errors) is None and len(errors) == 6
 
 
 def test_tools_never_see_tokens(monkeypatch, tmp_path):

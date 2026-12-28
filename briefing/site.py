@@ -65,12 +65,12 @@ def summary(d, vulns, view):
     else:
         out.append(f"{name} scores {d['score']} out of 100, which is {d['band'].lower()} risk.")
     if d["parts"].get("vulnerabilities") is None:
-        out.append("Its flaws couldn't be checked in the latest scan, so the range covers everything from none to many.")
+        out.append("Its flaws couldn't be checked in the latest scan, so the range covers everything from none to many."
+                   if not d.get("requested") else
+                   "What it installs couldn't be worked out, so its flaws aren't checked and the range covers everything from none to many.")
     elif view:
         packages = count(view["dependencies"], "package")
-        if (d.get("source") or {}).get("kind") == "files":
-            text = f"Its files name {packages}, including any used only for tests and examples,"
-        elif d["release_version"]:
+        if d["release_version"]:
             text = f"Installing version {d['release_version'].lstrip('v')} brings in {packages}"
         else:
             text = f"Installing its latest code brings in {packages}"

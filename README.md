@@ -3,7 +3,7 @@
 A one-page risk view of a GitHub project for a CISO: how exposed it is, what matters most and
 what to do first. An AI app prototype built to learn.
 
-**Live site:** [cyber-risk-briefing.gccodesai.workers.dev](https://cyber-risk-briefing.gccodesai.workers.dev/) · **Status:** phase 3 of 4 · **Cost to run:** $0
+**Live site:** [cyber-risk-briefing.gccodesai.workers.dev](https://cyber-risk-briefing.gccodesai.workers.dev/) · **Status:** phase 4 of 4 · **Cost to run:** $0
 
 ![CI](https://github.com/gccodesai/cyber-risk-briefing/actions/workflows/ci.yml/badge.svg)
 
@@ -12,7 +12,7 @@ what to do first. An AI app prototype built to learn.
 | 1. Prove the data | Collects public security data for 20 AI projects, scores them, tests the scoring | ✅ [Report](reports/phase1.md) |
 | 2. Portfolio site | Portfolio and briefing pages, daily refresh, business questions | ✅ [Live](https://cyber-risk-briefing.gccodesai.workers.dev/) |
 | 3. AI write-up | Board summary and action plan, with guardrails and evals | Built; AI text stays off until the evals on real models are run and read |
-| 4. Any repo | Scans on request, with daily limits | Planned |
+| 4. Any repo | Scans on request, with daily limits | Built; needs a `GITHUB_TOKEN` secret in Cloudflare to switch on |
 
 ## How the score works
 
@@ -47,6 +47,27 @@ outsiders, so it is treated as data, and the evals include advisories that try t
 **Evals** ([`evals/`](evals)): 31 cases (the 20 projects plus 11 difficult ones), and planted errors that test the checks themselves, including mistakes a real model made.
 Run with **Actions → Write-up evals**. The write-ups need two free keys as repository secrets: `GEMINI_API_KEY` and `GROQ_API_KEY`.
 
+## Scan any repo
+
+```
+visitor -> Cloudflare Worker: checks the name, that the repo is public, and the daily limits
+        -> GitHub Actions, job 1: works out what the repo installs and scores it (no access to results or secrets)
+        -> GitHub Actions, job 2: sends the result back, signed with GitHub's identity for this workflow
+        -> Worker checks the signature, keeps the result for a week, and the page opens by itself
+```
+
+- **What it installs** comes from its PyPI or npm package, but only if that package links back to the repo, or from
+  its Go, Rust, pnpm, npm or Python dependency file. If none works, it gets a range, not a guess
+  ([`briefing/detect.py`](briefing/detect.py)).
+- **Untrusted input:** project code is never run, links and options in requirements files are dropped, and the package
+  tools never see a token.
+- **Limits:** 3 new scans per visitor and 40 for the whole site each day, 5 at a time ([`worker/scans.js`](worker/scans.js)).
+  Visitors are counted by a hash whose random key is deleted daily, never by their address.
+- Requested scans use the rule-written text, so they can't use up the AI quota.
+
+**To switch it on:** create a fine-grained GitHub token for this repository only, with **Actions: Read and write**, and add
+it in Cloudflare under the Worker's **Settings → Variables and Secrets** as a secret named `GITHUB_TOKEN`.
+
 ## What phase 1 taught
 
 - **Score what gets installed, not what's in the repo.** Repo files also list packages used only for
@@ -61,7 +82,8 @@ Run with **Actions → Write-up evals**. The write-ups need two free keys as rep
 ## Limits
 
 - A signal from public data, not a security audit. A listed vulnerability may not be reachable in practice.
-- Covers a default install. Optional extras, container images and bundled C/C++ code aren't included.
+- Covers a default install. Optional extras, container images, bundled C/C++ code and the programming language
+  itself aren't included.
 - Larger applications collect more points than small libraries, so compare like with like.
 - Qdrant's list may include some development-only packages, because its lock file doesn't separate them.
 
@@ -82,10 +104,13 @@ project in [`data/repos/`](data/repos) and the [report](reports/latest.md). The 
 briefing/resolve.py   # what the latest release installs (PyPI, npm, Go, Rust, pnpm)
 briefing/collect.py   # GitHub, OSV, KEV, EPSS, Scorecard
 briefing/score.py     # the scoring rules
+briefing/detect.py    # the same for a repo nobody has set up by hand
+briefing/request.py   # scans one requested repo; deliver.py sends the result
 briefing/run.py       # runs the scan and the weight-sensitivity test
 briefing/writeup.py   # AI write-up, its checks, and the rule-written version
 briefing/report.py    # writes the report
 briefing/site.py      # turns results into the site's data, with rule-written wording
 site/                 # the website: plain HTML, CSS and JavaScript, no framework
+worker/               # Cloudflare Worker: scan requests, daily limits, checking results
 tests/                # offline unit tests
 ```

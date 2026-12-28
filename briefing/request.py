@@ -25,6 +25,7 @@ def scan(repo, token):
     projects = find_flaws([raw])
     add_odds(projects)
     row, detail = describe(projects[0], datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"))
+    detail["requested"] = True
     _, page = build_page(detail, row)
     page["writeup"] = writeup.by_rules(page)
     page["requested"], page["source"] = True, detail["source"]

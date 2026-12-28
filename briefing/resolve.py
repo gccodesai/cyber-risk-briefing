@@ -109,9 +109,8 @@ def parse_go_mod(text, version):
         name, ver = replaced.get(name, (name, ver))
         if ver:  # no version = a folder inside the project
             deps[name] = dep("Go", name, ver)
-    go = re.search(r"^toolchain\s+go(\S+)", text, re.M) or re.search(r"^go\s+(\S+)", text, re.M)
-    if go:
-        deps["stdlib"] = dep("Go", "stdlib", go[1])
+    # Go's own standard library isn't counted: go.mod gives the oldest Go version allowed, not the
+    # one a release was built with, so its flaws would mostly be false alarms.
     return [dep("Go", module, version, True), *deps.values()]
 
 

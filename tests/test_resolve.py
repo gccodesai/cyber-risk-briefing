@@ -28,7 +28,7 @@ replace (
 """
     assert pairs(resolve.parse_go_mod(text, "v9.0.0")) == [
         ("github.com/a/app", "v9.0.0"), ("github.com/fork/y", "v1.2.4"), ("go.uber.org/zap", "v1.1.0"),
-        ("golang.org/x/net", "v0.17.0"), ("stdlib", "1.24.3")]
+        ("golang.org/x/net", "v0.17.0")]
 
 
 def test_cargo_lock_skips_the_projects_own_crates():

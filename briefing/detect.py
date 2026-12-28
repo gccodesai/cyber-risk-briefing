@@ -3,7 +3,9 @@
 Tried in this order, stopping at the first that works:
 1. its package on PyPI or npm, if that package links back to this repo
 2. its own dependency file: Go, Rust, pnpm, npm or Python
-3. everything GitHub finds named in its files. This includes tests and examples, so the page says so.
+If neither works, its flaws are left unknown and it gets a range. GitHub's list of everything named in a
+repo's files is no substitute: it scored Linux as low risk from 12 helper scripts, and Excalidraw as
+critical because of its test tools.
 Files come from strangers: they are size-limited, only read, and never run.
 """
 import json
@@ -102,7 +104,10 @@ def options(repo, tag, files, get):
         yield file("go.mod", lambda t: [d for d in resolve.parse_go_mod(t, tag) if d["version"] or not d["self"]])
     if get("Cargo.lock"):
         yield file("Cargo.lock", resolve.parse_cargo_lock)
-    for name, kind, check in ((base, "PyPI", on_pypi), (base.lower(), "npm", on_npm)):
+    owner = repo.split("/")[0].lower()
+    guesses = [(base, "PyPI", on_pypi), *((n, "npm", on_npm) for n in dict.fromkeys(
+        (base.lower(), f"@{base.lower()}/{base.lower()}", f"@{owner}/{base.lower()}")))]
+    for name, kind, check in guesses:
         if name not in (py, js) and check(name, repo):
             yield package(kind, name)
     if get("pnpm-lock.yaml"):
@@ -137,5 +142,5 @@ def release(repo, token, errors):
             continue
         if deps:
             return {"version": version, "dependencies": deps[:MAX_PACKAGES], "source": {"kind": kind, "label": label}}
-    deps = collect.parse_sbom(collect.sbom(repo, token, wait=180))
-    return {"version": tag, "dependencies": deps[:MAX_PACKAGES], "source": {"kind": "files", "label": "every package named in the repo's files"}}
+    errors.append("release: no published package or supported dependency file")
+    return None
