@@ -1,0 +1,29 @@
+name: Write-up evals
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["briefing/writeup.py", "evals/*.py", ".github/workflows/evals.yml"]
+permissions:
+  contents: write
+concurrency: writeup-evals
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python -m evals.run_writeups
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evals/results
+          git diff --cached --quiet || git commit -m "Write-up eval results"
+          git pull --rebase origin main && git push

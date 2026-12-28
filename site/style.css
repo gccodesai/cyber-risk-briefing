@@ -76,6 +76,11 @@ h2 { font-size: 24px; line-height: 1.2; font-weight: 650; font-stretch: 112%; }
 .cols { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 56px; margin-top: 48px; align-items: start; }
 .cols section + section { margin-top: 48px; }
 .prose p { margin-top: 14px; font-size: 18px; max-width: 62ch; }
+.by { margin-top: 16px; max-width: 74ch; }
+.plan { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 20px; }
+.plan > div { border-top: 3px solid var(--ink); padding-top: 12px; }
+.plan h3 { font-size: 18px; font-weight: 650; font-stretch: 112%; }
+.plan li { margin-top: 10px; }
 .risks { counter-reset: r; }
 .risks li { counter-increment: r; display: grid; grid-template-columns: 40px 1fr; padding: 18px 0; border-bottom: 1px solid var(--rule); }
 .risks li::before { content: counter(r); font-size: 24px; line-height: 1.15; font-weight: 700; font-stretch: 112%; }
@@ -133,6 +138,7 @@ footer p { max-width: 80ch; } footer p + p { margin-top: 6px; }
   .explain > div { padding: 14px 0 0; }
   .explain .weights { flex-direction: column; } .weights b { display: inline; margin-right: 10px; }
   .parts > div { grid-template-columns: 1fr; gap: 6px; } .sum { text-align: left; }
+  .plan { grid-template-columns: 1fr; gap: 24px; }
   .checks { columns: 1; } .seg { padding: 7px 8px; font-size: 13px; }
   .biz { padding: 18px; margin: 0 -18px; }
 }

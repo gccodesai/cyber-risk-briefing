@@ -6,6 +6,7 @@ import json
 from datetime import date, timedelta
 from pathlib import Path
 
+from . import writeup
 from .score import POINTS, WEIGHTS
 
 CHECKS = {
@@ -92,11 +93,11 @@ def package_name(p):
 def risks(d, vulns):
     out = []
     if d["info"] and d["info"]["archived"]:
-        out.append({"title": "The project is archived", "detail": "Its code is read-only, so newly found flaws are unlikely to be fixed.",
+        out.append({"kind": "archived", "title": "The project is archived", "detail": "Its code is read-only, so newly found flaws are unlikely to be fixed.",
                     "action": "Plan a move to a maintained alternative.", "url": f"https://github.com/{d['repo']}"})
     if d["unconfirmed"]:
         doubtful = [v for v in d["views"]["release"]["vulnerabilities"] if v["status"] == "unconfirmed"]
-        out.append({"title": f"{count(d['unconfirmed'], 'flaw')} may or may not affect this version",
+        out.append({"kind": "unconfirmed", "count": d["unconfirmed"], "title": f"{count(d['unconfirmed'], 'flaw')} may or may not affect this version",
                     "detail": "The Go database lists every version as affected. GitHub's advisories give a range that leaves this one out, but name no fix.",
                     "action": f"Ask the {d['name']} team, or test, before relying on it.", "url": max(doubtful, key=expected)["url"]})
     groups = {}
@@ -115,11 +116,13 @@ def risks(d, vulns):
             action = f"Fixes exist for {fixed} of {len(vs)}. Limit network access until the rest are resolved."
         else:
             action = "No fix is listed. Limit network access and watch for an update."
-        out.append({"title": f"{count(len(vs), 'known flaw')} {where}{crit}", "detail": worst["summary"].strip().rstrip(".") or worst["id"],
+        out.append({"kind": "flaws", "count": len(vs), "critical": t["critical"], "fixable": fixed,
+                    "known_exploited": sum(bool(v["kev"]) for v in vs), "package": name or d["name"],
+                    "title": f"{count(len(vs), 'known flaw')} {where}{crit}", "detail": worst["summary"].strip().rstrip(".") or worst["id"],
                     "action": action, "url": worst["url"], "flaw": worst["id"]})
     if (d["parts"]["practices"] or 0) >= 50:
         zero = [CHECKS[c][0].lower() + CHECKS[c][1:] for c, s in d["scorecard"]["checks"].items() if c in CHECKS and s == 0]
-        out.append({"title": "Weak security practices", "detail": "Scored 0 out of 10 on: " + ", ".join(zero[:3]) + "." if zero else "Several checks scored low.",
+        out.append({"kind": "practices", "title": "Weak security practices", "detail": "Scored 0 out of 10 on: " + ", ".join(zero[:3]) + "." if zero else "Several checks scored low.",
                     "action": "Ask the maintainers about their plans, or add your own checks before adopting updates.",
                     "url": f"https://scorecard.dev/viewer/?uri=github.com/{d['repo']}"})
     return out[:3]
@@ -138,6 +141,7 @@ def export(root):
     today = date.fromisoformat(scores["scanned"][:10])
     path = root / "data/history.json"
     history = json.loads(path.read_text()) if path.exists() else {}
+    saved = writeup.load(root)
     history[today.isoformat()] = {r["repo"]: r["score"] for r in scores["projects"]}
     path.write_text(json.dumps(dict(sorted(history.items())), indent=0) + "\n")
 
@@ -156,11 +160,12 @@ def export(root):
         card = d["scorecard"]
         page = {**row, "scanned": d["scanned"], "version": d["release_version"], "archived": bool(d["info"] and d["info"]["archived"]),
                 "parts": d["parts"], "weights": WEIGHTS, "summary": summary(d, vulns, view), "risks": risks(d, vulns),
-                "tally": tally(vulns), "last_commit": d["info"] and d["info"]["last_commit"][:10],
+                "tally": tally(vulns), "packages": view and view["dependencies"], "known_exploited": sum(bool(v["kev"]) for v in vulns), "last_commit": d["info"] and d["info"]["last_commit"][:10],
                 "practices": card and {"date": card["date"], "own_run": card["source"] == "own run", "checks": sorted(
                     ({"name": CHECKS[c], "score": s} for c, s in card["checks"].items() if c in CHECKS), key=lambda c: (c["score"] < 0, c["score"], c["name"]))},
                 "flaws": [{k: v[k] for k in ("id", "severity", "summary", "packages", "epss", "kev", "fix", "status", "url")}
                           for v in every if v["status"] != "fixed"]}
+        page["writeup"] = writeup.current(page, saved) or writeup.by_rules(page)
         (out / "projects" / f"{row['slug']}.json").write_text(json.dumps(page, separators=(",", ":")) + "\n")
     keep = {f"{r['slug']}.json" for r in rows}
     for old in (out / "projects").glob("*.json"):

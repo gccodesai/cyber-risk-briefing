@@ -1,0 +1,77 @@
+import copy
+import json
+from pathlib import Path
+
+import pytest
+
+from briefing import writeup as w
+from briefing.llm import LLMError, LLMResponse
+from evals.cases import PLANTED, cases, good, planted
+
+PAGE = {"slug": "o__app", "name": "h2app", "band": "High", "score": 53, "range": [53, 53], "packages": 84, "known_exploited": 0,
+        "archived": False, "tally": {"critical": 3, "high": 4, "medium": 1, "low": 0}, "summary": ["a", "b"],
+        "parts": {"exploitation": 26.2},
+        "risks": [{"kind": "flaws", "title": "4 known flaws in h2app itself (2 critical)", "detail": "Pre-authentication code injection",
+                   "count": 4, "critical": 2, "fixable": 0, "known_exploited": 0, "package": "h2app"},
+                  {"kind": "flaws", "title": "4 known flaws in tar", "detail": "Can use 100% CPU", "count": 4, "critical": 1, "fixable": 4,
+                   "known_exploited": 0, "package": "tar"}]}
+
+
+class Fake:
+    def __init__(self, *replies):
+        self.replies, self.asked = list(replies), []
+
+    def chat(self, messages, **_):
+        self.asked.append(messages)
+        reply = self.replies.pop(0)
+        return LLMResponse(text=reply if isinstance(reply, str) else json.dumps(reply), model="m")
+
+
+def test_a_good_draft_passes():
+    assert w.check(good(PAGE), w.facts(PAGE)) == []
+
+
+@pytest.mark.parametrize("name", PLANTED)
+def test_each_planted_error_is_caught(name):
+    f = w.facts(PAGE)
+    assert w.check(planted(good(PAGE), f, name), f), name
+
+
+@pytest.mark.parametrize("text", [
+    "Watch for a fixed version and update to it once it is released.", "No fix is available yet, so limit access.",
+    "None of the flaws is known to be exploited in the wild.", "There is an estimated 26% chance that one of the 8 flaws is exploited somewhere.",
+    "h2app installs 84 packages.", "Limit access to h2app to trusted staff.", "Four flaws in h2app could let an outsider run code."])
+def test_fair_statements_are_allowed(text):
+    f = w.facts(PAGE)
+    assert w.check_text(text, f, f["risks"][0]) == []
+
+
+def test_rule_written_plans_pass_the_same_checks():
+    for page in cases():
+        plan = w.by_rules(page)["plan"]
+        assert w.check({**good(page), "plan": plan}, w.facts(page)) == [], page["name"]
+
+
+def test_write_retries_with_the_problems_then_accepts():
+    f = w.facts(PAGE)
+    writer = Fake(planted(good(PAGE), f, "number"), "```json\n" + json.dumps(good(PAGE)) + "\n```")
+    out = w.write(PAGE, writer, Fake({"unsupported": []}))
+    assert out["by"] == "ai" and out["key"] == w.key(PAGE)
+    assert "isn't in the findings" in writer.asked[1][-1]["content"]
+
+
+def test_two_rejections_mean_no_ai_text():
+    bad = {"unsupported": [{"quote": "x", "reason": "y"}]}
+    assert w.write(PAGE, Fake(good(PAGE), good(PAGE)), Fake(bad, bad)) is None
+    assert w.write(PAGE, Fake("sorry", "[]"), Fake()) is None
+
+
+def test_an_unreadable_review_is_never_a_pass():
+    with pytest.raises(LLMError):
+        w.write(PAGE, Fake(good(PAGE)), Fake("looks fine"))
+
+
+def test_saved_text_is_dropped_when_findings_change():
+    saved = {"o__app": {"key": w.key(PAGE)}}
+    assert w.current(PAGE, saved)
+    assert w.current({**copy.deepcopy(PAGE), "score": 54}, saved) is None

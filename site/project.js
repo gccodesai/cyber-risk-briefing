@@ -22,13 +22,28 @@ function ruler(p) {
 }
 
 function risks(p) {
-  $("risks").append(...p.risks.map((r) => el("li", {}, el("div", {}, el("h3", {}, r.title),
-    el("p", {}, r.flaw ? `Most pressing: ${r.detail}. ` : `${r.detail} `, link(r.url, "See the evidence")),
+  $("risks").append(...p.risks.map((r, i) => el("li", {}, el("div", {}, el("h3", {}, r.title),
+    p.writeup.why[`R${i + 1}`] ? el("p", {}, p.writeup.why[`R${i + 1}`]) : null,
+    el("p", {}, r.flaw ? `${r.count === 1 ? "Advisory" : "Most pressing"}: ${r.detail}. ` : `${r.detail} `, link(r.url, "See the evidence")),
     el("p", { class: "quiet" }, r.action)))));
   if (!p.risks.length) {
     $("risks").hidden = true;
     $("norisks").hidden = false;
     $("norisks").textContent = "Nothing stands out in the public data. Keep it up to date.";
+  }
+}
+
+function writeup(p) {
+  const w = p.writeup;
+  $("summary").append(...w.summary.map((t) => el("p", {}, t)));
+  $("by").textContent = w.by === "ai"
+    ? `The summary, risk explanations and plan were written by AI (${w.model}) on ${day(w.written)}, from the findings on this page only. Fixed rules and a second AI model (${w.reviewer}) checked them.`
+    : "Written by fixed rules from the findings on this page.";
+  for (const days of ["30", "60", "90"]) {
+    $("plan").append(el("div", {}, el("h3", {}, `By day ${days}`), el("ul", {}, ...w.plan[days].map((s) => {
+      const n = Number(s.risk.slice(1));
+      return el("li", {}, s.do, p.risks[n - 1] ? el("span", { class: "quiet small" }, ` For risk ${n}.`) : null);
+    }))));
   }
 }
 
@@ -120,7 +135,7 @@ function render(p) {
     : `${p.confidence} confidence in the data behind this score.`;
   if (p.change !== null) conf += p.change === 0 ? " No change in a week." : ` ${p.change > 0 ? "Up" : "Down"} ${Math.abs(p.change)} in a week.`;
   $("confidence").textContent = conf;
-  $("summary").append(...p.summary.map((t) => el("p", {}, t)));
+  writeup(p);
   $("report").href += `?title=${encodeURIComponent(`Mistake in the ${p.name} briefing`)}`;
   risks(p); business(p); parts(p); flaws(p); practices(p);
   $("page").hidden = false;

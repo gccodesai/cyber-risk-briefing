@@ -21,6 +21,12 @@ jobs:
       - run: python -m briefing.run
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      - name: AI write-ups
+        continue-on-error: true  # the site falls back to rule-written text
+        run: python -m briefing.writeup
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       - name: Save results
         run: |
           git config user.name "github-actions[bot]"
