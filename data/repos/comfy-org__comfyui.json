@@ -2,28 +2,30 @@
  "name": "ComfyUI",
  "repo": "Comfy-Org/ComfyUI",
  "group": "Interfaces and workflow",
- "basis": "release",
- "score": 12,
+ "basis": null,
+ "score": null,
  "range": [
-  12,
-  12
+  11,
+  76
  ],
- "band": "Low",
+ "band": "Unknown",
  "parts": {
-  "vulnerabilities": 3,
-  "exploitation": 0.2,
+  "vulnerabilities": null,
+  "exploitation": null,
   "practices": 54.5,
   "maintenance": 0
  },
- "confidence": "High",
- "confidence_points": 100,
- "exact_share": 1.0,
+ "confidence": "Low",
+ "confidence_points": 35,
+ "exact_share": 0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T18:35Z",
- "errors": [],
+ "scanned": "2026-12-28T19:33Z",
+ "errors": [
+  "release: HTTPError: HTTP Error 503: Backend.max_conn reached"
+ ],
  "info": {
   "full_name": "Comfy-Org/ComfyUI",
-  "stars": 153601,
+  "stars": 153608,
   "archived": false,
   "last_commit": "2026-12-28T09:35:56Z",
   "days_since_commit": 0
@@ -52,7 +54,7 @@
   "type": "requirements",
   "path": "requirements.txt"
  },
- "release_version": "v0.50.0",
+ "release_version": null,
  "views": {
   "repo": {
    "score": null,
@@ -67,39 +69,6 @@
    "dependencies": 41,
    "exact": 6,
    "vulnerabilities": []
-  },
-  "release": {
-   "score": 12,
-   "band": "Low",
-   "parts": {
-    "vulnerabilities": 3,
-    "exploitation": 0.2,
-    "practices": 54.5,
-    "maintenance": 0
-   },
-   "confidence": "High",
-   "dependencies": 107,
-   "exact": 107,
-   "vulnerabilities": [
-    {
-     "status": "affected",
-     "id": "CVE-2026-137940",
-     "ids": [
-      "CVE-2026-137940",
-      "GHSA-rr9w-vmjp-9cg9"
-     ],
-     "severity": "medium",
-     "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
-     "packages": [
-      "pillow@13.0.0"
-     ],
-     "fix": false,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
-     "kev": null,
-     "epss": 0.00235
-    }
-   ]
   }
  }
 }

@@ -3,54 +3,54 @@
  "repo": "tensorflow/tensorflow",
  "group": "Model building and serving",
  "basis": "release",
- "score": 3,
+ "score": 4,
  "range": [
-  3,
-  3
+  4,
+  4
  ],
  "band": "Low",
  "parts": {
   "vulnerabilities": 0,
   "exploitation": 0,
-  "practices": 15.2,
+  "practices": 19.1,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T18:35Z",
+ "scanned": "2026-12-28T19:33Z",
  "errors": [],
  "info": {
   "full_name": "tensorflow/tensorflow",
-  "stars": 200409,
+  "stars": 200411,
   "archived": false,
-  "last_commit": "2026-12-28T17:52:46Z",
+  "last_commit": "2026-12-28T19:25:34Z",
   "days_since_commit": 0
  },
  "scorecard": {
   "date": "2026-12-28",
-  "score": 8.1,
+  "score": 7.8,
   "source": "published",
   "checks": {
-   "Packaging": -1,
    "Maintained": 10,
-   "Dependency-Update-Tool": 10,
-   "Code-Review": 9,
    "Dangerous-Workflow": 10,
+   "Code-Review": 8,
    "Security-Policy": 10,
-   "License": 10,
+   "Dependency-Update-Tool": 10,
+   "Packaging": -1,
    "Token-Permissions": 9,
    "CII-Best-Practices": 5,
    "Signed-Releases": -1,
    "Binary-Artifacts": 8,
-   "Fuzzing": 10,
+   "SAST": 7,
+   "License": 10,
    "Branch-Protection": -1,
-   "SAST": 10,
    "CI-Tests": 10,
+   "Fuzzing": 10,
    "Pinned-Dependencies": 1,
-   "Vulnerabilities": 0,
-   "Contributors": 10
+   "Contributors": 10,
+   "Vulnerabilities": 0
   }
  },
  "installs": {
@@ -60,12 +60,12 @@
  "release_version": "2.22.1",
  "views": {
   "repo": {
-   "score": 9,
+   "score": 10,
    "band": "Low",
    "parts": {
     "vulnerabilities": 17,
     "exploitation": 1.6,
-    "practices": 15.2,
+    "practices": 19.1,
     "maintenance": 0
    },
    "confidence": "Medium",
@@ -149,12 +149,12 @@
    ]
   },
   "release": {
-   "score": 3,
+   "score": 4,
    "band": "Low",
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 15.2,
+    "practices": 19.1,
     "maintenance": 0
    },
    "confidence": "High",

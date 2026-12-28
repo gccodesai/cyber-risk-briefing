@@ -1,5 +1,5 @@
 {
- "scanned": "2026-12-28T18:35Z",
+ "scanned": "2026-12-28T19:33Z",
  "kev_version": "2026.12.23",
  "weights": {
   "vulnerabilities": 35,
@@ -119,6 +119,28 @@
    "unconfirmed": 0
   },
   {
+   "name": "ComfyUI",
+   "repo": "Comfy-Org/ComfyUI",
+   "group": "Interfaces and workflow",
+   "basis": null,
+   "score": null,
+   "range": [
+    11,
+    76
+   ],
+   "band": "Unknown",
+   "parts": {
+    "vulnerabilities": null,
+    "exploitation": null,
+    "practices": 54.5,
+    "maintenance": 0
+   },
+   "confidence": "Low",
+   "confidence_points": 35,
+   "exact_share": 0,
+   "unconfirmed": 0
+  },
+  {
    "name": "Ollama",
    "repo": "ollama/ollama",
    "group": "Model building and serving",
@@ -177,28 +199,6 @@
     "vulnerabilities": 35,
     "exploitation": 7.8,
     "practices": 15.0,
-    "maintenance": 0
-   },
-   "confidence": "High",
-   "confidence_points": 100,
-   "exact_share": 1.0,
-   "unconfirmed": 0
-  },
-  {
-   "name": "ComfyUI",
-   "repo": "Comfy-Org/ComfyUI",
-   "group": "Interfaces and workflow",
-   "basis": "release",
-   "score": 12,
-   "range": [
-    12,
-    12
-   ],
-   "band": "Low",
-   "parts": {
-    "vulnerabilities": 3,
-    "exploitation": 0.2,
-    "practices": 54.5,
     "maintenance": 0
    },
    "confidence": "High",
@@ -431,16 +431,16 @@
    "repo": "tensorflow/tensorflow",
    "group": "Model building and serving",
    "basis": "release",
-   "score": 3,
+   "score": 4,
    "range": [
-    3,
-    3
+    4,
+    4
    ],
    "band": "Low",
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 15.2,
+    "practices": 19.1,
     "maintenance": 0
    },
    "confidence": "High",

@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T18:35Z",
+ "scanned": "2026-12-28T19:33Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
-  "stars": 62047,
+  "stars": 62048,
   "archived": true,
   "last_commit": "2026-11-12T10:19:33Z",
   "days_since_commit": 46
@@ -884,24 +884,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-3304",
-     "ids": [
-      "CVE-2026-3304",
-      "GHSA-xf7r-hgr6-v32p"
-     ],
-     "severity": "high",
-     "summary": "Multer vulnerable to Denial of Service via incomplete cleanup",
-     "packages": [
-      "multer@2.0.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
-     "kev": null,
-     "epss": 0.00727
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-2359",
      "ids": [
       "CVE-2026-2359",
@@ -915,6 +897,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
+     "kev": null,
+     "epss": 0.00727
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-3304",
+     "ids": [
+      "CVE-2026-3304",
+      "GHSA-xf7r-hgr6-v32p"
+     ],
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via incomplete cleanup",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
      "kev": null,
      "epss": 0.00727
     },
@@ -1670,25 +1670,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-102278",
-     "ids": [
-      "CVE-2026-102278",
-      "GHSA-qhr7-859c-m2p7"
-     ],
-     "severity": "high",
-     "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
-     "packages": [
-      "brace-expansion@1.1.12",
-      "brace-expansion@2.0.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qhr7-859c-m2p7",
-     "kev": null,
-     "epss": 0.00491
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-102276",
      "ids": [
       "CVE-2026-102276",
@@ -1703,6 +1684,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6j4f-fj2g-mc7p",
+     "kev": null,
+     "epss": 0.00491
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-102278",
+     "ids": [
+      "CVE-2026-102278",
+      "GHSA-qhr7-859c-m2p7"
+     ],
+     "severity": "high",
+     "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qhr7-859c-m2p7",
      "kev": null,
      "epss": 0.00491
     },
@@ -2312,24 +2312,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-42038",
-     "ids": [
-      "CVE-2026-42038",
-      "GHSA-m7pr-hjqh-92cm"
-     ],
-     "severity": "medium",
-     "summary": "Axios: no_proxy bypass via IP alias allows SSRF",
-     "packages": [
-      "axios@1.9.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
-     "kev": null,
-     "epss": 0.00379
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-67313",
      "ids": [
       "CVE-2026-67313",
@@ -2343,6 +2325,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
+     "kev": null,
+     "epss": 0.00379
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-42038",
+     "ids": [
+      "CVE-2026-42038",
+      "GHSA-m7pr-hjqh-92cm"
+     ],
+     "severity": "medium",
+     "summary": "Axios: no_proxy bypass via IP alias allows SSRF",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
      "kev": null,
      "epss": 0.00379
     },
