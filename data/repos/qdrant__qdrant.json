@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T19:55Z",
+ "scanned": "2026-12-28T20:03Z",
  "errors": [],
  "info": {
   "full_name": "qdrant/qdrant",
@@ -53,6 +53,7 @@
   "path": "Cargo.lock"
  },
  "release_version": "v1.21.0",
+ "installs_from": null,
  "views": {
   "repo": {
    "score": 49,
@@ -105,19 +106,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144336",
+     "id": "CVE-2026-144333",
      "ids": [
-      "CVE-2026-144336",
-      "GHSA-qg3h-xpfc-449f"
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
      ],
      "severity": "low",
-     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
      "packages": [
       "filelock@4.1.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
      "kev": null,
      "epss": 0.00277
     },
@@ -159,39 +160,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144333",
+     "id": "CVE-2026-144336",
      "ids": [
-      "CVE-2026-144333",
-      "GHSA-f65c-c2qh-wf3m"
+      "CVE-2026-144336",
+      "GHSA-qg3h-xpfc-449f"
      ],
      "severity": "low",
-     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
      "packages": [
       "filelock@4.1.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
+     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
      "kev": null,
      "epss": 0.00277
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-144339",
-     "ids": [
-      "CVE-2026-144339",
-      "GHSA-57mc-wxv7-332q"
-     ],
-     "severity": "low",
-     "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
-     "packages": [
-      "filelock@4.1.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
-     "kev": null,
-     "epss": 0.0027
     },
     {
      "status": "affected",
@@ -213,21 +196,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144334",
+     "id": "CVE-2026-144339",
      "ids": [
-      "CVE-2026-144334",
-      "GHSA-fmp2-7mgr-gp5h"
+      "CVE-2026-144339",
+      "GHSA-57mc-wxv7-332q"
      ],
-     "severity": "medium",
-     "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+     "severity": "low",
+     "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
      "packages": [
       "filelock@4.1.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+     "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
      "kev": null,
-     "epss": 0.00268
+     "epss": 0.0027
     },
     {
      "status": "affected",
@@ -244,6 +227,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w",
+     "kev": null,
+     "epss": 0.00268
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144334",
+     "ids": [
+      "CVE-2026-144334",
+      "GHSA-fmp2-7mgr-gp5h"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
      "kev": null,
      "epss": 0.00268
     },
@@ -429,24 +430,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144391",
-     "ids": [
-      "CVE-2026-144391",
-      "GHSA-q5j8-xrw5-8mhf"
-     ],
-     "severity": "low",
-     "summary": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
-     "packages": [
-      "filelock@4.1.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf",
-     "kev": null,
-     "epss": 0.00229
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-112912",
      "ids": [
       "CVE-2026-112912",
@@ -460,6 +443,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9j6q-wvj5-jgjg",
+     "kev": null,
+     "epss": 0.00229
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144391",
+     "ids": [
+      "CVE-2026-144391",
+      "GHSA-q5j8-xrw5-8mhf"
+     ],
+     "severity": "low",
+     "summary": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf",
      "kev": null,
      "epss": 0.00229
     },
@@ -591,24 +592,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144385",
-     "ids": [
-      "CVE-2026-144385",
-      "GHSA-vggp-mrgc-7g8j"
-     ],
-     "severity": "low",
-     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
-     "packages": [
-      "filelock@4.1.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
-     "kev": null,
-     "epss": 0.00204
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144352",
      "ids": [
       "CVE-2026-144352",
@@ -622,6 +605,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144385",
+     "ids": [
+      "CVE-2026-144385",
+      "GHSA-vggp-mrgc-7g8j"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
      "kev": null,
      "epss": 0.00204
     },
@@ -880,23 +881,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0195",
-     "ids": [
-      "RUSTSEC-2026-0195"
-     ],
-     "severity": "high",
-     "summary": "Unbounded namespace-declaration allocation in `NsReader` enables memory-exhaustion denial of service",
-     "packages": [
-      "quick-xml@0.26.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0195",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0194",
      "ids": [
       "RUSTSEC-2026-0194"
@@ -909,6 +893,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0195",
+     "ids": [
+      "RUSTSEC-2026-0195"
+     ],
+     "severity": "high",
+     "summary": "Unbounded namespace-declaration allocation in `NsReader` enables memory-exhaustion denial of service",
+     "packages": [
+      "quick-xml@0.26.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0195",
      "kev": null,
      "epss": null
     },
@@ -964,23 +965,6 @@
    "vulnerabilities": [
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0195",
-     "ids": [
-      "RUSTSEC-2026-0195"
-     ],
-     "severity": "high",
-     "summary": "Unbounded namespace-declaration allocation in `NsReader` enables memory-exhaustion denial of service",
-     "packages": [
-      "quick-xml@0.26.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0195",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0194",
      "ids": [
       "RUSTSEC-2026-0194"
@@ -993,6 +977,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0195",
+     "ids": [
+      "RUSTSEC-2026-0195"
+     ],
+     "severity": "high",
+     "summary": "Unbounded namespace-declaration allocation in `NsReader` enables memory-exhaustion denial of service",
+     "packages": [
+      "quick-xml@0.26.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0195",
      "kev": null,
      "epss": null
     },

@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T19:55Z",
+ "scanned": "2026-12-28T20:03Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
@@ -54,6 +54,7 @@
   "name": "autogen-agentchat"
  },
  "release_version": "0.7.5",
+ "installs_from": null,
  "views": {
   "repo": {
    "score": 79,
@@ -884,24 +885,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-3304",
-     "ids": [
-      "CVE-2026-3304",
-      "GHSA-xf7r-hgr6-v32p"
-     ],
-     "severity": "high",
-     "summary": "Multer vulnerable to Denial of Service via incomplete cleanup",
-     "packages": [
-      "multer@2.0.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
-     "kev": null,
-     "epss": 0.00727
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-2359",
      "ids": [
       "CVE-2026-2359",
@@ -915,6 +898,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
+     "kev": null,
+     "epss": 0.00727
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-3304",
+     "ids": [
+      "CVE-2026-3304",
+      "GHSA-xf7r-hgr6-v32p"
+     ],
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via incomplete cleanup",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
      "kev": null,
      "epss": 0.00727
     },

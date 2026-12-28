@@ -1,5 +1,5 @@
 {
- "scanned": "2026-12-28T19:55Z",
+ "scanned": "2026-12-28T20:03Z",
  "kev_version": "2026.12.28",
  "weights": {
   "vulnerabilities": 35,
@@ -8,6 +8,28 @@
   "maintenance": 15
  },
  "projects": [
+  {
+   "name": "n8n",
+   "repo": "n8n-io/n8n",
+   "group": "Interfaces and workflow",
+   "basis": "release",
+   "score": 57,
+   "range": [
+    57,
+    57
+   ],
+   "band": "High",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 50.3,
+    "practices": 32.8,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0,
+   "unconfirmed": 0
+  },
   {
    "name": "Chroma",
    "repo": "chroma-core/chroma",
@@ -94,28 +116,6 @@
    "confidence": "High",
    "confidence_points": 100,
    "exact_share": 1.0,
-   "unconfirmed": 0
-  },
-  {
-   "name": "n8n",
-   "repo": "n8n-io/n8n",
-   "group": "Interfaces and workflow",
-   "basis": null,
-   "score": null,
-   "range": [
-    7,
-    72
-   ],
-   "band": "Unknown",
-   "parts": {
-    "vulnerabilities": null,
-    "exploitation": null,
-    "practices": 32.8,
-    "maintenance": 0
-   },
-   "confidence": "Low",
-   "confidence_points": 35,
-   "exact_share": 0,
    "unconfirmed": 0
   },
   {
@@ -451,11 +451,11 @@
  ],
  "sensitivity": {
   "top5": [
+   "n8n",
    "Chroma",
    "Open WebUI",
    "Milvus",
-   "AutoGen",
-   "Qdrant"
+   "AutoGen"
   ],
   "tests": [
    {
@@ -502,7 +502,7 @@
    {
     "weight": "practices",
     "change": -10,
-    "kept": 4,
+    "kept": 5,
     "band_changes": [
      "Milvus"
     ]
