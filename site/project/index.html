@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project briefing | Cyber Risk Briefing</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/project.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><a href="/">All projects</a><span class="quiet" id="scanned"></span></header>
+  <main>
+    <p class="notice" id="notice" role="status" hidden></p>
+    <noscript><p class="notice">This page needs JavaScript to show the briefing.</p></noscript>
+    <div id="page" hidden>
+      <h1 class="name" id="name"></h1>
+      <p class="quiet" id="about"></p>
+      <div class="ruler" id="ruler" role="img">
+        <div class="segs"><div class="seg low">Low</div><div class="seg moderate">Moderate</div><div class="seg high">High</div><div class="seg critical">Critical</div></div>
+      </div>
+      <p class="quiet small" id="confidence"></p>
+      <div class="cols">
+        <div>
+          <section><h2>In short</h2><div class="prose" id="summary"></div></section>
+          <section><h2>Top risks</h2><ol class="risks" id="risks"></ol><p class="quiet" id="norisks" hidden></p></section>
+        </div>
+        <section class="biz">
+          <h2>How soon should you act?</h2>
+          <p class="small quiet">Answer for your own use of it. The score stays the same, the deadline changes. Answers stay in this browser.</p>
+          <form id="biz"></form>
+          <div class="verdict" id="verdict" aria-live="polite"></div>
+          <button class="clear" id="clear" type="button" hidden>Clear answers</button>
+        </section>
+      </div>
+      <section class="block"><h2>Where the score comes from</h2><p class="quiet" id="partsnote"></p><dl class="parts" id="parts"></dl></section>
+      <section class="block"><h2>Known flaws</h2><p class="quiet" id="flawsnote"></p>
+        <div class="scroll" id="flawsbox" tabindex="0" role="region" aria-label="Known flaws"><table class="flaws"><thead><tr><th>Flaw</th><th>Severity</th><th>What it is</th><th>Found in</th><th class="n">Exploit chance, 30 days</th><th>Fix released</th></tr></thead><tbody id="flaws"></tbody></table></div>
+        <button class="more" id="more" type="button" hidden></button></section>
+      <section class="block" id="practicesbox"><h2>Security practices</h2><p class="quiet" id="practicesnote"></p><ul class="checks" id="practices"></ul></section>
+    </div>
+  </main>
+  <footer>
+    <p>A signal from public data, not a security audit. <a href="https://github.com/gccodesai/cyber-risk-briefing">See how it works</a> or <a href="https://github.com/gccodesai/cyber-risk-briefing/issues/new" id="report">report a mistake</a>.</p>
+    <p>Data: GitHub, OSV, CISA Known Exploited Vulnerabilities, EPSS from FIRST, and OpenSSF Scorecard. None of them endorses this site.</p>
+  </footer>
+</div>
+</body>
+</html>

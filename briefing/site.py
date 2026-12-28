@@ -14,7 +14,7 @@ CHECKS = {
     "Signed-Releases": "Releases signed", "Token-Permissions": "Build access kept to a minimum",
     "Fuzzing": "Automated stress testing (fuzzing)", "Packaging": "Published through an automated process",
     "Pinned-Dependencies": "Build tools locked to exact versions", "SAST": "Automated code scanning",
-    "Security-Policy": "Published way to report flaws", "CII-Best-Practices": "OpenSSF best-practice badge",
+    "Security-Policy": "Published way to report flaws", "CII-Best-Practices": "Best-practice badge from OpenSSF",
     "License": "Clear license",
 }
 SEVERITIES = ("critical", "high", "medium", "low")
@@ -80,7 +80,7 @@ def summary(d, vulns, view):
     if d["info"] and d["info"]["archived"]:
         out.append("Its owners have archived it, so future security fixes are unlikely. That alone puts it at high risk.")
     if d["unconfirmed"]:
-        out.append(f"Sources disagree on whether {count(d['unconfirmed'], 'more flaw')} "
+        out.append(f"Sources disagree on whether {count(d['unconfirmed'], 'other flaw' if vulns else 'flaw')} "
                    f"{'affects' if d['unconfirmed'] == 1 else 'affect'} this version.")
     return out
 
@@ -115,10 +115,10 @@ def risks(d, vulns):
             action = f"Fixes exist for {fixed} of {len(vs)}. Limit network access until the rest are resolved."
         else:
             action = "No fix is listed. Limit network access and watch for an update."
-        out.append({"title": f"{count(len(vs), 'known flaw')} {where}{crit}", "detail": worst["summary"] or worst["id"],
+        out.append({"title": f"{count(len(vs), 'known flaw')} {where}{crit}", "detail": worst["summary"].strip().rstrip(".") or worst["id"],
                     "action": action, "url": worst["url"], "flaw": worst["id"]})
     if (d["parts"]["practices"] or 0) >= 50:
-        zero = [CHECKS[c].lower() for c, s in d["scorecard"]["checks"].items() if c in CHECKS and s == 0]
+        zero = [CHECKS[c][0].lower() + CHECKS[c][1:] for c, s in d["scorecard"]["checks"].items() if c in CHECKS and s == 0]
         out.append({"title": "Weak security practices", "detail": "Scored 0 out of 10 on: " + ", ".join(zero[:3]) + "." if zero else "Several checks scored low.",
                     "action": "Ask the maintainers about their plans, or add your own checks before adopting updates.",
                     "url": f"https://scorecard.dev/viewer/?uri=github.com/{d['repo']}"})

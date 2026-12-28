@@ -1,0 +1,9 @@
+// Cloudflare config. "name" must match the project name in the Cloudflare dashboard.
+{
+  "name": "cyber-risk-briefing",
+  "compatibility_date": "2026-12-01",
+  // A static site: the daily scan on GitHub commits new data here, and each commit redeploys it.
+  "assets": {
+    "directory": "./site"
+  }
+}

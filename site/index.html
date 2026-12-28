@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyber Risk Briefing: how risky is the open source AI stack?</title>
+<meta name="description" content="A daily risk view of 20 widely used open source AI projects, scored by fixed rules from public security data.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/portfolio.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><strong>Cyber Risk Briefing</strong><span class="quiet" id="scanned"></span></header>
+  <main>
+    <p class="notice" id="notice" role="status" hidden></p>
+    <h1 class="headline" id="headline">How risky is the open source AI stack?</h1>
+    <p class="lede">Companies build on these projects every day. Each is scored daily from public security data, on what installing its latest release brings in. Open one for its briefing: the top risks, and how soon to act for your business.</p>
+    <div id="bands"></div>
+    <noscript><p class="notice">This page needs JavaScript to show the scores.</p></noscript>
+
+    <section class="explain">
+      <h2>How the score works</h2>
+      <div>
+        <p>Every project gets 0 to 100, where higher means more risk. Fixed rules set it, using four parts:</p>
+        <ul class="weights">
+          <li class="w35"><b>35%</b>Known flaws in what gets installed</li>
+          <li class="w30"><b>30%</b>Chance that at least one is exploited</li>
+          <li class="w20"><b>20%</b>Security practices</li>
+          <li class="w15"><b>15%</b>Time since the last code change</li>
+        </ul>
+        <p>Two rules override the average. A flaw that attackers are known to be using puts the project at 75 or more, and an archived project gets at least 50.</p>
+        <p>Projects are listed alphabetically within each band, because small differences in score mean little. <span id="unstable"></span></p>
+      </div>
+    </section>
+    <section class="explain">
+      <h2>What it can't tell you</h2>
+      <div>
+        <p>This is a signal from public data, not a security audit.</p>
+        <ul>
+          <li>A known flaw may not be reachable in the way you use a project.</li>
+          <li>Only a default install is covered, not optional extras or container images.</li>
+          <li>Full applications install far more packages than small libraries, so they tend to score higher. Compare like with like.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>An AI app prototype built to learn, by Gaurav Chadha. <a href="https://github.com/gccodesai/cyber-risk-briefing">See how it works</a> or <a href="https://github.com/gccodesai/cyber-risk-briefing/issues/new">report a mistake</a>.</p>
+    <p>Data: GitHub, OSV, CISA Known Exploited Vulnerabilities, EPSS from FIRST, and OpenSSF Scorecard. None of them endorses this site.</p>
+  </footer>
+</div>
+</body>
+</html>
