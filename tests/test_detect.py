@@ -49,15 +49,6 @@ def repo(monkeypatch):
     monkeypatch.setattr(detect, "on_npm", lambda n, r: n in state["npm"])
     monkeypatch.setattr(resolve, "pypi", lambda n: ("1.0", [resolve.dep("PyPI", n, "1.0", True)]))
     monkeypatch.setattr(resolve, "npm", lambda n: ("3.0", [resolve.dep("npm", n, "3.0", True)]))
-    return state["tag"]
-    monkeypatch.setattr(collect, "latest_release", tag)
-    monkeypatch.setattr(detect, "read", lambda r, ref, path: state["files"].get(path))
-    monkeypatch.setattr(detect, "on_pypi", lambda n, r: n in state["pypi"])
-    monkeypatch.setattr(detect, "on_npm", lambda n, r: n in state["npm"])
-    monkeypatch.setattr(resolve, "pypi", lambda n: ("1.0", [resolve.dep("PyPI", n, "1.0", True)]))
-    monkeypatch.setattr(resolve, "npm", lambda n: ("3.0", [resolve.dep("npm", n, "3.0", True)]))
-    monkeypatch.setattr(collect, "sbom", lambda *a, **k: {"packages": [{"versionInfo": "1.0", "externalRefs": [
-        {"referenceType": "purl", "referenceLocator": "pkg:npm/x@1.0"}]}]})
     return state
 
 
@@ -102,3 +93,23 @@ def test_tools_never_see_tokens(monkeypatch, tmp_path):
     for k in ("GITHUB_TOKEN", "GEMINI_API_KEY", "ACTIONS_ID_TOKEN_REQUEST_URL"):
         monkeypatch.setenv(k, "leak")
     assert "leak" not in resolve.run(["env"], tmp_path)
+
+
+def test_pnpm_two_part_lockfile_and_example_folders():
+    text = """
+importers:
+  .: {}
+---
+importers:
+  .:
+    dependencies: {a: {specifier: '1', version: 1.0.0}}
+  packages/examples/demo:
+    dependencies: {b: {specifier: '1', version: 2.0.0}}
+  packages/core:
+    dependencies: {c: {specifier: '1', version: 3.0.0}}
+snapshots:
+  a@1.0.0: {}
+  b@2.0.0: {}
+  c@3.0.0: {}
+"""
+    assert sorted(d["name"] for d in resolve.parse_pnpm_lock(text)) == ["a", "c"]

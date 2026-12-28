@@ -119,9 +119,16 @@ def parse_cargo_lock(text):
             if p.get("source", "").startswith("registry+")]
 
 
-def parse_pnpm_lock(text, apps):
-    """Follow only runtime dependencies from the deployed apps, so dev tools are left out."""
-    lock = yaml.load(text, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+SIDE = re.compile(r"(^|[/_-])(examples?|demos?|tests?|e2e|docs?|website|playgrounds?|bench\w*|fixtures?|scripts?|tools?)([/_-]|$)", re.I)
+
+
+def parse_pnpm_lock(text, apps=None):
+    """Follow only runtime dependencies from the deployed apps, so dev tools are left out. Without a list
+    of apps, start from every part of the project except examples, tests, docs and the like."""
+    # Newer lock files can hold a second document, for pnpm's own settings.
+    docs = [d for d in yaml.load_all(text, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) if d and "snapshots" in d]
+    lock = max(docs, key=lambda d: len(d["snapshots"]))
+    apps = apps or [p for p in lock["importers"] if not SIDE.search(p)]
     seen, todo, done = {}, [], set()
 
     def importer(path):
@@ -167,5 +174,5 @@ def release(repo, how, token):
         text = resp.read().decode()
     deps = {"go": lambda: parse_go_mod(text, tag), "cargo": lambda: parse_cargo_lock(text),
             "requirements": lambda: requirements(text.splitlines()),
-            "pnpm": lambda: parse_pnpm_lock(text, how.get("apps", []))}[kind]()
+            "pnpm": lambda: parse_pnpm_lock(text, how["apps"])}[kind]()
     return {"version": tag, "dependencies": deps}

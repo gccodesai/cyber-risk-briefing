@@ -15,8 +15,6 @@ import urllib.error
 import urllib.request
 from urllib.parse import quote
 
-import yaml
-
 from . import collect, resolve
 from .http import AGENT, NotFound, fetch
 
@@ -111,8 +109,7 @@ def options(repo, tag, files, get):
         if name not in (py, js) and check(name, repo):
             yield package(kind, name)
     if get("pnpm-lock.yaml"):
-        yield file("pnpm-lock.yaml", lambda t: resolve.parse_pnpm_lock(t, list(yaml.load(
-            t, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))["importers"])))
+        yield file("pnpm-lock.yaml", resolve.parse_pnpm_lock)
     if get("package-lock.json"):
         yield file("package-lock.json", lambda t: resolve.parse_npm_lock(json.loads(t)))
     if get("requirements.txt"):
