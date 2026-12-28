@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T18:16Z",
+ "scanned": "2026-12-28T18:29Z",
  "errors": [],
  "info": {
   "full_name": "n8n-io/n8n",
-  "stars": 215838,
+  "stars": 215840,
   "archived": false,
   "last_commit": "2026-12-28T17:44:40Z",
   "days_since_commit": 0
@@ -273,19 +273,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140246",
+     "id": "CVE-2026-140247",
      "ids": [
-      "CVE-2026-140246",
-      "GHSA-hqgx-p3r3-2cfg"
+      "CVE-2026-140247",
+      "GHSA-gvrf-jx37-rjv5"
      ],
      "severity": "high",
-     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
      "packages": [
       "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
+     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
      "kev": null,
      "epss": 0.00929
     },
@@ -309,6 +309,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140248",
+     "ids": [
+      "CVE-2026-140248",
+      "GHSA-6wwr-g865-f46r"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140249",
      "ids": [
       "CVE-2026-140249",
@@ -322,24 +340,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4pf9-5fpx-xmr6",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140247",
-     "ids": [
-      "CVE-2026-140247",
-      "GHSA-gvrf-jx37-rjv5"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
      "kev": null,
      "epss": 0.00929
     },
@@ -363,19 +363,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140248",
+     "id": "CVE-2026-140246",
      "ids": [
-      "CVE-2026-140248",
-      "GHSA-6wwr-g865-f46r"
+      "CVE-2026-140246",
+      "GHSA-hqgx-p3r3-2cfg"
      ],
      "severity": "high",
-     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
      "packages": [
       "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
+     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
      "kev": null,
      "epss": 0.00929
     },
@@ -435,24 +435,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140229",
-     "ids": [
-      "CVE-2026-140229",
-      "GHSA-9239-v992-p74f"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
-     "kev": null,
-     "epss": 0.00854
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140240",
      "ids": [
       "CVE-2026-140240",
@@ -466,6 +448,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140229",
+     "ids": [
+      "CVE-2026-140229",
+      "GHSA-9239-v992-p74f"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
      "kev": null,
      "epss": 0.00854
     },
@@ -507,19 +507,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140235",
+     "id": "CVE-2026-140118",
      "ids": [
-      "CVE-2026-140235",
-      "GHSA-rgjp-p5j7-w36x"
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
      ],
      "severity": "high",
-     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
      "packages": [
       "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
      "kev": null,
      "epss": 0.00826
     },
@@ -561,19 +561,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140118",
+     "id": "CVE-2026-140235",
      "ids": [
-      "CVE-2026-140118",
-      "GHSA-343g-5v7x-x325"
+      "CVE-2026-140235",
+      "GHSA-rgjp-p5j7-w36x"
      ],
      "severity": "high",
-     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
      "packages": [
       "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
      "kev": null,
      "epss": 0.00826
     },
@@ -653,25 +653,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-128129",
-     "ids": [
-      "CVE-2026-128129",
-      "GHSA-pw86-h8fm-j323",
-      "PYSEC-2026-4397"
-     ],
-     "severity": "high",
-     "summary": "AIOHTTP: Unbounded buffering of data received during an upgrade request",
-     "packages": [
-      "aiohttp@3.12.15"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-pw86-h8fm-j323",
-     "kev": null,
-     "epss": 0.00704
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-128126",
      "ids": [
       "CVE-2026-128126",
@@ -710,21 +691,22 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140234",
+     "id": "CVE-2026-128129",
      "ids": [
-      "CVE-2026-140234",
-      "GHSA-wpwg-r92p-fjjh"
+      "CVE-2026-128129",
+      "GHSA-pw86-h8fm-j323",
+      "PYSEC-2026-4397"
      ],
      "severity": "high",
-     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+     "summary": "AIOHTTP: Unbounded buffering of data received during an upgrade request",
      "packages": [
-      "tar@7.5.22"
+      "aiohttp@3.12.15"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
+     "url": "https://osv.dev/vulnerability/GHSA-pw86-h8fm-j323",
      "kev": null,
-     "epss": 0.00691
+     "epss": 0.00704
     },
     {
      "status": "affected",
@@ -741,6 +723,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140234",
+     "ids": [
+      "CVE-2026-140234",
+      "GHSA-wpwg-r92p-fjjh"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
      "kev": null,
      "epss": 0.00691
     },
@@ -2345,6 +2345,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-145168",
+     "ids": [
+      "CVE-2026-145168",
+      "GHSA-qx47-vpjg-465w"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-145166",
      "ids": [
       "CVE-2026-145166",
@@ -2359,24 +2377,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
-     "kev": null,
-     "epss": 0.01069
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-145168",
-     "ids": [
-      "CVE-2026-145168",
-      "GHSA-qx47-vpjg-465w"
-     ],
-     "severity": "medium",
-     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
-     "packages": [
-      "domutils@3.2.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
      "kev": null,
      "epss": 0.01069
     },
@@ -2455,20 +2455,20 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140246",
+     "id": "CVE-2026-140247",
      "ids": [
-      "CVE-2026-140246",
-      "GHSA-hqgx-p3r3-2cfg"
+      "CVE-2026-140247",
+      "GHSA-gvrf-jx37-rjv5"
      ],
      "severity": "high",
-     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
      "packages": [
       "tar@6.2.1",
       "tar@7.5.24"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
+     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
      "kev": null,
      "epss": 0.00929
     },
@@ -2493,6 +2493,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140248",
+     "ids": [
+      "CVE-2026-140248",
+      "GHSA-6wwr-g865-f46r"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+     "packages": [
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140249",
      "ids": [
       "CVE-2026-140249",
@@ -2506,25 +2524,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4pf9-5fpx-xmr6",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140247",
-     "ids": [
-      "CVE-2026-140247",
-      "GHSA-gvrf-jx37-rjv5"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
      "kev": null,
      "epss": 0.00929
     },
@@ -2548,19 +2547,20 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140248",
+     "id": "CVE-2026-140246",
      "ids": [
-      "CVE-2026-140248",
-      "GHSA-6wwr-g865-f46r"
+      "CVE-2026-140246",
+      "GHSA-hqgx-p3r3-2cfg"
      ],
      "severity": "high",
-     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
      "packages": [
+      "tar@6.2.1",
       "tar@7.5.24"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
+     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
      "kev": null,
      "epss": 0.00929
     },
@@ -2659,25 +2659,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140229",
-     "ids": [
-      "CVE-2026-140229",
-      "GHSA-9239-v992-p74f"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
-     "kev": null,
-     "epss": 0.00854
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140240",
      "ids": [
       "CVE-2026-140240",
@@ -2692,6 +2673,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140229",
+     "ids": [
+      "CVE-2026-140229",
+      "GHSA-9239-v992-p74f"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
      "kev": null,
      "epss": 0.00854
     },
@@ -2751,19 +2751,20 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140235",
+     "id": "CVE-2026-140118",
      "ids": [
-      "CVE-2026-140235",
-      "GHSA-rgjp-p5j7-w36x"
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
      ],
      "severity": "high",
-     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
      "packages": [
+      "tar@6.2.1",
       "tar@7.5.24"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
      "kev": null,
      "epss": 0.00826
     },
@@ -2806,20 +2807,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140118",
+     "id": "CVE-2026-140235",
      "ids": [
-      "CVE-2026-140118",
-      "GHSA-343g-5v7x-x325"
+      "CVE-2026-140235",
+      "GHSA-rgjp-p5j7-w36x"
      ],
      "severity": "high",
-     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
      "packages": [
-      "tar@6.2.1",
       "tar@7.5.24"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
      "kev": null,
      "epss": 0.00826
     },
@@ -2880,25 +2880,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140234",
-     "ids": [
-      "CVE-2026-140234",
-      "GHSA-wpwg-r92p-fjjh"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
-     "kev": null,
-     "epss": 0.00691
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140231",
      "ids": [
       "CVE-2026-140231",
@@ -2913,6 +2894,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140234",
+     "ids": [
+      "CVE-2026-140234",
+      "GHSA-wpwg-r92p-fjjh"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
      "kev": null,
      "epss": 0.00691
     },
@@ -3974,24 +3974,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-121426",
-     "ids": [
-      "CVE-2026-121426",
-      "GHSA-85x2-q946-cp5h"
-     ],
-     "severity": "medium",
-     "summary": "Nodemailer: A \">\" inside a quoted local part ends an angle-addr early in addressparser, delivering to a domain the header does not name",
-     "packages": [
-      "nodemailer@7.0.13"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-85x2-q946-cp5h",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-121425",
      "ids": [
       "CVE-2026-121425",
@@ -4005,6 +3987,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-m943-m63m-w62w",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-121426",
+     "ids": [
+      "CVE-2026-121426",
+      "GHSA-85x2-q946-cp5h"
+     ],
+     "severity": "medium",
+     "summary": "Nodemailer: A \">\" inside a quoted local part ends an angle-addr early in addressparser, delivering to a domain the header does not name",
+     "packages": [
+      "nodemailer@7.0.13"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-85x2-q946-cp5h",
      "kev": null,
      "epss": 0.00277
     },
