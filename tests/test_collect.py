@@ -75,3 +75,12 @@ def test_unmaintained_notices_are_not_vulnerabilities():
     assert len(collect.merge_vulns(deps, {0: {"RUSTSEC-1"}}, {"RUSTSEC-1": rec})) == 1
     rec["affected"][0]["database_specific"] = {"informational": "unmaintained"}
     assert collect.merge_vulns(deps, {0: {"RUSTSEC-1"}}, {"RUSTSEC-1": rec}) == []
+
+
+def test_unconfirmed_flaws_give_a_range():
+    raw = {"scorecard": {"checks": {"License": 10}}, "info": {"days_since_commit": 1, "archived": False}}
+    vuln = {"severity": "critical", "epss": 0.5, "kev": None, "status": "unconfirmed"}
+    out = evaluate(raw, {"exact": 1, "total": 1, "vulns": [vuln] * 4})
+    assert out["score"] is None and out["range"] == [0, 63] and out["band"] == "Unknown"
+    out = evaluate(raw, {"exact": 1, "total": 1, "vulns": [{**vuln, "status": "fixed"}]})
+    assert out["score"] == 0

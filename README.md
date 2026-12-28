@@ -1,0 +1,63 @@
+# 🧭 Cyber Risk Briefing: how risky is the open source AI stack?
+
+A one-page risk view of a GitHub project for a CISO: how exposed it is, what matters most and
+what to do first. An AI app prototype built to learn.
+
+**Status:** phase 1 of 4 (data and scoring) · **Cost to run:** $0
+
+![CI](https://github.com/gccodesai/cyber-risk-briefing/actions/workflows/ci.yml/badge.svg)
+
+| Phase | What it adds | Status |
+|---|---|---|
+| 1. Prove the data | Collects public security data for 20 AI projects, scores them, tests the scoring | ✅ [Report](reports/phase1.md) |
+| 2. Portfolio site | Portfolio and briefing pages, daily refresh, business questions | Planned |
+| 3. AI write-up | Board summary and action plan, with guardrails and evals | Planned |
+| 4. Any repo | Scans on request, with daily limits | Planned |
+
+## How the score works
+
+0–100, higher means more risk. Fixed rules in [`briefing/score.py`](briefing/score.py) set it, never an AI.
+
+| Part | Weight | Source |
+|---|---|---|
+| Known vulnerabilities in what the latest release installs | 35% | [OSV](https://osv.dev) |
+| Chance that at least one is exploited | 30% | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), [EPSS](https://www.first.org/epss/) |
+| Security practices | 20% | [OpenSSF Scorecard](https://scorecard.dev) |
+| Maintenance | 15% | GitHub activity |
+
+- A vulnerability on CISA's known-exploited list sets the score to at least 75 (Critical).
+- Unknown never counts as safe: missing data gives a best-to-worst range instead of a score.
+
+## What phase 1 taught
+
+- **Score what gets installed, not what's in the repo.** Repo files also list packages used only for
+  examples, tests and demos: MLflow's name hundreds of vulnerabilities, while the released package installs
+  1. Dependencies are now worked out from the latest release, without running any project code.
+- **One database isn't enough.** The Go database can't express some projects' version numbers and marks
+  every version as affected. Milvus first ranked riskiest because of a flaw it had already fixed.
+  Matches like that are now checked against GitHub's advisory.
+- **Check the age of the data.** PyTorch's published Scorecard result was from 2022. Results that are missing
+  or over 60 days old are now replaced by running the same tool.
+
+## Limits
+
+- A signal from public data, not a security audit. A listed vulnerability may not be reachable in practice.
+- Covers a default install. Optional extras, container images and bundled C/C++ code aren't included.
+- Larger applications collect more points than small libraries, so compare like with like.
+- Qdrant's list may include some development-only packages, because its lock file doesn't separate them.
+
+Found a mistake? Please open an issue.
+
+## Run it
+
+**Actions → Portfolio scan → Run workflow**. It writes [`data/scores.json`](data/scores.json), one file per
+project in [`data/repos/`](data/repos) and the [report](reports/phase1.md). No keys are needed.
+
+```
+briefing/resolve.py   # what the latest release installs (PyPI, npm, Go, Rust, pnpm)
+briefing/collect.py   # GitHub, OSV, KEV, EPSS, Scorecard
+briefing/score.py     # the scoring rules
+briefing/run.py       # runs the scan and the weight-sensitivity test
+briefing/report.py    # writes the report
+tests/                # offline unit tests
+```

@@ -55,19 +55,33 @@ def views(raw):
 
 def evaluate(raw, view, weights=score.WEIGHTS):
     share = view["exact"] / view["total"] if view else 0
-    vulns = ([v for v in view["vulns"] if v["status"] == "affected"]
-             if view and share >= score.MIN_EXACT else None)
+    usable = view if view and share >= score.MIN_EXACT else None
     card, info = raw["scorecard"], raw["info"]
-    parts = {
-        "vulnerabilities": None if vulns is None else score.vulnerabilities(vulns),
-        "exploitation": None if vulns is None else score.exploitation(vulns),
-        "practices": score.practices(card["checks"]) if card else None,
-        "maintenance": score.maintenance(info["days_since_commit"], info["archived"]) if info else None,
-    }
+
+    def rate(statuses):
+        vulns = [v for v in usable["vulns"] if v["status"] in statuses] if usable else None
+        parts = {
+            "vulnerabilities": None if vulns is None else score.vulnerabilities(vulns),
+            "exploitation": None if vulns is None else score.exploitation(vulns),
+            "practices": score.practices(card["checks"]) if card else None,
+            "maintenance": score.maintenance(info["days_since_commit"], info["archived"]) if info else None,
+        }
+        return parts, score.combine(parts, kev=bool(vulns) and any(v["kev"] for v in vulns), weights=weights)
+
+    parts, result = rate({"affected"})
+    unconfirmed = sum(v["status"] == "unconfirmed" for v in usable["vulns"]) if usable else 0
+    if unconfirmed:
+        # Best case: none of them apply. Worst case: all do. Not enough is known for one number.
+        worst = rate({"affected", "unconfirmed"})[1]
+        low, high = result["range"][0], worst["range"][1]
+        if high != low:
+            same = score.band(low) == score.band(high)
+            result = {"score": None, "exact": None, "range": [low, high],
+                      "band": score.band(low) if same else "Unknown"}
     points, level = score.confidence(share, card is not None, info is not None)
-    result = score.combine(parts, kev=bool(vulns) and any(v["kev"] for v in vulns), weights=weights)
     return {**result, "parts": {k: None if v is None else round(v, 1) for k, v in parts.items()},
-            "confidence": level, "confidence_points": points, "exact_share": round(share, 3)}
+            "confidence": level, "confidence_points": points, "exact_share": round(share, 3),
+            "unconfirmed": unconfirmed}
 
 
 def choose(vs):

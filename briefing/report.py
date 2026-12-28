@@ -20,6 +20,8 @@ def note(d):
         out.append(f"{own} open in the project itself")
     if d["scorecard"] and d["scorecard"]["source"] == "own run":
         out.append("practices: own scan")
+    if d["unconfirmed"]:
+        out.append(f"{d['unconfirmed']} unconfirmed flaws, so a range")
     return ", ".join(out)
 
 
@@ -36,16 +38,16 @@ def write_report(out, details, path):
         f"- **Weight sensitivity:** at least {worst} of the top 5 stay when any weight moves by "
         f"10 points (needs 4): **{'pass' if worst >= 4 else 'fail'}**", "",
         "## Scores", "",
-        "| Project | Score | Band | Confidence | Range | Vulns | Exploit | Practices | Maint. | Release | Notes |",
-        "|---|---|---|---|---|---|---|---|---|---|---|"]
+        "| Project | Score | Band | Confidence | Vulns | Exploit | Practices | Maint. | Release | Notes |",
+        "|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         p = r["parts"]
-        lines.append(f"| {r['name']} | {show(r['score'])} | {r['band']} | {r['confidence']} | "
-                     f"{r['range'][0]}–{r['range'][1]} | {show(p['vulnerabilities'])} | "
+        lines.append(f"| {r['name']} | {show(r['score']) if r['score'] is not None else '–'.join(map(str, r['range']))} | {r['band']} | {r['confidence']} | "
+                     f"{show(p['vulnerabilities'])} | "
                      f"{show(p['exploitation'])} | {show(p['practices'])} | {show(p['maintenance'])} | {by_name[r['name']]['release_version'] or '?'} | {note(by_name[r['name']])} |")
     lines += ["", "## Flaws left out of the score", "",
               "The Go database marks every version as affected, but GitHub's advisory gives a range that "
-              "excludes this release. *Fixed* means a fix is listed; *unconfirmed* means none is.", "",
+              "excludes this release. *Fixed* means a fix is listed; *unconfirmed* means none is, so the project gets a range instead of a score.", "",
               "| Project | Flaw | Status |", "|---|---|---|"]
     lines += [f"| {d['name']} | [{v['id']}]({v['url']}) | {v['status']} |" for d in details
               for v in (d["views"].get("release") or {}).get("vulnerabilities", []) if v["status"] != "affected"]
