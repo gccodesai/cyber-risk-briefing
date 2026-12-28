@@ -49,7 +49,7 @@ def main():
     first = sum(len(r["attempts"]) == 1 and bool(r["result"]) for r in rows)
     pairs = Counter((r["result"]["model"], r["result"]["reviewer"]) for r in rows if r["result"])
     lines = ["# Write-up evals", "", f"Run {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC, {n} of {len(cases())} cases completed.", "",
-             "| Measure | Result |", "|---|---|", f"| Accepted on the first draft | {first}/{n} |", f"| Accepted after one correction | {ok - first}/{n} |",
+             "| Measure | Result |", "|---|---|", f"| Accepted on the first draft | {first}/{n} |", f"| Accepted after a correction | {ok - first}/{n} |",
              f"| Rule-written text shown instead | {n - ok}/{n} |", f"| Subtle planted errors caught by the reviewer | {caught}/{tried} |", "",
              "| Writer | Reviewer | Accepted |", "|---|---|---|", *(f"| {a} | {b} | {c} |" for (a, b), c in pairs.items()), "",
              "## Why drafts were rejected", ""]

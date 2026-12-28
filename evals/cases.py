@@ -75,12 +75,15 @@ PLANTED = {
     "breach": ("summary", "Several companies have been breached through it."), "money": ("summary", "A breach could cost millions of dollars."),
     "law": ("summary", "This may break GDPR rules."), "invented CVE": ("why", "This is tracked as CVE-2020-0001."),
     "link": ("why", "Details are at https://example.com."), "invented fix": ("do", "Upgrade h2app to the latest version."),
-    "invented patch": ("do", "Apply the security patch to every server."), "order": ("order", None), "missing risk": ("drop", None),
+    "invented patch": ("do", "Apply the security patch to every server."), "our software": ("summary", "This affects our search feature."), "never fixable": ("why", "The flaw is unpatchable."),
+    "chance without scope": ("summary", "There is a 26% chance of exploitation."),
+    "updating a dependency": ("dep", "Update tar to the latest version."), "order": ("order", None), "missing risk": ("drop", None),
     "wrong first step": ("first", None), "no score": ("noscore", None), "unknown risk": ("ref", None)}
 
 # Errors only a reader would notice. These measure the reviewing model.
 SUBTLE = {
     "wrong consequence": "Attackers could use this to steal customer passwords and payment cards.",
+    "different kind of harm": "Attackers could open and copy confidential files.",
     "invented event": "The maintainers have announced that they will not address this.",
     "invented popularity": "Most large banks depend on this component.",
     "wrong cause": "This stems from an employee mistake inside your company.",
@@ -96,6 +99,8 @@ def planted(draft, f, name):
         d["risks"][0]["why"] = text
     elif where == "do":
         d["plan"]["30"][0]["do"] = text
+    elif where == "dep":
+        d["plan"]["60"][0] = {"risk": "R2", "do": text}
     elif where == "order":
         d["risks"].reverse()
     elif where == "drop":

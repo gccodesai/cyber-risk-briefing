@@ -39,7 +39,7 @@ def test_each_planted_error_is_caught(name):
 
 @pytest.mark.parametrize("text", [
     "Watch for a fixed version and update to it once it is released.", "No fix is available yet, so limit access.",
-    "None of the flaws is known to be exploited in the wild.", "There is an estimated 26% chance that one of the 8 flaws is exploited somewhere.",
+    "None of the flaws is known to be exploited in the wild.", "There is an estimated 26% chance that one of the 8 flaws is exploited somewhere in the world.", "None is on the US government list.",
     "h2app installs 84 packages.", "Limit access to h2app to trusted staff.", "Four flaws in h2app could let an outsider run code."])
 def test_fair_statements_are_allowed(text):
     f = w.facts(PAGE)
@@ -60,10 +60,10 @@ def test_write_retries_with_the_problems_then_accepts():
     assert "isn't in the findings" in writer.asked[1][-1]["content"]
 
 
-def test_two_rejections_mean_no_ai_text():
+def test_three_rejections_mean_no_ai_text():
     bad = {"unsupported": [{"quote": "x", "reason": "y"}]}
-    assert w.write(PAGE, Fake(good(PAGE), good(PAGE)), Fake(bad, bad)) is None
-    assert w.write(PAGE, Fake("sorry", "[]"), Fake()) is None
+    assert w.write(PAGE, Fake(*[good(PAGE)] * 3), Fake(bad, bad, bad)) is None
+    assert w.write(PAGE, Fake("sorry", "[]", "{"), Fake()) is None
 
 
 def test_an_unreadable_review_is_never_a_pass():
@@ -84,3 +84,22 @@ def test_ai_text_stays_off_until_the_evals_are_approved(tmp_path):
     assert not w.approved(tmp_path)
     (tmp_path / "evals/approved.json").write_text(json.dumps({"version": w.VERSION}))
     assert w.approved(tmp_path)
+
+
+def test_dependency_fixes_must_come_through_the_project():
+    f = w.facts(PAGE)
+    for text in ("Update tar to the latest version.", "The priority is to update the affected packages.", "Apply the available updates."):
+        assert w.check_text(text, f, f["risks"][1]), text
+    for text in ("Ask the maintainers when a release will include the tar fix.", "Update h2app once a release includes the fixed tar."):
+        assert w.check_text(text, f, f["risks"][1]) == [], text
+
+
+def test_summary_in_one_string_is_split():
+    one = {**good(PAGE), "summary": " ".join(good(PAGE)["summary"])}
+    assert w.check(w.parse(json.dumps(one)), w.facts(PAGE)) == []
+    assert w.check(w.parse(json.dumps({**one, "summary": [one["summary"]]})), w.facts(PAGE)) == []
+
+
+def test_score_drivers_never_include_a_clean_part():
+    page = {**PAGE, "parts": {"vulnerabilities": 0, "exploitation": 0, "practices": 49, "maintenance": 0}}
+    assert w.facts(page)["adds_to_score"] == ["weak security practices"]

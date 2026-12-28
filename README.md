@@ -41,7 +41,7 @@ The model gets only the scored findings and writes a three-sentence summary, why
    level and order must match, and it can't claim attacks, fixes, costs, laws or safety that the findings don't show.
 2. **A second model** from another provider looks for statements the findings don't support.
 
-A rejected draft gets one correction. If that fails too, the page shows the rule-written version. Advisory text comes from
+A rejected draft gets up to two corrections. If those fail too, the page shows the rule-written version. Advisory text comes from
 outsiders, so it is treated as data, and the evals include advisories that try to give the model instructions.
 
 **Evals** ([`evals/`](evals)): 30 cases (the 20 projects plus 10 difficult ones), and planted errors that test the checks themselves.
