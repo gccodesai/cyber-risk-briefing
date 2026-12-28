@@ -174,6 +174,12 @@ def go_status(rec, twins, package):
     return None
 
 
+def has_fix(rec, packages):
+    """True when every affected range of these packages ends in a fixed version."""
+    ranges = [r for p in packages for r in events(rec, p) if r]
+    return bool(ranges) and all("fixed" in r[-1] for r in ranges)
+
+
 def merge_vulns(deps, hits, cache):
     """One entry per real-world vulnerability. The same flaw often has a GHSA, a CVE and a
     PyPI or Go ID; those are joined through their aliases."""
@@ -216,6 +222,7 @@ def merge_vulns(deps, hits, cache):
             "ids": sorted(names), "severity": severity,
             "summary": next((r["summary"] for r in recs if r.get("summary")), ""),
             "packages": sorted({f"{deps[i]['name']}@{deps[i]['version']}" for i in users}),
+            "fix": any(has_fix(osv_record(n, cache), {deps[i]["name"] for i in live[n]}) for n in hit),
             "own": any(deps[i].get("self") for i in users),
             "url": f"https://osv.dev/vulnerability/{sorted(hit)[0]}",
         })

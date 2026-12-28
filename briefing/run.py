@@ -11,6 +11,7 @@ from pathlib import Path
 from . import collect, resolve, score
 from .http import NotFound
 from .report import write_report
+from .site import export
 
 ROOT = Path(__file__).resolve().parent.parent
 NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9._-]{1,100}$")
@@ -66,7 +67,8 @@ def evaluate(raw, view, weights=score.WEIGHTS):
             "practices": score.practices(card["checks"]) if card else None,
             "maintenance": score.maintenance(info["days_since_commit"], info["archived"]) if info else None,
         }
-        return parts, score.combine(parts, kev=bool(vulns) and any(v["kev"] for v in vulns), weights=weights)
+        return parts, score.combine(parts, kev=bool(vulns) and any(v["kev"] for v in vulns),
+                                    archived=bool(info) and info["archived"], weights=weights)
 
     parts, result = rate({"affected"})
     unconfirmed = sum(v["status"] == "unconfirmed" for v in usable["vulns"]) if usable else 0
@@ -89,13 +91,19 @@ def choose(vs):
 
 
 def sensitivity(projects):
-    def top(weights):
-        rows = [(evaluate(p["raw"], p["views"].get(p["basis"]), weights)["exact"], p["name"]) for p in projects]
-        return [n for s, n in sorted((r for r in rows if r[0] is not None), key=lambda r: (-r[0], r[1]))[:5]]
-    base = top(score.WEIGHTS)
-    return {"top5": base, "tests": [
-        {"weight": k, "change": by, "kept": len(set(base) & set(top(score.shifted_weights(k, by))))}
-        for k in score.WEIGHTS for by in (10, -10)]}
+    """Does the picture change when any one weight moves by 10 points?"""
+    def scan(weights):
+        return {p["name"]: evaluate(p["raw"], p["views"].get(p["basis"]), weights) for p in projects}
+
+    def top(rows):
+        return sorted((n for n in rows if rows[n]["exact"] is not None), key=lambda n: (-rows[n]["exact"], n))[:5]
+    base, tests = scan(score.WEIGHTS), []
+    for k in score.WEIGHTS:
+        for by in (10, -10):
+            rows = scan(score.shifted_weights(k, by))
+            tests.append({"weight": k, "change": by, "kept": len(set(top(base)) & set(top(rows))),
+                          "band_changes": sorted(n for n in rows if rows[n]["band"] != base[n]["band"])})
+    return {"top5": top(base), "tests": tests}
 
 
 def main():
@@ -156,7 +164,8 @@ def main():
     out = {"scanned": now, "kev_version": kev_version, "weights": score.WEIGHTS,
            "projects": rows, "sensitivity": sensitivity(projects)}
     (ROOT / "data/scores.json").write_text(json.dumps(out, indent=1) + "\n")
-    write_report(out, [p["detail"] for p in projects], ROOT / "reports/phase1.md")
+    write_report(out, [p["detail"] for p in projects], ROOT / "reports/latest.md")
+    export(ROOT)
 
 
 if __name__ == "__main__":

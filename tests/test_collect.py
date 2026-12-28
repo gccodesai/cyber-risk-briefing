@@ -84,3 +84,11 @@ def test_unconfirmed_flaws_give_a_range():
     assert out["score"] is None and out["range"] == [0, 63] and out["band"] == "Unknown"
     out = evaluate(raw, {"exact": 1, "total": 1, "vulns": [{**vuln, "status": "fixed"}]})
     assert out["score"] == 0
+
+
+def test_fix_needs_every_range_closed():
+    zero = [{"introduced": "0"}]
+    assert collect.has_fix(go_record("A", zero + [{"fixed": "2"}]), {"m"})
+    assert not collect.has_fix(go_record("A", zero + [{"fixed": "2"}, {"introduced": "3"}]), {"m"})
+    assert not collect.has_fix(go_record("A", zero + [{"last_affected": "2"}]), {"m"})
+    assert not collect.has_fix(go_record("A", zero + [{"fixed": "2"}]), {"other"})

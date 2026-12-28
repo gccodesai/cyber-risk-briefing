@@ -1,4 +1,4 @@
-"""Phase 1 report in Markdown."""
+"""The scan report in Markdown."""
 
 
 def sev(vulns):
@@ -31,7 +31,7 @@ def write_report(out, details, path):
     tests = out["sensitivity"]["tests"]
     worst = min(t["kept"] for t in tests)
     lines = [
-        "# Phase 1: does the data support the score?", "",
+        "# Latest scan", "",
         f"Scanned {out['scanned']} · KEV catalog {out['kev_version']}", "",
         f"- **Data gate:** {ok} of {len(rows)} projects reach Medium confidence or better "
         f"(needs 15): **{'pass' if ok >= 15 else 'fail'}**",
@@ -62,8 +62,8 @@ def write_report(out, details, path):
                                              if a else "– | – | –") + " | " +
                      (f"{b['dependencies']} | {sev(b['vulnerabilities'])} | {show(b['score'])}" if b else "– | – | –") + " |")
     lines += ["", "## Weight sensitivity", "", f"Top 5: {', '.join(out['sensitivity']['top5'])}", "",
-              "| Weight moved | Change | Top 5 kept |", "|---|---|---|"]
-    lines += [f"| {t['weight']} | {t['change']:+d} | {t['kept']} |" for t in tests]
+              "| Weight moved | Change | Top 5 kept | Projects that change band |", "|---|---|---|---|"]
+    lines += [f"| {t['weight']} | {t['change']:+d} | {t['kept']} | {', '.join(t['band_changes']) or 'none'} |" for t in tests]
     problems = [f"- {d['name']}: {e}" for d in details for e in d["errors"]]
     lines += ["", "## Collection problems", ""] + (problems or ["None."]) + [""]
     path.write_text("\n".join(lines))

@@ -4,6 +4,7 @@ import math
 WEIGHTS = {"vulnerabilities": 35, "exploitation": 30, "practices": 20, "maintenance": 15}
 POINTS = {"critical": 25, "high": 10, "medium": 3, "low": 1}
 KEV_FLOOR = 75
+ARCHIVED_FLOOR = 50  # archived projects are unlikely to get security fixes
 MIN_EXACT = 0.5  # below this share of exact versions, vulnerability parts are unknown
 
 # Scorecard's own risk weights. Vulnerabilities and Maintained are left out on
@@ -57,7 +58,7 @@ def confidence(exact_share, has_scorecard, has_activity):
     return round(points), ("High" if points >= 80 else "Medium" if points >= 50 else "Low")
 
 
-def combine(parts, kev=False, weights=WEIGHTS):
+def combine(parts, kev=False, archived=False, weights=WEIGHTS):
     """parts: name -> 0-100, or None when unknown.
 
     Any unknown part means no single score, only a best-to-worst range. A band is still
@@ -66,8 +67,8 @@ def combine(parts, kev=False, weights=WEIGHTS):
     total = sum(weights.values())
     low = sum(weights[k] * (v or 0) for k, v in parts.items()) / total
     high = low + 100 * sum(weights[k] for k, v in parts.items() if v is None) / total
-    if kev:
-        low, high = max(low, KEV_FLOOR), max(high, KEV_FLOOR)
+    floor = KEV_FLOOR if kev else ARCHIVED_FLOOR if archived else 0
+    low, high = max(low, floor), max(high, floor)
     complete = None not in parts.values()
     # Bands are read off the rounded score, so the number and its label always agree.
     lo, hi = math.floor(low + 0.5), math.floor(high + 0.5)

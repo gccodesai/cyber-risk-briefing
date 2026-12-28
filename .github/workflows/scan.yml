@@ -1,5 +1,7 @@
 name: Portfolio scan
 on:
+  schedule:
+    - cron: "23 7 * * *"  # daily; GitHub may start it late
   workflow_dispatch:
   push:
     branches: [main]
@@ -23,6 +25,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data reports
+          git add data reports site/data
           git diff --cached --quiet || git commit -m "Portfolio scan results"
           git pull --rebase origin main && git push

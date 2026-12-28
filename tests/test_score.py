@@ -74,3 +74,11 @@ def test_shifted_weights_still_total_100():
     ("CVSS:4.0/AV:N", None)])
 def test_cvss(vector, expected):
     assert cvss.base_score(vector) == expected
+
+
+def test_archived_projects_are_at_least_high():
+    parts = {"vulnerabilities": 3, "exploitation": 0, "practices": 40, "maintenance": 100}
+    assert score.combine(parts)["score"] == 24
+    out = score.combine(parts, archived=True)
+    assert (out["score"], out["band"]) == (50, "High")
+    assert score.combine(parts, archived=True, kev=True)["score"] == 75
