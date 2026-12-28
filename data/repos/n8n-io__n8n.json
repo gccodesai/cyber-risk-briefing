@@ -18,11 +18,11 @@
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
- "scanned": "2026-12-28T17:22Z",
+ "scanned": "2026-12-28T17:28Z",
  "errors": [],
  "info": {
   "full_name": "n8n-io/n8n",
-  "stars": 215836,
+  "stars": 215837,
   "archived": false,
   "last_commit": "2026-12-28T16:54:21Z",
   "days_since_commit": 0
@@ -30,6 +30,7 @@
  "scorecard": {
   "date": "2026-11-30",
   "score": 7,
+  "source": "published",
   "checks": {
    "Code-Review": 10,
    "Maintained": 10,
@@ -67,6 +68,7 @@
    "exact": 3757,
    "vulnerabilities": [
     {
+     "status": "affected",
      "id": "CVE-2026-145164",
      "ids": [
       "CVE-2026-145164",
@@ -84,6 +86,7 @@
      "epss": 0.01498
     },
     {
+     "status": "affected",
      "id": "CVE-2026-48779",
      "ids": [
       "CVE-2026-48779",
@@ -100,6 +103,7 @@
      "epss": 0.01426
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145165",
      "ids": [
       "CVE-2026-145165",
@@ -117,6 +121,7 @@
      "epss": 0.01384
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140238",
      "ids": [
       "CVE-2026-140238",
@@ -133,6 +138,7 @@
      "epss": 0.01159
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145167",
      "ids": [
       "CVE-2026-145167",
@@ -150,6 +156,7 @@
      "epss": 0.01083
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145166",
      "ids": [
       "CVE-2026-145166",
@@ -167,6 +174,7 @@
      "epss": 0.01069
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145168",
      "ids": [
       "CVE-2026-145168",
@@ -183,6 +191,7 @@
      "epss": 0.01069
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140009",
      "ids": [
       "CVE-2026-140009",
@@ -199,6 +208,7 @@
      "epss": 0.00994
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140245",
      "ids": [
       "CVE-2026-140245",
@@ -215,6 +225,7 @@
      "epss": 0.00986
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145158",
      "ids": [
       "CVE-2026-145158",
@@ -232,6 +243,7 @@
      "epss": 0.00971
     },
     {
+     "status": "affected",
      "id": "CVE-2026-137058",
      "ids": [
       "CVE-2026-137058",
@@ -248,22 +260,7 @@
      "epss": 0.00957
     },
     {
-     "id": "CVE-2026-140247",
-     "ids": [
-      "CVE-2026-140247",
-      "GHSA-gvrf-jx37-rjv5"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-140249",
      "ids": [
       "CVE-2026-140249",
@@ -280,38 +277,7 @@
      "epss": 0.00929
     },
     {
-     "id": "CVE-2026-140244",
-     "ids": [
-      "CVE-2026-140244",
-      "GHSA-mhqm-9wj8-w7r4"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "id": "CVE-2026-140248",
-     "ids": [
-      "CVE-2026-140248",
-      "GHSA-6wwr-g865-f46r"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-140246",
      "ids": [
       "CVE-2026-140246",
@@ -328,6 +294,7 @@
      "epss": 0.00929
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140250",
      "ids": [
       "CVE-2026-140250",
@@ -344,6 +311,58 @@
      "epss": 0.00929
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-140248",
+     "ids": [
+      "CVE-2026-140248",
+      "GHSA-6wwr-g865-f46r"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140247",
+     "ids": [
+      "CVE-2026-140247",
+      "GHSA-gvrf-jx37-rjv5"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140244",
+     "ids": [
+      "CVE-2026-140244",
+      "GHSA-mhqm-9wj8-w7r4"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-106446",
      "ids": [
       "CVE-2026-106446",
@@ -360,22 +379,7 @@
      "epss": 0.00904
     },
     {
-     "id": "CVE-2026-140230",
-     "ids": [
-      "CVE-2026-140230",
-      "GHSA-xm6h-2993-3ch9"
-     ],
-     "severity": "high",
-     "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9",
-     "kev": null,
-     "epss": 0.00877
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-140242",
      "ids": [
       "CVE-2026-140242",
@@ -392,22 +396,24 @@
      "epss": 0.00877
     },
     {
-     "id": "CVE-2026-140240",
+     "status": "affected",
+     "id": "CVE-2026-140230",
      "ids": [
-      "CVE-2026-140240",
-      "GHSA-7c32-79xj-j3jp"
+      "CVE-2026-140230",
+      "GHSA-xm6h-2993-3ch9"
      ],
      "severity": "high",
-     "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+     "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
      "packages": [
       "tar@7.5.22"
      ],
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
+     "url": "https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9",
      "kev": null,
-     "epss": 0.00854
+     "epss": 0.00877
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140229",
      "ids": [
       "CVE-2026-140229",
@@ -424,6 +430,24 @@
      "epss": 0.00854
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-140240",
+     "ids": [
+      "CVE-2026-140240",
+      "GHSA-7c32-79xj-j3jp"
+     ],
+     "severity": "high",
+     "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-141400",
      "ids": [
       "CVE-2026-141400",
@@ -440,6 +464,7 @@
      "epss": 0.00844
     },
     {
+     "status": "affected",
      "id": "CVE-2026-137196",
      "ids": [
       "CVE-2026-137196",
@@ -456,6 +481,7 @@
      "epss": 0.00835
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140118",
      "ids": [
       "CVE-2026-140118",
@@ -472,22 +498,7 @@
      "epss": 0.00826
     },
     {
-     "id": "CVE-2026-140241",
-     "ids": [
-      "CVE-2026-140241",
-      "GHSA-72fp-85cc-g945"
-     ],
-     "severity": "high",
-     "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-72fp-85cc-g945",
-     "kev": null,
-     "epss": 0.00826
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-140235",
      "ids": [
       "CVE-2026-140235",
@@ -504,6 +515,7 @@
      "epss": 0.00826
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140119",
      "ids": [
       "CVE-2026-140119",
@@ -520,6 +532,24 @@
      "epss": 0.00826
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-140241",
+     "ids": [
+      "CVE-2026-140241",
+      "GHSA-72fp-85cc-g945"
+     ],
+     "severity": "high",
+     "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-72fp-85cc-g945",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-128127",
      "ids": [
       "CVE-2026-128127",
@@ -537,6 +567,7 @@
      "epss": 0.00808
     },
     {
+     "status": "affected",
      "id": "CVE-2026-141399",
      "ids": [
       "CVE-2026-141399",
@@ -553,6 +584,7 @@
      "epss": 0.00738
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140236",
      "ids": [
       "CVE-2026-140236",
@@ -569,6 +601,7 @@
      "epss": 0.00734
     },
     {
+     "status": "affected",
      "id": "CVE-2026-128124",
      "ids": [
       "CVE-2026-128124",
@@ -586,40 +619,7 @@
      "epss": 0.00719
     },
     {
-     "id": "CVE-2026-128131",
-     "ids": [
-      "CVE-2026-128131",
-      "GHSA-h4cc-hm5h-fmm9",
-      "PYSEC-2026-4399"
-     ],
-     "severity": "high",
-     "summary": "AIOHTTP: Concatenated compressed streams cause excessive CPU use",
-     "packages": [
-      "aiohttp@3.12.15"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-h4cc-hm5h-fmm9",
-     "kev": null,
-     "epss": 0.00704
-    },
-    {
-     "id": "CVE-2026-128129",
-     "ids": [
-      "CVE-2026-128129",
-      "GHSA-pw86-h8fm-j323",
-      "PYSEC-2026-4397"
-     ],
-     "severity": "high",
-     "summary": "AIOHTTP: Unbounded buffering of data received during an upgrade request",
-     "packages": [
-      "aiohttp@3.12.15"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-pw86-h8fm-j323",
-     "kev": null,
-     "epss": 0.00704
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-128126",
      "ids": [
       "CVE-2026-128126",
@@ -637,22 +637,43 @@
      "epss": 0.00704
     },
     {
-     "id": "CVE-2026-140231",
+     "status": "affected",
+     "id": "CVE-2026-128129",
      "ids": [
-      "CVE-2026-140231",
-      "GHSA-9hmx-4f52-v64x"
+      "CVE-2026-128129",
+      "GHSA-pw86-h8fm-j323",
+      "PYSEC-2026-4397"
      ],
      "severity": "high",
-     "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+     "summary": "AIOHTTP: Unbounded buffering of data received during an upgrade request",
      "packages": [
-      "tar@7.5.22"
+      "aiohttp@3.12.15"
      ],
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
+     "url": "https://osv.dev/vulnerability/GHSA-pw86-h8fm-j323",
      "kev": null,
-     "epss": 0.00691
+     "epss": 0.00704
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-128131",
+     "ids": [
+      "CVE-2026-128131",
+      "GHSA-h4cc-hm5h-fmm9",
+      "PYSEC-2026-4399"
+     ],
+     "severity": "high",
+     "summary": "AIOHTTP: Concatenated compressed streams cause excessive CPU use",
+     "packages": [
+      "aiohttp@3.12.15"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h4cc-hm5h-fmm9",
+     "kev": null,
+     "epss": 0.00704
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140234",
      "ids": [
       "CVE-2026-140234",
@@ -669,6 +690,24 @@
      "epss": 0.00691
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-140231",
+     "ids": [
+      "CVE-2026-140231",
+      "GHSA-9hmx-4f52-v64x"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-82417",
      "ids": [
       "CVE-2026-82417",
@@ -685,6 +724,7 @@
      "epss": 0.00686
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140252",
      "ids": [
       "CVE-2026-140252",
@@ -701,6 +741,7 @@
      "epss": 0.00659
     },
     {
+     "status": "affected",
      "id": "CVE-2026-141401",
      "ids": [
       "CVE-2026-141401",
@@ -717,6 +758,7 @@
      "epss": 0.00653
     },
     {
+     "status": "affected",
      "id": "CVE-2026-133245",
      "ids": [
       "CVE-2026-133245",
@@ -733,6 +775,7 @@
      "epss": 0.00637
     },
     {
+     "status": "affected",
      "id": "CVE-2025-69223",
      "ids": [
       "CVE-2025-69223",
@@ -750,6 +793,7 @@
      "epss": 0.00625
     },
     {
+     "status": "affected",
      "id": "CVE-2026-110816",
      "ids": [
       "CVE-2026-110816",
@@ -766,6 +810,7 @@
      "epss": 0.00618
     },
     {
+     "status": "affected",
      "id": "CVE-2026-128132",
      "ids": [
       "CVE-2026-128132",
@@ -783,6 +828,7 @@
      "epss": 0.00612
     },
     {
+     "status": "affected",
      "id": "CVE-2026-106445",
      "ids": [
       "CVE-2026-106445",
@@ -799,6 +845,7 @@
      "epss": 0.00589
     },
     {
+     "status": "affected",
      "id": "CVE-2026-128128",
      "ids": [
       "CVE-2026-128128",
@@ -816,6 +863,7 @@
      "epss": 0.00585
     },
     {
+     "status": "affected",
      "id": "CVE-2026-128130",
      "ids": [
       "CVE-2026-128130",
@@ -833,6 +881,7 @@
      "epss": 0.00585
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140251",
      "ids": [
       "CVE-2026-140251",
@@ -849,6 +898,7 @@
      "epss": 0.00579
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111181",
      "ids": [
       "CVE-2026-111181",
@@ -865,6 +915,7 @@
      "epss": 0.00552
     },
     {
+     "status": "affected",
      "id": "CVE-2026-34520",
      "ids": [
       "CVE-2026-34520",
@@ -882,6 +933,7 @@
      "epss": 0.00552
     },
     {
+     "status": "affected",
      "id": "CVE-2026-82562",
      "ids": [
       "CVE-2026-82562",
@@ -898,6 +950,7 @@
      "epss": 0.0055
     },
     {
+     "status": "affected",
      "id": "CVE-2026-59890",
      "ids": [
       "BIT-setuptools-2026-59890",
@@ -916,6 +969,7 @@
      "epss": 0.0053
     },
     {
+     "status": "affected",
      "id": "CVE-2026-34043",
      "ids": [
       "CVE-2026-34043",
@@ -932,6 +986,7 @@
      "epss": 0.00528
     },
     {
+     "status": "affected",
      "id": "CVE-2026-128125",
      "ids": [
       "CVE-2026-128125",
@@ -949,6 +1004,7 @@
      "epss": 0.00517
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111066",
      "ids": [
       "CVE-2026-111066",
@@ -966,6 +1022,7 @@
      "epss": 0.00496
     },
     {
+     "status": "affected",
      "id": "CVE-2026-34513",
      "ids": [
       "CVE-2026-34513",
@@ -983,23 +1040,7 @@
      "epss": 0.00493
     },
     {
-     "id": "CVE-2026-34516",
-     "ids": [
-      "CVE-2026-34516",
-      "GHSA-m5qp-6w8w-w647",
-      "PYSEC-2026-2098"
-     ],
-     "severity": "medium",
-     "summary": "AIOHTTP has a Multipart Header Size Bypass",
-     "packages": [
-      "aiohttp@3.12.15"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-m5qp-6w8w-w647",
-     "kev": null,
-     "epss": 0.00493
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-22815",
      "ids": [
       "CVE-2026-22815",
@@ -1017,6 +1058,25 @@
      "epss": 0.00493
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-34516",
+     "ids": [
+      "CVE-2026-34516",
+      "GHSA-m5qp-6w8w-w647",
+      "PYSEC-2026-2098"
+     ],
+     "severity": "medium",
+     "summary": "AIOHTTP has a Multipart Header Size Bypass",
+     "packages": [
+      "aiohttp@3.12.15"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m5qp-6w8w-w647",
+     "kev": null,
+     "epss": 0.00493
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-123817",
      "ids": [
       "CVE-2026-123817",
@@ -1034,6 +1094,7 @@
      "epss": 0.00489
     },
     {
+     "status": "affected",
      "id": "CVE-2026-34515",
      "ids": [
       "CVE-2026-34515",
@@ -1051,6 +1112,7 @@
      "epss": 0.00485
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111064",
      "ids": [
       "CVE-2026-111064",
@@ -1068,6 +1130,7 @@
      "epss": 0.00475
     },
     {
+     "status": "affected",
      "id": "CVE-2026-118773",
      "ids": [
       "CVE-2026-118773",
@@ -1084,6 +1147,7 @@
      "epss": 0.00465
     },
     {
+     "status": "affected",
      "id": "CVE-2026-56876",
      "ids": [
       "CVE-2026-56876",
@@ -1100,6 +1164,7 @@
      "epss": 0.00461
     },
     {
+     "status": "affected",
      "id": "CVE-2026-45409",
      "ids": [
       "CVE-2026-45409",
@@ -1117,6 +1182,7 @@
      "epss": 0.00441
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140239",
      "ids": [
       "CVE-2026-140239",
@@ -1133,6 +1199,7 @@
      "epss": 0.00438
     },
     {
+     "status": "affected",
      "id": "CVE-2025-69228",
      "ids": [
       "CVE-2025-69228",
@@ -1150,6 +1217,7 @@
      "epss": 0.00437
     },
     {
+     "status": "affected",
      "id": "CVE-2025-69229",
      "ids": [
       "CVE-2025-69229",
@@ -1167,6 +1235,7 @@
      "epss": 0.00434
     },
     {
+     "status": "affected",
      "id": "CVE-2026-34517",
      "ids": [
       "CVE-2026-34517",
@@ -1184,6 +1253,7 @@
      "epss": 0.0043
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140006",
      "ids": [
       "CVE-2026-140006",
@@ -1200,6 +1270,7 @@
      "epss": 0.0043
     },
     {
+     "status": "affected",
      "id": "CVE-2025-69227",
      "ids": [
       "CVE-2025-69227",
@@ -1217,6 +1288,7 @@
      "epss": 0.00424
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111065",
      "ids": [
       "CVE-2026-111065",
@@ -1234,6 +1306,7 @@
      "epss": 0.00416
     },
     {
+     "status": "affected",
      "id": "CVE-2025-69224",
      "ids": [
       "CVE-2025-69224",
@@ -1251,6 +1324,7 @@
      "epss": 0.00415
     },
     {
+     "status": "affected",
      "id": "CVE-2026-44705",
      "ids": [
       "CVE-2026-44705",
@@ -1267,6 +1341,7 @@
      "epss": 0.00409
     },
     {
+     "status": "affected",
      "id": "CVE-2026-118764",
      "ids": [
       "CVE-2026-118764",
@@ -1283,6 +1358,7 @@
      "epss": 0.00409
     },
     {
+     "status": "affected",
      "id": "CVE-2026-54278",
      "ids": [
       "CVE-2026-54278",
@@ -1300,6 +1376,7 @@
      "epss": 0.00397
     },
     {
+     "status": "affected",
      "id": "CVE-2025-69226",
      "ids": [
       "CVE-2025-69226",
@@ -1317,6 +1394,7 @@
      "epss": 0.00394
     },
     {
+     "status": "affected",
      "id": "CVE-2026-34518",
      "ids": [
       "CVE-2026-34518",
@@ -1334,6 +1412,7 @@
      "epss": 0.00377
     },
     {
+     "status": "affected",
      "id": "CVE-2025-69230",
      "ids": [
       "CVE-2025-69230",
@@ -1351,6 +1430,7 @@
      "epss": 0.00375
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111750",
      "ids": [
       "CVE-2026-111750",
@@ -1368,6 +1448,7 @@
      "epss": 0.00359
     },
     {
+     "status": "affected",
      "id": "CVE-2026-34514",
      "ids": [
       "CVE-2026-34514",
@@ -1385,6 +1466,7 @@
      "epss": 0.00352
     },
     {
+     "status": "affected",
      "id": "CVE-2026-34519",
      "ids": [
       "CVE-2026-34519",
@@ -1402,6 +1484,7 @@
      "epss": 0.0035
     },
     {
+     "status": "affected",
      "id": "CVE-2026-34525",
      "ids": [
       "CVE-2026-34525",
@@ -1419,6 +1502,7 @@
      "epss": 0.00345
     },
     {
+     "status": "affected",
      "id": "CVE-2026-69244",
      "ids": [
       "CVE-2026-69244",
@@ -1436,6 +1520,7 @@
      "epss": 0.0034
     },
     {
+     "status": "affected",
      "id": "CVE-2026-106444",
      "ids": [
       "CVE-2026-106444",
@@ -1452,6 +1537,7 @@
      "epss": 0.00334
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140237",
      "ids": [
       "CVE-2026-140237",
@@ -1468,6 +1554,7 @@
      "epss": 0.00332
     },
     {
+     "status": "affected",
      "id": "CVE-2026-115754",
      "ids": [
       "CVE-2026-115754",
@@ -1485,6 +1572,7 @@
      "epss": 0.00324
     },
     {
+     "status": "affected",
      "id": "CVE-2026-54277",
      "ids": [
       "CVE-2026-54277",
@@ -1502,6 +1590,7 @@
      "epss": 0.00322
     },
     {
+     "status": "affected",
      "id": "CVE-2026-69243",
      "ids": [
       "CVE-2026-69243",
@@ -1519,6 +1608,7 @@
      "epss": 0.00316
     },
     {
+     "status": "affected",
      "id": "CVE-2026-137201",
      "ids": [
       "CVE-2026-137201",
@@ -1536,6 +1626,7 @@
      "epss": 0.0031
     },
     {
+     "status": "affected",
      "id": "CVE-2026-54274",
      "ids": [
       "CVE-2026-54274",
@@ -1553,6 +1644,7 @@
      "epss": 0.00305
     },
     {
+     "status": "affected",
      "id": "CVE-2026-59881",
      "ids": [
       "CVE-2026-59881",
@@ -1570,6 +1662,7 @@
      "epss": 0.00302
     },
     {
+     "status": "affected",
      "id": "CVE-2025-69225",
      "ids": [
       "CVE-2025-69225",
@@ -1587,6 +1680,7 @@
      "epss": 0.00302
     },
     {
+     "status": "affected",
      "id": "CVE-2026-110725",
      "ids": [
       "CVE-2026-110725",
@@ -1603,6 +1697,7 @@
      "epss": 0.00302
     },
     {
+     "status": "affected",
      "id": "CVE-2026-50269",
      "ids": [
       "CVE-2026-50269",
@@ -1620,6 +1715,7 @@
      "epss": 0.00301
     },
     {
+     "status": "affected",
      "id": "CVE-2026-110095",
      "ids": [
       "CVE-2026-110095",
@@ -1636,6 +1732,7 @@
      "epss": 0.00289
     },
     {
+     "status": "affected",
      "id": "CVE-2026-54280",
      "ids": [
       "CVE-2026-54280",
@@ -1653,6 +1750,7 @@
      "epss": 0.00281
     },
     {
+     "status": "affected",
      "id": "CVE-2026-19693",
      "ids": [
       "CVE-2026-19693",
@@ -1669,6 +1767,7 @@
      "epss": 0.0028
     },
     {
+     "status": "affected",
      "id": "CVE-2025-57665",
      "ids": [
       "CVE-2025-57665",
@@ -1685,6 +1784,7 @@
      "epss": 0.0028
     },
     {
+     "status": "affected",
      "id": "CVE-2026-54279",
      "ids": [
       "CVE-2026-54279",
@@ -1702,6 +1802,7 @@
      "epss": 0.00279
     },
     {
+     "status": "affected",
      "id": "CVE-2026-54273",
      "ids": [
       "CVE-2026-54273",
@@ -1719,6 +1820,7 @@
      "epss": 0.00279
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111748",
      "ids": [
       "CVE-2026-111748",
@@ -1736,6 +1838,7 @@
      "epss": 0.00278
     },
     {
+     "status": "affected",
      "id": "CVE-2026-54275",
      "ids": [
       "CVE-2026-54275",
@@ -1753,6 +1856,7 @@
      "epss": 0.00266
     },
     {
+     "status": "affected",
      "id": "CVE-2026-110180",
      "ids": [
       "CVE-2026-110180",
@@ -1769,6 +1873,7 @@
      "epss": 0.00255
     },
     {
+     "status": "affected",
      "id": "CVE-2026-110306",
      "ids": [
       "CVE-2026-110306",
@@ -1785,6 +1890,7 @@
      "epss": 0.0025
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111749",
      "ids": [
       "CVE-2026-111749",
@@ -1802,6 +1908,7 @@
      "epss": 0.00245
     },
     {
+     "status": "affected",
      "id": "CVE-2026-73231",
      "ids": [
       "CVE-2026-73231",
@@ -1818,6 +1925,7 @@
      "epss": 0.00217
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111063",
      "ids": [
       "CVE-2026-111063",
@@ -1835,6 +1943,7 @@
      "epss": 0.00189
     },
     {
+     "status": "affected",
      "id": "CVE-2026-34993",
      "ids": [
       "CVE-2026-34993",
@@ -1852,6 +1961,7 @@
      "epss": 0.00179
     },
     {
+     "status": "affected",
      "id": "CVE-2026-54276",
      "ids": [
       "CVE-2026-54276",
@@ -1869,6 +1979,7 @@
      "epss": 0.00178
     },
     {
+     "status": "affected",
      "id": "CVE-2026-4539",
      "ids": [
       "CVE-2026-4539",
@@ -1886,6 +1997,7 @@
      "epss": 0.00171
     },
     {
+     "status": "affected",
      "id": "CVE-2025-71176",
      "ids": [
       "CVE-2025-71176",
@@ -1904,6 +2016,7 @@
      "epss": 0.00165
     },
     {
+     "status": "affected",
      "id": "CVE-2026-47265",
      "ids": [
       "CVE-2026-47265",
@@ -1921,6 +2034,7 @@
      "epss": 0.0015
     },
     {
+     "status": "affected",
      "id": "GHSA-5c6j-r48x-rmvq",
      "ids": [
       "GHSA-5c6j-r48x-rmvq"
@@ -1936,6 +2050,7 @@
      "epss": null
     },
     {
+     "status": "affected",
      "id": "GHSA-xmj3-9gf7-h52w",
      "ids": [
       "GHSA-xmj3-9gf7-h52w"
@@ -1966,6 +2081,7 @@
    "exact": 1840,
    "vulnerabilities": [
     {
+     "status": "affected",
      "id": "CVE-2025-7783",
      "ids": [
       "CVE-2025-7783",
@@ -1982,6 +2098,7 @@
      "epss": 0.01888
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145164",
      "ids": [
       "CVE-2026-145164",
@@ -1999,6 +2116,7 @@
      "epss": 0.01498
     },
     {
+     "status": "affected",
      "id": "CVE-2026-48779",
      "ids": [
       "CVE-2026-48779",
@@ -2015,6 +2133,7 @@
      "epss": 0.01426
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145165",
      "ids": [
       "CVE-2026-145165",
@@ -2032,6 +2151,7 @@
      "epss": 0.01384
     },
     {
+     "status": "affected",
      "id": "CVE-2026-82854",
      "ids": [
       "CVE-2026-82854",
@@ -2048,6 +2168,7 @@
      "epss": 0.01369
     },
     {
+     "status": "affected",
      "id": "CVE-2026-12143",
      "ids": [
       "CVE-2026-12143",
@@ -2064,6 +2185,7 @@
      "epss": 0.01359
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140238",
      "ids": [
       "CVE-2026-140238",
@@ -2081,6 +2203,7 @@
      "epss": 0.01159
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145167",
      "ids": [
       "CVE-2026-145167",
@@ -2098,6 +2221,7 @@
      "epss": 0.01083
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145166",
      "ids": [
       "CVE-2026-145166",
@@ -2115,6 +2239,7 @@
      "epss": 0.01069
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145168",
      "ids": [
       "CVE-2026-145168",
@@ -2131,6 +2256,7 @@
      "epss": 0.01069
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140009",
      "ids": [
       "CVE-2026-140009",
@@ -2147,6 +2273,7 @@
      "epss": 0.00994
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140245",
      "ids": [
       "CVE-2026-140245",
@@ -2163,6 +2290,7 @@
      "epss": 0.00986
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145158",
      "ids": [
       "CVE-2026-145158",
@@ -2180,6 +2308,7 @@
      "epss": 0.00971
     },
     {
+     "status": "affected",
      "id": "CVE-2026-137058",
      "ids": [
       "CVE-2026-137058",
@@ -2196,23 +2325,7 @@
      "epss": 0.00957
     },
     {
-     "id": "CVE-2026-140247",
-     "ids": [
-      "CVE-2026-140247",
-      "GHSA-gvrf-jx37-rjv5"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-140249",
      "ids": [
       "CVE-2026-140249",
@@ -2229,39 +2342,7 @@
      "epss": 0.00929
     },
     {
-     "id": "CVE-2026-140244",
-     "ids": [
-      "CVE-2026-140244",
-      "GHSA-mhqm-9wj8-w7r4"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "id": "CVE-2026-140248",
-     "ids": [
-      "CVE-2026-140248",
-      "GHSA-6wwr-g865-f46r"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
-     "packages": [
-      "tar@7.5.24"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-140246",
      "ids": [
       "CVE-2026-140246",
@@ -2279,6 +2360,7 @@
      "epss": 0.00929
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140250",
      "ids": [
       "CVE-2026-140250",
@@ -2295,6 +2377,60 @@
      "epss": 0.00929
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-140248",
+     "ids": [
+      "CVE-2026-140248",
+      "GHSA-6wwr-g865-f46r"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+     "packages": [
+      "tar@7.5.24"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140247",
+     "ids": [
+      "CVE-2026-140247",
+      "GHSA-gvrf-jx37-rjv5"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140244",
+     "ids": [
+      "CVE-2026-140244",
+      "GHSA-mhqm-9wj8-w7r4"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-26278",
      "ids": [
       "CVE-2026-26278",
@@ -2312,6 +2448,7 @@
      "epss": 0.00923
     },
     {
+     "status": "affected",
      "id": "CVE-2026-141469",
      "ids": [
       "CVE-2026-141469",
@@ -2329,6 +2466,7 @@
      "epss": 0.00912
     },
     {
+     "status": "affected",
      "id": "CVE-2026-82853",
      "ids": [
       "CVE-2026-82853",
@@ -2345,6 +2483,7 @@
      "epss": 0.00888
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140230",
      "ids": [
       "CVE-2026-140230",
@@ -2362,6 +2501,7 @@
      "epss": 0.00877
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144616",
      "ids": [
       "CVE-2026-144616",
@@ -2378,23 +2518,7 @@
      "epss": 0.00869
     },
     {
-     "id": "CVE-2026-140240",
-     "ids": [
-      "CVE-2026-140240",
-      "GHSA-7c32-79xj-j3jp"
-     ],
-     "severity": "high",
-     "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
-     "kev": null,
-     "epss": 0.00854
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-140229",
      "ids": [
       "CVE-2026-140229",
@@ -2412,6 +2536,25 @@
      "epss": 0.00854
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-140240",
+     "ids": [
+      "CVE-2026-140240",
+      "GHSA-7c32-79xj-j3jp"
+     ],
+     "severity": "high",
+     "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-141400",
      "ids": [
       "CVE-2026-141400",
@@ -2428,6 +2571,7 @@
      "epss": 0.00844
     },
     {
+     "status": "affected",
      "id": "CVE-2026-137196",
      "ids": [
       "CVE-2026-137196",
@@ -2444,6 +2588,7 @@
      "epss": 0.00835
     },
     {
+     "status": "affected",
      "id": "CVE-2026-25128",
      "ids": [
       "CVE-2026-25128",
@@ -2460,6 +2605,7 @@
      "epss": 0.0083
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140118",
      "ids": [
       "CVE-2026-140118",
@@ -2477,22 +2623,7 @@
      "epss": 0.00826
     },
     {
-     "id": "CVE-2026-140241",
-     "ids": [
-      "CVE-2026-140241",
-      "GHSA-72fp-85cc-g945"
-     ],
-     "severity": "high",
-     "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
-     "packages": [
-      "tar@7.5.24"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-72fp-85cc-g945",
-     "kev": null,
-     "epss": 0.00826
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-140235",
      "ids": [
       "CVE-2026-140235",
@@ -2509,6 +2640,7 @@
      "epss": 0.00826
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140119",
      "ids": [
       "CVE-2026-140119",
@@ -2526,6 +2658,24 @@
      "epss": 0.00826
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-140241",
+     "ids": [
+      "CVE-2026-140241",
+      "GHSA-72fp-85cc-g945"
+     ],
+     "severity": "high",
+     "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+     "packages": [
+      "tar@7.5.24"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-72fp-85cc-g945",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-141399",
      "ids": [
       "CVE-2026-141399",
@@ -2542,6 +2692,7 @@
      "epss": 0.00738
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140236",
      "ids": [
       "CVE-2026-140236",
@@ -2559,6 +2710,7 @@
      "epss": 0.00734
     },
     {
+     "status": "affected",
      "id": "CVE-2026-39244",
      "ids": [
       "CVE-2026-39244",
@@ -2575,23 +2727,7 @@
      "epss": 0.00718
     },
     {
-     "id": "CVE-2026-140231",
-     "ids": [
-      "CVE-2026-140231",
-      "GHSA-9hmx-4f52-v64x"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
-     "kev": null,
-     "epss": 0.00691
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-140234",
      "ids": [
       "CVE-2026-140234",
@@ -2609,6 +2745,25 @@
      "epss": 0.00691
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-140231",
+     "ids": [
+      "CVE-2026-140231",
+      "GHSA-9hmx-4f52-v64x"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-82417",
      "ids": [
       "CVE-2026-82417",
@@ -2625,6 +2780,7 @@
      "epss": 0.00686
     },
     {
+     "status": "affected",
      "id": "CVE-2026-2391",
      "ids": [
       "CVE-2026-2391",
@@ -2641,6 +2797,7 @@
      "epss": 0.0067
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140252",
      "ids": [
       "CVE-2026-140252",
@@ -2657,6 +2814,7 @@
      "epss": 0.00659
     },
     {
+     "status": "affected",
      "id": "CVE-2026-141401",
      "ids": [
       "CVE-2026-141401",
@@ -2673,6 +2831,7 @@
      "epss": 0.00653
     },
     {
+     "status": "affected",
      "id": "CVE-2026-33036",
      "ids": [
       "CVE-2026-33036",
@@ -2690,6 +2849,7 @@
      "epss": 0.00645
     },
     {
+     "status": "affected",
      "id": "CVE-2026-133245",
      "ids": [
       "CVE-2026-133245",
@@ -2706,6 +2866,7 @@
      "epss": 0.00637
     },
     {
+     "status": "affected",
      "id": "CVE-2026-23745",
      "ids": [
       "CVE-2026-23745",
@@ -2722,6 +2883,7 @@
      "epss": 0.00629
     },
     {
+     "status": "affected",
      "id": "CVE-2026-110816",
      "ids": [
       "CVE-2026-110816",
@@ -2738,6 +2900,7 @@
      "epss": 0.00618
     },
     {
+     "status": "affected",
      "id": "CVE-2026-59887",
      "ids": [
       "CVE-2026-59887",
@@ -2754,6 +2917,7 @@
      "epss": 0.00611
     },
     {
+     "status": "affected",
      "id": "CVE-2026-24842",
      "ids": [
       "CVE-2026-24842",
@@ -2770,6 +2934,7 @@
      "epss": 0.00608
     },
     {
+     "status": "affected",
      "id": "CVE-2025-15284",
      "ids": [
       "CVE-2025-15284",
@@ -2786,6 +2951,7 @@
      "epss": 0.00599
     },
     {
+     "status": "affected",
      "id": "CVE-2026-59873",
      "ids": [
       "CVE-2026-59873",
@@ -2802,6 +2968,7 @@
      "epss": 0.00582
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140251",
      "ids": [
       "CVE-2026-140251",
@@ -2818,6 +2985,7 @@
      "epss": 0.00579
     },
     {
+     "status": "affected",
      "id": "CVE-2026-63376",
      "ids": [
       "CVE-2026-63376",
@@ -2834,6 +3002,7 @@
      "epss": 0.00568
     },
     {
+     "status": "affected",
      "id": "CVE-2026-139876",
      "ids": [
       "CVE-2026-139876",
@@ -2850,6 +3019,7 @@
      "epss": 0.00563
     },
     {
+     "status": "affected",
      "id": "CVE-2025-69873",
      "ids": [
       "CVE-2025-69873",
@@ -2866,6 +3036,7 @@
      "epss": 0.00539
     },
     {
+     "status": "affected",
      "id": "CVE-2026-92596",
      "ids": [
       "CVE-2026-92596",
@@ -2882,6 +3053,7 @@
      "epss": 0.00535
     },
     {
+     "status": "affected",
      "id": "CVE-2026-27942",
      "ids": [
       "CVE-2026-27942",
@@ -2899,6 +3071,7 @@
      "epss": 0.00535
     },
     {
+     "status": "affected",
      "id": "CVE-2026-25896",
      "ids": [
       "CVE-2026-25896",
@@ -2916,6 +3089,7 @@
      "epss": 0.0052
     },
     {
+     "status": "affected",
      "id": "CVE-2026-33349",
      "ids": [
       "CVE-2026-33349",
@@ -2933,6 +3107,7 @@
      "epss": 0.00513
     },
     {
+     "status": "affected",
      "id": "CVE-2026-114142",
      "ids": [
       "CVE-2026-114142",
@@ -2949,6 +3124,7 @@
      "epss": 0.00511
     },
     {
+     "status": "affected",
      "id": "CVE-2026-29786",
      "ids": [
       "CVE-2026-29786",
@@ -2965,6 +3141,7 @@
      "epss": 0.00504
     },
     {
+     "status": "affected",
      "id": "CVE-2026-77301",
      "ids": [
       "CVE-2026-77301",
@@ -2981,6 +3158,7 @@
      "epss": 0.00503
     },
     {
+     "status": "affected",
      "id": "CVE-2026-48801",
      "ids": [
       "CVE-2026-48801",
@@ -2997,6 +3175,7 @@
      "epss": 0.00488
     },
     {
+     "status": "affected",
      "id": "CVE-2026-8723",
      "ids": [
       "CVE-2026-8723",
@@ -3013,22 +3192,7 @@
      "epss": 0.00484
     },
     {
-     "id": "CVE-2026-114143",
-     "ids": [
-      "CVE-2026-114143",
-      "GHSA-9j65-hcg3-gc64"
-     ],
-     "severity": "high",
-     "summary": "toml-node: Quadratic-complexity DoS via long dotted keys or table paths in toml.parse()",
-     "packages": [
-      "toml@3.0.0"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9j65-hcg3-gc64",
-     "kev": null,
-     "epss": 0.00473
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-114141",
      "ids": [
       "CVE-2026-114141",
@@ -3045,6 +3209,24 @@
      "epss": 0.00473
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-114143",
+     "ids": [
+      "CVE-2026-114143",
+      "GHSA-9j65-hcg3-gc64"
+     ],
+     "severity": "high",
+     "summary": "toml-node: Quadratic-complexity DoS via long dotted keys or table paths in toml.parse()",
+     "packages": [
+      "toml@3.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9j65-hcg3-gc64",
+     "kev": null,
+     "epss": 0.00473
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-114144",
      "ids": [
       "CVE-2026-114144",
@@ -3061,6 +3243,7 @@
      "epss": 0.00466
     },
     {
+     "status": "affected",
      "id": "CVE-2026-118773",
      "ids": [
       "CVE-2026-118773",
@@ -3078,6 +3261,7 @@
      "epss": 0.00465
     },
     {
+     "status": "affected",
      "id": "CVE-2026-114102",
      "ids": [
       "CVE-2026-114102",
@@ -3094,6 +3278,7 @@
      "epss": 0.00455
     },
     {
+     "status": "affected",
      "id": "CVE-2026-73566",
      "ids": [
       "CVE-2026-73566",
@@ -3110,6 +3295,7 @@
      "epss": 0.00451
     },
     {
+     "status": "affected",
      "id": "CVE-2026-126066",
      "ids": [
       "CVE-2026-126066",
@@ -3127,6 +3313,7 @@
      "epss": 0.0044
     },
     {
+     "status": "affected",
      "id": "CVE-2026-41907",
      "ids": [
       "CVE-2026-41907",
@@ -3146,6 +3333,7 @@
      "epss": 0.00439
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140239",
      "ids": [
       "CVE-2026-140239",
@@ -3163,6 +3351,7 @@
      "epss": 0.00438
     },
     {
+     "status": "affected",
      "id": "CVE-2026-59874",
      "ids": [
       "CVE-2026-59874",
@@ -3179,6 +3368,7 @@
      "epss": 0.00434
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140006",
      "ids": [
       "CVE-2026-140006",
@@ -3196,6 +3386,7 @@
      "epss": 0.0043
     },
     {
+     "status": "affected",
      "id": "CVE-2026-59871",
      "ids": [
       "CVE-2026-59871",
@@ -3212,6 +3403,7 @@
      "epss": 0.00425
     },
     {
+     "status": "affected",
      "id": "CVE-2026-118764",
      "ids": [
       "CVE-2026-118764",
@@ -3229,6 +3421,7 @@
      "epss": 0.00409
     },
     {
+     "status": "affected",
      "id": "CVE-2026-114103",
      "ids": [
       "CVE-2026-114103",
@@ -3245,6 +3438,7 @@
      "epss": 0.00404
     },
     {
+     "status": "affected",
      "id": "CVE-2026-92000",
      "ids": [
       "CVE-2026-92000",
@@ -3261,6 +3455,7 @@
      "epss": 0.00388
     },
     {
+     "status": "affected",
      "id": "CVE-2026-110871",
      "ids": [
       "CVE-2026-110871",
@@ -3277,6 +3472,7 @@
      "epss": 0.00381
     },
     {
+     "status": "affected",
      "id": "CVE-2026-118663",
      "ids": [
       "CVE-2026-118663",
@@ -3293,6 +3489,7 @@
      "epss": 0.00373
     },
     {
+     "status": "affected",
      "id": "CVE-2026-110869",
      "ids": [
       "CVE-2026-110869",
@@ -3309,6 +3506,7 @@
      "epss": 0.00367
     },
     {
+     "status": "affected",
      "id": "CVE-2026-40190",
      "ids": [
       "CVE-2026-40190",
@@ -3325,6 +3523,7 @@
      "epss": 0.00364
     },
     {
+     "status": "affected",
      "id": "CVE-2026-128080",
      "ids": [
       "CVE-2026-128080",
@@ -3341,6 +3540,7 @@
      "epss": 0.00363
     },
     {
+     "status": "affected",
      "id": "CVE-2026-126835",
      "ids": [
       "CVE-2026-126835",
@@ -3357,6 +3557,7 @@
      "epss": 0.00355
     },
     {
+     "status": "affected",
      "id": "CVE-2026-110872",
      "ids": [
       "CVE-2026-110872",
@@ -3373,6 +3574,7 @@
      "epss": 0.00355
     },
     {
+     "status": "affected",
      "id": "CVE-2026-109461",
      "ids": [
       "CVE-2026-109461",
@@ -3389,6 +3591,7 @@
      "epss": 0.00354
     },
     {
+     "status": "affected",
      "id": "CVE-2026-77465",
      "ids": [
       "CVE-2026-77465",
@@ -3405,6 +3608,7 @@
      "epss": 0.00354
     },
     {
+     "status": "affected",
      "id": "CVE-2026-59875",
      "ids": [
       "CVE-2026-59875",
@@ -3421,6 +3625,7 @@
      "epss": 0.00354
     },
     {
+     "status": "affected",
      "id": "CVE-2026-100700",
      "ids": [
       "CVE-2026-100700",
@@ -3437,6 +3642,7 @@
      "epss": 0.00337
     },
     {
+     "status": "affected",
      "id": "CVE-2026-121424",
      "ids": [
       "CVE-2026-121424",
@@ -3453,6 +3659,7 @@
      "epss": 0.00337
     },
     {
+     "status": "affected",
      "id": "CVE-2026-140237",
      "ids": [
       "CVE-2026-140237",
@@ -3469,6 +3676,7 @@
      "epss": 0.00332
     },
     {
+     "status": "affected",
      "id": "CVE-2026-114104",
      "ids": [
       "CVE-2026-114104",
@@ -3485,6 +3693,7 @@
      "epss": 0.00331
     },
     {
+     "status": "affected",
      "id": "CVE-2026-26960",
      "ids": [
       "CVE-2026-26960",
@@ -3501,6 +3710,7 @@
      "epss": 0.00324
     },
     {
+     "status": "affected",
      "id": "CVE-2026-92598",
      "ids": [
       "CVE-2026-92598",
@@ -3517,22 +3727,7 @@
      "epss": 0.00321
     },
     {
-     "id": "CVE-2026-23950",
-     "ids": [
-      "CVE-2026-23950",
-      "GHSA-r6q2-hw4h-h46w"
-     ],
-     "severity": "high",
-     "summary": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
-     "packages": [
-      "tar@6.2.1"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-r6q2-hw4h-h46w",
-     "kev": null,
-     "epss": 0.00283
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-31802",
      "ids": [
       "CVE-2026-31802",
@@ -3549,6 +3744,24 @@
      "epss": 0.00283
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-23950",
+     "ids": [
+      "CVE-2026-23950",
+      "GHSA-r6q2-hw4h-h46w"
+     ],
+     "severity": "high",
+     "summary": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
+     "packages": [
+      "tar@6.2.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r6q2-hw4h-h46w",
+     "kev": null,
+     "epss": 0.00283
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-121425",
      "ids": [
       "CVE-2026-121425",
@@ -3565,6 +3778,7 @@
      "epss": 0.00277
     },
     {
+     "status": "affected",
      "id": "CVE-2026-121426",
      "ids": [
       "CVE-2026-121426",
@@ -3581,6 +3795,7 @@
      "epss": 0.00277
     },
     {
+     "status": "affected",
      "id": "CVE-2026-110870",
      "ids": [
       "CVE-2026-110870",
@@ -3597,6 +3812,7 @@
      "epss": 0.00266
     },
     {
+     "status": "affected",
      "id": "CVE-2026-92597",
      "ids": [
       "CVE-2026-92597",
@@ -3613,6 +3829,7 @@
      "epss": 0.00256
     },
     {
+     "status": "affected",
      "id": "CVE-2026-82659",
      "ids": [
       "CVE-2026-82659",
@@ -3629,6 +3846,7 @@
      "epss": 0.00254
     },
     {
+     "status": "affected",
      "id": "CVE-2026-41650",
      "ids": [
       "CVE-2026-41650",
@@ -3646,6 +3864,7 @@
      "epss": 0.00253
     },
     {
+     "status": "affected",
      "id": "CVE-2026-41182",
      "ids": [
       "CVE-2026-41182",
@@ -3663,6 +3882,7 @@
      "epss": 0.00251
     },
     {
+     "status": "affected",
      "id": "CVE-2026-100702",
      "ids": [
       "CVE-2026-100702",
@@ -3679,6 +3899,7 @@
      "epss": 0.0025
     },
     {
+     "status": "affected",
      "id": "CVE-2026-126837",
      "ids": [
       "CVE-2026-126837",
@@ -3695,6 +3916,7 @@
      "epss": 0.00242
     },
     {
+     "status": "affected",
      "id": "CVE-2026-92595",
      "ids": [
       "CVE-2026-92595",
@@ -3711,6 +3933,7 @@
      "epss": 0.00236
     },
     {
+     "status": "affected",
      "id": "CVE-2026-82661",
      "ids": [
       "CVE-2026-82661",
@@ -3727,6 +3950,7 @@
      "epss": 0.00232
     },
     {
+     "status": "affected",
      "id": "CVE-2026-82660",
      "ids": [
       "CVE-2026-82660",
@@ -3743,6 +3967,7 @@
      "epss": 0.00231
     },
     {
+     "status": "affected",
      "id": "CVE-2026-45134",
      "ids": [
       "CVE-2026-45134",
@@ -3762,6 +3987,7 @@
      "epss": 0.00207
     },
     {
+     "status": "affected",
      "id": "CVE-2026-102282",
      "ids": [
       "CVE-2026-102282",
@@ -3778,6 +4004,7 @@
      "epss": 0.00199
     },
     {
+     "status": "affected",
      "id": "CVE-2026-53655",
      "ids": [
       "CVE-2026-53655",
@@ -3794,6 +4021,7 @@
      "epss": 0.00155
     },
     {
+     "status": "affected",
      "id": "CVE-2026-82662",
      "ids": [
       "CVE-2026-82662",
@@ -3810,6 +4038,7 @@
      "epss": 0.00153
     },
     {
+     "status": "affected",
      "id": "CVE-2026-76845",
      "ids": [
       "CVE-2026-76845",
@@ -3826,6 +4055,7 @@
      "epss": 0.00132
     },
     {
+     "status": "affected",
      "id": "CVE-2026-3449",
      "ids": [
       "CVE-2026-3449",
@@ -3842,6 +4072,7 @@
      "epss": 0.00131
     },
     {
+     "status": "affected",
      "id": "CVE-2026-100701",
      "ids": [
       "CVE-2026-100701",
@@ -3858,6 +4089,7 @@
      "epss": 0.00114
     },
     {
+     "status": "affected",
      "id": "CVE-2023-54404",
      "ids": [
       "CVE-2023-54404",

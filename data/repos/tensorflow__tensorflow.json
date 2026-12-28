@@ -12,24 +12,25 @@
  "parts": {
   "vulnerabilities": 0,
   "exploitation": 0,
-  "practices": 13.6,
+  "practices": 16.5,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
- "scanned": "2026-12-28T17:22Z",
+ "scanned": "2026-12-28T17:28Z",
  "errors": [],
  "info": {
   "full_name": "tensorflow/tensorflow",
   "stars": 200410,
   "archived": false,
-  "last_commit": "2026-12-28T16:50:53Z",
+  "last_commit": "2026-12-28T17:22:40Z",
   "days_since_commit": 0
  },
  "scorecard": {
   "date": "2026-12-28",
   "score": 8,
+  "source": "published",
   "checks": {
    "Maintained": 10,
    "Code-Review": 8,
@@ -58,12 +59,12 @@
  "release_version": "2.22.1",
  "views": {
   "repo": {
-   "score": 9,
+   "score": 10,
    "band": "Low",
    "parts": {
     "vulnerabilities": 17,
     "exploitation": 1.6,
-    "practices": 13.6,
+    "practices": 16.5,
     "maintenance": 0
    },
    "confidence": "Medium",
@@ -71,6 +72,7 @@
    "exact": 99,
    "vulnerabilities": [
     {
+     "status": "affected",
      "id": "CVE-2025-69534",
      "ids": [
       "CVE-2025-69534",
@@ -88,6 +90,7 @@
      "epss": 0.00847
     },
     {
+     "status": "affected",
      "id": "CVE-2026-59890",
      "ids": [
       "BIT-setuptools-2026-59890",
@@ -106,6 +109,7 @@
      "epss": 0.0053
     },
     {
+     "status": "affected",
      "id": "CVE-2026-137940",
      "ids": [
       "CVE-2026-137940",
@@ -122,6 +126,7 @@
      "epss": 0.00235
     },
     {
+     "status": "affected",
      "id": "GHSA-xmj3-9gf7-h52w",
      "ids": [
       "GHSA-xmj3-9gf7-h52w"
@@ -144,7 +149,7 @@
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 13.6,
+    "practices": 16.5,
     "maintenance": 0
    },
    "confidence": "High",

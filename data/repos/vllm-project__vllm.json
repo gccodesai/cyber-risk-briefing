@@ -3,22 +3,22 @@
  "repo": "vllm-project/vllm",
  "group": "Model building and serving",
  "basis": "release",
- "score": 3,
+ "score": 10,
  "range": [
-  3,
-  23
+  10,
+  10
  ],
  "band": "Low",
  "parts": {
   "vulnerabilities": 7,
   "exploitation": 0.8,
-  "practices": null,
+  "practices": 37.7,
   "maintenance": 0
  },
  "confidence": "High",
- "confidence_points": 80,
+ "confidence_points": 100,
  "exact_share": 1.0,
- "scanned": "2026-12-28T17:22Z",
+ "scanned": "2026-12-28T17:28Z",
  "errors": [],
  "info": {
   "full_name": "vllm-project/vllm",
@@ -27,7 +27,26 @@
   "last_commit": "2026-12-28T16:56:07Z",
   "days_since_commit": 0
  },
- "scorecard": null,
+ "scorecard": {
+  "date": "2026-12-28",
+  "score": 6.2,
+  "source": "own run",
+  "checks": {
+   "Binary-Artifacts": 10,
+   "Branch-Protection": 3,
+   "CII-Best-Practices": 5,
+   "Code-Review": 10,
+   "Dangerous-Workflow": 10,
+   "Fuzzing": 0,
+   "License": 10,
+   "Packaging": 10,
+   "Pinned-Dependencies": 1,
+   "SAST": 0,
+   "Security-Policy": 10,
+   "Signed-Releases": 0,
+   "Token-Permissions": 9
+  }
+ },
  "installs": {
   "type": "pypi",
   "name": "vllm"
@@ -35,19 +54,20 @@
  "release_version": "0.36.0",
  "views": {
   "repo": {
-   "score": 51,
-   "band": "High",
+   "score": 49,
+   "band": "Moderate",
    "parts": {
     "vulnerabilities": 100,
     "exploitation": 20.6,
-    "practices": null,
+    "practices": 37.7,
     "maintenance": 0
    },
-   "confidence": "Medium",
+   "confidence": "High",
    "dependencies": 1463,
    "exact": 1359,
    "vulnerabilities": [
     {
+     "status": "affected",
      "id": "CVE-2026-120506",
      "ids": [
       "CVE-2026-120506",
@@ -66,6 +86,7 @@
      "epss": 0.02037
     },
     {
+     "status": "affected",
      "id": "CVE-2026-141598",
      "ids": [
       "CVE-2026-141598",
@@ -82,6 +103,7 @@
      "epss": 0.00911
     },
     {
+     "status": "affected",
      "id": "CVE-2024-35515",
      "ids": [
       "CVE-2024-35515",
@@ -99,6 +121,7 @@
      "epss": 0.00893
     },
     {
+     "status": "affected",
      "id": "CVE-2026-132276",
      "ids": [
       "CVE-2026-132276",
@@ -115,6 +138,7 @@
      "epss": 0.00881
     },
     {
+     "status": "affected",
      "id": "CVE-2026-126195",
      "ids": [
       "CVE-2026-126195",
@@ -131,6 +155,7 @@
      "epss": 0.00854
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111182",
      "ids": [
       "CVE-2026-111182",
@@ -149,6 +174,7 @@
      "epss": 0.00728
     },
     {
+     "status": "affected",
      "id": "CVE-2026-128089",
      "ids": [
       "CVE-2026-128089",
@@ -166,54 +192,7 @@
      "epss": 0.0055
     },
     {
-     "id": "CVE-2026-119195",
-     "ids": [
-      "CVE-2026-119195",
-      "GHSA-9m75-vc3g-4x39"
-     ],
-     "severity": "high",
-     "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
-     "packages": [
-      "pyasn1@0.6.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9m75-vc3g-4x39",
-     "kev": null,
-     "epss": 0.0055
-    },
-    {
-     "id": "CVE-2026-119197",
-     "ids": [
-      "CVE-2026-119197",
-      "GHSA-mm57-4v3p-rchx"
-     ],
-     "severity": "high",
-     "summary": "pyasn1 has quadratic-complexity denial of service in binary REAL decoding",
-     "packages": [
-      "pyasn1@0.6.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-mm57-4v3p-rchx",
-     "kev": null,
-     "epss": 0.0055
-    },
-    {
-     "id": "CVE-2026-119196",
-     "ids": [
-      "CVE-2026-119196",
-      "GHSA-2qm8-x737-gmw5"
-     ],
-     "severity": "high",
-     "summary": "pyasn1 has quadratic CPU consumption in constructed BIT STRING decoding",
-     "packages": [
-      "pyasn1@0.6.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-2qm8-x737-gmw5",
-     "kev": null,
-     "epss": 0.0055
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-119194",
      "ids": [
       "CVE-2026-119194",
@@ -230,6 +209,58 @@
      "epss": 0.0055
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-119195",
+     "ids": [
+      "CVE-2026-119195",
+      "GHSA-9m75-vc3g-4x39"
+     ],
+     "severity": "high",
+     "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
+     "packages": [
+      "pyasn1@0.6.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9m75-vc3g-4x39",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-119196",
+     "ids": [
+      "CVE-2026-119196",
+      "GHSA-2qm8-x737-gmw5"
+     ],
+     "severity": "high",
+     "summary": "pyasn1 has quadratic CPU consumption in constructed BIT STRING decoding",
+     "packages": [
+      "pyasn1@0.6.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2qm8-x737-gmw5",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-119197",
+     "ids": [
+      "CVE-2026-119197",
+      "GHSA-mm57-4v3p-rchx"
+     ],
+     "severity": "high",
+     "summary": "pyasn1 has quadratic-complexity denial of service in binary REAL decoding",
+     "packages": [
+      "pyasn1@0.6.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mm57-4v3p-rchx",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-114613",
      "ids": [
       "CVE-2026-114613",
@@ -246,6 +277,7 @@
      "epss": 0.00543
     },
     {
+     "status": "affected",
      "id": "CVE-2026-59890",
      "ids": [
       "BIT-setuptools-2026-59890",
@@ -266,6 +298,7 @@
      "epss": 0.0053
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111943",
      "ids": [
       "BIT-golang-2026-111943",
@@ -286,6 +319,7 @@
      "epss": 0.00501
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111186",
      "ids": [
       "CVE-2026-111186",
@@ -303,6 +337,7 @@
      "epss": 0.00487
     },
     {
+     "status": "affected",
      "id": "CVE-2026-114605",
      "ids": [
       "CVE-2026-114605",
@@ -320,6 +355,7 @@
      "epss": 0.00481
     },
     {
+     "status": "affected",
      "id": "CVE-2026-125651",
      "ids": [
       "CVE-2026-125651",
@@ -337,6 +373,7 @@
      "epss": 0.0048
     },
     {
+     "status": "affected",
      "id": "CVE-2026-104851",
      "ids": [
       "CVE-2026-104851",
@@ -355,22 +392,7 @@
      "epss": 0.00475
     },
     {
-     "id": "CVE-2026-115927",
-     "ids": [
-      "CVE-2026-115927",
-      "GHSA-r4j5-9xpp-3985"
-     ],
-     "severity": "medium",
-     "summary": "Tornado: Event loop blocking and excess memory use from chunked bodies with many small chunks",
-     "packages": [
-      "tornado@6.5.10"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-r4j5-9xpp-3985",
-     "kev": null,
-     "epss": 0.00469
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-116577",
      "ids": [
       "CVE-2026-116577",
@@ -387,6 +409,24 @@
      "epss": 0.00469
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-115927",
+     "ids": [
+      "CVE-2026-115927",
+      "GHSA-r4j5-9xpp-3985"
+     ],
+     "severity": "medium",
+     "summary": "Tornado: Event loop blocking and excess memory use from chunked bodies with many small chunks",
+     "packages": [
+      "tornado@6.5.10"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r4j5-9xpp-3985",
+     "kev": null,
+     "epss": 0.00469
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-116578",
      "ids": [
       "CVE-2026-116578",
@@ -403,6 +443,7 @@
      "epss": 0.00454
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111189",
      "ids": [
       "CVE-2026-111189",
@@ -421,6 +462,7 @@
      "epss": 0.00434
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144404",
      "ids": [
       "CVE-2026-144404",
@@ -437,22 +479,7 @@
      "epss": 0.00308
     },
     {
-     "id": "CVE-2026-144349",
-     "ids": [
-      "CVE-2026-144349",
-      "GHSA-jcf5-mpj4-xfg8"
-     ],
-     "severity": "medium",
-     "summary": "filelock: ReadWriteLock can remove unrelated empty directories",
-     "packages": [
-      "filelock@4.2.6"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-jcf5-mpj4-xfg8",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-144340",
      "ids": [
       "CVE-2026-144340",
@@ -469,22 +496,24 @@
      "epss": 0.00277
     },
     {
-     "id": "CVE-2026-144387",
+     "status": "affected",
+     "id": "CVE-2026-144349",
      "ids": [
-      "CVE-2026-144387",
-      "GHSA-j77v-qg7h-37qr"
+      "CVE-2026-144349",
+      "GHSA-jcf5-mpj4-xfg8"
      ],
-     "severity": "low",
-     "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+     "severity": "medium",
+     "summary": "filelock: ReadWriteLock can remove unrelated empty directories",
      "packages": [
       "filelock@4.2.6"
      ],
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
+     "url": "https://osv.dev/vulnerability/GHSA-jcf5-mpj4-xfg8",
      "kev": null,
      "epss": 0.00277
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144336",
      "ids": [
       "CVE-2026-144336",
@@ -501,6 +530,24 @@
      "epss": 0.00277
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-144387",
+     "ids": [
+      "CVE-2026-144387",
+      "GHSA-j77v-qg7h-37qr"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+     "packages": [
+      "filelock@4.2.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-144333",
      "ids": [
       "CVE-2026-144333",
@@ -517,6 +564,7 @@
      "epss": 0.00277
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144338",
      "ids": [
       "CVE-2026-144338",
@@ -533,22 +581,7 @@
      "epss": 0.00277
     },
     {
-     "id": "CVE-2026-144339",
-     "ids": [
-      "CVE-2026-144339",
-      "GHSA-57mc-wxv7-332q"
-     ],
-     "severity": "low",
-     "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
-     "packages": [
-      "filelock@4.2.6"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
-     "kev": null,
-     "epss": 0.0027
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-144383",
      "ids": [
       "CVE-2026-144383",
@@ -565,22 +598,24 @@
      "epss": 0.0027
     },
     {
-     "id": "CVE-2026-144334",
+     "status": "affected",
+     "id": "CVE-2026-144339",
      "ids": [
-      "CVE-2026-144334",
-      "GHSA-fmp2-7mgr-gp5h"
+      "CVE-2026-144339",
+      "GHSA-57mc-wxv7-332q"
      ],
-     "severity": "medium",
-     "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+     "severity": "low",
+     "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
      "packages": [
       "filelock@4.2.6"
      ],
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+     "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
      "kev": null,
-     "epss": 0.00268
+     "epss": 0.0027
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144335",
      "ids": [
       "CVE-2026-144335",
@@ -597,6 +632,24 @@
      "epss": 0.00268
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-144334",
+     "ids": [
+      "CVE-2026-144334",
+      "GHSA-fmp2-7mgr-gp5h"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+     "packages": [
+      "filelock@4.2.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+     "kev": null,
+     "epss": 0.00268
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-144388",
      "ids": [
       "CVE-2026-144388",
@@ -613,6 +666,7 @@
      "epss": 0.00264
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144342",
      "ids": [
       "CVE-2026-144342",
@@ -629,6 +683,7 @@
      "epss": 0.00261
     },
     {
+     "status": "affected",
      "id": "CVE-2026-123611",
      "ids": [
       "CVE-2026-123611",
@@ -646,6 +701,7 @@
      "epss": 0.00248
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144353",
      "ids": [
       "CVE-2026-144353",
@@ -662,6 +718,7 @@
      "epss": 0.00246
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144381",
      "ids": [
       "CVE-2026-144381",
@@ -678,6 +735,7 @@
      "epss": 0.0024
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144382",
      "ids": [
       "CVE-2026-144382",
@@ -694,6 +752,7 @@
      "epss": 0.00237
     },
     {
+     "status": "affected",
      "id": "CVE-2026-137940",
      "ids": [
       "CVE-2026-137940",
@@ -710,6 +769,7 @@
      "epss": 0.00235
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144403",
      "ids": [
       "CVE-2026-144403",
@@ -726,6 +786,7 @@
      "epss": 0.0023
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144393",
      "ids": [
       "CVE-2026-144393",
@@ -742,6 +803,7 @@
      "epss": 0.0023
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144391",
      "ids": [
       "CVE-2026-144391",
@@ -758,6 +820,7 @@
      "epss": 0.00229
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144392",
      "ids": [
       "CVE-2026-144392",
@@ -774,6 +837,7 @@
      "epss": 0.00222
     },
     {
+     "status": "affected",
      "id": "CVE-2026-126347",
      "ids": [
       "CVE-2026-126347",
@@ -790,6 +854,7 @@
      "epss": 0.00221
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144394",
      "ids": [
       "CVE-2026-144394",
@@ -806,6 +871,7 @@
      "epss": 0.0022
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144405",
      "ids": [
       "CVE-2026-144405",
@@ -822,6 +888,7 @@
      "epss": 0.0021
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144389",
      "ids": [
       "CVE-2026-144389",
@@ -838,22 +905,7 @@
      "epss": 0.00209
     },
     {
-     "id": "CVE-2026-144384",
-     "ids": [
-      "CVE-2026-144384",
-      "GHSA-h4mc-mqxc-5vrm"
-     ],
-     "severity": "low",
-     "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
-     "packages": [
-      "filelock@4.2.6"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm",
-     "kev": null,
-     "epss": 0.00205
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-144386",
      "ids": [
       "CVE-2026-144386",
@@ -870,22 +922,24 @@
      "epss": 0.00205
     },
     {
-     "id": "CVE-2026-144385",
+     "status": "affected",
+     "id": "CVE-2026-144384",
      "ids": [
-      "CVE-2026-144385",
-      "GHSA-vggp-mrgc-7g8j"
+      "CVE-2026-144384",
+      "GHSA-h4mc-mqxc-5vrm"
      ],
      "severity": "low",
-     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+     "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
      "packages": [
       "filelock@4.2.6"
      ],
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
+     "url": "https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm",
      "kev": null,
-     "epss": 0.00204
+     "epss": 0.00205
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144351",
      "ids": [
       "CVE-2026-144351",
@@ -902,6 +956,7 @@
      "epss": 0.00204
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144352",
      "ids": [
       "CVE-2026-144352",
@@ -918,6 +973,24 @@
      "epss": 0.00204
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-144385",
+     "ids": [
+      "CVE-2026-144385",
+      "GHSA-vggp-mrgc-7g8j"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+     "packages": [
+      "filelock@4.2.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-123610",
      "ids": [
       "CVE-2026-123610",
@@ -935,6 +1008,7 @@
      "epss": 0.00204
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144395",
      "ids": [
       "CVE-2026-144395",
@@ -951,6 +1025,7 @@
      "epss": 0.00202
     },
     {
+     "status": "affected",
      "id": "CVE-2026-144350",
      "ids": [
       "CVE-2026-144350",
@@ -967,6 +1042,7 @@
      "epss": 0.00183
     },
     {
+     "status": "affected",
      "id": "CVE-2026-123612",
      "ids": [
       "CVE-2026-123612",
@@ -984,6 +1060,7 @@
      "epss": 0.0015
     },
     {
+     "status": "affected",
      "id": "CVE-2026-69112",
      "ids": [
       "CVE-2026-69112",
@@ -1002,6 +1079,7 @@
      "epss": 0.00149
     },
     {
+     "status": "affected",
      "id": "CVE-2026-123609",
      "ids": [
       "CVE-2026-123609",
@@ -1019,6 +1097,7 @@
      "epss": 0.00138
     },
     {
+     "status": "affected",
      "id": "RUSTSEC-2026-0414",
      "ids": [
       "RUSTSEC-2026-0414"
@@ -1034,6 +1113,7 @@
      "epss": null
     },
     {
+     "status": "affected",
      "id": "RUSTSEC-2026-0433",
      "ids": [
       "RUSTSEC-2026-0433"
@@ -1049,6 +1129,7 @@
      "epss": null
     },
     {
+     "status": "affected",
      "id": "GHSA-xmj3-9gf7-h52w",
      "ids": [
       "GHSA-xmj3-9gf7-h52w"
@@ -1066,6 +1147,7 @@
      "epss": null
     },
     {
+     "status": "affected",
      "id": "RUSTSEC-2026-0190",
      "ids": [
       "RUSTSEC-2026-0190"
@@ -1081,36 +1163,7 @@
      "epss": null
     },
     {
-     "id": "RUSTSEC-2025-0012",
-     "ids": [
-      "RUSTSEC-2025-0012"
-     ],
-     "severity": null,
-     "summary": "`backoff` is unmaintained.",
-     "packages": [
-      "backoff@0.4.0"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2025-0012",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2026-0543",
-     "ids": [
-      "RUSTSEC-2026-0543"
-     ],
-     "severity": null,
-     "summary": "chrono is unmaintained",
-     "packages": [
-      "chrono@0.4.44"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0543",
-     "kev": null,
-     "epss": null
-    },
-    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0204",
      "ids": [
       "RUSTSEC-2026-0204"
@@ -1126,6 +1179,7 @@
      "epss": null
     },
     {
+     "status": "affected",
      "id": "RUSTSEC-2026-0258",
      "ids": [
       "GHSA-q83h-524g-xf6h",
@@ -1142,36 +1196,7 @@
      "epss": null
     },
     {
-     "id": "RUSTSEC-2024-0384",
-     "ids": [
-      "RUSTSEC-2024-0384"
-     ],
-     "severity": null,
-     "summary": "`instant` is unmaintained",
-     "packages": [
-      "instant@0.1.13"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2024-0384",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2024-0436",
-     "ids": [
-      "RUSTSEC-2024-0436"
-     ],
-     "severity": null,
-     "summary": "paste - no longer maintained",
-     "packages": [
-      "paste@1.0.15"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2024-0436",
-     "kev": null,
-     "epss": null
-    },
-    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0486",
      "ids": [
       "GHSA-jh2m-fhpj-3vr7",
@@ -1188,6 +1213,7 @@
      "epss": null
     },
     {
+     "status": "affected",
      "id": "RUSTSEC-2026-0205",
      "ids": [
       "RUSTSEC-2026-0205"
@@ -1203,36 +1229,7 @@
      "epss": null
     },
     {
-     "id": "RUSTSEC-2026-0659",
-     "ids": [
-      "RUSTSEC-2026-0659"
-     ],
-     "severity": null,
-     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
-     "packages": [
-      "serde_json@1.0.149"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2026-0649",
-     "ids": [
-      "RUSTSEC-2026-0649"
-     ],
-     "severity": null,
-     "summary": "Deserializing RawValue from Map skips JSON validation",
-     "packages": [
-      "serde_json@1.0.149"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
-     "kev": null,
-     "epss": null
-    },
-    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0650",
      "ids": [
       "RUSTSEC-2026-0650"
@@ -1248,6 +1245,39 @@
      "epss": null
     },
     {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0649",
+     "ids": [
+      "RUSTSEC-2026-0649"
+     ],
+     "severity": null,
+     "summary": "Deserializing RawValue from Map skips JSON validation",
+     "packages": [
+      "serde_json@1.0.149"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0659",
+     "ids": [
+      "RUSTSEC-2026-0659"
+     ],
+     "severity": null,
+     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+     "packages": [
+      "serde_json@1.0.149"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0592",
      "ids": [
       "GHSA-hrj5-67jp-wqp9",
@@ -1264,6 +1294,7 @@
      "epss": null
     },
     {
+     "status": "affected",
      "id": "RUSTSEC-2026-0391",
      "ids": [
       "RUSTSEC-2026-0391"
@@ -1279,156 +1310,7 @@
      "epss": null
     },
     {
-     "id": "RUSTSEC-2026-0396",
-     "ids": [
-      "RUSTSEC-2026-0396"
-     ],
-     "severity": null,
-     "summary": "`Seekable` reads a NULL or out-of-bounds seek table",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0396",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2026-0404",
-     "ids": [
-      "RUSTSEC-2026-0404"
-     ],
-     "severity": null,
-     "summary": "Double free in `DCtx::try_clone`",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0404",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2026-0405",
-     "ids": [
-      "RUSTSEC-2026-0405"
-     ],
-     "severity": null,
-     "summary": "Out-of-bounds read with an out-of-range `InBuffer::pos`",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0405",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2026-0406",
-     "ids": [
-      "RUSTSEC-2026-0406"
-     ],
-     "severity": null,
-     "summary": "Use-after-free when changing a multithreaded context with an unfinished frame",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0406",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2026-0399",
-     "ids": [
-      "RUSTSEC-2026-0399"
-     ],
-     "severity": null,
-     "summary": "Use-after-free through `init_using_cdict` and `init_using_ddict`",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0399",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2026-0397",
-     "ids": [
-      "RUSTSEC-2026-0397"
-     ],
-     "severity": null,
-     "summary": "`OutBuffer::around_pos` exposes uninitialized memory",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0397",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2026-0395",
-     "ids": [
-      "RUSTSEC-2026-0395"
-     ],
-     "severity": null,
-     "summary": "Use-after-free with `CParameter::StableInBuffer`",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0395",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2026-0398",
-     "ids": [
-      "RUSTSEC-2026-0398"
-     ],
-     "severity": null,
-     "summary": "`Seekable::decompress` sets a `Vec` length beyond its capacity for offsets past the end",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0398",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2026-0403",
-     "ids": [
-      "RUSTSEC-2026-0403"
-     ],
-     "severity": null,
-     "summary": "Uninitialized memory exposed when streaming decompression of a legacy frame fails",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0403",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "id": "RUSTSEC-2026-0401",
-     "ids": [
-      "RUSTSEC-2026-0401"
-     ],
-     "severity": null,
-     "summary": "Out-of-bounds read in `train_from_buffer` when sample sizes overflow",
-     "packages": [
-      "zstd-safe@7.2.4"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0401",
-     "kev": null,
-     "epss": null
-    },
-    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0402",
      "ids": [
       "RUSTSEC-2026-0402"
@@ -1444,6 +1326,87 @@
      "epss": null
     },
     {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0399",
+     "ids": [
+      "RUSTSEC-2026-0399"
+     ],
+     "severity": null,
+     "summary": "Use-after-free through `init_using_cdict` and `init_using_ddict`",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0399",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0396",
+     "ids": [
+      "RUSTSEC-2026-0396"
+     ],
+     "severity": null,
+     "summary": "`Seekable` reads a NULL or out-of-bounds seek table",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0396",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0404",
+     "ids": [
+      "RUSTSEC-2026-0404"
+     ],
+     "severity": null,
+     "summary": "Double free in `DCtx::try_clone`",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0404",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0397",
+     "ids": [
+      "RUSTSEC-2026-0397"
+     ],
+     "severity": null,
+     "summary": "`OutBuffer::around_pos` exposes uninitialized memory",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0397",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0406",
+     "ids": [
+      "RUSTSEC-2026-0406"
+     ],
+     "severity": null,
+     "summary": "Use-after-free when changing a multithreaded context with an unfinished frame",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0406",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0400",
      "ids": [
       "RUSTSEC-2026-0400"
@@ -1459,6 +1422,87 @@
      "epss": null
     },
     {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0401",
+     "ids": [
+      "RUSTSEC-2026-0401"
+     ],
+     "severity": null,
+     "summary": "Out-of-bounds read in `train_from_buffer` when sample sizes overflow",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0401",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0398",
+     "ids": [
+      "RUSTSEC-2026-0398"
+     ],
+     "severity": null,
+     "summary": "`Seekable::decompress` sets a `Vec` length beyond its capacity for offsets past the end",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0398",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0395",
+     "ids": [
+      "RUSTSEC-2026-0395"
+     ],
+     "severity": null,
+     "summary": "Use-after-free with `CParameter::StableInBuffer`",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0395",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0403",
+     "ids": [
+      "RUSTSEC-2026-0403"
+     ],
+     "severity": null,
+     "summary": "Uninitialized memory exposed when streaming decompression of a legacy frame fails",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0403",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0405",
+     "ids": [
+      "RUSTSEC-2026-0405"
+     ],
+     "severity": null,
+     "summary": "Out-of-bounds read with an out-of-range `InBuffer::pos`",
+     "packages": [
+      "zstd-safe@7.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0405",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0410",
      "ids": [
       "RUSTSEC-2026-0410"
@@ -1476,12 +1520,12 @@
    ]
   },
   "release": {
-   "score": 3,
+   "score": 10,
    "band": "Low",
    "parts": {
     "vulnerabilities": 7,
     "exploitation": 0.8,
-    "practices": null,
+    "practices": 37.7,
     "maintenance": 0
    },
    "confidence": "High",
@@ -1489,6 +1533,7 @@
    "exact": 200,
    "vulnerabilities": [
     {
+     "status": "affected",
      "id": "CVE-2026-59890",
      "ids": [
       "BIT-setuptools-2026-59890",
@@ -1507,6 +1552,7 @@
      "epss": 0.0053
     },
     {
+     "status": "affected",
      "id": "CVE-2026-137940",
      "ids": [
       "CVE-2026-137940",
@@ -1523,6 +1569,7 @@
      "epss": 0.00235
     },
     {
+     "status": "affected",
      "id": "GHSA-xmj3-9gf7-h52w",
      "ids": [
       "GHSA-xmj3-9gf7-h52w"

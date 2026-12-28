@@ -18,7 +18,7 @@
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
- "scanned": "2026-12-28T17:22Z",
+ "scanned": "2026-12-28T17:28Z",
  "errors": [],
  "info": {
   "full_name": "streamlit/streamlit",
@@ -30,6 +30,7 @@
  "scorecard": {
   "date": "2026-11-30",
   "score": 7.4,
+  "source": "published",
   "checks": {
    "Maintained": 10,
    "Code-Review": 10,
@@ -67,6 +68,7 @@
    "exact": 1716,
    "vulnerabilities": [
     {
+     "status": "affected",
      "id": "CVE-2026-137201",
      "ids": [
       "CVE-2026-137201",
@@ -84,6 +86,7 @@
      "epss": 0.0031
     },
     {
+     "status": "affected",
      "id": "CVE-2026-103923",
      "ids": [
       "CVE-2026-103923",
@@ -100,6 +103,7 @@
      "epss": 0.003
     },
     {
+     "status": "affected",
      "id": "CVE-2026-137940",
      "ids": [
       "CVE-2026-137940",
@@ -131,6 +135,7 @@
    "exact": 34,
    "vulnerabilities": [
     {
+     "status": "affected",
      "id": "CVE-2026-137940",
      "ids": [
       "CVE-2026-137940",

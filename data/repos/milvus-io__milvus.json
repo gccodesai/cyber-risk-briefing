@@ -3,22 +3,22 @@
  "repo": "milvus-io/milvus",
  "group": "Data and operations",
  "basis": "release",
- "score": 62,
+ "score": 51,
  "range": [
-  62,
-  62
+  51,
+  51
  ],
  "band": "High",
  "parts": {
   "vulnerabilities": 100,
-  "exploitation": 47.6,
+  "exploitation": 10.9,
   "practices": 61.9,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
- "scanned": "2026-12-28T17:22Z",
+ "scanned": "2026-12-28T17:28Z",
  "errors": [],
  "info": {
   "full_name": "milvus-io/milvus",
@@ -30,6 +30,7 @@
  "scorecard": {
   "date": "2026-11-30",
   "score": 4.4,
+  "source": "published",
   "checks": {
    "Maintained": 10,
    "Code-Review": 9,
@@ -67,6 +68,7 @@
    "exact": 403,
    "vulnerabilities": [
     {
+     "status": "affected",
      "id": "CVE-2022-29526",
      "ids": [
       "BIT-golang-2022-29526",
@@ -85,6 +87,7 @@
      "epss": 0.02951
     },
     {
+     "status": "affected",
      "id": "CVE-2024-52338",
      "ids": [
       "CVE-2024-52338",
@@ -101,6 +104,7 @@
      "epss": 0.02326
     },
     {
+     "status": "affected",
      "id": "CVE-2026-97047",
      "ids": [
       "BIT-golang-2026-97047",
@@ -118,6 +122,7 @@
      "epss": 0.01254
     },
     {
+     "status": "affected",
      "id": "CVE-2026-97044",
      "ids": [
       "BIT-golang-2026-97044",
@@ -135,6 +140,7 @@
      "epss": 0.01254
     },
     {
+     "status": "affected",
      "id": "CVE-2026-78659",
      "ids": [
       "BIT-golang-2026-78659",
@@ -152,6 +158,7 @@
      "epss": 0.00851
     },
     {
+     "status": "affected",
      "id": "CVE-2026-25087",
      "ids": [
       "CVE-2026-25087",
@@ -169,6 +176,7 @@
      "epss": 0.00848
     },
     {
+     "status": "affected",
      "id": "CVE-2026-78663",
      "ids": [
       "BIT-golang-2026-78663",
@@ -186,6 +194,7 @@
      "epss": 0.00827
     },
     {
+     "status": "affected",
      "id": "CVE-2026-78669",
      "ids": [
       "BIT-golang-2026-78669",
@@ -203,6 +212,7 @@
      "epss": 0.00817
     },
     {
+     "status": "affected",
      "id": "CVE-2026-145573",
      "ids": [
       "CVE-2026-145573",
@@ -219,6 +229,7 @@
      "epss": 0.00701
     },
     {
+     "status": "affected",
      "id": "CVE-2026-97032",
      "ids": [
       "BIT-golang-2026-97032",
@@ -236,6 +247,7 @@
      "epss": 0.00651
     },
     {
+     "status": "affected",
      "id": "CVE-2026-32874",
      "ids": [
       "CVE-2026-32874",
@@ -253,6 +265,7 @@
      "epss": 0.00573
     },
     {
+     "status": "affected",
      "id": "CVE-2026-78660",
      "ids": [
       "BIT-golang-2026-78660",
@@ -270,6 +283,7 @@
      "epss": 0.00523
     },
     {
+     "status": "affected",
      "id": "CVE-2026-32875",
      "ids": [
       "CVE-2026-32875",
@@ -287,6 +301,7 @@
      "epss": 0.00511
     },
     {
+     "status": "affected",
      "id": "CVE-2026-78661",
      "ids": [
       "CVE-2026-78661",
@@ -304,6 +319,7 @@
      "epss": 0.00481
     },
     {
+     "status": "affected",
      "id": "CVE-2026-44660",
      "ids": [
       "CVE-2026-44660",
@@ -321,6 +337,7 @@
      "epss": 0.00437
     },
     {
+     "status": "affected",
      "id": "CVE-2026-97045",
      "ids": [
       "CVE-2026-97045",
@@ -337,6 +354,7 @@
      "epss": 0.0031
     },
     {
+     "status": "affected",
      "id": "CVE-2026-54911",
      "ids": [
       "CVE-2026-54911",
@@ -354,6 +372,7 @@
      "epss": 0.00272
     },
     {
+     "status": "affected",
      "id": "CVE-2026-10722",
      "ids": [
       "CVE-2026-10722",
@@ -371,6 +390,7 @@
      "epss": 0.00196
     },
     {
+     "status": "affected",
      "id": "CVE-2025-71176",
      "ids": [
       "CVE-2025-71176",
@@ -389,6 +409,7 @@
      "epss": 0.00165
     },
     {
+     "status": "affected",
      "id": "CVE-2026-39824",
      "ids": [
       "CVE-2026-39824",
@@ -408,11 +429,11 @@
    ]
   },
   "release": {
-   "score": 62,
+   "score": 51,
    "band": "High",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 47.6,
+    "exploitation": 10.9,
     "practices": 61.9,
     "maintenance": 0
    },
@@ -421,6 +442,7 @@
    "exact": 291,
    "vulnerabilities": [
     {
+     "status": "fixed",
      "id": "CVE-2026-26190",
      "ids": [
       "BIT-milvus-2026-26190",
@@ -439,24 +461,7 @@
      "epss": 0.4057
     },
     {
-     "id": "CVE-2026-97047",
-     "ids": [
-      "BIT-golang-2026-97047",
-      "CVE-2026-97047",
-      "GO-2026-7052"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
-     "packages": [
-      "golang.org/x/net@v0.60.0",
-      "stdlib@1.26.9"
-     ],
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7052",
-     "kev": null,
-     "epss": 0.01254
-    },
-    {
+     "status": "affected",
      "id": "CVE-2026-97044",
      "ids": [
       "BIT-golang-2026-97044",
@@ -475,6 +480,26 @@
      "epss": 0.01254
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-97047",
+     "ids": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047",
+      "GO-2026-7052"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "packages": [
+      "golang.org/x/net@v0.60.0",
+      "stdlib@1.26.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7052",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-97048",
      "ids": [
       "BIT-golang-2026-97048",
@@ -492,6 +517,7 @@
      "epss": 0.01142
     },
     {
+     "status": "affected",
      "id": "CVE-2026-97049",
      "ids": [
       "BIT-golang-2026-97049",
@@ -509,6 +535,7 @@
      "epss": 0.00967
     },
     {
+     "status": "fixed",
      "id": "CVE-2025-64513",
      "ids": [
       "BIT-milvus-2025-64513",
@@ -527,6 +554,7 @@
      "epss": 0.00911
     },
     {
+     "status": "affected",
      "id": "CVE-2026-97053",
      "ids": [
       "BIT-golang-2026-97053",
@@ -544,6 +572,7 @@
      "epss": 0.00704
     },
     {
+     "status": "affected",
      "id": "CVE-2026-46385",
      "ids": [
       "CVE-2026-46385",
@@ -561,6 +590,7 @@
      "epss": 0.00625
     },
     {
+     "status": "affected",
      "id": "CVE-2026-116587",
      "ids": [
       "CVE-2026-116587",
@@ -578,6 +608,7 @@
      "epss": 0.0061
     },
     {
+     "status": "affected",
      "id": "CVE-2026-116591",
      "ids": [
       "CVE-2026-116591",
@@ -595,6 +626,7 @@
      "epss": 0.00574
     },
     {
+     "status": "affected",
      "id": "CVE-2026-46384",
      "ids": [
       "CVE-2026-46384",
@@ -612,6 +644,7 @@
      "epss": 0.00559
     },
     {
+     "status": "affected",
      "id": "CVE-2026-128085",
      "ids": [
       "CVE-2026-128085",
@@ -630,6 +663,7 @@
      "epss": 0.00536
     },
     {
+     "status": "affected",
      "id": "CVE-2026-111943",
      "ids": [
       "BIT-golang-2026-111943",
@@ -650,6 +684,7 @@
      "epss": 0.00501
     },
     {
+     "status": "affected",
      "id": "CVE-2026-78661",
      "ids": [
       "CVE-2026-78661",
@@ -667,6 +702,7 @@
      "epss": 0.00481
     },
     {
+     "status": "affected",
      "id": "CVE-2026-97054",
      "ids": [
       "BIT-golang-2026-97054",
@@ -684,6 +720,7 @@
      "epss": 0.00479
     },
     {
+     "status": "affected",
      "id": "CVE-2026-128086",
      "ids": [
       "CVE-2026-128086",
@@ -701,6 +738,7 @@
      "epss": 0.00462
     },
     {
+     "status": "affected",
      "id": "CVE-2026-37236",
      "ids": [
       "CVE-2026-37236",
@@ -717,6 +755,7 @@
      "epss": 0.00434
     },
     {
+     "status": "affected",
      "id": "CVE-2026-116586",
      "ids": [
       "CVE-2026-116586",
@@ -734,6 +773,7 @@
      "epss": 0.00327
     },
     {
+     "status": "affected",
      "id": "CVE-2026-116585",
      "ids": [
       "CVE-2026-116585",
@@ -751,6 +791,7 @@
      "epss": 0.00318
     },
     {
+     "status": "affected",
      "id": "CVE-2026-97045",
      "ids": [
       "CVE-2026-97045",
@@ -767,6 +808,7 @@
      "epss": 0.0031
     },
     {
+     "status": "affected",
      "id": "GO-2026-5048",
      "ids": [
       "GHSA-mx64-mj3q-7prj",
@@ -783,6 +825,7 @@
      "epss": null
     },
     {
+     "status": "affected",
      "id": "GO-2026-5932",
      "ids": [
       "GO-2026-5932"
@@ -798,6 +841,7 @@
      "epss": null
     },
     {
+     "status": "affected",
      "id": "GO-2026-6813",
      "ids": [
       "GHSA-6mp9-8xrw-74r4",
