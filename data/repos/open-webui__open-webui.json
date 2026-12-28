@@ -1,0 +1,3406 @@
+{
+ "name": "Open WebUI",
+ "repo": "open-webui/open-webui",
+ "group": "Interfaces and workflow",
+ "basis": "release",
+ "score": 55,
+ "range": [
+  44,
+  64
+ ],
+ "band": "High",
+ "parts": {
+  "vulnerabilities": 100,
+  "exploitation": 29.4,
+  "practices": null,
+  "maintenance": 0
+ },
+ "confidence": "High",
+ "confidence_points": 80,
+ "exact_share": 1.0,
+ "scanned": "2026-12-28T17:22Z",
+ "errors": [],
+ "info": {
+  "full_name": "open-webui/open-webui",
+  "stars": 162345,
+  "archived": false,
+  "last_commit": "2026-12-19T01:35:28Z",
+  "days_since_commit": 9
+ },
+ "scorecard": null,
+ "installs": {
+  "type": "pypi",
+  "name": "open-webui"
+ },
+ "release_version": "0.14.3",
+ "views": {
+  "repo": {
+   "score": 81,
+   "band": "Critical",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 100,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "dependencies": 1756,
+   "exact": 1756,
+   "vulnerabilities": [
+    {
+     "id": "CVE-2026-140097",
+     "ids": [
+      "CVE-2026-140097",
+      "GHSA-p4f5-76q4-ffq7"
+     ],
+     "severity": "critical",
+     "summary": "Vite: Network-exposed development server permits remote code execution",
+     "packages": [
+      "vite@5.4.21"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7",
+     "kev": "2026-12-11",
+     "epss": 0.59478
+    },
+    {
+     "id": "CVE-2026-45829",
+     "ids": [
+      "CVE-2026-45829",
+      "GHSA-f4j7-r4q5-qw2c",
+      "PYSEC-2026-311"
+     ],
+     "severity": "critical",
+     "summary": "ChromaDB Python project has a pre-authentication code injection vulnerability",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f4j7-r4q5-qw2c",
+     "kev": null,
+     "epss": 0.21939
+    },
+    {
+     "id": "CVE-2026-120506",
+     "ids": [
+      "CVE-2026-120506",
+      "GHSA-x24x-6cph-g679",
+      "PYSEC-2026-4406"
+     ],
+     "severity": "critical",
+     "summary": "orjson: compact serializer can write past the output buffer when closing nested arrays",
+     "packages": [
+      "orjson@3.11.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x24x-6cph-g679",
+     "kev": null,
+     "epss": 0.02037
+    },
+    {
+     "id": "CVE-2026-112942",
+     "ids": [
+      "CVE-2026-112942",
+      "GHSA-587h-7wmj-h5pm"
+     ],
+     "severity": "high",
+     "summary": "launch-editor: `fs.existsSync()` existence check can be bypassed on Windows",
+     "packages": [
+      "vite@5.4.21"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-587h-7wmj-h5pm",
+     "kev": null,
+     "epss": 0.01694
+    },
+    {
+     "id": "CVE-2026-145164",
+     "ids": [
+      "CVE-2026-145164",
+      "GHSA-67qx-9g9r-35qr"
+     ],
+     "severity": "high",
+     "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+     "kev": null,
+     "epss": 0.01498
+    },
+    {
+     "id": "CVE-2026-145165",
+     "ids": [
+      "CVE-2026-145165",
+      "GHSA-42h4-gpjh-8xhf"
+     ],
+     "severity": "high",
+     "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+     "kev": null,
+     "epss": 0.01384
+    },
+    {
+     "id": "CVE-2026-144684",
+     "ids": [
+      "CVE-2026-144684",
+      "GHSA-67xj-gfww-g738"
+     ],
+     "severity": "medium",
+     "summary": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
+     "packages": [
+      "postcss-selector-parser@6.0.10",
+      "postcss-selector-parser@6.1.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+     "kev": null,
+     "epss": 0.01205
+    },
+    {
+     "id": "CVE-2026-140238",
+     "ids": [
+      "CVE-2026-140238",
+      "GHSA-mpg7-vg3p-wc3m"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite \u2192 npm postinstall RCE on Windows)",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mpg7-vg3p-wc3m",
+     "kev": null,
+     "epss": 0.01159
+    },
+    {
+     "id": "CVE-2026-144292",
+     "ids": [
+      "CVE-2026-144292",
+      "GHSA-hrxw-jjj6-2g2j"
+     ],
+     "severity": "high",
+     "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+     "packages": [
+      "dompurify@3.4.17"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hrxw-jjj6-2g2j",
+     "kev": null,
+     "epss": 0.01158
+    },
+    {
+     "id": "CVE-2026-137197",
+     "ids": [
+      "CVE-2026-137197",
+      "GHSA-w3gc-668g-rf8f"
+     ],
+     "severity": "high",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "packages": [
+      "cross-spawn@7.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w3gc-668g-rf8f",
+     "kev": null,
+     "epss": 0.01099
+    },
+    {
+     "id": "CVE-2026-137199",
+     "ids": [
+      "CVE-2026-137199",
+      "GHSA-ghv9-86vm-4v8m"
+     ],
+     "severity": "critical",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "packages": [
+      "cross-spawn@7.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-ghv9-86vm-4v8m",
+     "kev": null,
+     "epss": 0.01091
+    },
+    {
+     "id": "CVE-2026-145167",
+     "ids": [
+      "CVE-2026-145167",
+      "GHSA-f3vc-4w2g-4762"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+     "kev": null,
+     "epss": 0.01083
+    },
+    {
+     "id": "CVE-2026-39365",
+     "ids": [
+      "CVE-2026-39365",
+      "GHSA-4w7w-66w2-5vf9"
+     ],
+     "severity": "medium",
+     "summary": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+     "packages": [
+      "vite@5.4.21"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4w7w-66w2-5vf9",
+     "kev": null,
+     "epss": 0.0107
+    },
+    {
+     "id": "CVE-2026-145166",
+     "ids": [
+      "CVE-2026-145166",
+      "GHSA-5pwf-qwq7-cwxj"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "id": "CVE-2026-145168",
+     "ids": [
+      "CVE-2026-145168",
+      "GHSA-qx47-vpjg-465w"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "id": "CVE-2026-44172",
+     "ids": [
+      "BIT-mariadb-2026-44172",
+      "BIT-mariadb-min-2026-44172",
+      "BIT-mysql-client-2026-44172",
+      "CVE-2026-44172",
+      "GHSA-pv9p-5w55-55jm",
+      "PYSEC-2026-217"
+     ],
+     "severity": "critical",
+     "summary": "",
+     "packages": [
+      "mariadb@1.1.14"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-217",
+     "kev": null,
+     "epss": 0.01041
+    },
+    {
+     "id": "CVE-2026-47429",
+     "ids": [
+      "CVE-2026-47429",
+      "GHSA-5xrq-8626-4rwp"
+     ],
+     "severity": "critical",
+     "summary": "When Vitest UI server is listening, arbitrary file can be read and executed",
+     "packages": [
+      "vitest@1.6.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5xrq-8626-4rwp",
+     "kev": null,
+     "epss": 0.01028
+    },
+    {
+     "id": "CVE-2026-140009",
+     "ids": [
+      "CVE-2026-140009",
+      "GHSA-37g9-w4hg-h9qr"
+     ],
+     "severity": "high",
+     "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+     "packages": [
+      "ws@8.21.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+     "kev": null,
+     "epss": 0.00994
+    },
+    {
+     "id": "CVE-2023-30533",
+     "ids": [
+      "CVE-2023-30533",
+      "GHSA-4r6h-8v6p-xvw6"
+     ],
+     "severity": "high",
+     "summary": "Prototype Pollution in sheetJS",
+     "packages": [
+      "xlsx@0.18.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4r6h-8v6p-xvw6",
+     "kev": null,
+     "epss": 0.00988
+    },
+    {
+     "id": "CVE-2026-140245",
+     "ids": [
+      "CVE-2026-140245",
+      "GHSA-jmj2-9c5q-vw73"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jmj2-9c5q-vw73",
+     "kev": null,
+     "epss": 0.00986
+    },
+    {
+     "id": "CVE-2024-22363",
+     "ids": [
+      "CVE-2024-22363",
+      "GHSA-5pgg-2g8v-p4x9"
+     ],
+     "severity": "high",
+     "summary": "SheetJS Regular Expression Denial of Service (ReDoS)",
+     "packages": [
+      "xlsx@0.18.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5pgg-2g8v-p4x9",
+     "kev": null,
+     "epss": 0.00982
+    },
+    {
+     "id": "CVE-2026-145158",
+     "ids": [
+      "CVE-2026-145158",
+      "GHSA-pvqx-4ghw-x6gp"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+     "kev": null,
+     "epss": 0.00971
+    },
+    {
+     "id": "CVE-2026-144776",
+     "ids": [
+      "CVE-2026-144776",
+      "GHSA-mc5p-3gj7-h877"
+     ],
+     "severity": "high",
+     "summary": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+     "packages": [
+      "es-toolkit@1.47.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mc5p-3gj7-h877",
+     "kev": null,
+     "epss": 0.00943
+    },
+    {
+     "id": "CVE-2026-140247",
+     "ids": [
+      "CVE-2026-140247",
+      "GHSA-gvrf-jx37-rjv5"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "id": "CVE-2026-140249",
+     "ids": [
+      "CVE-2026-140249",
+      "GHSA-4pf9-5fpx-xmr6"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4pf9-5fpx-xmr6",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "id": "CVE-2026-140244",
+     "ids": [
+      "CVE-2026-140244",
+      "GHSA-mhqm-9wj8-w7r4"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "id": "CVE-2026-140248",
+     "ids": [
+      "CVE-2026-140248",
+      "GHSA-6wwr-g865-f46r"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "id": "CVE-2026-140246",
+     "ids": [
+      "CVE-2026-140246",
+      "GHSA-hqgx-p3r3-2cfg"
+     ],
+     "severity": "high",
+     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "id": "CVE-2026-140250",
+     "ids": [
+      "CVE-2026-140250",
+      "GHSA-3wwj-8j6r-q339"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3wwj-8j6r-q339",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "id": "CVE-2026-137198",
+     "ids": [
+      "CVE-2026-137198",
+      "GHSA-m6qr-m48x-3xhh"
+     ],
+     "severity": "high",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "packages": [
+      "cross-spawn@7.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m6qr-m48x-3xhh",
+     "kev": null,
+     "epss": 0.00904
+    },
+    {
+     "id": "CVE-2026-140230",
+     "ids": [
+      "CVE-2026-140230",
+      "GHSA-xm6h-2993-3ch9"
+     ],
+     "severity": "high",
+     "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9",
+     "kev": null,
+     "epss": 0.00877
+    },
+    {
+     "id": "CVE-2026-140242",
+     "ids": [
+      "CVE-2026-140242",
+      "GHSA-ph3c-p786-j4rp"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-ph3c-p786-j4rp",
+     "kev": null,
+     "epss": 0.00877
+    },
+    {
+     "id": "CVE-2026-150312",
+     "ids": [
+      "CVE-2026-150312",
+      "GHSA-vxwm-8m4v-3m2w"
+     ],
+     "severity": "high",
+     "summary": " pypdf allows excessive memory use through crafted CMap entries",
+     "packages": [
+      "pypdf@6.21.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vxwm-8m4v-3m2w",
+     "kev": null,
+     "epss": 0.00856
+    },
+    {
+     "id": "CVE-2026-140240",
+     "ids": [
+      "CVE-2026-140240",
+      "GHSA-7c32-79xj-j3jp"
+     ],
+     "severity": "high",
+     "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "id": "CVE-2026-140229",
+     "ids": [
+      "CVE-2026-140229",
+      "GHSA-9239-v992-p74f"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "id": "CVE-2026-112946",
+     "ids": [
+      "CVE-2026-112946",
+      "GHSA-rq7h-c2jc-7f22"
+     ],
+     "severity": "medium",
+     "summary": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine",
+     "packages": [
+      "vite@5.4.21"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rq7h-c2jc-7f22",
+     "kev": null,
+     "epss": 0.00852
+    },
+    {
+     "id": "CVE-2026-25087",
+     "ids": [
+      "CVE-2026-25087",
+      "GHSA-rgxp-2hwp-jwgg",
+      "PYSEC-2026-113"
+     ],
+     "severity": "high",
+     "summary": "Apache Arrow: Potential use-after-free when reading IPC file with pre-buffering",
+     "packages": [
+      "pyarrow@20.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rgxp-2hwp-jwgg",
+     "kev": null,
+     "epss": 0.00848
+    },
+    {
+     "id": "CVE-2026-141400",
+     "ids": [
+      "CVE-2026-141400",
+      "GHSA-2xp8-p559-r942"
+     ],
+     "severity": "medium",
+     "summary": "css-what: Deeply nested selectors overflow the parser call stack",
+     "packages": [
+      "css-what@6.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2xp8-p559-r942",
+     "kev": null,
+     "epss": 0.00844
+    },
+    {
+     "id": "CVE-2026-140118",
+     "ids": [
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "id": "CVE-2026-140241",
+     "ids": [
+      "CVE-2026-140241",
+      "GHSA-72fp-85cc-g945"
+     ],
+     "severity": "high",
+     "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-72fp-85cc-g945",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "id": "CVE-2026-140235",
+     "ids": [
+      "CVE-2026-140235",
+      "GHSA-rgjp-p5j7-w36x"
+     ],
+     "severity": "high",
+     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "id": "CVE-2026-140119",
+     "ids": [
+      "CVE-2026-140119",
+      "GHSA-5qxq-cgm8-6j7r"
+     ],
+     "severity": "high",
+     "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "id": "CVE-2024-47764",
+     "ids": [
+      "CVE-2024-47764",
+      "GHSA-pxg6-pf52-xh8x"
+     ],
+     "severity": "low",
+     "summary": "cookie accepts cookie name, path, and domain with out of bounds characters",
+     "packages": [
+      "cookie@0.6.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pxg6-pf52-xh8x",
+     "kev": null,
+     "epss": 0.00744
+    },
+    {
+     "id": "CVE-2026-141399",
+     "ids": [
+      "CVE-2026-141399",
+      "GHSA-9j36-46c5-8qff"
+     ],
+     "severity": "medium",
+     "summary": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+     "packages": [
+      "css-what@6.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9j36-46c5-8qff",
+     "kev": null,
+     "epss": 0.00738
+    },
+    {
+     "id": "CVE-2026-140236",
+     "ids": [
+      "CVE-2026-140236",
+      "GHSA-qv2w-fc3h-pm27"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qv2w-fc3h-pm27",
+     "kev": null,
+     "epss": 0.00734
+    },
+    {
+     "id": "CVE-2026-111182",
+     "ids": [
+      "CVE-2026-111182",
+      "GHSA-8w9h-qcf8-jg86",
+      "PYSEC-2026-4403"
+     ],
+     "severity": "high",
+     "summary": "orjson can reuse the wrong JSON object key after a hash collision",
+     "packages": [
+      "orjson@3.11.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8w9h-qcf8-jg86",
+     "kev": null,
+     "epss": 0.00728
+    },
+    {
+     "id": "CVE-2026-145808",
+     "ids": [
+      "CVE-2026-145808",
+      "GHSA-p9cj-vqc4-6qf6"
+     ],
+     "severity": "high",
+     "summary": "Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+     "packages": [
+      "transformers@5.5.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6",
+     "kev": null,
+     "epss": 0.00712
+    },
+    {
+     "id": "CVE-2026-112944",
+     "ids": [
+      "CVE-2026-112944",
+      "GHSA-r825-w8mm-5pxw"
+     ],
+     "severity": "medium",
+     "summary": "launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors",
+     "packages": [
+      "vite@5.4.21"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r825-w8mm-5pxw",
+     "kev": null,
+     "epss": 0.00705
+    },
+    {
+     "id": "CVE-2026-140231",
+     "ids": [
+      "CVE-2026-140231",
+      "GHSA-9hmx-4f52-v64x"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "id": "CVE-2026-140234",
+     "ids": [
+      "CVE-2026-140234",
+      "GHSA-wpwg-r92p-fjjh"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "id": "CVE-2026-82417",
+     "ids": [
+      "CVE-2026-82417",
+      "GHSA-4mjr-xmp4-gh2g"
+     ],
+     "severity": "medium",
+     "summary": "qs: Denial of Service via Attacker Controlled isBuffer",
+     "packages": [
+      "qs@6.14.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4mjr-xmp4-gh2g",
+     "kev": null,
+     "epss": 0.00686
+    },
+    {
+     "id": "CVE-2026-112945",
+     "ids": [
+      "CVE-2026-112945",
+      "GHSA-9jrq-w75r-8gcw"
+     ],
+     "severity": "low",
+     "summary": "Vite: Cross origin script execution through Vite custom middleware",
+     "packages": [
+      "vite@5.4.21"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9jrq-w75r-8gcw",
+     "kev": null,
+     "epss": 0.00672
+    },
+    {
+     "id": "CVE-2026-140252",
+     "ids": [
+      "CVE-2026-140252",
+      "GHSA-25mm-r35j-6hgm"
+     ],
+     "severity": "high",
+     "summary": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+     "kev": null,
+     "epss": 0.00659
+    },
+    {
+     "id": "CVE-2026-141401",
+     "ids": [
+      "CVE-2026-141401",
+      "GHSA-4x64-245j-54h4"
+     ],
+     "severity": "medium",
+     "summary": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+     "packages": [
+      "css-what@6.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4x64-245j-54h4",
+     "kev": null,
+     "epss": 0.00653
+    },
+    {
+     "id": "CVE-2026-133245",
+     "ids": [
+      "CVE-2026-133245",
+      "GHSA-wp8c-jm64-5g84"
+     ],
+     "severity": "high",
+     "summary": "parse5: denial of service through incorrect low-surrogate pairing",
+     "packages": [
+      "parse5@7.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wp8c-jm64-5g84",
+     "kev": null,
+     "epss": 0.00637
+    },
+    {
+     "id": "CVE-2026-110816",
+     "ids": [
+      "CVE-2026-110816",
+      "GHSA-6pq8-jhm2-2vcw"
+     ],
+     "severity": "medium",
+     "summary": "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)",
+     "packages": [
+      "qs@6.14.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6pq8-jhm2-2vcw",
+     "kev": null,
+     "epss": 0.00618
+    },
+    {
+     "id": "CVE-2026-114603",
+     "ids": [
+      "CVE-2026-114603",
+      "GHSA-xcq7-p3pf-p88h"
+     ],
+     "severity": "medium",
+     "summary": "OpenTelemetry Python: Unbounded tracestate parsing in opentelemetry-api",
+     "packages": [
+      "opentelemetry-api@1.44.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xcq7-p3pf-p88h",
+     "kev": null,
+     "epss": 0.00589
+    },
+    {
+     "id": "CVE-2026-53571",
+     "ids": [
+      "CVE-2026-53571",
+      "GHSA-fx2h-pf6j-xcff"
+     ],
+     "severity": "medium",
+     "summary": "vite: `server.fs.deny` bypass on Windows alternate paths",
+     "packages": [
+      "vite@5.4.21"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fx2h-pf6j-xcff",
+     "kev": null,
+     "epss": 0.00587
+    },
+    {
+     "id": "CVE-2026-140251",
+     "ids": [
+      "CVE-2026-140251",
+      "GHSA-98v3-7xjr-fg83"
+     ],
+     "severity": "high",
+     "summary": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-98v3-7xjr-fg83",
+     "kev": null,
+     "epss": 0.00579
+    },
+    {
+     "id": "CVE-2026-126190",
+     "ids": [
+      "CVE-2026-126190",
+      "GHSA-mmhr-3c5m-f64f"
+     ],
+     "severity": "high",
+     "summary": "Soup Sieve: Polynomial-time denial of service in the descendant combinator",
+     "packages": [
+      "soupsieve@2.8.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mmhr-3c5m-f64f",
+     "kev": null,
+     "epss": 0.00573
+    },
+    {
+     "id": "CVE-2026-126191",
+     "ids": [
+      "CVE-2026-126191",
+      "GHSA-6655-6qjp-jx7x"
+     ],
+     "severity": "high",
+     "summary": "Soup Sieve: Exponential ReDoS in selector compilation via \\9-run in CSS_ESCAPES/IDENTIFIER",
+     "packages": [
+      "soupsieve@2.8.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6655-6qjp-jx7x",
+     "kev": null,
+     "epss": 0.00562
+    },
+    {
+     "id": "CVE-2026-119197",
+     "ids": [
+      "CVE-2026-119197",
+      "GHSA-mm57-4v3p-rchx"
+     ],
+     "severity": "high",
+     "summary": "pyasn1 has quadratic-complexity denial of service in binary REAL decoding",
+     "packages": [
+      "pyasn1@0.6.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mm57-4v3p-rchx",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "id": "CVE-2026-119195",
+     "ids": [
+      "CVE-2026-119195",
+      "GHSA-9m75-vc3g-4x39"
+     ],
+     "severity": "high",
+     "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
+     "packages": [
+      "pyasn1@0.6.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9m75-vc3g-4x39",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "id": "CVE-2026-119194",
+     "ids": [
+      "CVE-2026-119194",
+      "GHSA-fm9c-5rcf-2q5p"
+     ],
+     "severity": "high",
+     "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
+     "packages": [
+      "pyasn1@0.6.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fm9c-5rcf-2q5p",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "id": "CVE-2026-119196",
+     "ids": [
+      "CVE-2026-119196",
+      "GHSA-2qm8-x737-gmw5"
+     ],
+     "severity": "high",
+     "summary": "pyasn1 has quadratic CPU consumption in constructed BIT STRING decoding",
+     "packages": [
+      "pyasn1@0.6.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2qm8-x737-gmw5",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "id": "CVE-2026-66007",
+     "ids": [
+      "CVE-2026-66007",
+      "GHSA-379c-qx7v-6h59",
+      "PYSEC-2026-3716"
+     ],
+     "severity": "medium",
+     "summary": "Hugging Face Datasets folder-based builders allow path traversal through file_name metadata",
+     "packages": [
+      "datasets@4.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-379c-qx7v-6h59",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "id": "CVE-2026-82562",
+     "ids": [
+      "CVE-2026-82562",
+      "GHSA-x5fp-wj9c-mxmx"
+     ],
+     "severity": "medium",
+     "summary": "qs array-limit bypass via bracket-key comma parsing",
+     "packages": [
+      "qs@6.14.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x5fp-wj9c-mxmx",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "id": "CVE-2026-126360",
+     "ids": [
+      "CVE-2026-126360",
+      "GHSA-mf5v-w3w3-f6cg"
+     ],
+     "severity": "medium",
+     "summary": "OpenTelemetry Python API: Denial of service through quadratic-time traceparent parsing",
+     "packages": [
+      "opentelemetry-api@1.44.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mf5v-w3w3-f6cg",
+     "kev": null,
+     "epss": 0.00549
+    },
+    {
+     "id": "CVE-2026-59890",
+     "ids": [
+      "BIT-setuptools-2026-59890",
+      "CVE-2026-59890",
+      "GHSA-h35f-9h28-mq5c",
+      "PYSEC-2026-3447"
+     ],
+     "severity": "medium",
+     "summary": "setuptools: MANIFEST.in exclusion bypass in sdist via Unicode normalization collision (NFC/NFD) on macOS APFS/HFS+",
+     "packages": [
+      "setuptools@81.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h35f-9h28-mq5c",
+     "kev": null,
+     "epss": 0.0053
+    },
+    {
+     "id": "CVE-2026-140391",
+     "ids": [
+      "CVE-2026-140391",
+      "GHSA-qm7q-q8h9-jg8q"
+     ],
+     "severity": "medium",
+     "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+     "packages": [
+      "dompurify@3.4.17"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qm7q-q8h9-jg8q",
+     "kev": null,
+     "epss": 0.00505
+    },
+    {
+     "id": "CVE-2026-126193",
+     "ids": [
+      "CVE-2026-126193",
+      "GHSA-7g44-g9rc-x53w"
+     ],
+     "severity": "medium",
+     "summary": "Soup Sieve: Uncontrolled recursion in CSS parser lets nested pseudo-class selectors exhaust the Python call stack",
+     "packages": [
+      "soupsieve@2.8.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7g44-g9rc-x53w",
+     "kev": null,
+     "epss": 0.00499
+    },
+    {
+     "id": "CVE-2026-104848",
+     "ids": [
+      "CVE-2026-104848",
+      "GHSA-5gmw-xhrv-c9v3"
+     ],
+     "severity": "critical",
+     "summary": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+     "packages": [
+      "tinypool@0.8.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5gmw-xhrv-c9v3",
+     "kev": null,
+     "epss": 0.00497
+    },
+    {
+     "id": "CVE-2026-53632",
+     "ids": [
+      "CVE-2026-53632",
+      "GHSA-v6wh-96g9-6wx3"
+     ],
+     "severity": "medium",
+     "summary": "launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows",
+     "packages": [
+      "vite@5.4.21"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v6wh-96g9-6wx3",
+     "kev": null,
+     "epss": 0.00486
+    },
+    {
+     "id": "CVE-2026-104849",
+     "ids": [
+      "CVE-2026-104849",
+      "GHSA-85c8-ppgw-ccpr"
+     ],
+     "severity": "critical",
+     "summary": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+     "packages": [
+      "tinypool@0.8.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-85c8-ppgw-ccpr",
+     "kev": null,
+     "epss": 0.00485
+    },
+    {
+     "id": "CVE-2026-8723",
+     "ids": [
+      "CVE-2026-8723",
+      "GHSA-q8mj-m7cp-5q26"
+     ],
+     "severity": "medium",
+     "summary": "qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set",
+     "packages": [
+      "qs@6.14.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q8mj-m7cp-5q26",
+     "kev": null,
+     "epss": 0.00484
+    },
+    {
+     "id": "CVE-2026-104874",
+     "ids": [
+      "CVE-2026-104874",
+      "GHSA-54p9-h82j-f925",
+      "PYSEC-2026-4244"
+     ],
+     "severity": "medium",
+     "summary": "Multidict: Reference leak in CIMultiDict/MultiDict items-view union and subtraction",
+     "packages": [
+      "multidict@6.7.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-54p9-h82j-f925",
+     "kev": null,
+     "epss": 0.00483
+    },
+    {
+     "id": "CVE-2026-128120",
+     "ids": [
+      "CVE-2026-128120",
+      "GHSA-3r8g-jcqq-3p5j"
+     ],
+     "severity": "high",
+     "summary": "SvelteKit: DoS while parsing form data from a remote functions `form`",
+     "packages": [
+      "@sveltejs/kit@2.70.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3r8g-jcqq-3p5j",
+     "kev": null,
+     "epss": 0.00481
+    },
+    {
+     "id": "CVE-2026-126192",
+     "ids": [
+      "CVE-2026-126192",
+      "GHSA-4j63-6c4x-wfg4"
+     ],
+     "severity": "medium",
+     "summary": "Soup Sieve: General sibling combinator inside :has() matches untrusted HTML in quadratic time",
+     "packages": [
+      "soupsieve@2.8.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4j63-6c4x-wfg4",
+     "kev": null,
+     "epss": 0.00477
+    },
+    {
+     "id": "CVE-2026-128117",
+     "ids": [
+      "CVE-2026-128117",
+      "GHSA-mw6w-2fmv-pvw3"
+     ],
+     "severity": "medium",
+     "summary": "SvelteKit: adapter-node crashes with an unhandled URIError when `reroute` rewrites malformed pathnames",
+     "packages": [
+      "@sveltejs/kit@2.70.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mw6w-2fmv-pvw3",
+     "kev": null,
+     "epss": 0.00477
+    },
+    {
+     "id": "CVE-2026-104851",
+     "ids": [
+      "CVE-2026-104851",
+      "GHSA-27vj-qcqg-25rc",
+      "PYSEC-2026-4217"
+     ],
+     "severity": "high",
+     "summary": "fsspec: Server-Side Template Injection in ReferenceFileSystem leads to Remote Code Execution",
+     "packages": [
+      "fsspec@2025.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-27vj-qcqg-25rc",
+     "kev": null,
+     "epss": 0.00475
+    },
+    {
+     "id": "CVE-2026-118773",
+     "ids": [
+      "CVE-2026-118773",
+      "GHSA-3g3m-2fjr-6pw4"
+     ],
+     "severity": "medium",
+     "summary": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+     "packages": [
+      "glob@10.5.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3g3m-2fjr-6pw4",
+     "kev": null,
+     "epss": 0.00465
+    },
+    {
+     "id": "CVE-2026-56876",
+     "ids": [
+      "CVE-2026-56876",
+      "GHSA-jmr9-qjv8-65gv"
+     ],
+     "severity": "high",
+     "summary": "extract-zip unvalidated symlink path traversal",
+     "packages": [
+      "extract-zip@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jmr9-qjv8-65gv",
+     "kev": null,
+     "epss": 0.00461
+    },
+    {
+     "id": "CVE-2026-144304",
+     "ids": [
+      "CVE-2026-144304",
+      "GHSA-6q48-6c7w-9gw2",
+      "PYSEC-2026-4320"
+     ],
+     "severity": "critical",
+     "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
+     "packages": [
+      "certifi@2026.6.17"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2",
+     "kev": null,
+     "epss": 0.00459
+    },
+    {
+     "id": "CVE-2026-71554",
+     "ids": [
+      "CVE-2026-71554",
+      "GHSA-6hr6-w5qg-qmwg",
+      "PYSEC-2026-3628"
+     ],
+     "severity": "medium",
+     "summary": "h2: Duplicate Host header could facilitate request smuggling",
+     "packages": [
+      "h2@4.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6hr6-w5qg-qmwg",
+     "kev": null,
+     "epss": 0.00443
+    },
+    {
+     "id": "CVE-2026-86000",
+     "ids": [
+      "CVE-2026-86000",
+      "GHSA-gjv8-xp57-g29c",
+      "PYSEC-2026-4170"
+     ],
+     "severity": "medium",
+     "summary": "Soup Sieve: Polynomial-time ReDoS (O(n\u00b2)) in the `IDENTIFIER` / `VALUE` selector sub-patterns",
+     "packages": [
+      "soupsieve@2.8.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gjv8-xp57-g29c",
+     "kev": null,
+     "epss": 0.00441
+    },
+    {
+     "id": "CVE-2026-59886",
+     "ids": [
+      "CVE-2026-59886",
+      "GHSA-hm4w-wwcw-mr6r",
+      "PYSEC-2026-3457"
+     ],
+     "severity": "high",
+     "summary": "pyasn1: Uncontrolled resource consumption when converting decoded REAL values",
+     "packages": [
+      "pyasn1@0.6.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hm4w-wwcw-mr6r",
+     "kev": null,
+     "epss": 0.0044
+    },
+    {
+     "id": "CVE-2026-59885",
+     "ids": [
+      "CVE-2026-59885",
+      "GHSA-8ppf-4f7h-5ppj",
+      "PYSEC-2026-3456"
+     ],
+     "severity": "high",
+     "summary": "pyasn1: Quadratic complexity in OBJECT IDENTIFIER and RELATIVE-OID processing allows denial of service",
+     "packages": [
+      "pyasn1@0.6.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8ppf-4f7h-5ppj",
+     "kev": null,
+     "epss": 0.0044
+    },
+    {
+     "id": "CVE-2026-97689",
+     "ids": [
+      "CVE-2026-97689",
+      "GHSA-vxq7-64xx-v4gw",
+      "PYSEC-2026-4177"
+     ],
+     "severity": "high",
+     "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+     "packages": [
+      "urllib3@2.7.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw",
+     "kev": null,
+     "epss": 0.0044
+    },
+    {
+     "id": "CVE-2026-128121",
+     "ids": [
+      "CVE-2026-128121",
+      "GHSA-jf9x-2fg2-hx4w"
+     ],
+     "severity": "medium",
+     "summary": "SvelteKit: Prerendered paths are interpreted as regular expressions in Vercel route config generated by @sveltejs/adapter-vercel and @sveltejs/adapter-static",
+     "packages": [
+      "@sveltejs/adapter-static@3.0.10"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jf9x-2fg2-hx4w",
+     "kev": null,
+     "epss": 0.0044
+    },
+    {
+     "id": "CVE-2026-41907",
+     "ids": [
+      "CVE-2026-41907",
+      "CVE-2026-41988",
+      "GHSA-w5hq-g745-h8pq"
+     ],
+     "severity": "medium",
+     "summary": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+     "packages": [
+      "uuid@8.3.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w5hq-g745-h8pq",
+     "kev": null,
+     "epss": 0.00439
+    },
+    {
+     "id": "CVE-2026-140239",
+     "ids": [
+      "CVE-2026-140239",
+      "GHSA-ffhw-4r4q-5cwv"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-ffhw-4r4q-5cwv",
+     "kev": null,
+     "epss": 0.00438
+    },
+    {
+     "id": "CVE-2026-45833",
+     "ids": [
+      "CVE-2026-45833",
+      "GHSA-36p7-vc44-83pf",
+      "PYSEC-2026-3814"
+     ],
+     "severity": "critical",
+     "summary": "ChromaDB has a code injection vulnerability",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-36p7-vc44-83pf",
+     "kev": null,
+     "epss": 0.00435
+    },
+    {
+     "id": "CVE-2026-111189",
+     "ids": [
+      "CVE-2026-111189",
+      "GHSA-xx49-6mph-j9xm",
+      "PYSEC-2026-4405"
+     ],
+     "severity": "medium",
+     "summary": "orjson: Use-after-free in orjson.loads() when decoding a released memoryview",
+     "packages": [
+      "orjson@3.11.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xx49-6mph-j9xm",
+     "kev": null,
+     "epss": 0.00434
+    },
+    {
+     "id": "CVE-2026-140006",
+     "ids": [
+      "CVE-2026-140006",
+      "GHSA-c859-jr93-m5j4"
+     ],
+     "severity": "medium",
+     "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+     "packages": [
+      "minimatch@10.2.4",
+      "minimatch@9.0.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+     "kev": null,
+     "epss": 0.0043
+    },
+    {
+     "id": "CVE-2026-112943",
+     "ids": [
+      "CVE-2026-112943",
+      "GHSA-698v-4r3x-3vcv"
+     ],
+     "severity": "medium",
+     "summary": "launch-editor: escapeCmdArgs() omits % escaping on Windows",
+     "packages": [
+      "vite@5.4.21"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-698v-4r3x-3vcv",
+     "kev": null,
+     "epss": 0.00414
+    },
+    {
+     "id": "CVE-2026-63402",
+     "ids": [
+      "CVE-2026-63402",
+      "GHSA-6jcc-5g8w-32mx"
+     ],
+     "severity": "medium",
+     "summary": "i18next deepExtend recurses into inherited built-ins, allowing corruption of shared built-in objects (DoS)",
+     "packages": [
+      "i18next@23.16.8"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6jcc-5g8w-32mx",
+     "kev": null,
+     "epss": 0.00412
+    },
+    {
+     "id": "CVE-2026-118764",
+     "ids": [
+      "CVE-2026-118764",
+      "GHSA-g3hv-75wg-m249"
+     ],
+     "severity": "medium",
+     "summary": "minimatch has potential denial of service via globparts amplification",
+     "packages": [
+      "minimatch@10.2.4",
+      "minimatch@9.0.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g3hv-75wg-m249",
+     "kev": null,
+     "epss": 0.00409
+    },
+    {
+     "id": "CVE-2026-128119",
+     "ids": [
+      "CVE-2026-128119",
+      "GHSA-6cf5-gc4q-fm3x"
+     ],
+     "severity": "medium",
+     "summary": "SvelteKit: Private `query.batch` functions could collide, producing unexpected parameter / function combinations",
+     "packages": [
+      "@sveltejs/kit@2.70.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6cf5-gc4q-fm3x",
+     "kev": null,
+     "epss": 0.00397
+    },
+    {
+     "id": "CVE-2026-104844",
+     "ids": [
+      "CVE-2026-104844",
+      "GHSA-rj75-hqrm-r3gf"
+     ],
+     "severity": "medium",
+     "summary": "PostCSS: Quadratic complexity in flat selector parsing allows CPU exhaustion",
+     "packages": [
+      "postcss-selector-parser@6.0.10"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rj75-hqrm-r3gf",
+     "kev": null,
+     "epss": 0.00389
+    },
+    {
+     "id": "CVE-2026-118669",
+     "ids": [
+      "CVE-2026-118669",
+      "GHSA-7984-qgvg-3j9c"
+     ],
+     "severity": "high",
+     "summary": "OAuthLib: Token grants can use attacker-supplied client_id for authorization after authenticating a different client",
+     "packages": [
+      "oauthlib@3.3.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7984-qgvg-3j9c",
+     "kev": null,
+     "epss": 0.00369
+    },
+    {
+     "id": "CVE-2026-128116",
+     "ids": [
+      "CVE-2026-128116",
+      "GHSA-rqp5-r3wg-vg35"
+     ],
+     "severity": "medium",
+     "summary": "SvelteKit: Protocol-relative module import during server-side route resolution allows cross-origin script execution",
+     "packages": [
+      "@sveltejs/kit@2.70.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rqp5-r3wg-vg35",
+     "kev": null,
+     "epss": 0.00368
+    },
+    {
+     "id": "CVE-2026-49272",
+     "ids": [
+      "CVE-2026-49272",
+      "GHSA-3jp2-3mrg-2vxc"
+     ],
+     "severity": "high",
+     "summary": "OAuthLib: Bearer token can be retrieved as long as client knows a valid client ID for device workflow",
+     "packages": [
+      "oauthlib@3.3.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3jp2-3mrg-2vxc",
+     "kev": null,
+     "epss": 0.00363
+    },
+    {
+     "id": "CVE-2026-9856",
+     "ids": [
+      "CVE-2026-9856",
+      "GHSA-xrqw-3rrv-vx5w",
+      "PYSEC-2026-3929"
+     ],
+     "severity": "high",
+     "summary": "Transformers save_pretrained path traversal allows arbitrary file writes through chat template names",
+     "packages": [
+      "transformers@5.5.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xrqw-3rrv-vx5w",
+     "kev": null,
+     "epss": 0.0036
+    },
+    {
+     "id": "CVE-2026-102991",
+     "ids": [
+      "CVE-2026-102991",
+      "GHSA-5639-2j2p-m4mx",
+      "PYSEC-2026-4243"
+     ],
+     "severity": "medium",
+     "summary": "Mako: Path traversal via drive-letter URI on Windows in TemplateLookup",
+     "packages": [
+      "mako@1.3.12"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5639-2j2p-m4mx",
+     "kev": null,
+     "epss": 0.00356
+    },
+    {
+     "id": "CVE-2026-105219",
+     "ids": [
+      "CVE-2026-105219",
+      "GHSA-fp33-4hh4-xjj5"
+     ],
+     "severity": "high",
+     "summary": "Mammoth.js: style-map tokenizer regular expression denial of service",
+     "packages": [
+      "mammoth@1.12.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fp33-4hh4-xjj5",
+     "kev": null,
+     "epss": 0.00353
+    },
+    {
+     "id": "CVE-2026-85999",
+     "ids": [
+      "CVE-2026-85999",
+      "GHSA-j934-xhv5-fg8f",
+      "PYSEC-2026-4171"
+     ],
+     "severity": "medium",
+     "summary": "Soup Sieve: Polynomial-time ReDoS (O(n\u00b2)) in the whitespace/comment trimming regex `RE_WS_END` (triggers on VALID selectors)",
+     "packages": [
+      "soupsieve@2.8.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j934-xhv5-fg8f",
+     "kev": null,
+     "epss": 0.00351
+    },
+    {
+     "id": "CVE-2026-59884",
+     "ids": [
+      "CVE-2026-59884",
+      "GHSA-m4p7-r5rc-7g4j",
+      "PYSEC-2026-3455"
+     ],
+     "severity": "high",
+     "summary": "pyasn1 BER/CER/DER decoder denial of service via unbounded long-form tag IDs",
+     "packages": [
+      "pyasn1@0.6.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m4p7-r5rc-7g4j",
+     "kev": null,
+     "epss": 0.00349
+    },
+    {
+     "id": "CVE-2026-45830",
+     "ids": [
+      "CVE-2026-45830",
+      "GHSA-2wm9-hf6c-p5cr",
+      "PYSEC-2026-3813"
+     ],
+     "severity": "high",
+     "summary": "ChromaDB allows any authenticated users to arbitrarily read, write, update, or delete data in any tenant's collection",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2wm9-hf6c-p5cr",
+     "kev": null,
+     "epss": 0.00345
+    },
+    {
+     "id": "CVE-2026-140237",
+     "ids": [
+      "CVE-2026-140237",
+      "GHSA-p96f-8xj2-g85p"
+     ],
+     "severity": "medium",
+     "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p96f-8xj2-g85p",
+     "kev": null,
+     "epss": 0.00332
+    },
+    {
+     "id": "CVE-2026-137201",
+     "ids": [
+      "CVE-2026-137201",
+      "GHSA-rfgr-cjwv-66j6"
+     ],
+     "severity": "medium",
+     "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+     "packages": [
+      "semver@7.7.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6",
+     "kev": null,
+     "epss": 0.0031
+    },
+    {
+     "id": "CVE-2026-144404",
+     "ids": [
+      "CVE-2026-144404",
+      "GHSA-qhq2-c99f-cqjv"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-only handles can strand strict lock claims on Windows",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qhq2-c99f-cqjv",
+     "kev": null,
+     "epss": 0.00308
+    },
+    {
+     "id": "CVE-2026-59980",
+     "ids": [
+      "CVE-2026-59980",
+      "GHSA-8v8h-hg4w-mvq2",
+      "PYSEC-2026-4053"
+     ],
+     "severity": "medium",
+     "summary": "hpack: Unbounded variable integer decoding can cause run-away computation on malformed input",
+     "packages": [
+      "hpack@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8v8h-hg4w-mvq2",
+     "kev": null,
+     "epss": 0.00302
+    },
+    {
+     "id": "CVE-2026-103923",
+     "ids": [
+      "CVE-2026-103923",
+      "GHSA-238p-pmpm-9mq7"
+     ],
+     "severity": "low",
+     "summary": "KaTeX: Existing prototype pollution can bypass trust restrictions",
+     "packages": [
+      "katex@0.16.47"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-238p-pmpm-9mq7",
+     "kev": null,
+     "epss": 0.003
+    },
+    {
+     "id": "CVE-2026-97688",
+     "ids": [
+      "CVE-2026-97688",
+      "GHSA-gh4c-6fx4-qh6g",
+      "PYSEC-2026-4176"
+     ],
+     "severity": "medium",
+     "summary": "urllib3: Chunked Deflate streaming can enter an infinite loop",
+     "packages": [
+      "urllib3@2.7.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gh4c-6fx4-qh6g",
+     "kev": null,
+     "epss": 0.00292
+    },
+    {
+     "id": "CVE-2026-63374",
+     "ids": [
+      "CVE-2026-63374",
+      "GHSA-82r6-8w77-94w6",
+      "PYSEC-2026-4025"
+     ],
+     "severity": "critical",
+     "summary": "AnyIO: TLSStream IDNA 2003 host name encoding enables potential TLS certificate spoofing",
+     "packages": [
+      "anyio@4.14.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-82r6-8w77-94w6",
+     "kev": null,
+     "epss": 0.00289
+    },
+    {
+     "id": "CVE-2026-19693",
+     "ids": [
+      "CVE-2026-19693",
+      "GHSA-7pqw-9j4j-h8q3"
+     ],
+     "severity": "high",
+     "summary": "extract-zip allows arbitrary file writes through symlink archive entries",
+     "packages": [
+      "extract-zip@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7pqw-9j4j-h8q3",
+     "kev": null,
+     "epss": 0.0028
+    },
+    {
+     "id": "CVE-2026-144340",
+     "ids": [
+      "CVE-2026-144340",
+      "GHSA-c7vg-7rqj-fjhq"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Untrusted lock waits can stall release of private async locks",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c7vg-7rqj-fjhq",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144387",
+     "ids": [
+      "CVE-2026-144387",
+      "GHSA-j77v-qg7h-37qr"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144336",
+     "ids": [
+      "CVE-2026-144336",
+      "GHSA-qg3h-xpfc-449f"
+     ],
+     "severity": "low",
+     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144333",
+     "ids": [
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
+     ],
+     "severity": "low",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144338",
+     "ids": [
+      "CVE-2026-144338",
+      "GHSA-5qxg-3g64-7g62"
+     ],
+     "severity": "low",
+     "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144339",
+     "ids": [
+      "CVE-2026-144339",
+      "GHSA-57mc-wxv7-332q"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "id": "CVE-2026-144383",
+     "ids": [
+      "CVE-2026-144383",
+      "GHSA-8gxc-gmm5-cjc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Failed async release can unlock under a later holder",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "id": "CVE-2026-144334",
+     "ids": [
+      "CVE-2026-144334",
+      "GHSA-fmp2-7mgr-gp5h"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+     "kev": null,
+     "epss": 0.00268
+    },
+    {
+     "id": "CVE-2026-144335",
+     "ids": [
+      "CVE-2026-144335",
+      "GHSA-cx2x-xp53-fq3w"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w",
+     "kev": null,
+     "epss": 0.00268
+    },
+    {
+     "id": "CVE-2026-144388",
+     "ids": [
+      "CVE-2026-144388",
+      "GHSA-8f2v-28m2-26xx"
+     ],
+     "severity": "low",
+     "summary": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8f2v-28m2-26xx",
+     "kev": null,
+     "epss": 0.00264
+    },
+    {
+     "id": "CVE-2026-69249",
+     "ids": [
+      "CVE-2026-69249",
+      "GHSA-jwv3-5hgf-82ww",
+      "PYSEC-2026-3553"
+     ],
+     "severity": "high",
+     "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
+     "packages": [
+      "cryptography@48.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jwv3-5hgf-82ww",
+     "kev": null,
+     "epss": 0.00262
+    },
+    {
+     "id": "CVE-2026-144342",
+     "ids": [
+      "CVE-2026-144342",
+      "GHSA-jcqr-c9r9-vgjh"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jcqr-c9r9-vgjh",
+     "kev": null,
+     "epss": 0.00261
+    },
+    {
+     "id": "CVE-2026-112936",
+     "ids": [
+      "CVE-2026-112936",
+      "GHSA-j8f7-rjxc-mr56"
+     ],
+     "severity": "medium",
+     "summary": "filelock: ReadWriteLock follows a symlink at the lock path into SQLite",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j8f7-rjxc-mr56",
+     "kev": null,
+     "epss": 0.00249
+    },
+    {
+     "id": "CVE-2026-144353",
+     "ids": [
+      "CVE-2026-144353",
+      "GHSA-hjx8-83j4-9x3q"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hjx8-83j4-9x3q",
+     "kev": null,
+     "epss": 0.00246
+    },
+    {
+     "id": "CVE-2026-97687",
+     "ids": [
+      "CVE-2026-97687",
+      "GHSA-8988-9cw3-xx77",
+      "PYSEC-2026-4175"
+     ],
+     "severity": "high",
+     "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+     "packages": [
+      "urllib3@2.7.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8988-9cw3-xx77",
+     "kev": null,
+     "epss": 0.00245
+    },
+    {
+     "id": "CVE-2026-69248",
+     "ids": [
+      "CVE-2026-69248",
+      "GHSA-m2h6-j472-rp4c",
+      "PYSEC-2026-3554"
+     ],
+     "severity": "medium",
+     "summary": "python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees",
+     "packages": [
+      "cryptography@48.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m2h6-j472-rp4c",
+     "kev": null,
+     "epss": 0.00244
+    },
+    {
+     "id": "CVE-2026-114112",
+     "ids": [
+      "CVE-2026-114112",
+      "GHSA-rgj7-g3m4-5g8c"
+     ],
+     "severity": "high",
+     "summary": "sharp: Vulnerabilities in libheif: GHSA-g89c-p67h-r497 and GHSA-2jg2-4ch7-h545",
+     "packages": [
+      "sharp@0.34.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rgj7-g3m4-5g8c",
+     "kev": null,
+     "epss": 0.00242
+    },
+    {
+     "id": "CVE-2026-49265",
+     "ids": [
+      "CVE-2026-49265",
+      "GHSA-xpv3-w29h-x7cv",
+      "PYSEC-2026-4114"
+     ],
+     "severity": "medium",
+     "summary": "Oauthlib: Timing Attack Vulnerability in PKCE code_verifier Comparison (CWE-208)",
+     "packages": [
+      "oauthlib@3.3.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xpv3-w29h-x7cv",
+     "kev": null,
+     "epss": 0.00242
+    },
+    {
+     "id": "CVE-2026-144381",
+     "ids": [
+      "CVE-2026-144381",
+      "GHSA-gqj6-5294-r46r"
+     ],
+     "severity": "low",
+     "summary": "filelock: Strict soft lock can chmod unrelated directory",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gqj6-5294-r46r",
+     "kev": null,
+     "epss": 0.0024
+    },
+    {
+     "id": "CVE-2026-45831",
+     "ids": [
+      "CVE-2026-45831",
+      "GHSA-xph7-9rjv-w5fr",
+      "PYSEC-2026-3815"
+     ],
+     "severity": "high",
+     "summary": "ChromaDB's SimpleRBACAuthorizationProvider doesn't check which tenant, database, or collection a permission applies to",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xph7-9rjv-w5fr",
+     "kev": null,
+     "epss": 0.00237
+    },
+    {
+     "id": "CVE-2026-144382",
+     "ids": [
+      "CVE-2026-144382",
+      "GHSA-7mx6-8qvh-pvc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7mx6-8qvh-pvc4",
+     "kev": null,
+     "epss": 0.00237
+    },
+    {
+     "id": "CVE-2026-112909",
+     "ids": [
+      "CVE-2026-112909",
+      "GHSA-69hj-f68j-2879"
+     ],
+     "severity": "medium",
+     "summary": "filelock: UnixFileLock truncates and chmods any regular file another user renames or hard-links onto the lock path",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-69hj-f68j-2879",
+     "kev": null,
+     "epss": 0.00236
+    },
+    {
+     "id": "CVE-2026-137940",
+     "ids": [
+      "CVE-2026-137940",
+      "GHSA-rr9w-vmjp-9cg9"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+     "packages": [
+      "pillow@13.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
+     "kev": null,
+     "epss": 0.00235
+    },
+    {
+     "id": "CVE-2026-49264",
+     "ids": [
+      "CVE-2026-49264",
+      "GHSA-hj66-6f7g-4r5v",
+      "PYSEC-2026-4113"
+     ],
+     "severity": "medium",
+     "summary": "Oauthlib : Unsafe JSONP callback injection in RevocationEndpoint allows arbitrary JavaScript response generation",
+     "packages": [
+      "oauthlib@3.3.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hj66-6f7g-4r5v",
+     "kev": null,
+     "epss": 0.00234
+    },
+    {
+     "id": "CVE-2026-112915",
+     "ids": [
+      "CVE-2026-112915",
+      "GHSA-cwqr-hh33-gh44"
+     ],
+     "severity": "medium",
+     "summary": "filelock ReadWriteLock: a crafted lock database makes every acquire stall or hang regardless of timeout",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-cwqr-hh33-gh44",
+     "kev": null,
+     "epss": 0.00233
+    },
+    {
+     "id": "CVE-2026-144403",
+     "ids": [
+      "CVE-2026-144403",
+      "GHSA-6w8w-m5rc-xhvp"
+     ],
+     "severity": "low",
+     "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "id": "CVE-2026-144393",
+     "ids": [
+      "CVE-2026-144393",
+      "GHSA-jw9g-h6rh-jp8v"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "id": "CVE-2026-144391",
+     "ids": [
+      "CVE-2026-144391",
+      "GHSA-q5j8-xrw5-8mhf"
+     ],
+     "severity": "low",
+     "summary": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf",
+     "kev": null,
+     "epss": 0.00229
+    },
+    {
+     "id": "CVE-2026-144392",
+     "ids": [
+      "CVE-2026-144392",
+      "GHSA-f37p-fqrx-f498"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f37p-fqrx-f498",
+     "kev": null,
+     "epss": 0.00222
+    },
+    {
+     "id": "CVE-2026-144394",
+     "ids": [
+      "CVE-2026-144394",
+      "GHSA-fff3-xpx8-wvvv"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fff3-xpx8-wvvv",
+     "kev": null,
+     "epss": 0.0022
+    },
+    {
+     "id": "CVE-2026-112910",
+     "ids": [
+      "CVE-2026-112910",
+      "GHSA-8mx5-7m5m-r77g"
+     ],
+     "severity": "medium",
+     "summary": "filelock: WindowsFileLock ignores mode: a 0o600 lock file and the ReadWriteLock database inherit the directory ACL",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8mx5-7m5m-r77g",
+     "kev": null,
+     "epss": 0.00218
+    },
+    {
+     "id": "CVE-2026-69247",
+     "ids": [
+      "CVE-2026-69247",
+      "GHSA-g6cj-pr64-35w5",
+      "PYSEC-2026-3552"
+     ],
+     "severity": "high",
+     "summary": "cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing",
+     "packages": [
+      "cryptography@48.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g6cj-pr64-35w5",
+     "kev": null,
+     "epss": 0.00213
+    },
+    {
+     "id": "CVE-2026-114061",
+     "ids": [
+      "CVE-2026-114061",
+      "GHSA-27mw-82g8-phjj"
+     ],
+     "severity": "low",
+     "summary": "SvelteKit : XSS via untrusted cache-control header in prerendered page",
+     "packages": [
+      "@sveltejs/kit@2.70.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-27mw-82g8-phjj",
+     "kev": null,
+     "epss": 0.00213
+    },
+    {
+     "id": "CVE-2026-144405",
+     "ids": [
+      "CVE-2026-144405",
+      "GHSA-386w-3w6q-9c53"
+     ],
+     "severity": "low",
+     "summary": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-386w-3w6q-9c53",
+     "kev": null,
+     "epss": 0.0021
+    },
+    {
+     "id": "CVE-2026-144389",
+     "ids": [
+      "CVE-2026-144389",
+      "GHSA-6hxh-7x44-pwfg"
+     ],
+     "severity": "low",
+     "summary": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6hxh-7x44-pwfg",
+     "kev": null,
+     "epss": 0.00209
+    },
+    {
+     "id": "CVE-2026-144384",
+     "ids": [
+      "CVE-2026-144384",
+      "GHSA-h4mc-mqxc-5vrm"
+     ],
+     "severity": "low",
+     "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm",
+     "kev": null,
+     "epss": 0.00205
+    },
+    {
+     "id": "CVE-2026-144386",
+     "ids": [
+      "CVE-2026-144386",
+      "GHSA-x3f4-g3q6-f985"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
+     "kev": null,
+     "epss": 0.00205
+    },
+    {
+     "id": "CVE-2026-144385",
+     "ids": [
+      "CVE-2026-144385",
+      "GHSA-vggp-mrgc-7g8j"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "id": "CVE-2026-144352",
+     "ids": [
+      "CVE-2026-144352",
+      "GHSA-v72p-9mx4-gh3c"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "id": "CVE-2025-3000",
+     "ids": [
+      "BIT-pytorch-2025-3000",
+      "CVE-2025-3000",
+      "GHSA-rrmf-rvhw-rf47",
+      "PYSEC-2025-194"
+     ],
+     "severity": "low",
+     "summary": "PyTorch is vulnerable to memory corruption through its torch.jit.script function",
+     "packages": [
+      "torch@2.12.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rrmf-rvhw-rf47",
+     "kev": null,
+     "epss": 0.00203
+    },
+    {
+     "id": "CVE-2026-144395",
+     "ids": [
+      "CVE-2026-144395",
+      "GHSA-22wc-j8c9-7gxg"
+     ],
+     "severity": "medium",
+     "summary": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-22wc-j8c9-7gxg",
+     "kev": null,
+     "epss": 0.00202
+    },
+    {
+     "id": "CVE-2026-114060",
+     "ids": [
+      "CVE-2026-114060",
+      "GHSA-pfhg-q3qv-9q6r"
+     ],
+     "severity": "low",
+     "summary": "SvelteKit: URL redirection to untrusted site via enhanced form submission",
+     "packages": [
+      "@sveltejs/kit@2.70.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pfhg-q3qv-9q6r",
+     "kev": null,
+     "epss": 0.00202
+    },
+    {
+     "id": "CVE-2026-112913",
+     "ids": [
+      "CVE-2026-112913",
+      "GHSA-9vhv-jxww-xfm5"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock on Windows acts on SQLite side files another local user places beside its database",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9vhv-jxww-xfm5",
+     "kev": null,
+     "epss": 0.00184
+    },
+    {
+     "id": "CVE-2026-112935",
+     "ids": [
+      "CVE-2026-112935",
+      "GHSA-fq56-3cx3-fjxp"
+     ],
+     "severity": "medium",
+     "summary": "filelock: SoftFileLock stale-lock break removes a live lock file on a reused inode number and admits two holders",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fq56-3cx3-fjxp",
+     "kev": null,
+     "epss": 0.00173
+    },
+    {
+     "id": "CVE-2026-112907",
+     "ids": [
+      "CVE-2026-112907",
+      "GHSA-567q-5qvw-pf92"
+     ],
+     "severity": "low",
+     "summary": "filelock: On Windows an oplock on a soft lock's marker holds SoftFileLock.acquire() past its timeout and blocks the stale break",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-567q-5qvw-pf92",
+     "kev": null,
+     "epss": 0.00173
+    },
+    {
+     "id": "CVE-2025-71176",
+     "ids": [
+      "CVE-2025-71176",
+      "GHSA-6w46-j5rx-g56g",
+      "PYSEC-2026-1845"
+     ],
+     "severity": "medium",
+     "summary": "pytest has vulnerable tmpdir handling",
+     "packages": [
+      "pytest@8.4.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6w46-j5rx-g56g",
+     "kev": null,
+     "epss": 0.00165
+    },
+    {
+     "id": "CVE-2026-114111",
+     "ids": [
+      "CVE-2026-114111",
+      "GHSA-wq5f-xc86-pv6w"
+     ],
+     "severity": "high",
+     "summary": "sharp : Vulnerability in librsvg dependency CVE-2026-96889",
+     "packages": [
+      "sharp@0.34.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wq5f-xc86-pv6w",
+     "kev": null,
+     "epss": 0.00162
+    },
+    {
+     "id": "CVE-2026-64847",
+     "ids": [
+      "CVE-2026-64847",
+      "GHSA-5p39-cfhj-2xmp",
+      "PYSEC-2026-4024"
+     ],
+     "severity": "medium",
+     "summary": "AnyIO process-pool workers can block indefinitely on undrained stderr",
+     "packages": [
+      "anyio@4.14.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5p39-cfhj-2xmp",
+     "kev": null,
+     "epss": 0.00157
+    },
+    {
+     "id": "CVE-2026-34452",
+     "ids": [
+      "CVE-2026-34452",
+      "GHSA-w828-4qhx-vxx3",
+      "PYSEC-2026-2115"
+     ],
+     "severity": "medium",
+     "summary": "Claude SDK for Python: Memory Tool Path Validation Race Condition Allows Sandbox Escape",
+     "packages": [
+      "anthropic@0.86.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w828-4qhx-vxx3",
+     "kev": null,
+     "epss": 0.00152
+    },
+    {
+     "id": "CVE-2026-112939",
+     "ids": [
+      "CVE-2026-112939",
+      "GHSA-rfpc-qcw5-3pc4"
+     ],
+     "severity": "medium",
+     "summary": "filelock: SoftFileLock removes a live holder's marker when another user forges the PID in a writable marker",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rfpc-qcw5-3pc4",
+     "kev": null,
+     "epss": 0.0015
+    },
+    {
+     "id": "CVE-2026-69112",
+     "ids": [
+      "CVE-2026-69112",
+      "GHSA-4j2p-28q2-5m79",
+      "PYSEC-2026-3804"
+     ],
+     "severity": "high",
+     "summary": "Accelerate path traversal and denial of service via sharded checkpoint weight_map entries",
+     "packages": [
+      "accelerate@1.13.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4j2p-28q2-5m79",
+     "kev": null,
+     "epss": 0.00149
+    },
+    {
+     "id": "CVE-2026-112940",
+     "ids": [
+      "CVE-2026-112940",
+      "GHSA-v4x8-3wr5-3wq8"
+     ],
+     "severity": "high",
+     "summary": "filelock ReadWriteLock: SQLite reopens the lock database by name, so a planted symlink or journal file makes the lock user's process overwrite or unlink its own files",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v4x8-3wr5-3wq8",
+     "kev": null,
+     "epss": 0.00147
+    },
+    {
+     "id": "CVE-2026-34450",
+     "ids": [
+      "CVE-2026-34450",
+      "GHSA-q5f5-3gjm-7mfm",
+      "PYSEC-2026-2114"
+     ],
+     "severity": "medium",
+     "summary": "Claude SDK for Python has Insecure Default File Permissions in Local Filesystem Memory Tool",
+     "packages": [
+      "anthropic@0.86.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q5f5-3gjm-7mfm",
+     "kev": null,
+     "epss": 0.00146
+    },
+    {
+     "id": "CVE-2026-114113",
+     "ids": [
+      "CVE-2026-114113",
+      "GHSA-f88m-g3jw-g9cj"
+     ],
+     "severity": "high",
+     "summary": "sharp inherited vulnerabilities in libvips: CVE-2026-33327, CVE-2026-33328, CVE-2026-35590, CVE-2026-35591",
+     "packages": [
+      "sharp@0.34.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f88m-g3jw-g9cj",
+     "kev": null,
+     "epss": 0.00138
+    },
+    {
+     "id": "CVE-2026-63349",
+     "ids": [
+      "CVE-2026-63349",
+      "GHSA-3w57-8xmc-8v26",
+      "PYSEC-2026-4023"
+     ],
+     "severity": "high",
+     "summary": "AnyIO run_process/open_process ignores extra_groups and can retain parent supplementary groups",
+     "packages": [
+      "anyio@4.14.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3w57-8xmc-8v26",
+     "kev": null,
+     "epss": 0.00108
+    },
+    {
+     "id": "CVE-2026-80047",
+     "ids": [
+      "CVE-2026-80047",
+      "GHSA-x9r9-c232-4q39",
+      "PYSEC-2026-4174"
+     ],
+     "severity": "high",
+     "summary": "Hugging Face Transformers downloads custom generation code before trust consent",
+     "packages": [
+      "transformers@5.5.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x9r9-c232-4q39",
+     "kev": null,
+     "epss": 0.00082
+    },
+    {
+     "id": "GHSA-67mh-4wv8-2f99",
+     "ids": [
+      "GHSA-67mh-4wv8-2f99"
+     ],
+     "severity": "medium",
+     "summary": "esbuild enables any website to send any requests to the development server and read the response",
+     "packages": [
+      "esbuild@0.21.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-67mh-4wv8-2f99",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "GHSA-xmj3-9gf7-h52w",
+     "ids": [
+      "GHSA-xmj3-9gf7-h52w"
+     ],
+     "severity": "low",
+     "summary": "setuptools: Windows path escape via namespace_packages.txt during legacy wheel installation  Description",
+     "packages": [
+      "setuptools@81.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xmj3-9gf7-h52w",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0387",
+     "ids": [
+      "RUSTSEC-2026-0387"
+     ],
+     "severity": null,
+     "summary": "Multiple timing variability issues in operations intended to be constant-time",
+     "packages": [
+      "crypto-bigint@0.5.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0387",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0385",
+     "ids": [
+      "RUSTSEC-2026-0385"
+     ],
+     "severity": null,
+     "summary": "Non-constant-time mask generation and `u128` comparisons",
+     "packages": [
+      "ctutils@0.4.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0385",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0620",
+     "ids": [
+      "RUSTSEC-2026-0620"
+     ],
+     "severity": null,
+     "summary": "Scalar Multiplication Arithmetic Bug in AVX-512 Backend",
+     "packages": [
+      "curve25519-dalek@4.1.3",
+      "curve25519-dalek@5.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0620",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0331",
+     "ids": [
+      "RUSTSEC-2026-0331"
+     ],
+     "severity": null,
+     "summary": "Panic on Decoding Short Hybrid Keys",
+     "packages": [
+      "libcrux-kem@0.0.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0331",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0330",
+     "ids": [
+      "RUSTSEC-2026-0330"
+     ],
+     "severity": null,
+     "summary": "Hybrid Encapsulation from Seed Panics on Short Seed",
+     "packages": [
+      "libcrux-kem@0.0.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0330",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0173",
+     "ids": [
+      "RUSTSEC-2026-0173"
+     ],
+     "severity": null,
+     "summary": "proc-macro-error2 is unmaintained",
+     "packages": [
+      "proc-macro-error2@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0173",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0659",
+     "ids": [
+      "RUSTSEC-2026-0659"
+     ],
+     "severity": null,
+     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+     "packages": [
+      "serde_json@1.0.154"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0649",
+     "ids": [
+      "RUSTSEC-2026-0649"
+     ],
+     "severity": null,
+     "summary": "Deserializing RawValue from Map skips JSON validation",
+     "packages": [
+      "serde_json@1.0.154"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0650",
+     "ids": [
+      "RUSTSEC-2026-0650"
+     ],
+     "severity": null,
+     "summary": "Parsing Value from untrusted input can overflow stack",
+     "packages": [
+      "serde_json@1.0.154"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
+     "kev": null,
+     "epss": null
+    }
+   ]
+  },
+  "release": {
+   "score": 55,
+   "band": "High",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 29.4,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "dependencies": 243,
+   "exact": 243,
+   "vulnerabilities": [
+    {
+     "id": "CVE-2026-45829",
+     "ids": [
+      "CVE-2026-45829",
+      "GHSA-f4j7-r4q5-qw2c",
+      "PYSEC-2026-311"
+     ],
+     "severity": "critical",
+     "summary": "ChromaDB Python project has a pre-authentication code injection vulnerability",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f4j7-r4q5-qw2c",
+     "kev": null,
+     "epss": 0.21939
+    },
+    {
+     "id": "CVE-2026-120506",
+     "ids": [
+      "CVE-2026-120506",
+      "GHSA-x24x-6cph-g679",
+      "PYSEC-2026-4406"
+     ],
+     "severity": "critical",
+     "summary": "orjson: compact serializer can write past the output buffer when closing nested arrays",
+     "packages": [
+      "orjson@3.13.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x24x-6cph-g679",
+     "kev": null,
+     "epss": 0.02037
+    },
+    {
+     "id": "CVE-2026-150312",
+     "ids": [
+      "CVE-2026-150312",
+      "GHSA-vxwm-8m4v-3m2w"
+     ],
+     "severity": "high",
+     "summary": " pypdf allows excessive memory use through crafted CMap entries",
+     "packages": [
+      "pypdf@6.21.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vxwm-8m4v-3m2w",
+     "kev": null,
+     "epss": 0.00856
+    },
+    {
+     "id": "CVE-2026-25087",
+     "ids": [
+      "CVE-2026-25087",
+      "GHSA-rgxp-2hwp-jwgg",
+      "PYSEC-2026-113"
+     ],
+     "severity": "high",
+     "summary": "Apache Arrow: Potential use-after-free when reading IPC file with pre-buffering",
+     "packages": [
+      "pyarrow@20.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rgxp-2hwp-jwgg",
+     "kev": null,
+     "epss": 0.00848
+    },
+    {
+     "id": "CVE-2026-111182",
+     "ids": [
+      "CVE-2026-111182",
+      "GHSA-8w9h-qcf8-jg86",
+      "PYSEC-2026-4403"
+     ],
+     "severity": "high",
+     "summary": "orjson can reuse the wrong JSON object key after a hash collision",
+     "packages": [
+      "orjson@3.13.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8w9h-qcf8-jg86",
+     "kev": null,
+     "epss": 0.00728
+    },
+    {
+     "id": "CVE-2026-145808",
+     "ids": [
+      "CVE-2026-145808",
+      "GHSA-p9cj-vqc4-6qf6"
+     ],
+     "severity": "high",
+     "summary": "Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+     "packages": [
+      "transformers@5.5.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6",
+     "kev": null,
+     "epss": 0.00712
+    },
+    {
+     "id": "CVE-2026-66007",
+     "ids": [
+      "CVE-2026-66007",
+      "GHSA-379c-qx7v-6h59",
+      "PYSEC-2026-3716"
+     ],
+     "severity": "medium",
+     "summary": "Hugging Face Datasets folder-based builders allow path traversal through file_name metadata",
+     "packages": [
+      "datasets@4.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-379c-qx7v-6h59",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "id": "CVE-2026-111186",
+     "ids": [
+      "CVE-2026-111186",
+      "GHSA-gxwc-9pfr-x84p",
+      "PYSEC-2026-4404"
+     ],
+     "severity": "high",
+     "summary": "orjson: Heap buffer overflow in orjson.dumps() when serializing strings followed by numbers",
+     "packages": [
+      "orjson@3.13.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gxwc-9pfr-x84p",
+     "kev": null,
+     "epss": 0.00487
+    },
+    {
+     "id": "CVE-2026-104851",
+     "ids": [
+      "CVE-2026-104851",
+      "GHSA-27vj-qcqg-25rc",
+      "PYSEC-2026-4217"
+     ],
+     "severity": "high",
+     "summary": "fsspec: Server-Side Template Injection in ReferenceFileSystem leads to Remote Code Execution",
+     "packages": [
+      "fsspec@2025.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-27vj-qcqg-25rc",
+     "kev": null,
+     "epss": 0.00475
+    },
+    {
+     "id": "CVE-2026-45833",
+     "ids": [
+      "CVE-2026-45833",
+      "GHSA-36p7-vc44-83pf",
+      "PYSEC-2026-3814"
+     ],
+     "severity": "critical",
+     "summary": "ChromaDB has a code injection vulnerability",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-36p7-vc44-83pf",
+     "kev": null,
+     "epss": 0.00435
+    },
+    {
+     "id": "CVE-2026-111189",
+     "ids": [
+      "CVE-2026-111189",
+      "GHSA-xx49-6mph-j9xm",
+      "PYSEC-2026-4405"
+     ],
+     "severity": "medium",
+     "summary": "orjson: Use-after-free in orjson.loads() when decoding a released memoryview",
+     "packages": [
+      "orjson@3.13.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xx49-6mph-j9xm",
+     "kev": null,
+     "epss": 0.00434
+    },
+    {
+     "id": "CVE-2026-9856",
+     "ids": [
+      "CVE-2026-9856",
+      "GHSA-xrqw-3rrv-vx5w",
+      "PYSEC-2026-3929"
+     ],
+     "severity": "high",
+     "summary": "Transformers save_pretrained path traversal allows arbitrary file writes through chat template names",
+     "packages": [
+      "transformers@5.5.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xrqw-3rrv-vx5w",
+     "kev": null,
+     "epss": 0.0036
+    },
+    {
+     "id": "CVE-2026-45830",
+     "ids": [
+      "CVE-2026-45830",
+      "GHSA-2wm9-hf6c-p5cr",
+      "PYSEC-2026-3813"
+     ],
+     "severity": "high",
+     "summary": "ChromaDB allows any authenticated users to arbitrarily read, write, update, or delete data in any tenant's collection",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2wm9-hf6c-p5cr",
+     "kev": null,
+     "epss": 0.00345
+    },
+    {
+     "id": "CVE-2026-69249",
+     "ids": [
+      "CVE-2026-69249",
+      "GHSA-jwv3-5hgf-82ww",
+      "PYSEC-2026-3553"
+     ],
+     "severity": "high",
+     "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
+     "packages": [
+      "cryptography@48.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jwv3-5hgf-82ww",
+     "kev": null,
+     "epss": 0.00262
+    },
+    {
+     "id": "CVE-2026-69248",
+     "ids": [
+      "CVE-2026-69248",
+      "GHSA-m2h6-j472-rp4c",
+      "PYSEC-2026-3554"
+     ],
+     "severity": "medium",
+     "summary": "python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees",
+     "packages": [
+      "cryptography@48.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m2h6-j472-rp4c",
+     "kev": null,
+     "epss": 0.00244
+    },
+    {
+     "id": "CVE-2026-45831",
+     "ids": [
+      "CVE-2026-45831",
+      "GHSA-xph7-9rjv-w5fr",
+      "PYSEC-2026-3815"
+     ],
+     "severity": "high",
+     "summary": "ChromaDB's SimpleRBACAuthorizationProvider doesn't check which tenant, database, or collection a permission applies to",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xph7-9rjv-w5fr",
+     "kev": null,
+     "epss": 0.00237
+    },
+    {
+     "id": "CVE-2026-137940",
+     "ids": [
+      "CVE-2026-137940",
+      "GHSA-rr9w-vmjp-9cg9"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+     "packages": [
+      "pillow@13.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
+     "kev": null,
+     "epss": 0.00235
+    },
+    {
+     "id": "CVE-2026-69247",
+     "ids": [
+      "CVE-2026-69247",
+      "GHSA-g6cj-pr64-35w5",
+      "PYSEC-2026-3552"
+     ],
+     "severity": "high",
+     "summary": "cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing",
+     "packages": [
+      "cryptography@48.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g6cj-pr64-35w5",
+     "kev": null,
+     "epss": 0.00213
+    },
+    {
+     "id": "CVE-2026-34452",
+     "ids": [
+      "CVE-2026-34452",
+      "GHSA-w828-4qhx-vxx3",
+      "PYSEC-2026-2115"
+     ],
+     "severity": "medium",
+     "summary": "Claude SDK for Python: Memory Tool Path Validation Race Condition Allows Sandbox Escape",
+     "packages": [
+      "anthropic@0.86.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w828-4qhx-vxx3",
+     "kev": null,
+     "epss": 0.00152
+    },
+    {
+     "id": "CVE-2026-69112",
+     "ids": [
+      "CVE-2026-69112",
+      "GHSA-4j2p-28q2-5m79",
+      "PYSEC-2026-3804"
+     ],
+     "severity": "high",
+     "summary": "Accelerate path traversal and denial of service via sharded checkpoint weight_map entries",
+     "packages": [
+      "accelerate@1.13.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4j2p-28q2-5m79",
+     "kev": null,
+     "epss": 0.00149
+    },
+    {
+     "id": "CVE-2026-34450",
+     "ids": [
+      "CVE-2026-34450",
+      "GHSA-q5f5-3gjm-7mfm",
+      "PYSEC-2026-2114"
+     ],
+     "severity": "medium",
+     "summary": "Claude SDK for Python has Insecure Default File Permissions in Local Filesystem Memory Tool",
+     "packages": [
+      "anthropic@0.86.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q5f5-3gjm-7mfm",
+     "kev": null,
+     "epss": 0.00146
+    },
+    {
+     "id": "CVE-2026-80047",
+     "ids": [
+      "CVE-2026-80047",
+      "GHSA-x9r9-c232-4q39",
+      "PYSEC-2026-4174"
+     ],
+     "severity": "high",
+     "summary": "Hugging Face Transformers downloads custom generation code before trust consent",
+     "packages": [
+      "transformers@5.5.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x9r9-c232-4q39",
+     "kev": null,
+     "epss": 0.00082
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "name": "TensorFlow",
+ "repo": "tensorflow/tensorflow",
+ "group": "Model building and serving",
+ "basis": "release",
+ "score": 3,
+ "range": [
+  3,
+  3
+ ],
+ "band": "Low",
+ "parts": {
+  "vulnerabilities": 0,
+  "exploitation": 0,
+  "practices": 13.6,
+  "maintenance": 0
+ },
+ "confidence": "High",
+ "confidence_points": 100,
+ "exact_share": 1.0,
+ "scanned": "2026-12-28T17:22Z",
+ "errors": [],
+ "info": {
+  "full_name": "tensorflow/tensorflow",
+  "stars": 200410,
+  "archived": false,
+  "last_commit": "2026-12-28T16:50:53Z",
+  "days_since_commit": 0
+ },
+ "scorecard": {
+  "date": "2026-12-28",
+  "score": 8,
+  "checks": {
+   "Maintained": 10,
+   "Code-Review": 8,
+   "Token-Permissions": 9,
+   "Dependency-Update-Tool": 10,
+   "Security-Policy": 10,
+   "Dangerous-Workflow": 10,
+   "Packaging": -1,
+   "License": 10,
+   "CII-Best-Practices": 5,
+   "Binary-Artifacts": 8,
+   "Signed-Releases": -1,
+   "Branch-Protection": -1,
+   "SAST": 10,
+   "Fuzzing": 10,
+   "CI-Tests": 10,
+   "Pinned-Dependencies": 1,
+   "Contributors": 10,
+   "Vulnerabilities": 0
+  }
+ },
+ "installs": {
+  "type": "pypi",
+  "name": "tensorflow"
+ },
+ "release_version": "2.22.1",
+ "views": {
+  "repo": {
+   "score": 9,
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 17,
+    "exploitation": 1.6,
+    "practices": 13.6,
+    "maintenance": 0
+   },
+   "confidence": "Medium",
+   "dependencies": 169,
+   "exact": 99,
+   "vulnerabilities": [
+    {
+     "id": "CVE-2025-69534",
+     "ids": [
+      "CVE-2025-69534",
+      "GHSA-5wmx-573v-2qwq",
+      "PYSEC-2026-89"
+     ],
+     "severity": "high",
+     "summary": "Python-Markdown has an Uncaught Exception",
+     "packages": [
+      "markdown@3.8"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5wmx-573v-2qwq",
+     "kev": null,
+     "epss": 0.00847
+    },
+    {
+     "id": "CVE-2026-59890",
+     "ids": [
+      "BIT-setuptools-2026-59890",
+      "CVE-2026-59890",
+      "GHSA-h35f-9h28-mq5c",
+      "PYSEC-2026-3447"
+     ],
+     "severity": "medium",
+     "summary": "setuptools: MANIFEST.in exclusion bypass in sdist via Unicode normalization collision (NFC/NFD) on macOS APFS/HFS+",
+     "packages": [
+      "setuptools@78.1.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h35f-9h28-mq5c",
+     "kev": null,
+     "epss": 0.0053
+    },
+    {
+     "id": "CVE-2026-137940",
+     "ids": [
+      "CVE-2026-137940",
+      "GHSA-rr9w-vmjp-9cg9"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+     "packages": [
+      "pillow@13.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
+     "kev": null,
+     "epss": 0.00235
+    },
+    {
+     "id": "GHSA-xmj3-9gf7-h52w",
+     "ids": [
+      "GHSA-xmj3-9gf7-h52w"
+     ],
+     "severity": "low",
+     "summary": "setuptools: Windows path escape via namespace_packages.txt during legacy wheel installation  Description",
+     "packages": [
+      "setuptools@78.1.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xmj3-9gf7-h52w",
+     "kev": null,
+     "epss": null
+    }
+   ]
+  },
+  "release": {
+   "score": 3,
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": 13.6,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "dependencies": 31,
+   "exact": 31,
+   "vulnerabilities": []
+  }
+ }
+}

@@ -1,0 +1,535 @@
+{
+ "name": "Langfuse",
+ "repo": "langfuse/langfuse",
+ "group": "Data and operations",
+ "basis": "release",
+ "score": 18,
+ "range": [
+  15,
+  35
+ ],
+ "band": "Low",
+ "parts": {
+  "vulnerabilities": 35,
+  "exploitation": 7.8,
+  "practices": null,
+  "maintenance": 0
+ },
+ "confidence": "High",
+ "confidence_points": 80,
+ "exact_share": 1.0,
+ "scanned": "2026-12-28T17:22Z",
+ "errors": [],
+ "info": {
+  "full_name": "langfuse/langfuse",
+  "stars": 39146,
+  "archived": false,
+  "last_commit": "2026-12-28T16:41:50Z",
+  "days_since_commit": 0
+ },
+ "scorecard": null,
+ "installs": {
+  "type": "pnpm",
+  "path": "pnpm-lock.yaml",
+  "apps": [
+   "web",
+   "worker"
+  ]
+ },
+ "release_version": "v4.106.0",
+ "views": {
+  "repo": {
+   "score": 49,
+   "band": "Moderate",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 13.0,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "Medium",
+   "dependencies": 2978,
+   "exact": 2759,
+   "vulnerabilities": [
+    {
+     "id": "CVE-2026-145164",
+     "ids": [
+      "CVE-2026-145164",
+      "GHSA-67qx-9g9r-35qr"
+     ],
+     "severity": "high",
+     "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+     "kev": null,
+     "epss": 0.01498
+    },
+    {
+     "id": "CVE-2026-145165",
+     "ids": [
+      "CVE-2026-145165",
+      "GHSA-42h4-gpjh-8xhf"
+     ],
+     "severity": "high",
+     "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+     "kev": null,
+     "epss": 0.01384
+    },
+    {
+     "id": "CVE-2026-145181",
+     "ids": [
+      "CVE-2026-145181",
+      "GHSA-6pp4-4cxf-xf88",
+      "RUSTSEC-2026-0538"
+     ],
+     "severity": null,
+     "summary": "Receive loop can spin after a truncated datagram",
+     "packages": [
+      "quinn-udp@0.5.15"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0538",
+     "kev": null,
+     "epss": 0.01379
+    },
+    {
+     "id": "CVE-2026-145167",
+     "ids": [
+      "CVE-2026-145167",
+      "GHSA-f3vc-4w2g-4762"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+     "kev": null,
+     "epss": 0.01083
+    },
+    {
+     "id": "CVE-2026-145176",
+     "ids": [
+      "CVE-2026-145176",
+      "GHSA-3g6h-r5qx-f6hq",
+      "RUSTSEC-2026-0340"
+     ],
+     "severity": "high",
+     "summary": "Peer minimum ACK delay can panic quinn-proto when ACK_FREQUENCY transmission is enabled",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0340",
+     "kev": null,
+     "epss": 0.01077
+    },
+    {
+     "id": "CVE-2026-145166",
+     "ids": [
+      "CVE-2026-145166",
+      "GHSA-5pwf-qwq7-cwxj"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "id": "CVE-2026-145168",
+     "ids": [
+      "CVE-2026-145168",
+      "GHSA-qx47-vpjg-465w"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "id": "CVE-2026-145158",
+     "ids": [
+      "CVE-2026-145158",
+      "GHSA-pvqx-4ghw-x6gp"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+     "kev": null,
+     "epss": 0.00971
+    },
+    {
+     "id": "CVE-2026-137058",
+     "ids": [
+      "CVE-2026-137058",
+      "GHSA-r9w7-75q6-r884"
+     ],
+     "severity": "medium",
+     "summary": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
+     "packages": [
+      "cron-parser@4.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r9w7-75q6-r884",
+     "kev": null,
+     "epss": 0.00957
+    },
+    {
+     "id": "CVE-2026-141400",
+     "ids": [
+      "CVE-2026-141400",
+      "GHSA-2xp8-p559-r942"
+     ],
+     "severity": "medium",
+     "summary": "css-what: Deeply nested selectors overflow the parser call stack",
+     "packages": [
+      "css-what@6.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2xp8-p559-r942",
+     "kev": null,
+     "epss": 0.00844
+    },
+    {
+     "id": "CVE-2026-141399",
+     "ids": [
+      "CVE-2026-141399",
+      "GHSA-9j36-46c5-8qff"
+     ],
+     "severity": "medium",
+     "summary": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+     "packages": [
+      "css-what@6.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9j36-46c5-8qff",
+     "kev": null,
+     "epss": 0.00738
+    },
+    {
+     "id": "CVE-2026-141401",
+     "ids": [
+      "CVE-2026-141401",
+      "GHSA-4x64-245j-54h4"
+     ],
+     "severity": "medium",
+     "summary": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+     "packages": [
+      "css-what@6.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4x64-245j-54h4",
+     "kev": null,
+     "epss": 0.00653
+    },
+    {
+     "id": "CVE-2026-133245",
+     "ids": [
+      "CVE-2026-133245",
+      "GHSA-wp8c-jm64-5g84"
+     ],
+     "severity": "high",
+     "summary": "parse5: denial of service through incorrect low-surrogate pairing",
+     "packages": [
+      "parse5@7.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wp8c-jm64-5g84",
+     "kev": null,
+     "epss": 0.00637
+    },
+    {
+     "id": "CVE-2026-40345",
+     "ids": [
+      "CVE-2026-40345",
+      "GHSA-ggr8-5vv4-36mx"
+     ],
+     "severity": "high",
+     "summary": "DeepmergeTS has stack exhaustion when merging recursive object graphs",
+     "packages": [
+      "deepmerge-ts@7.1.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-ggr8-5vv4-36mx",
+     "kev": null,
+     "epss": 0.00477
+    },
+    {
+     "id": "RUSTSEC-2026-0343",
+     "ids": [
+      "GHSA-ppcp-v39w-8jq2",
+      "RUSTSEC-2026-0343"
+     ],
+     "severity": "high",
+     "summary": "Outgoing datagram buffer accounting can panic the sender in quinn-proto",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0343",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0543",
+     "ids": [
+      "RUSTSEC-2026-0543"
+     ],
+     "severity": null,
+     "summary": "chrono is unmaintained",
+     "packages": [
+      "chrono@0.4.45",
+      "chrono@0.4.46"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0543",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0338",
+     "ids": [
+      "GHSA-465w-v9q3-7j98",
+      "RUSTSEC-2026-0338"
+     ],
+     "severity": null,
+     "summary": "Remote peer can panic quinn-proto with zero-length STREAM frames during unordered reads",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0338",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0523",
+     "ids": [
+      "GHSA-53rm-773f-4q8c",
+      "RUSTSEC-2026-0523"
+     ],
+     "severity": null,
+     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0524",
+     "ids": [
+      "GHSA-wppq-2f6r-wfvm",
+      "RUSTSEC-2026-0524"
+     ],
+     "severity": null,
+     "summary": "Long Retry token can panic or exhaust memory in a QUIC client",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0659",
+     "ids": [
+      "RUSTSEC-2026-0659"
+     ],
+     "severity": null,
+     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+     "packages": [
+      "serde_json@1.0.151"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0649",
+     "ids": [
+      "RUSTSEC-2026-0649"
+     ],
+     "severity": null,
+     "summary": "Deserializing RawValue from Map skips JSON validation",
+     "packages": [
+      "serde_json@1.0.151"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0650",
+     "ids": [
+      "RUSTSEC-2026-0650"
+     ],
+     "severity": null,
+     "summary": "Parsing Value from untrusted input can overflow stack",
+     "packages": [
+      "serde_json@1.0.151"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
+     "kev": null,
+     "epss": null
+    }
+   ]
+  },
+  "release": {
+   "score": 18,
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 35,
+    "exploitation": 7.8,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "dependencies": 1491,
+   "exact": 1491,
+   "vulnerabilities": [
+    {
+     "id": "CVE-2026-145164",
+     "ids": [
+      "CVE-2026-145164",
+      "GHSA-67qx-9g9r-35qr"
+     ],
+     "severity": "high",
+     "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+     "kev": null,
+     "epss": 0.01498
+    },
+    {
+     "id": "CVE-2026-145165",
+     "ids": [
+      "CVE-2026-145165",
+      "GHSA-42h4-gpjh-8xhf"
+     ],
+     "severity": "high",
+     "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+     "kev": null,
+     "epss": 0.01384
+    },
+    {
+     "id": "CVE-2026-145167",
+     "ids": [
+      "CVE-2026-145167",
+      "GHSA-f3vc-4w2g-4762"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+     "kev": null,
+     "epss": 0.01083
+    },
+    {
+     "id": "CVE-2026-145166",
+     "ids": [
+      "CVE-2026-145166",
+      "GHSA-5pwf-qwq7-cwxj"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "id": "CVE-2026-145168",
+     "ids": [
+      "CVE-2026-145168",
+      "GHSA-qx47-vpjg-465w"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "id": "CVE-2026-145158",
+     "ids": [
+      "CVE-2026-145158",
+      "GHSA-pvqx-4ghw-x6gp"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+     "kev": null,
+     "epss": 0.00971
+    },
+    {
+     "id": "CVE-2026-137058",
+     "ids": [
+      "CVE-2026-137058",
+      "GHSA-r9w7-75q6-r884"
+     ],
+     "severity": "medium",
+     "summary": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
+     "packages": [
+      "cron-parser@4.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r9w7-75q6-r884",
+     "kev": null,
+     "epss": 0.00957
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1151 @@
+{
+ "name": "Qdrant",
+ "repo": "qdrant/qdrant",
+ "group": "Data and operations",
+ "basis": "release",
+ "score": 22,
+ "range": [
+  18,
+  38
+ ],
+ "band": "Low",
+ "parts": {
+  "vulnerabilities": 50,
+  "exploitation": 0,
+  "practices": null,
+  "maintenance": 0
+ },
+ "confidence": "High",
+ "confidence_points": 80,
+ "exact_share": 1.0,
+ "scanned": "2026-12-28T17:22Z",
+ "errors": [],
+ "info": {
+  "full_name": "qdrant/qdrant",
+  "stars": 36211,
+  "archived": false,
+  "last_commit": "2026-12-21T14:47:44Z",
+  "days_since_commit": 7
+ },
+ "scorecard": null,
+ "installs": {
+  "type": "cargo",
+  "path": "Cargo.lock"
+ },
+ "release_version": "v1.21.0",
+ "views": {
+  "repo": {
+   "score": 47,
+   "band": "Moderate",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 9.4,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "Medium",
+   "dependencies": 1060,
+   "exact": 998,
+   "vulnerabilities": [
+    {
+     "id": "CVE-2026-144404",
+     "ids": [
+      "CVE-2026-144404",
+      "GHSA-qhq2-c99f-cqjv"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-only handles can strand strict lock claims on Windows",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qhq2-c99f-cqjv",
+     "kev": null,
+     "epss": 0.00308
+    },
+    {
+     "id": "CVE-2026-144340",
+     "ids": [
+      "CVE-2026-144340",
+      "GHSA-c7vg-7rqj-fjhq"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Untrusted lock waits can stall release of private async locks",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c7vg-7rqj-fjhq",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144387",
+     "ids": [
+      "CVE-2026-144387",
+      "GHSA-j77v-qg7h-37qr"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144336",
+     "ids": [
+      "CVE-2026-144336",
+      "GHSA-qg3h-xpfc-449f"
+     ],
+     "severity": "low",
+     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144333",
+     "ids": [
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
+     ],
+     "severity": "low",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144338",
+     "ids": [
+      "CVE-2026-144338",
+      "GHSA-5qxg-3g64-7g62"
+     ],
+     "severity": "low",
+     "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144339",
+     "ids": [
+      "CVE-2026-144339",
+      "GHSA-57mc-wxv7-332q"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "id": "CVE-2026-144383",
+     "ids": [
+      "CVE-2026-144383",
+      "GHSA-8gxc-gmm5-cjc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Failed async release can unlock under a later holder",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "id": "CVE-2026-144334",
+     "ids": [
+      "CVE-2026-144334",
+      "GHSA-fmp2-7mgr-gp5h"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+     "kev": null,
+     "epss": 0.00268
+    },
+    {
+     "id": "CVE-2026-144335",
+     "ids": [
+      "CVE-2026-144335",
+      "GHSA-cx2x-xp53-fq3w"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w",
+     "kev": null,
+     "epss": 0.00268
+    },
+    {
+     "id": "CVE-2026-144388",
+     "ids": [
+      "CVE-2026-144388",
+      "GHSA-8f2v-28m2-26xx"
+     ],
+     "severity": "low",
+     "summary": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8f2v-28m2-26xx",
+     "kev": null,
+     "epss": 0.00264
+    },
+    {
+     "id": "CVE-2026-144342",
+     "ids": [
+      "CVE-2026-144342",
+      "GHSA-jcqr-c9r9-vgjh"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jcqr-c9r9-vgjh",
+     "kev": null,
+     "epss": 0.00261
+    },
+    {
+     "id": "CVE-2026-112934",
+     "ids": [
+      "CVE-2026-112934",
+      "GHSA-fj95-fr6c-h845"
+     ],
+     "severity": "medium",
+     "summary": "filelock: SoftReadWriteLock holder refresh writes through a hard link and hangs on a named pipe that another local user renames over its record",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fj95-fr6c-h845",
+     "kev": null,
+     "epss": 0.00255
+    },
+    {
+     "id": "CVE-2026-144353",
+     "ids": [
+      "CVE-2026-144353",
+      "GHSA-hjx8-83j4-9x3q"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hjx8-83j4-9x3q",
+     "kev": null,
+     "epss": 0.00246
+    },
+    {
+     "id": "CVE-2026-144381",
+     "ids": [
+      "CVE-2026-144381",
+      "GHSA-gqj6-5294-r46r"
+     ],
+     "severity": "low",
+     "summary": "filelock: Strict soft lock can chmod unrelated directory",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gqj6-5294-r46r",
+     "kev": null,
+     "epss": 0.0024
+    },
+    {
+     "id": "CVE-2026-144382",
+     "ids": [
+      "CVE-2026-144382",
+      "GHSA-7mx6-8qvh-pvc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7mx6-8qvh-pvc4",
+     "kev": null,
+     "epss": 0.00237
+    },
+    {
+     "id": "CVE-2026-112909",
+     "ids": [
+      "CVE-2026-112909",
+      "GHSA-69hj-f68j-2879"
+     ],
+     "severity": "medium",
+     "summary": "filelock: UnixFileLock truncates and chmods any regular file another user renames or hard-links onto the lock path",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-69hj-f68j-2879",
+     "kev": null,
+     "epss": 0.00236
+    },
+    {
+     "id": "CVE-2026-112915",
+     "ids": [
+      "CVE-2026-112915",
+      "GHSA-cwqr-hh33-gh44"
+     ],
+     "severity": "medium",
+     "summary": "filelock ReadWriteLock: a crafted lock database makes every acquire stall or hang regardless of timeout",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-cwqr-hh33-gh44",
+     "kev": null,
+     "epss": 0.00233
+    },
+    {
+     "id": "CVE-2026-144403",
+     "ids": [
+      "CVE-2026-144403",
+      "GHSA-6w8w-m5rc-xhvp"
+     ],
+     "severity": "low",
+     "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "id": "CVE-2026-144393",
+     "ids": [
+      "CVE-2026-144393",
+      "GHSA-jw9g-h6rh-jp8v"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "id": "CVE-2026-144391",
+     "ids": [
+      "CVE-2026-144391",
+      "GHSA-q5j8-xrw5-8mhf"
+     ],
+     "severity": "low",
+     "summary": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf",
+     "kev": null,
+     "epss": 0.00229
+    },
+    {
+     "id": "CVE-2026-112912",
+     "ids": [
+      "CVE-2026-112912",
+      "GHSA-9j6q-wvj5-jgjg"
+     ],
+     "severity": "low",
+     "summary": "filelock: Symlink swap during SoftFileLock's writability check leaks whether a path exists and is writable by the lock taker",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9j6q-wvj5-jgjg",
+     "kev": null,
+     "epss": 0.00229
+    },
+    {
+     "id": "CVE-2026-144392",
+     "ids": [
+      "CVE-2026-144392",
+      "GHSA-f37p-fqrx-f498"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f37p-fqrx-f498",
+     "kev": null,
+     "epss": 0.00222
+    },
+    {
+     "id": "CVE-2026-144394",
+     "ids": [
+      "CVE-2026-144394",
+      "GHSA-fff3-xpx8-wvvv"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fff3-xpx8-wvvv",
+     "kev": null,
+     "epss": 0.0022
+    },
+    {
+     "id": "CVE-2026-112910",
+     "ids": [
+      "CVE-2026-112910",
+      "GHSA-8mx5-7m5m-r77g"
+     ],
+     "severity": "medium",
+     "summary": "filelock: WindowsFileLock ignores mode: a 0o600 lock file and the ReadWriteLock database inherit the directory ACL",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8mx5-7m5m-r77g",
+     "kev": null,
+     "epss": 0.00218
+    },
+    {
+     "id": "CVE-2026-144405",
+     "ids": [
+      "CVE-2026-144405",
+      "GHSA-386w-3w6q-9c53"
+     ],
+     "severity": "low",
+     "summary": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-386w-3w6q-9c53",
+     "kev": null,
+     "epss": 0.0021
+    },
+    {
+     "id": "CVE-2026-144389",
+     "ids": [
+      "CVE-2026-144389",
+      "GHSA-6hxh-7x44-pwfg"
+     ],
+     "severity": "low",
+     "summary": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6hxh-7x44-pwfg",
+     "kev": null,
+     "epss": 0.00209
+    },
+    {
+     "id": "CVE-2026-144384",
+     "ids": [
+      "CVE-2026-144384",
+      "GHSA-h4mc-mqxc-5vrm"
+     ],
+     "severity": "low",
+     "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm",
+     "kev": null,
+     "epss": 0.00205
+    },
+    {
+     "id": "CVE-2026-144386",
+     "ids": [
+      "CVE-2026-144386",
+      "GHSA-x3f4-g3q6-f985"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
+     "kev": null,
+     "epss": 0.00205
+    },
+    {
+     "id": "CVE-2026-144385",
+     "ids": [
+      "CVE-2026-144385",
+      "GHSA-vggp-mrgc-7g8j"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "id": "CVE-2026-144352",
+     "ids": [
+      "CVE-2026-144352",
+      "GHSA-v72p-9mx4-gh3c"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "id": "CVE-2026-144395",
+     "ids": [
+      "CVE-2026-144395",
+      "GHSA-22wc-j8c9-7gxg"
+     ],
+     "severity": "medium",
+     "summary": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-22wc-j8c9-7gxg",
+     "kev": null,
+     "epss": 0.00202
+    },
+    {
+     "id": "CVE-2026-112911",
+     "ids": [
+      "CVE-2026-112911",
+      "GHSA-9c4x-gm8v-wgc4"
+     ],
+     "severity": "medium",
+     "summary": "filelock: StrictSoftFileLock and SoftReadWriteLock adopt a protocol directory another user created first, losing mutual exclusion",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9c4x-gm8v-wgc4",
+     "kev": null,
+     "epss": 0.00194
+    },
+    {
+     "id": "CVE-2026-112913",
+     "ids": [
+      "CVE-2026-112913",
+      "GHSA-9vhv-jxww-xfm5"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock on Windows acts on SQLite side files another local user places beside its database",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9vhv-jxww-xfm5",
+     "kev": null,
+     "epss": 0.00184
+    },
+    {
+     "id": "CVE-2026-112935",
+     "ids": [
+      "CVE-2026-112935",
+      "GHSA-fq56-3cx3-fjxp"
+     ],
+     "severity": "medium",
+     "summary": "filelock: SoftFileLock stale-lock break removes a live lock file on a reused inode number and admits two holders",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fq56-3cx3-fjxp",
+     "kev": null,
+     "epss": 0.00173
+    },
+    {
+     "id": "CVE-2026-112907",
+     "ids": [
+      "CVE-2026-112907",
+      "GHSA-567q-5qvw-pf92"
+     ],
+     "severity": "low",
+     "summary": "filelock: On Windows an oplock on a soft lock's marker holds SoftFileLock.acquire() past its timeout and blocks the stale break",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-567q-5qvw-pf92",
+     "kev": null,
+     "epss": 0.00173
+    },
+    {
+     "id": "CVE-2026-112906",
+     "ids": [
+      "CVE-2026-112906",
+      "GHSA-2g95-wg33-c5x2"
+     ],
+     "severity": "medium",
+     "summary": "filelock: SoftFileLock evicts a fresh lock file whose watched age another local user's pre-dated file passed on through inode reuse",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2g95-wg33-c5x2",
+     "kev": null,
+     "epss": 0.00168
+    },
+    {
+     "id": "CVE-2026-112908",
+     "ids": [
+      "CVE-2026-112908",
+      "GHSA-6627-m3xw-93mp"
+     ],
+     "severity": "medium",
+     "summary": "filelock: StrictSoftFileLock creates its claim directories without the lock mode, so another local user with a write bit on them can end a live hold",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6627-m3xw-93mp",
+     "kev": null,
+     "epss": 0.00165
+    },
+    {
+     "id": "CVE-2025-71176",
+     "ids": [
+      "CVE-2025-71176",
+      "GHSA-6w46-j5rx-g56g",
+      "PYSEC-2026-1845"
+     ],
+     "severity": "medium",
+     "summary": "pytest has vulnerable tmpdir handling",
+     "packages": [
+      "pytest@8.4.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6w46-j5rx-g56g",
+     "kev": null,
+     "epss": 0.00165
+    },
+    {
+     "id": "CVE-2026-112937",
+     "ids": [
+      "CVE-2026-112937",
+      "GHSA-jqc4-5cvw-7w85"
+     ],
+     "severity": "medium",
+     "summary": "filelock: ReadWriteLock on the hard-link route deletes any directory another user renames onto its .filelock-* link directory name",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jqc4-5cvw-7w85",
+     "kev": null,
+     "epss": 0.00162
+    },
+    {
+     "id": "CVE-2026-112914",
+     "ids": [
+      "CVE-2026-112914",
+      "GHSA-crv4-6mhj-j5jh"
+     ],
+     "severity": "medium",
+     "summary": "filelock: SoftFileLock stale-break restore follows a swapped-in symbolic link and hard-links a file of the user running the lock into the lock directory",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-crv4-6mhj-j5jh",
+     "kev": null,
+     "epss": 0.00161
+    },
+    {
+     "id": "CVE-2026-112941",
+     "ids": [
+      "CVE-2026-112941",
+      "GHSA-wfhq-q4j2-c37m"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock follows a lock tree swapped in after its first acquire and writes lock records into directories of the user running the lock",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wfhq-q4j2-c37m",
+     "kev": null,
+     "epss": 0.0016
+    },
+    {
+     "id": "CVE-2026-112939",
+     "ids": [
+      "CVE-2026-112939",
+      "GHSA-rfpc-qcw5-3pc4"
+     ],
+     "severity": "medium",
+     "summary": "filelock: SoftFileLock removes a live holder's marker when another user forges the PID in a writable marker",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rfpc-qcw5-3pc4",
+     "kev": null,
+     "epss": 0.0015
+    },
+    {
+     "id": "CVE-2026-112940",
+     "ids": [
+      "CVE-2026-112940",
+      "GHSA-v4x8-3wr5-3wq8"
+     ],
+     "severity": "high",
+     "summary": "filelock ReadWriteLock: SQLite reopens the lock database by name, so a planted symlink or journal file makes the lock user's process overwrite or unlink its own files",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v4x8-3wr5-3wq8",
+     "kev": null,
+     "epss": 0.00147
+    },
+    {
+     "id": "CVE-2026-112938",
+     "ids": [
+      "CVE-2026-112938",
+      "GHSA-m462-7rxw-wvpg"
+     ],
+     "severity": "medium",
+     "summary": "filelock: StrictSoftFileLock follows a symbolic link swapped in at <path>.filelock and creates claim files in a directory another local user chooses",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m462-7rxw-wvpg",
+     "kev": null,
+     "epss": 0.00112
+    },
+    {
+     "id": "RUSTSEC-2026-0194",
+     "ids": [
+      "RUSTSEC-2026-0194"
+     ],
+     "severity": "high",
+     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
+     "packages": [
+      "quick-xml@0.26.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0195",
+     "ids": [
+      "RUSTSEC-2026-0195"
+     ],
+     "severity": "high",
+     "summary": "Unbounded namespace-declaration allocation in `NsReader` enables memory-exhaustion denial of service",
+     "packages": [
+      "quick-xml@0.26.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0195",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "GHSA-qwgh-2vcv-g2f7",
+     "ids": [
+      "GHSA-qwgh-2vcv-g2f7"
+     ],
+     "severity": "medium",
+     "summary": "block_buffer: panic corrupts inline buffer position",
+     "packages": [
+      "block-buffer@0.12.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qwgh-2vcv-g2f7",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0374",
+     "ids": [
+      "RUSTSEC-2026-0374"
+     ],
+     "severity": null,
+     "summary": "`basic-toml` is unmaintained",
+     "packages": [
+      "basic-toml@0.1.10"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0374",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2025-0141",
+     "ids": [
+      "RUSTSEC-2025-0141"
+     ],
+     "severity": null,
+     "summary": "Bincode is unmaintained",
+     "packages": [
+      "bincode@1.3.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2025-0141",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0543",
+     "ids": [
+      "RUSTSEC-2026-0543"
+     ],
+     "severity": null,
+     "summary": "chrono is unmaintained",
+     "packages": [
+      "chrono@0.4.45"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0543",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2025-0057",
+     "ids": [
+      "RUSTSEC-2025-0057"
+     ],
+     "severity": null,
+     "summary": "fxhash - no longer maintained",
+     "packages": [
+      "fxhash@0.2.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2025-0057",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0258",
+     "ids": [
+      "GHSA-q83h-524g-xf6h",
+      "RUSTSEC-2026-0258"
+     ],
+     "severity": null,
+     "summary": "h2 unbounded empty DATA frames",
+     "packages": [
+      "h2@0.3.27"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0258",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0542",
+     "ids": [
+      "RUSTSEC-2026-0542"
+     ],
+     "severity": null,
+     "summary": "humantime is unmaintained",
+     "packages": [
+      "humantime@2.4.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0542",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2024-0436",
+     "ids": [
+      "RUSTSEC-2024-0436"
+     ],
+     "severity": null,
+     "summary": "paste - no longer maintained",
+     "packages": [
+      "paste@1.0.15"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2024-0436",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2025-0134",
+     "ids": [
+      "RUSTSEC-2025-0134"
+     ],
+     "severity": null,
+     "summary": "rustls-pemfile is unmaintained",
+     "packages": [
+      "rustls-pemfile@2.2.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2025-0134",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2021-0127",
+     "ids": [
+      "RUSTSEC-2021-0127"
+     ],
+     "severity": null,
+     "summary": "serde_cbor is unmaintained",
+     "packages": [
+      "serde_cbor@0.11.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2021-0127",
+     "kev": null,
+     "epss": null
+    }
+   ]
+  },
+  "release": {
+   "score": 22,
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 50,
+    "exploitation": 0,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "dependencies": 891,
+   "exact": 891,
+   "vulnerabilities": [
+    {
+     "id": "RUSTSEC-2026-0194",
+     "ids": [
+      "RUSTSEC-2026-0194"
+     ],
+     "severity": "high",
+     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
+     "packages": [
+      "quick-xml@0.26.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0195",
+     "ids": [
+      "RUSTSEC-2026-0195"
+     ],
+     "severity": "high",
+     "summary": "Unbounded namespace-declaration allocation in `NsReader` enables memory-exhaustion denial of service",
+     "packages": [
+      "quick-xml@0.26.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0195",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "GHSA-qwgh-2vcv-g2f7",
+     "ids": [
+      "GHSA-qwgh-2vcv-g2f7"
+     ],
+     "severity": "medium",
+     "summary": "block_buffer: panic corrupts inline buffer position",
+     "packages": [
+      "block-buffer@0.12.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qwgh-2vcv-g2f7",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0374",
+     "ids": [
+      "RUSTSEC-2026-0374"
+     ],
+     "severity": null,
+     "summary": "`basic-toml` is unmaintained",
+     "packages": [
+      "basic-toml@0.1.10"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0374",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2025-0141",
+     "ids": [
+      "RUSTSEC-2025-0141"
+     ],
+     "severity": null,
+     "summary": "Bincode is unmaintained",
+     "packages": [
+      "bincode@1.3.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2025-0141",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0543",
+     "ids": [
+      "RUSTSEC-2026-0543"
+     ],
+     "severity": null,
+     "summary": "chrono is unmaintained",
+     "packages": [
+      "chrono@0.4.45"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0543",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2025-0057",
+     "ids": [
+      "RUSTSEC-2025-0057"
+     ],
+     "severity": null,
+     "summary": "fxhash - no longer maintained",
+     "packages": [
+      "fxhash@0.2.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2025-0057",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0258",
+     "ids": [
+      "GHSA-q83h-524g-xf6h",
+      "RUSTSEC-2026-0258"
+     ],
+     "severity": null,
+     "summary": "h2 unbounded empty DATA frames",
+     "packages": [
+      "h2@0.3.27"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0258",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2026-0542",
+     "ids": [
+      "RUSTSEC-2026-0542"
+     ],
+     "severity": null,
+     "summary": "humantime is unmaintained",
+     "packages": [
+      "humantime@2.4.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0542",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2024-0436",
+     "ids": [
+      "RUSTSEC-2024-0436"
+     ],
+     "severity": null,
+     "summary": "paste - no longer maintained",
+     "packages": [
+      "paste@1.0.15"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2024-0436",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2025-0134",
+     "ids": [
+      "RUSTSEC-2025-0134"
+     ],
+     "severity": null,
+     "summary": "rustls-pemfile is unmaintained",
+     "packages": [
+      "rustls-pemfile@2.2.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2025-0134",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "RUSTSEC-2021-0127",
+     "ids": [
+      "RUSTSEC-2021-0127"
+     ],
+     "severity": null,
+     "summary": "serde_cbor is unmaintained",
+     "packages": [
+      "serde_cbor@0.11.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2021-0127",
+     "kev": null,
+     "epss": null
+    }
+   ]
+  }
+ }
+}

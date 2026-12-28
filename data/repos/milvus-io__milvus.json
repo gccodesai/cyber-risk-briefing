@@ -1,0 +1,819 @@
+{
+ "name": "Milvus",
+ "repo": "milvus-io/milvus",
+ "group": "Data and operations",
+ "basis": "release",
+ "score": 62,
+ "range": [
+  62,
+  62
+ ],
+ "band": "High",
+ "parts": {
+  "vulnerabilities": 100,
+  "exploitation": 47.6,
+  "practices": 61.9,
+  "maintenance": 0
+ },
+ "confidence": "High",
+ "confidence_points": 100,
+ "exact_share": 1.0,
+ "scanned": "2026-12-28T17:22Z",
+ "errors": [],
+ "info": {
+  "full_name": "milvus-io/milvus",
+  "stars": 46962,
+  "archived": false,
+  "last_commit": "2026-12-28T15:40:09Z",
+  "days_since_commit": 0
+ },
+ "scorecard": {
+  "date": "2026-11-30",
+  "score": 4.4,
+  "checks": {
+   "Maintained": 10,
+   "Code-Review": 9,
+   "Dangerous-Workflow": 0,
+   "Token-Permissions": 0,
+   "CII-Best-Practices": 5,
+   "Security-Policy": 0,
+   "License": 10,
+   "Binary-Artifacts": 9,
+   "Signed-Releases": 0,
+   "Branch-Protection": 3,
+   "Fuzzing": 10,
+   "Packaging": 10,
+   "SAST": 0,
+   "Pinned-Dependencies": 0
+  }
+ },
+ "installs": {
+  "type": "go",
+  "path": "go.mod"
+ },
+ "release_version": "v3.0.8",
+ "views": {
+  "repo": {
+   "score": 48,
+   "band": "Moderate",
+   "parts": {
+    "vulnerabilities": 89,
+    "exploitation": 15.0,
+    "practices": 61.9,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "dependencies": 422,
+   "exact": 403,
+   "vulnerabilities": [
+    {
+     "id": "CVE-2022-29526",
+     "ids": [
+      "BIT-golang-2022-29526",
+      "CVE-2022-29526",
+      "GHSA-p782-xgp4-8hr8",
+      "GO-2022-0493"
+     ],
+     "severity": "medium",
+     "summary": "golang.org/x/sys/unix has Incorrect privilege reporting in syscall",
+     "packages": [
+      "golang.org/x/sys@0.0.0-20201223074533-0d417f636930"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p782-xgp4-8hr8",
+     "kev": null,
+     "epss": 0.02951
+    },
+    {
+     "id": "CVE-2024-52338",
+     "ids": [
+      "CVE-2024-52338",
+      "PYSEC-2024-161"
+     ],
+     "severity": null,
+     "summary": "",
+     "packages": [
+      "pyarrow@14.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2024-161",
+     "kev": null,
+     "epss": 0.02326
+    },
+    {
+     "id": "CVE-2026-97047",
+     "ids": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047",
+      "GO-2026-7052"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7052",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "id": "CVE-2026-97044",
+     "ids": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044",
+      "GO-2026-7051"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7051",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "id": "CVE-2026-78659",
+     "ids": [
+      "BIT-golang-2026-78659",
+      "CVE-2026-78659",
+      "GO-2026-6603"
+     ],
+     "severity": null,
+     "summary": "HTTP/2 server memory exhaustion due to Trailer headers in net/http",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6603",
+     "kev": null,
+     "epss": 0.00851
+    },
+    {
+     "id": "CVE-2026-25087",
+     "ids": [
+      "CVE-2026-25087",
+      "GHSA-rgxp-2hwp-jwgg",
+      "PYSEC-2026-113"
+     ],
+     "severity": "high",
+     "summary": "Apache Arrow: Potential use-after-free when reading IPC file with pre-buffering",
+     "packages": [
+      "pyarrow@21.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rgxp-2hwp-jwgg",
+     "kev": null,
+     "epss": 0.00848
+    },
+    {
+     "id": "CVE-2026-78663",
+     "ids": [
+      "BIT-golang-2026-78663",
+      "CVE-2026-78663",
+      "GO-2026-6612"
+     ],
+     "severity": null,
+     "summary": "Double flow control refund on HTTP/2 server streams in net/http",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6612",
+     "kev": null,
+     "epss": 0.00827
+    },
+    {
+     "id": "CVE-2026-78669",
+     "ids": [
+      "BIT-golang-2026-78669",
+      "CVE-2026-78669",
+      "GO-2026-6611"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU consumption from repeated initial window changes in net/http",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6611",
+     "kev": null,
+     "epss": 0.00817
+    },
+    {
+     "id": "CVE-2026-145573",
+     "ids": [
+      "CVE-2026-145573",
+      "GHSA-8g3h-c45c-7pg3"
+     ],
+     "severity": "low",
+     "summary": "ujson leaks objects returned by a recursive `default` handler",
+     "packages": [
+      "ujson@5.10.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8g3h-c45c-7pg3",
+     "kev": null,
+     "epss": 0.00701
+    },
+    {
+     "id": "CVE-2026-97032",
+     "ids": [
+      "BIT-golang-2026-97032",
+      "CVE-2026-97032",
+      "GO-2026-6617"
+     ],
+     "severity": null,
+     "summary": "HTTP/2 server crash due to HPACK encoder race in net/http",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6617",
+     "kev": null,
+     "epss": 0.00651
+    },
+    {
+     "id": "CVE-2026-32874",
+     "ids": [
+      "CVE-2026-32874",
+      "GHSA-wgvc-ghv9-3pmm",
+      "PYSEC-2026-2291"
+     ],
+     "severity": "high",
+     "summary": "UltraJSON has a Memory Leak parsing large integers allows DoS ",
+     "packages": [
+      "ujson@5.10.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wgvc-ghv9-3pmm",
+     "kev": null,
+     "epss": 0.00573
+    },
+    {
+     "id": "CVE-2026-78660",
+     "ids": [
+      "BIT-golang-2026-78660",
+      "CVE-2026-78660",
+      "GO-2026-6610"
+     ],
+     "severity": null,
+     "summary": "HTTP/2 transport accepts malformed framing-related headers in net/http",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6610",
+     "kev": null,
+     "epss": 0.00523
+    },
+    {
+     "id": "CVE-2026-32875",
+     "ids": [
+      "CVE-2026-32875",
+      "GHSA-c8rr-9gxc-jprv",
+      "PYSEC-2026-2292"
+     ],
+     "severity": "high",
+     "summary": "UltraJSON has an integer overflow handling large indent leads to buffer overflow or infinite loop",
+     "packages": [
+      "ujson@5.10.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c8rr-9gxc-jprv",
+     "kev": null,
+     "epss": 0.00511
+    },
+    {
+     "id": "CVE-2026-78661",
+     "ids": [
+      "CVE-2026-78661",
+      "GHSA-75pg-wvh3-34jr",
+      "GO-2026-6860"
+     ],
+     "severity": "high",
+     "summary": "golang.org/x/net/html has quadratic complexity when coalescing text nodes",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6860",
+     "kev": null,
+     "epss": 0.00481
+    },
+    {
+     "id": "CVE-2026-44660",
+     "ids": [
+      "CVE-2026-44660",
+      "GHSA-c38f-wx89-p2xg",
+      "PYSEC-2026-2293"
+     ],
+     "severity": "high",
+     "summary": "UltraJSON has a Memory Leak in ujson.dump() on Write Failure",
+     "packages": [
+      "ujson@5.10.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c38f-wx89-p2xg",
+     "kev": null,
+     "epss": 0.00437
+    },
+    {
+     "id": "CVE-2026-97045",
+     "ids": [
+      "CVE-2026-97045",
+      "GO-2026-6866"
+     ],
+     "severity": null,
+     "summary": "Check all ancestor namespace transitions when rendering raw text in html in golang.org/x/net",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6866",
+     "kev": null,
+     "epss": 0.0031
+    },
+    {
+     "id": "CVE-2026-54911",
+     "ids": [
+      "CVE-2026-54911",
+      "GHSA-3j69-69wj-xqx2",
+      "PYSEC-2026-2294"
+     ],
+     "severity": "medium",
+     "summary": "UltraJSON: Malformed/Truncated UTF-8 Accepted and Silently Rewritten in ujson.dumps()",
+     "packages": [
+      "ujson@5.10.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3j69-69wj-xqx2",
+     "kev": null,
+     "epss": 0.00272
+    },
+    {
+     "id": "CVE-2026-10722",
+     "ids": [
+      "CVE-2026-10722",
+      "GHSA-xhgw-qwwf-pg32",
+      "GO-2026-6238"
+     ],
+     "severity": "low",
+     "summary": "ebpf-go is vulnerable to integer overflow via LoadCollectionSpecFromReader",
+     "packages": [
+      "github.com/cilium/ebpf@v0.11.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xhgw-qwwf-pg32",
+     "kev": null,
+     "epss": 0.00196
+    },
+    {
+     "id": "CVE-2025-71176",
+     "ids": [
+      "CVE-2025-71176",
+      "GHSA-6w46-j5rx-g56g",
+      "PYSEC-2026-1845"
+     ],
+     "severity": "medium",
+     "summary": "pytest has vulnerable tmpdir handling",
+     "packages": [
+      "pytest@7.2.0",
+      "pytest@8.3.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6w46-j5rx-g56g",
+     "kev": null,
+     "epss": 0.00165
+    },
+    {
+     "id": "CVE-2026-39824",
+     "ids": [
+      "CVE-2026-39824",
+      "GHSA-4vpj-hr3r-4gpg",
+      "GO-2026-5024"
+     ],
+     "severity": "low",
+     "summary": "golang.org/x/sys/windows NewNTUnicodeString silently truncates overlong strings",
+     "packages": [
+      "golang.org/x/sys@0.0.0-20201223074533-0d417f636930"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-5024",
+     "kev": null,
+     "epss": 0.0015
+    }
+   ]
+  },
+  "release": {
+   "score": 62,
+   "band": "High",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 47.6,
+    "practices": 61.9,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "dependencies": 291,
+   "exact": 291,
+   "vulnerabilities": [
+    {
+     "id": "CVE-2026-26190",
+     "ids": [
+      "BIT-milvus-2026-26190",
+      "CVE-2026-26190",
+      "GHSA-7ppg-37fh-vcr6",
+      "GO-2026-4481"
+     ],
+     "severity": "critical",
+     "summary": "Milvus: Unauthenticated Access to Restful API on Metrics Port (9091) Leads to Critical System Compromise",
+     "packages": [
+      "github.com/milvus-io/milvus@v3.0.8"
+     ],
+     "own": true,
+     "url": "https://osv.dev/vulnerability/GO-2026-4481",
+     "kev": null,
+     "epss": 0.4057
+    },
+    {
+     "id": "CVE-2026-97047",
+     "ids": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047",
+      "GO-2026-7052"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "packages": [
+      "golang.org/x/net@v0.60.0",
+      "stdlib@1.26.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7052",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "id": "CVE-2026-97044",
+     "ids": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044",
+      "GO-2026-7051"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "packages": [
+      "golang.org/x/net@v0.60.0",
+      "stdlib@1.26.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7051",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "id": "CVE-2026-97048",
+     "ids": [
+      "BIT-golang-2026-97048",
+      "CVE-2026-97048",
+      "GO-2026-7037"
+     ],
+     "severity": null,
+     "summary": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart",
+     "packages": [
+      "stdlib@1.26.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7037",
+     "kev": null,
+     "epss": 0.01142
+    },
+    {
+     "id": "CVE-2026-97049",
+     "ids": [
+      "BIT-golang-2026-97049",
+      "CVE-2026-97049",
+      "GO-2026-7039"
+     ],
+     "severity": null,
+     "summary": "Small field names can pin large Content-Disposition headers in memory in mime/multipart",
+     "packages": [
+      "stdlib@1.26.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7039",
+     "kev": null,
+     "epss": 0.00967
+    },
+    {
+     "id": "CVE-2025-64513",
+     "ids": [
+      "BIT-milvus-2025-64513",
+      "CVE-2025-64513",
+      "GHSA-mhjq-8c7m-3f7p",
+      "GO-2025-4114"
+     ],
+     "severity": "critical",
+     "summary": "Milvus Proxy has a Critical Authentication Bypass Vulnerability",
+     "packages": [
+      "github.com/milvus-io/milvus@v3.0.8"
+     ],
+     "own": true,
+     "url": "https://osv.dev/vulnerability/GO-2025-4114",
+     "kev": null,
+     "epss": 0.00911
+    },
+    {
+     "id": "CVE-2026-97053",
+     "ids": [
+      "BIT-golang-2026-97053",
+      "CVE-2026-97053",
+      "GO-2026-7049"
+     ],
+     "severity": null,
+     "summary": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http",
+     "packages": [
+      "stdlib@1.26.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7049",
+     "kev": null,
+     "epss": 0.00704
+    },
+    {
+     "id": "CVE-2026-46385",
+     "ids": [
+      "CVE-2026-46385",
+      "GHSA-w8j3-pq8g-8m7w",
+      "GO-2026-5046"
+     ],
+     "severity": "high",
+     "summary": "iskorotkov/avro: CPU Exhaustion in Decoder",
+     "packages": [
+      "github.com/hamba/avro/v2@v2.29.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-5046",
+     "kev": null,
+     "epss": 0.00625
+    },
+    {
+     "id": "CVE-2026-116587",
+     "ids": [
+      "CVE-2026-116587",
+      "GHSA-mgcc-cww5-fp2q",
+      "GO-2026-6810"
+     ],
+     "severity": "high",
+     "summary": "Go JOSE: DoS when parsing JWKs that contain RSA keys",
+     "packages": [
+      "github.com/go-jose/go-jose/v4@v4.1.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mgcc-cww5-fp2q",
+     "kev": null,
+     "epss": 0.0061
+    },
+    {
+     "id": "CVE-2026-116591",
+     "ids": [
+      "CVE-2026-116591",
+      "GHSA-fpmh-frq8-7rj8",
+      "GO-2026-6865"
+     ],
+     "severity": "high",
+     "summary": "compress zstd: Panic on two-block frames",
+     "packages": [
+      "github.com/klauspost/compress@v1.18.7"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fpmh-frq8-7rj8",
+     "kev": null,
+     "epss": 0.00574
+    },
+    {
+     "id": "CVE-2026-46384",
+     "ids": [
+      "CVE-2026-46384",
+      "GHSA-mc57-h6j3-3hmv",
+      "GO-2026-5047"
+     ],
+     "severity": "high",
+     "summary": "iskorotkov/avro: Integer Overflow in Decoder",
+     "packages": [
+      "github.com/hamba/avro/v2@v2.29.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-5047",
+     "kev": null,
+     "epss": 0.00559
+    },
+    {
+     "id": "CVE-2026-128085",
+     "ids": [
+      "CVE-2026-128085",
+      "GHSA-q7gw-24fr-5p69",
+      "GO-2026-6974"
+     ],
+     "severity": "medium",
+     "summary": "opentelemetry-go: AttributeValueLengthLimit is fully bypassed by attribute values composed of valid U+FFFD runes",
+     "packages": [
+      "go.opentelemetry.io/otel/sdk@v1.45.0",
+      "go.opentelemetry.io/otel/trace@v1.45.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q7gw-24fr-5p69",
+     "kev": null,
+     "epss": 0.00536
+    },
+    {
+     "id": "CVE-2026-111943",
+     "ids": [
+      "BIT-golang-2026-111943",
+      "CVE-2026-111943",
+      "GO-2026-6809",
+      "RUSTSEC-2026-0381",
+      "RUSTSEC-2026-0382",
+      "RUSTSEC-2026-0383"
+     ],
+     "severity": null,
+     "summary": "Distrust compromised intermediate certificates in crypto/x509",
+     "packages": [
+      "stdlib@1.26.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6809",
+     "kev": null,
+     "epss": 0.00501
+    },
+    {
+     "id": "CVE-2026-78661",
+     "ids": [
+      "CVE-2026-78661",
+      "GHSA-75pg-wvh3-34jr",
+      "GO-2026-6860"
+     ],
+     "severity": "high",
+     "summary": "golang.org/x/net/html has quadratic complexity when coalescing text nodes",
+     "packages": [
+      "golang.org/x/net@v0.60.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6860",
+     "kev": null,
+     "epss": 0.00481
+    },
+    {
+     "id": "CVE-2026-97054",
+     "ids": [
+      "BIT-golang-2026-97054",
+      "CVE-2026-97054",
+      "GO-2026-6859"
+     ],
+     "severity": null,
+     "summary": "HTTP/1 server crash due to MaxBytesReader header race in net/http",
+     "packages": [
+      "stdlib@1.26.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6859",
+     "kev": null,
+     "epss": 0.00479
+    },
+    {
+     "id": "CVE-2026-128086",
+     "ids": [
+      "CVE-2026-128086",
+      "GHSA-rrfc-gjm9-cgrj",
+      "GO-2026-6975"
+     ],
+     "severity": "medium",
+     "summary": "OpenTelemetry-Go: Eager W3C baggage-property materialization causes bounded memory-allocation amplification",
+     "packages": [
+      "go.opentelemetry.io/otel@v1.45.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6975",
+     "kev": null,
+     "epss": 0.00462
+    },
+    {
+     "id": "CVE-2026-37236",
+     "ids": [
+      "CVE-2026-37236",
+      "GHSA-6gx8-r37x-4vw8"
+     ],
+     "severity": "critical",
+     "summary": "grpc-gateway: HTTP method override can bypass upstream method-based access controls",
+     "packages": [
+      "github.com/grpc-ecosystem/grpc-gateway@v1.16.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6gx8-r37x-4vw8",
+     "kev": null,
+     "epss": 0.00434
+    },
+    {
+     "id": "CVE-2026-116586",
+     "ids": [
+      "CVE-2026-116586",
+      "GHSA-vvm8-gf78-28g4",
+      "GO-2026-6812"
+     ],
+     "severity": "medium",
+     "summary": "Go JOSE: Panics in JSON parsing",
+     "packages": [
+      "github.com/go-jose/go-jose/v4@v4.1.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vvm8-gf78-28g4",
+     "kev": null,
+     "epss": 0.00327
+    },
+    {
+     "id": "CVE-2026-116585",
+     "ids": [
+      "CVE-2026-116585",
+      "GHSA-4w3g-jfj2-cw2q",
+      "GO-2026-6811"
+     ],
+     "severity": "medium",
+     "summary": "Go JOSE: Panic during CBC-HMAC processing",
+     "packages": [
+      "github.com/go-jose/go-jose/v4@v4.1.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4w3g-jfj2-cw2q",
+     "kev": null,
+     "epss": 0.00318
+    },
+    {
+     "id": "CVE-2026-97045",
+     "ids": [
+      "CVE-2026-97045",
+      "GO-2026-6866"
+     ],
+     "severity": null,
+     "summary": "Check all ancestor namespace transitions when rendering raw text in html in golang.org/x/net",
+     "packages": [
+      "golang.org/x/net@v0.60.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6866",
+     "kev": null,
+     "epss": 0.0031
+    },
+    {
+     "id": "GO-2026-5048",
+     "ids": [
+      "GHSA-mx64-mj3q-7prj",
+      "GO-2026-5048"
+     ],
+     "severity": "high",
+     "summary": "iskorotkov/avro: Denial-of-Service Vulnerability in Decoder",
+     "packages": [
+      "github.com/hamba/avro/v2@v2.29.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-5048",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "GO-2026-5932",
+     "ids": [
+      "GO-2026-5932"
+     ],
+     "severity": null,
+     "summary": "The golang.org/x/crypto/openpgp package is unmaintained, unsafe by design, and has known security issues",
+     "packages": [
+      "golang.org/x/crypto@v0.57.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-5932",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "GO-2026-6813",
+     "ids": [
+      "GHSA-6mp9-8xrw-74r4",
+      "GO-2026-6813"
+     ],
+     "severity": null,
+     "summary": "Panics in JSON parsing and CBC-HMAC processing in github.com/go-jose/go-jose",
+     "packages": [
+      "github.com/go-jose/go-jose/v4@v4.1.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-6813",
+     "kev": null,
+     "epss": null
+    }
+   ]
+  }
+ }
+}

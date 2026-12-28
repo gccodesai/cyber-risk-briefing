@@ -1,0 +1,2953 @@
+{
+ "name": "AutoGen",
+ "repo": "microsoft/autogen",
+ "group": "App and agent frameworks",
+ "basis": "release",
+ "score": 24,
+ "range": [
+  24,
+  24
+ ],
+ "band": "Low",
+ "parts": {
+  "vulnerabilities": 3,
+  "exploitation": 0.2,
+  "practices": 40.4,
+  "maintenance": 100
+ },
+ "confidence": "High",
+ "confidence_points": 100,
+ "exact_share": 1.0,
+ "scanned": "2026-12-28T17:22Z",
+ "errors": [],
+ "info": {
+  "full_name": "microsoft/autogen",
+  "stars": 62047,
+  "archived": true,
+  "last_commit": "2026-11-12T10:19:33Z",
+  "days_since_commit": 46
+ },
+ "scorecard": {
+  "date": "2026-11-16",
+  "score": 5.6,
+  "checks": {
+   "Maintained": 2,
+   "Code-Review": 6,
+   "Security-Policy": 10,
+   "Dangerous-Workflow": 10,
+   "Token-Permissions": 0,
+   "Binary-Artifacts": 10,
+   "CII-Best-Practices": 0,
+   "License": 10,
+   "Fuzzing": 0,
+   "Signed-Releases": -1,
+   "Branch-Protection": 5,
+   "Pinned-Dependencies": 0,
+   "Packaging": 10,
+   "SAST": 7
+  }
+ },
+ "installs": {
+  "type": "pypi",
+  "name": "autogen-agentchat"
+ },
+ "release_version": "0.7.5",
+ "views": {
+  "repo": {
+   "score": 79,
+   "band": "Critical",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 68.7,
+    "practices": 40.4,
+    "maintenance": 100
+   },
+   "confidence": "High",
+   "dependencies": 1677,
+   "exact": 1677,
+   "vulnerabilities": [
+    {
+     "id": "CVE-2026-44496",
+     "ids": [
+      "CVE-2026-44496",
+      "GHSA-hfxv-24rg-xrqf"
+     ],
+     "severity": "high",
+     "summary": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hfxv-24rg-xrqf",
+     "kev": null,
+     "epss": 0.05337
+    },
+    {
+     "id": "CVE-2025-64756",
+     "ids": [
+      "CVE-2025-64756",
+      "GHSA-5j98-mcp5-4vw2"
+     ],
+     "severity": "high",
+     "summary": "glob CLI: Command injection via -c/--cmd executes matches with shell:true",
+     "packages": [
+      "glob@10.4.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5j98-mcp5-4vw2",
+     "kev": null,
+     "epss": 0.03493
+    },
+    {
+     "id": "CVE-2026-4800",
+     "ids": [
+      "CVE-2026-4800",
+      "GHSA-r5fr-rjxr-66jc"
+     ],
+     "severity": "high",
+     "summary": "lodash vulnerable to Code Injection via `_.template` imports key names",
+     "packages": [
+      "lodash@4.17.21"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r5fr-rjxr-66jc",
+     "kev": null,
+     "epss": 0.03023
+    },
+    {
+     "id": "CVE-2026-25639",
+     "ids": [
+      "CVE-2026-25639",
+      "GHSA-43fc-jf86-j433"
+     ],
+     "severity": "high",
+     "summary": "Axios is Vulnerable to Denial of Service via __proto__ Key in mergeConfig",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-43fc-jf86-j433",
+     "kev": null,
+     "epss": 0.02759
+    },
+    {
+     "id": "CVE-2026-40175",
+     "ids": [
+      "CVE-2026-40175",
+      "GHSA-fvcv-3m26-pcqx"
+     ],
+     "severity": "medium",
+     "summary": "Axios has Unrestricted Cloud Metadata Exfiltration via Header Injection Chain",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fvcv-3m26-pcqx",
+     "kev": null,
+     "epss": 0.02216
+    },
+    {
+     "id": "CVE-2025-13465",
+     "ids": [
+      "CVE-2025-13465",
+      "GHSA-xxjr-mmjv-4gpg"
+     ],
+     "severity": "medium",
+     "summary": "Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions",
+     "packages": [
+      "lodash@4.17.21"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xxjr-mmjv-4gpg",
+     "kev": null,
+     "epss": 0.01953
+    },
+    {
+     "id": "CVE-2025-7783",
+     "ids": [
+      "CVE-2025-7783",
+      "GHSA-fjxv-7rqg-78g4"
+     ],
+     "severity": "critical",
+     "summary": "form-data uses unsafe random function in form-data for choosing boundary",
+     "packages": [
+      "form-data@4.0.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fjxv-7rqg-78g4",
+     "kev": null,
+     "epss": 0.01888
+    },
+    {
+     "id": "CVE-2026-9277",
+     "ids": [
+      "CVE-2026-9277",
+      "GHSA-w7jw-789q-3m8p"
+     ],
+     "severity": "critical",
+     "summary": "shell-quote quote() does not escape newlines in object .op values",
+     "packages": [
+      "shell-quote@1.8.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w7jw-789q-3m8p",
+     "kev": null,
+     "epss": 0.01679
+    },
+    {
+     "id": "CVE-2026-145164",
+     "ids": [
+      "CVE-2026-145164",
+      "GHSA-67qx-9g9r-35qr"
+     ],
+     "severity": "high",
+     "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+     "packages": [
+      "domutils@2.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+     "kev": null,
+     "epss": 0.01498
+    },
+    {
+     "id": "CVE-2026-48779",
+     "ids": [
+      "CVE-2026-48779",
+      "GHSA-96hv-2xvq-fx4p"
+     ],
+     "severity": "high",
+     "summary": "ws: Memory exhaustion DoS from tiny fragments and data chunks",
+     "packages": [
+      "ws@8.17.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-96hv-2xvq-fx4p",
+     "kev": null,
+     "epss": 0.01426
+    },
+    {
+     "id": "CVE-2026-145165",
+     "ids": [
+      "CVE-2026-145165",
+      "GHSA-42h4-gpjh-8xhf"
+     ],
+     "severity": "high",
+     "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "packages": [
+      "domutils@2.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+     "kev": null,
+     "epss": 0.01384
+    },
+    {
+     "id": "CVE-2026-12143",
+     "ids": [
+      "CVE-2026-12143",
+      "GHSA-hmw2-7cc7-3qxx"
+     ],
+     "severity": "high",
+     "summary": "form-data: CRLF injection in form-data via unescaped multipart field names and filenames",
+     "packages": [
+      "form-data@4.0.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hmw2-7cc7-3qxx",
+     "kev": null,
+     "epss": 0.01359
+    },
+    {
+     "id": "CVE-2025-58754",
+     "ids": [
+      "CVE-2025-58754",
+      "GHSA-4hjh-wcwx-xvwj"
+     ],
+     "severity": "high",
+     "summary": "Axios is vulnerable to DoS attack through lack of data size check",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4hjh-wcwx-xvwj",
+     "kev": null,
+     "epss": 0.01342
+    },
+    {
+     "id": "CVE-2025-62718",
+     "ids": [
+      "CVE-2025-62718",
+      "GHSA-3p68-rc4w-qgx5"
+     ],
+     "severity": "medium",
+     "summary": "Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3p68-rc4w-qgx5",
+     "kev": null,
+     "epss": 0.01297
+    },
+    {
+     "id": "CVE-2026-134164",
+     "ids": [
+      "CVE-2026-134164",
+      "GHSA-gvwc-5hr5-44p8"
+     ],
+     "severity": "high",
+     "summary": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+     "packages": [
+      "probe-image-size@7.2.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gvwc-5hr5-44p8",
+     "kev": null,
+     "epss": 0.01283
+    },
+    {
+     "id": "CVE-2026-144684",
+     "ids": [
+      "CVE-2026-144684",
+      "GHSA-67xj-gfww-g738"
+     ],
+     "severity": "medium",
+     "summary": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
+     "packages": [
+      "postcss-selector-parser@6.0.10",
+      "postcss-selector-parser@6.1.2",
+      "postcss-selector-parser@7.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+     "kev": null,
+     "epss": 0.01205
+    },
+    {
+     "id": "CVE-2026-137197",
+     "ids": [
+      "CVE-2026-137197",
+      "GHSA-w3gc-668g-rf8f"
+     ],
+     "severity": "high",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "packages": [
+      "cross-spawn@7.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w3gc-668g-rf8f",
+     "kev": null,
+     "epss": 0.01099
+    },
+    {
+     "id": "CVE-2026-137199",
+     "ids": [
+      "CVE-2026-137199",
+      "GHSA-ghv9-86vm-4v8m"
+     ],
+     "severity": "critical",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "packages": [
+      "cross-spawn@7.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-ghv9-86vm-4v8m",
+     "kev": null,
+     "epss": 0.01091
+    },
+    {
+     "id": "CVE-2026-145167",
+     "ids": [
+      "CVE-2026-145167",
+      "GHSA-f3vc-4w2g-4762"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
+     "packages": [
+      "domutils@2.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+     "kev": null,
+     "epss": 0.01083
+    },
+    {
+     "id": "CVE-2026-144306",
+     "ids": [
+      "CVE-2026-144306",
+      "GHSA-c8pq-854x-25q2"
+     ],
+     "severity": "high",
+     "summary": "Socket.IO: Engine.IO DoS via memory exhaustion",
+     "packages": [
+      "engine.io@6.5.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c8pq-854x-25q2",
+     "kev": null,
+     "epss": 0.0107
+    },
+    {
+     "id": "CVE-2026-145166",
+     "ids": [
+      "CVE-2026-145166",
+      "GHSA-5pwf-qwq7-cwxj"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "packages": [
+      "domutils@2.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "id": "CVE-2026-134166",
+     "ids": [
+      "CVE-2026-134166",
+      "GHSA-5v8x-rm7w-m4c7"
+     ],
+     "severity": "low",
+     "summary": "probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+     "packages": [
+      "probe-image-size@7.2.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5v8x-rm7w-m4c7",
+     "kev": null,
+     "epss": 0.01047
+    },
+    {
+     "id": "CVE-2026-44494",
+     "ids": [
+      "CVE-2026-44494",
+      "GHSA-35jp-ww65-95wh"
+     ],
+     "severity": "high",
+     "summary": "axios Vulnerable to Full Man-in-the-Middle via Prototype Pollution Gadget in `config.proxy`",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-35jp-ww65-95wh",
+     "kev": null,
+     "epss": 0.01018
+    },
+    {
+     "id": "CVE-2026-42033",
+     "ids": [
+      "CVE-2026-42033",
+      "GHSA-pf86-5x62-jrwf"
+     ],
+     "severity": "high",
+     "summary": "Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pf86-5x62-jrwf",
+     "kev": null,
+     "epss": 0.01007
+    },
+    {
+     "id": "CVE-2026-140009",
+     "ids": [
+      "CVE-2026-140009",
+      "GHSA-37g9-w4hg-h9qr"
+     ],
+     "severity": "high",
+     "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+     "packages": [
+      "ws@8.17.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+     "kev": null,
+     "epss": 0.00994
+    },
+    {
+     "id": "CVE-2026-29063",
+     "ids": [
+      "CVE-2026-29063",
+      "GHSA-wf6x-7x77-mvgw"
+     ],
+     "severity": "high",
+     "summary": "Immutable is vulnerable to Prototype Pollution",
+     "packages": [
+      "immutable@3.7.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wf6x-7x77-mvgw",
+     "kev": null,
+     "epss": 0.00975
+    },
+    {
+     "id": "CVE-2026-145158",
+     "ids": [
+      "CVE-2026-145158",
+      "GHSA-pvqx-4ghw-x6gp"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+     "packages": [
+      "domutils@2.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+     "kev": null,
+     "epss": 0.00971
+    },
+    {
+     "id": "CVE-2026-137200",
+     "ids": [
+      "CVE-2026-137200",
+      "GHSA-v775-f652-7rv6"
+     ],
+     "severity": "high",
+     "summary": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
+     "packages": [
+      "engine.io@6.5.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v775-f652-7rv6",
+     "kev": null,
+     "epss": 0.00962
+    },
+    {
+     "id": "CVE-2024-45296",
+     "ids": [
+      "CVE-2024-45296",
+      "CVE-2026-4867",
+      "GHSA-37ch-88jc-xwx2",
+      "GHSA-9wv6-86v2-598j"
+     ],
+     "severity": "high",
+     "summary": "path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters",
+     "packages": [
+      "path-to-regexp@0.1.12"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-37ch-88jc-xwx2",
+     "kev": null,
+     "epss": 0.00932
+    },
+    {
+     "id": "CVE-2026-134165",
+     "ids": [
+      "CVE-2026-134165",
+      "GHSA-7pqp-3q23-mwr8"
+     ],
+     "severity": "low",
+     "summary": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+     "packages": [
+      "probe-image-size@7.2.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7pqp-3q23-mwr8",
+     "kev": null,
+     "epss": 0.0093
+    },
+    {
+     "id": "CVE-2026-33228",
+     "ids": [
+      "CVE-2026-33228",
+      "GHSA-rf6f-7fwh-wjgh"
+     ],
+     "severity": "high",
+     "summary": "Prototype Pollution via parse() in NodeJS flatted",
+     "packages": [
+      "flatted@3.3.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rf6f-7fwh-wjgh",
+     "kev": null,
+     "epss": 0.00924
+    },
+    {
+     "id": "CVE-2026-137198",
+     "ids": [
+      "CVE-2026-137198",
+      "GHSA-m6qr-m48x-3xhh"
+     ],
+     "severity": "high",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "packages": [
+      "cross-spawn@7.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m6qr-m48x-3xhh",
+     "kev": null,
+     "epss": 0.00904
+    },
+    {
+     "id": "CVE-2026-32141",
+     "ids": [
+      "CVE-2026-32141",
+      "GHSA-25h7-pfq9-p65f"
+     ],
+     "severity": "high",
+     "summary": "flatted vulnerable to unbounded recursion DoS in parse() revive phase",
+     "packages": [
+      "flatted@3.3.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-25h7-pfq9-p65f",
+     "kev": null,
+     "epss": 0.00884
+    },
+    {
+     "id": "CVE-2026-42039",
+     "ids": [
+      "CVE-2026-42039",
+      "GHSA-62hf-57xw-28j9"
+     ],
+     "severity": "medium",
+     "summary": "Axios: unbounded recursion in toFormData causes DoS via deeply nested request data",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-62hf-57xw-28j9",
+     "kev": null,
+     "epss": 0.00876
+    },
+    {
+     "id": "CVE-2026-144616",
+     "ids": [
+      "CVE-2026-144616",
+      "GHSA-26pv-57r2-4g6r"
+     ],
+     "severity": "medium",
+     "summary": "Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-26pv-57r2-4g6r",
+     "kev": null,
+     "epss": 0.00869
+    },
+    {
+     "id": "CVE-2026-42264",
+     "ids": [
+      "CVE-2026-42264",
+      "GHSA-q8qp-cvcw-x6jj"
+     ],
+     "severity": "high",
+     "summary": "Axios has prototype pollution read-side gadgets in HTTP adapter that allow credential injection and request hijacking",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q8qp-cvcw-x6jj",
+     "kev": null,
+     "epss": 0.00845
+    },
+    {
+     "id": "CVE-2026-141400",
+     "ids": [
+      "CVE-2026-141400",
+      "GHSA-2xp8-p559-r942"
+     ],
+     "severity": "medium",
+     "summary": "css-what: Deeply nested selectors overflow the parser call stack",
+     "packages": [
+      "css-what@6.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2xp8-p559-r942",
+     "kev": null,
+     "epss": 0.00844
+    },
+    {
+     "id": "CVE-2025-7338",
+     "ids": [
+      "CVE-2025-7338",
+      "GHSA-fjgf-rc76-4x9p"
+     ],
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via unhandled exception from malformed request",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fjgf-rc76-4x9p",
+     "kev": null,
+     "epss": 0.00843
+    },
+    {
+     "id": "CVE-2026-3520",
+     "ids": [
+      "CVE-2026-3520",
+      "GHSA-5528-5vmv-3xc2"
+     ],
+     "severity": "high",
+     "summary": "Multer Vulnerable to Denial of Service via Uncontrolled Recursion",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5528-5vmv-3xc2",
+     "kev": null,
+     "epss": 0.00837
+    },
+    {
+     "id": "CVE-2026-44495",
+     "ids": [
+      "CVE-2026-44495",
+      "GHSA-3g43-6gmg-66jw"
+     ],
+     "severity": "high",
+     "summary": "axios Vulnerable to Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3g43-6gmg-66jw",
+     "kev": null,
+     "epss": 0.00822
+    },
+    {
+     "id": "CVE-2026-76844",
+     "ids": [
+      "CVE-2026-76844",
+      "GHSA-g84c-rxfj-3j2c"
+     ],
+     "severity": "high",
+     "summary": "webpack-dev-middleware vulnerable to Path Traversal via non-slash-terminated publicPath",
+     "packages": [
+      "webpack-dev-middleware@5.3.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g84c-rxfj-3j2c",
+     "kev": null,
+     "epss": 0.00776
+    },
+    {
+     "id": "CVE-2026-42043",
+     "ids": [
+      "CVE-2026-42043",
+      "GHSA-pmwg-cvhr-8vh7"
+     ],
+     "severity": "high",
+     "summary": "Axios: Incomplete Fix for CVE-2025-62718 \u2014 NO_PROXY Protection Bypassed via RFC 1122 Loopback Subnet (127.0.0.0/8) in Axios 1.15.0",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pmwg-cvhr-8vh7",
+     "kev": null,
+     "epss": 0.0075
+    },
+    {
+     "id": "CVE-2026-42044",
+     "ids": [
+      "CVE-2026-42044",
+      "GHSA-3w6x-2g7m-8v23"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Invisible JSON Response Tampering via Prototype Pollution Gadget in `parseReviver`",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3w6x-2g7m-8v23",
+     "kev": null,
+     "epss": 0.0074
+    },
+    {
+     "id": "CVE-2026-141399",
+     "ids": [
+      "CVE-2026-141399",
+      "GHSA-9j36-46c5-8qff"
+     ],
+     "severity": "medium",
+     "summary": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+     "packages": [
+      "css-what@6.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9j36-46c5-8qff",
+     "kev": null,
+     "epss": 0.00738
+    },
+    {
+     "id": "CVE-2026-45736",
+     "ids": [
+      "CVE-2026-45736",
+      "GHSA-58qx-3vcg-4xpx"
+     ],
+     "severity": "medium",
+     "summary": "ws: Uninitialized memory disclosure",
+     "packages": [
+      "ws@8.17.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-58qx-3vcg-4xpx",
+     "kev": null,
+     "epss": 0.0073
+    },
+    {
+     "id": "CVE-2026-3304",
+     "ids": [
+      "CVE-2026-3304",
+      "GHSA-xf7r-hgr6-v32p"
+     ],
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via incomplete cleanup",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
+     "kev": null,
+     "epss": 0.00727
+    },
+    {
+     "id": "CVE-2026-2359",
+     "ids": [
+      "CVE-2026-2359",
+      "GHSA-v52c-386h-88mc"
+     ],
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via resource exhaustion",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
+     "kev": null,
+     "epss": 0.00727
+    },
+    {
+     "id": "CVE-2026-29074",
+     "ids": [
+      "CVE-2026-29074",
+      "GHSA-xpqw-6gx7-v673"
+     ],
+     "severity": "high",
+     "summary": "SVGO DoS through entity expansion in DOCTYPE (Billion Laughs)",
+     "packages": [
+      "svgo@2.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xpqw-6gx7-v673",
+     "kev": null,
+     "epss": 0.00718
+    },
+    {
+     "id": "CVE-2026-40895",
+     "ids": [
+      "CVE-2026-40895",
+      "GHSA-r4q5-vmmm-2653"
+     ],
+     "severity": "medium",
+     "summary": "follow-redirects leaks Custom Authentication Headers to Cross-Domain Redirect Targets",
+     "packages": [
+      "follow-redirects@1.15.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r4q5-vmmm-2653",
+     "kev": null,
+     "epss": 0.00701
+    },
+    {
+     "id": "CVE-2026-42041",
+     "ids": [
+      "CVE-2026-42041",
+      "GHSA-w9j2-pvgh-6h63"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w9j2-pvgh-6h63",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "id": "CVE-2026-44487",
+     "ids": [
+      "CVE-2026-44487",
+      "GHSA-p92q-9vqr-4j8v"
+     ],
+     "severity": "high",
+     "summary": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p92q-9vqr-4j8v",
+     "kev": null,
+     "epss": 0.00689
+    },
+    {
+     "id": "CVE-2025-59343",
+     "ids": [
+      "CVE-2025-59343",
+      "GHSA-vj76-c3g6-qr5v"
+     ],
+     "severity": "high",
+     "summary": "tar-fs has a symlink validation bypass if destination directory is predictable with a specific tarball",
+     "packages": [
+      "tar-fs@2.1.3",
+      "tar-fs@3.0.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vj76-c3g6-qr5v",
+     "kev": null,
+     "epss": 0.00688
+    },
+    {
+     "id": "CVE-2026-82417",
+     "ids": [
+      "CVE-2026-82417",
+      "GHSA-4mjr-xmp4-gh2g"
+     ],
+     "severity": "medium",
+     "summary": "qs: Denial of Service via Attacker Controlled isBuffer",
+     "packages": [
+      "qs@6.13.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4mjr-xmp4-gh2g",
+     "kev": null,
+     "epss": 0.00686
+    },
+    {
+     "id": "CVE-2026-2391",
+     "ids": [
+      "CVE-2026-2391",
+      "GHSA-w7fw-mjwx-w883"
+     ],
+     "severity": "low",
+     "summary": "qs's arrayLimit bypass in comma parsing allows denial of service",
+     "packages": [
+      "qs@6.13.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w7fw-mjwx-w883",
+     "kev": null,
+     "epss": 0.0067
+    },
+    {
+     "id": "CVE-2026-44488",
+     "ids": [
+      "CVE-2026-44488",
+      "GHSA-777c-7fjr-54vf"
+     ],
+     "severity": "high",
+     "summary": "Allocation of Resources Without Limits or Throttling in Axios",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-777c-7fjr-54vf",
+     "kev": null,
+     "epss": 0.00669
+    },
+    {
+     "id": "CVE-2026-6321",
+     "ids": [
+      "CVE-2026-6321",
+      "GHSA-q3j6-qgpj-74h6"
+     ],
+     "severity": "high",
+     "summary": "fast-uri vulnerable to path traversal via percent-encoded dot segments",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q3j6-qgpj-74h6",
+     "kev": null,
+     "epss": 0.0066
+    },
+    {
+     "id": "CVE-2026-14257",
+     "ids": [
+      "CVE-2026-14257",
+      "GHSA-mh99-v99m-4gvg"
+     ],
+     "severity": "high",
+     "summary": "brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mh99-v99m-4gvg",
+     "kev": null,
+     "epss": 0.00655
+    },
+    {
+     "id": "CVE-2026-141401",
+     "ids": [
+      "CVE-2026-141401",
+      "GHSA-4x64-245j-54h4"
+     ],
+     "severity": "medium",
+     "summary": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+     "packages": [
+      "css-what@6.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4x64-245j-54h4",
+     "kev": null,
+     "epss": 0.00653
+    },
+    {
+     "id": "CVE-2026-24001",
+     "ids": [
+      "CVE-2026-24001",
+      "GHSA-73rr-hh4g-fpgx"
+     ],
+     "severity": "low",
+     "summary": "jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch",
+     "packages": [
+      "diff@5.2.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-73rr-hh4g-fpgx",
+     "kev": null,
+     "epss": 0.00652
+    },
+    {
+     "id": "CVE-2026-27903",
+     "ids": [
+      "CVE-2026-27903",
+      "GHSA-7r86-cg39-jmmj"
+     ],
+     "severity": "high",
+     "summary": "minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments",
+     "packages": [
+      "minimatch@3.1.2",
+      "minimatch@9.0.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7r86-cg39-jmmj",
+     "kev": null,
+     "epss": 0.00638
+    },
+    {
+     "id": "CVE-2026-140012",
+     "ids": [
+      "CVE-2026-140012",
+      "GHSA-6jpm-p5cq-9q44"
+     ],
+     "severity": "medium",
+     "summary": "Terser: Input sourcemap sourcesContent leaks, revealing input source code",
+     "packages": [
+      "terser@5.42.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6jpm-p5cq-9q44",
+     "kev": null,
+     "epss": 0.00638
+    },
+    {
+     "id": "CVE-2026-110816",
+     "ids": [
+      "CVE-2026-110816",
+      "GHSA-6pq8-jhm2-2vcw"
+     ],
+     "severity": "medium",
+     "summary": "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)",
+     "packages": [
+      "qs@6.13.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6pq8-jhm2-2vcw",
+     "kev": null,
+     "epss": 0.00618
+    },
+    {
+     "id": "CVE-2026-33151",
+     "ids": [
+      "CVE-2026-33151",
+      "GHSA-677m-j7p3-52f9"
+     ],
+     "severity": "high",
+     "summary": "socket.io allows an unbounded number of binary attachments",
+     "packages": [
+      "socket.io-parser@4.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-677m-j7p3-52f9",
+     "kev": null,
+     "epss": 0.0061
+    },
+    {
+     "id": "CVE-2026-45623",
+     "ids": [
+      "CVE-2026-45623",
+      "GHSA-6g55-p6wh-862q"
+     ],
+     "severity": "high",
+     "summary": "PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments",
+     "packages": [
+      "postcss@8.5.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6g55-p6wh-862q",
+     "kev": null,
+     "epss": 0.00609
+    },
+    {
+     "id": "CVE-2026-73088",
+     "ids": [
+      "CVE-2026-73088",
+      "GHSA-73wf-gq98-2v4g"
+     ],
+     "severity": "high",
+     "summary": "Browserslist: Uncaught crash / prototype write via untrusted browserslist-stats.json custom stats (normalizeStats)",
+     "packages": [
+      "browserslist@4.25.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-73wf-gq98-2v4g",
+     "kev": null,
+     "epss": 0.00608
+    },
+    {
+     "id": "CVE-2026-118772",
+     "ids": [
+      "CVE-2026-118772",
+      "GHSA-4528-x5fx-h6hg"
+     ],
+     "severity": "high",
+     "summary": "joi: quadratic-time split in `string().email({ multiple: true })` allows denial of service",
+     "packages": [
+      "joi@17.13.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4528-x5fx-h6hg",
+     "kev": null,
+     "epss": 0.00604
+    },
+    {
+     "id": "CVE-2026-59879",
+     "ids": [
+      "CVE-2026-59879",
+      "GHSA-v56q-mh7h-f735"
+     ],
+     "severity": "high",
+     "summary": "Immutable.js `List` 32-bit trie overflow \u2192 unrecoverable DoS",
+     "packages": [
+      "immutable@3.7.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v56q-mh7h-f735",
+     "kev": null,
+     "epss": 0.00601
+    },
+    {
+     "id": "CVE-2025-15284",
+     "ids": [
+      "CVE-2025-15284",
+      "GHSA-6rw7-vpxm-498p"
+     ],
+     "severity": "medium",
+     "summary": "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion",
+     "packages": [
+      "qs@6.13.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6rw7-vpxm-498p",
+     "kev": null,
+     "epss": 0.00599
+    },
+    {
+     "id": "CVE-2026-69152",
+     "ids": [
+      "CVE-2026-69152",
+      "GHSA-rgw5-rvv9-x895"
+     ],
+     "severity": "high",
+     "summary": "brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rgw5-rvv9-x895",
+     "kev": null,
+     "epss": 0.00583
+    },
+    {
+     "id": "CVE-2026-26996",
+     "ids": [
+      "CVE-2026-26996",
+      "GHSA-3ppc-4f35-3m26"
+     ],
+     "severity": "high",
+     "summary": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern",
+     "packages": [
+      "minimatch@3.1.2",
+      "minimatch@9.0.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3ppc-4f35-3m26",
+     "kev": null,
+     "epss": 0.00569
+    },
+    {
+     "id": "CVE-2026-139876",
+     "ids": [
+      "CVE-2026-139876",
+      "GHSA-6746-99mh-37fc"
+     ],
+     "severity": "high",
+     "summary": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6746-99mh-37fc",
+     "kev": null,
+     "epss": 0.00563
+    },
+    {
+     "id": "CVE-2026-59869",
+     "ids": [
+      "CVE-2026-59869",
+      "GHSA-52cp-r559-cp3m"
+     ],
+     "severity": "high",
+     "summary": "js-yaml: YAML merge-key chains can force quadratic CPU consumption",
+     "packages": [
+      "js-yaml@3.14.1",
+      "js-yaml@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-52cp-r559-cp3m",
+     "kev": null,
+     "epss": 0.00558
+    },
+    {
+     "id": "CVE-2026-44486",
+     "ids": [
+      "CVE-2026-44486",
+      "GHSA-j5f8-grm9-p9fc"
+     ],
+     "severity": "high",
+     "summary": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j5f8-grm9-p9fc",
+     "kev": null,
+     "epss": 0.00552
+    },
+    {
+     "id": "CVE-2026-111181",
+     "ids": [
+      "CVE-2026-111181",
+      "GHSA-27r3-jxmh-p828"
+     ],
+     "severity": "high",
+     "summary": "body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body",
+     "packages": [
+      "body-parser@1.20.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-27r3-jxmh-p828",
+     "kev": null,
+     "epss": 0.00552
+    },
+    {
+     "id": "CVE-2026-84375",
+     "ids": [
+      "CVE-2026-84375",
+      "GHSA-2883-xcg3-v3hh"
+     ],
+     "severity": "high",
+     "summary": "js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources",
+     "packages": [
+      "js-yaml@3.14.1",
+      "js-yaml@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2883-xcg3-v3hh",
+     "kev": null,
+     "epss": 0.00552
+    },
+    {
+     "id": "CVE-2026-6322",
+     "ids": [
+      "CVE-2026-6322",
+      "GHSA-v39h-62p7-jpjc"
+     ],
+     "severity": "high",
+     "summary": "fast-uri vulnerable to host confusion via percent-encoded authority delimiters",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v39h-62p7-jpjc",
+     "kev": null,
+     "epss": 0.00544
+    },
+    {
+     "id": "CVE-2026-69185",
+     "ids": [
+      "CVE-2026-69185",
+      "GHSA-2m8v-j782-fhvr"
+     ],
+     "severity": "high",
+     "summary": "Socket.IO: Zero-attachment Memory Exhaustion",
+     "packages": [
+      "socket.io-parser@4.2.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2m8v-j782-fhvr",
+     "kev": null,
+     "epss": 0.00543
+    },
+    {
+     "id": "CVE-2025-69873",
+     "ids": [
+      "CVE-2025-69873",
+      "GHSA-2g4f-4pwh-qvx6"
+     ],
+     "severity": "medium",
+     "summary": "ajv has ReDoS when using `$data` option",
+     "packages": [
+      "ajv@6.12.6",
+      "ajv@8.17.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2g4f-4pwh-qvx6",
+     "kev": null,
+     "epss": 0.00539
+    },
+    {
+     "id": "CVE-2026-33750",
+     "ids": [
+      "CVE-2026-33750",
+      "GHSA-f886-m6hf-6m8v"
+     ],
+     "severity": "medium",
+     "summary": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f886-m6hf-6m8v",
+     "kev": null,
+     "epss": 0.00533
+    },
+    {
+     "id": "CVE-2026-59880",
+     "ids": [
+      "CVE-2026-59880",
+      "GHSA-xvcm-6775-5m9r"
+     ],
+     "severity": "high",
+     "summary": "Immutable: Hash-collision algorithmic complexity denial of service in Immutable.Map/Set",
+     "packages": [
+      "immutable@3.7.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xvcm-6775-5m9r",
+     "kev": null,
+     "epss": 0.00531
+    },
+    {
+     "id": "CVE-2026-34043",
+     "ids": [
+      "CVE-2026-34043",
+      "GHSA-qj8w-gfj5-8c6v"
+     ],
+     "severity": "medium",
+     "summary": "Serialize JavaScript has CPU Exhaustion Denial of Service via crafted array-like objects",
+     "packages": [
+      "serialize-javascript@5.0.1",
+      "serialize-javascript@6.0.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qj8w-gfj5-8c6v",
+     "kev": null,
+     "epss": 0.00528
+    },
+    {
+     "id": "CVE-2026-33532",
+     "ids": [
+      "CVE-2026-33532",
+      "GHSA-48c2-rrv3-qjmp"
+     ],
+     "severity": "medium",
+     "summary": "yaml is vulnerable to Stack Overflow via deeply nested YAML collections",
+     "packages": [
+      "yaml@1.10.2",
+      "yaml@2.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-48c2-rrv3-qjmp",
+     "kev": null,
+     "epss": 0.00526
+    },
+    {
+     "id": "CVE-2026-13676",
+     "ids": [
+      "CVE-2026-13676",
+      "GHSA-4c8g-83qw-93j6"
+     ],
+     "severity": "high",
+     "summary": "fast-uri vulnerable to host confusion via failed IDN canonicalization",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4c8g-83qw-93j6",
+     "kev": null,
+     "epss": 0.00519
+    },
+    {
+     "id": "CVE-2026-27904",
+     "ids": [
+      "CVE-2026-27904",
+      "GHSA-23c5-xmqv-rm74"
+     ],
+     "severity": "high",
+     "summary": "minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions",
+     "packages": [
+      "minimatch@3.1.2",
+      "minimatch@9.0.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-23c5-xmqv-rm74",
+     "kev": null,
+     "epss": 0.00517
+    },
+    {
+     "id": "CVE-2026-73089",
+     "ids": [
+      "CVE-2026-73089",
+      "GHSA-c83g-rgw3-j3cx"
+     ],
+     "severity": "high",
+     "summary": "Browserslist: Unbounded memory growth (no cache eviction) via distinct query results, leading to eventual OOM",
+     "packages": [
+      "browserslist@4.25.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c83g-rgw3-j3cx",
+     "kev": null,
+     "epss": 0.00511
+    },
+    {
+     "id": "CVE-2026-33671",
+     "ids": [
+      "CVE-2026-33671",
+      "GHSA-c2c7-rcm5-vvqj"
+     ],
+     "severity": "high",
+     "summary": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+     "packages": [
+      "picomatch@2.3.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c2c7-rcm5-vvqj",
+     "kev": null,
+     "epss": 0.00511
+    },
+    {
+     "id": "CVE-2026-67317",
+     "ids": [
+      "CVE-2026-67317",
+      "GHSA-jqh4-m9w3-8hp9"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Fetch adapter `ReadableStream` uploads bypass `maxBodyLength`",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jqh4-m9w3-8hp9",
+     "kev": null,
+     "epss": 0.005
+    },
+    {
+     "id": "CVE-2026-93749",
+     "ids": [
+      "CVE-2026-93749",
+      "GHSA-68fv-2mgg-jv7q"
+     ],
+     "severity": "high",
+     "summary": "source-map-js allows event-loop denial of service through indexed source-map section offsets",
+     "packages": [
+      "source-map-js@1.2.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-68fv-2mgg-jv7q",
+     "kev": null,
+     "epss": 0.00493
+    },
+    {
+     "id": "CVE-2026-102278",
+     "ids": [
+      "CVE-2026-102278",
+      "GHSA-qhr7-859c-m2p7"
+     ],
+     "severity": "high",
+     "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qhr7-859c-m2p7",
+     "kev": null,
+     "epss": 0.00491
+    },
+    {
+     "id": "CVE-2026-102276",
+     "ids": [
+      "CVE-2026-102276",
+      "GHSA-6j4f-fj2g-mc7p"
+     ],
+     "severity": "high",
+     "summary": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6j4f-fj2g-mc7p",
+     "kev": null,
+     "epss": 0.00491
+    },
+    {
+     "id": "CVE-2026-101904",
+     "ids": [
+      "CVE-2026-101904",
+      "GHSA-j8rh-479h-cp32"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Header Injection via Inherited headers After Minimal Interceptor",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j8rh-479h-cp32",
+     "kev": null,
+     "epss": 0.00488
+    },
+    {
+     "id": "CVE-2026-8723",
+     "ids": [
+      "CVE-2026-8723",
+      "GHSA-q8mj-m7cp-5q26"
+     ],
+     "severity": "medium",
+     "summary": "qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set",
+     "packages": [
+      "qs@6.13.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q8mj-m7cp-5q26",
+     "kev": null,
+     "epss": 0.00484
+    },
+    {
+     "id": "CVE-2026-42035",
+     "ids": [
+      "CVE-2026-42035",
+      "GHSA-6chq-wfr3-2hj9"
+     ],
+     "severity": "high",
+     "summary": "Axios: Header Injection via Prototype Pollution",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6chq-wfr3-2hj9",
+     "kev": null,
+     "epss": 0.00477
+    },
+    {
+     "id": "CVE-2026-87776",
+     "ids": [
+      "CVE-2026-87776",
+      "GHSA-vc2v-76pw-4v95"
+     ],
+     "severity": "high",
+     "summary": "compression vulnerable to Denial of Service via memory leak on premature response close",
+     "packages": [
+      "compression@1.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vc2v-76pw-4v95",
+     "kev": null,
+     "epss": 0.00477
+    },
+    {
+     "id": "CVE-2026-73646",
+     "ids": [
+      "CVE-2026-73646",
+      "GHSA-r28c-9q8g-f849"
+     ],
+     "severity": "high",
+     "summary": "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure",
+     "packages": [
+      "postcss@8.5.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r28c-9q8g-f849",
+     "kev": null,
+     "epss": 0.00474
+    },
+    {
+     "id": "CVE-2026-101908",
+     "ids": [
+      "CVE-2026-101908",
+      "GHSA-vh66-26gq-q6x8"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Prototype pollution gadget in fetch adapter can alter outbound requests",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vh66-26gq-q6x8",
+     "kev": null,
+     "epss": 0.00471
+    },
+    {
+     "id": "CVE-2026-33672",
+     "ids": [
+      "CVE-2026-33672",
+      "GHSA-3v7f-55p6-f55p"
+     ],
+     "severity": "medium",
+     "summary": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+     "packages": [
+      "picomatch@2.3.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3v7f-55p6-f55p",
+     "kev": null,
+     "epss": 0.0047
+    },
+    {
+     "id": "CVE-2026-118773",
+     "ids": [
+      "CVE-2026-118773",
+      "GHSA-3g3m-2fjr-6pw4"
+     ],
+     "severity": "medium",
+     "summary": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+     "packages": [
+      "glob@10.4.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3g3m-2fjr-6pw4",
+     "kev": null,
+     "epss": 0.00465
+    },
+    {
+     "id": "CVE-2026-67312",
+     "ids": [
+      "CVE-2026-67312",
+      "GHSA-pmv8-rq9r-6j72"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Deep formToJSON Key Recursion Can Cause Denial of Service",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pmv8-rq9r-6j72",
+     "kev": null,
+     "epss": 0.00463
+    },
+    {
+     "id": "CVE-2026-17495",
+     "ids": [
+      "CVE-2026-17495",
+      "GHSA-4p3w-j4w9-5jqw"
+     ],
+     "severity": "medium",
+     "summary": "moment vulnerable to Path Traversal via crafted non-string locale name",
+     "packages": [
+      "moment@2.30.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4p3w-j4w9-5jqw",
+     "kev": null,
+     "epss": 0.00454
+    },
+    {
+     "id": "CVE-2026-104852",
+     "ids": [
+      "CVE-2026-104852",
+      "GHSA-7mx3-vvmw-hjmv"
+     ],
+     "severity": "high",
+     "summary": "GraphQL Tools has prototype pollution in well-established utility function `mergeDeep`",
+     "packages": [
+      "@graphql-tools/utils@8.13.1",
+      "@graphql-tools/utils@9.2.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7mx3-vvmw-hjmv",
+     "kev": null,
+     "epss": 0.00452
+    },
+    {
+     "id": "CVE-2026-69153",
+     "ids": [
+      "CVE-2026-69153",
+      "GHSA-fxqj-rqcc-2cmp"
+     ],
+     "severity": "medium",
+     "summary": "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q \u2014 attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset",
+     "packages": [
+      "postcss@8.5.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fxqj-rqcc-2cmp",
+     "kev": null,
+     "epss": 0.00451
+    },
+    {
+     "id": "CVE-2026-113872",
+     "ids": [
+      "CVE-2026-113872",
+      "GHSA-q7qp-rjg7-q26m"
+     ],
+     "severity": "high",
+     "summary": "multer vulnerable to Denial of Service via a pending asynchronous fileFilter after request teardown",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q7qp-rjg7-q26m",
+     "kev": null,
+     "epss": 0.0045
+    },
+    {
+     "id": "CVE-2026-41907",
+     "ids": [
+      "CVE-2026-41907",
+      "CVE-2026-41988",
+      "GHSA-w5hq-g745-h8pq"
+     ],
+     "severity": "medium",
+     "summary": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+     "packages": [
+      "uuid@8.3.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w5hq-g745-h8pq",
+     "kev": null,
+     "epss": 0.00439
+    },
+    {
+     "id": "CVE-2026-102277",
+     "ids": [
+      "CVE-2026-102277",
+      "GHSA-q2hr-2g5m-vwhr"
+     ],
+     "severity": "medium",
+     "summary": "brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q2hr-2g5m-vwhr",
+     "kev": null,
+     "epss": 0.00437
+    },
+    {
+     "id": "CVE-2026-67214",
+     "ids": [
+      "CVE-2026-67214",
+      "GHSA-28wg-ghj8-5hjv"
+     ],
+     "severity": "high",
+     "summary": "nanoid: non-secure generators can loop indefinitely with negative size",
+     "packages": [
+      "nanoid@3.3.11"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-28wg-ghj8-5hjv",
+     "kev": null,
+     "epss": 0.00434
+    },
+    {
+     "id": "CVE-2026-140006",
+     "ids": [
+      "CVE-2026-140006",
+      "GHSA-c859-jr93-m5j4"
+     ],
+     "severity": "medium",
+     "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+     "packages": [
+      "minimatch@9.0.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+     "kev": null,
+     "epss": 0.0043
+    },
+    {
+     "id": "CVE-2026-82333",
+     "ids": [
+      "CVE-2026-82333",
+      "GHSA-535w-7cp7-47q4"
+     ],
+     "severity": "high",
+     "summary": "multer vulnerable to Denial of Service via oversized array index in field names",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-535w-7cp7-47q4",
+     "kev": null,
+     "epss": 0.00428
+    },
+    {
+     "id": "CVE-2025-64718",
+     "ids": [
+      "CVE-2025-64718",
+      "GHSA-mh29-5h37-fv8m"
+     ],
+     "severity": "medium",
+     "summary": "js-yaml has prototype pollution in merge (<<)",
+     "packages": [
+      "js-yaml@3.14.1",
+      "js-yaml@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mh29-5h37-fv8m",
+     "kev": null,
+     "epss": 0.00423
+    },
+    {
+     "id": "CVE-2026-118664",
+     "ids": [
+      "CVE-2026-118664",
+      "GHSA-qr28-fpjm-wq7f"
+     ],
+     "severity": "high",
+     "summary": "decode-uri-component vulnerable to denial of service via quadratic replacement of percent-encoded runs",
+     "packages": [
+      "decode-uri-component@0.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qr28-fpjm-wq7f",
+     "kev": null,
+     "epss": 0.00422
+    },
+    {
+     "id": "CVE-2026-77078",
+     "ids": [
+      "CVE-2026-77078",
+      "GHSA-wc9g-mqfw-jrwm"
+     ],
+     "severity": "high",
+     "summary": "multer vulnerable to Denial of Service via crafted multipart field names",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wc9g-mqfw-jrwm",
+     "kev": null,
+     "epss": 0.00422
+    },
+    {
+     "id": "CVE-2026-104861",
+     "ids": [
+      "CVE-2026-104861",
+      "GHSA-gjj5-9665-rwrc"
+     ],
+     "severity": "high",
+     "summary": "probe-image-size: Quadratic-time Denial of Service in the SVG Parser",
+     "packages": [
+      "probe-image-size@7.2.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gjj5-9665-rwrc",
+     "kev": null,
+     "epss": 0.0042
+    },
+    {
+     "id": "CVE-2026-101902",
+     "ids": [
+      "CVE-2026-101902",
+      "GHSA-9fr6-4gfg-395g"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9fr6-4gfg-395g",
+     "kev": null,
+     "epss": 0.00414
+    },
+    {
+     "id": "CVE-2025-54798",
+     "ids": [
+      "CVE-2025-54798",
+      "GHSA-52f5-9888-hmc6"
+     ],
+     "severity": "low",
+     "summary": "tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter",
+     "packages": [
+      "tmp@0.0.33",
+      "tmp@0.2.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-52f5-9888-hmc6",
+     "kev": null,
+     "epss": 0.00414
+    },
+    {
+     "id": "CVE-2026-44705",
+     "ids": [
+      "CVE-2026-44705",
+      "GHSA-ph9p-34f9-6g65"
+     ],
+     "severity": "high",
+     "summary": "tmp has Path Traversal via unsanitized prefix/postfix that enables directory escape",
+     "packages": [
+      "tmp@0.0.33",
+      "tmp@0.2.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-ph9p-34f9-6g65",
+     "kev": null,
+     "epss": 0.00409
+    },
+    {
+     "id": "CVE-2026-118764",
+     "ids": [
+      "CVE-2026-118764",
+      "GHSA-g3hv-75wg-m249"
+     ],
+     "severity": "medium",
+     "summary": "minimatch has potential denial of service via globparts amplification",
+     "packages": [
+      "minimatch@9.0.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g3hv-75wg-m249",
+     "kev": null,
+     "epss": 0.00409
+    },
+    {
+     "id": "CVE-2026-13311",
+     "ids": [
+      "CVE-2026-13311",
+      "GHSA-395f-4hp3-45gv"
+     ],
+     "severity": "high",
+     "summary": "shell-quote: Quadratic-complexity Denial of Service in `parse()` (CWE-407)",
+     "packages": [
+      "shell-quote@1.8.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-395f-4hp3-45gv",
+     "kev": null,
+     "epss": 0.00406
+    },
+    {
+     "id": "CVE-2026-45822",
+     "ids": [
+      "CVE-2026-45822",
+      "GHSA-vcc3-ghjq-m6fr"
+     ],
+     "severity": "medium",
+     "summary": "decode-uri-component: Denial of service via exponential decoding of malformed percent-encoded input",
+     "packages": [
+      "decode-uri-component@0.2.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vcc3-ghjq-m6fr",
+     "kev": null,
+     "epss": 0.00404
+    },
+    {
+     "id": "CVE-2026-122131",
+     "ids": [
+      "CVE-2026-122131",
+      "CVE-2026-84368",
+      "GHSA-6w3j-5fw6-r9vr"
+     ],
+     "severity": "low",
+     "summary": "joi: Prototype pollution via a `__proto__` language key in custom messages",
+     "packages": [
+      "joi@17.13.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6w3j-5fw6-r9vr",
+     "kev": null,
+     "epss": 0.00402
+    },
+    {
+     "id": "CVE-2026-53550",
+     "ids": [
+      "CVE-2026-53550",
+      "GHSA-h67p-54hq-rp68"
+     ],
+     "severity": "medium",
+     "summary": "JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases",
+     "packages": [
+      "js-yaml@3.14.1",
+      "js-yaml@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h67p-54hq-rp68",
+     "kev": null,
+     "epss": 0.00394
+    },
+    {
+     "id": "CVE-2026-104844",
+     "ids": [
+      "CVE-2026-104844",
+      "GHSA-rj75-hqrm-r3gf"
+     ],
+     "severity": "medium",
+     "summary": "PostCSS: Quadratic complexity in flat selector parsing allows CPU exhaustion",
+     "packages": [
+      "postcss-selector-parser@6.0.10",
+      "postcss-selector-parser@6.1.2",
+      "postcss-selector-parser@7.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rj75-hqrm-r3gf",
+     "kev": null,
+     "epss": 0.00389
+    },
+    {
+     "id": "CVE-2026-42036",
+     "ids": [
+      "CVE-2026-42036",
+      "GHSA-vf2m-468p-8v99"
+     ],
+     "severity": "medium",
+     "summary": "Axios: HTTP adapter streamed responses bypass maxContentLength",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vf2m-468p-8v99",
+     "kev": null,
+     "epss": 0.00383
+    },
+    {
+     "id": "CVE-2026-42034",
+     "ids": [
+      "CVE-2026-42034",
+      "GHSA-5c9x-8gcm-mpgx"
+     ],
+     "severity": "medium",
+     "summary": "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5c9x-8gcm-mpgx",
+     "kev": null,
+     "epss": 0.00383
+    },
+    {
+     "id": "CVE-2026-42038",
+     "ids": [
+      "CVE-2026-42038",
+      "GHSA-m7pr-hjqh-92cm"
+     ],
+     "severity": "medium",
+     "summary": "Axios: no_proxy bypass via IP alias allows SSRF",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
+     "kev": null,
+     "epss": 0.00379
+    },
+    {
+     "id": "CVE-2026-67313",
+     "ids": [
+      "CVE-2026-67313",
+      "GHSA-42h9-826w-cgv3"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
+     "kev": null,
+     "epss": 0.00379
+    },
+    {
+     "id": "CVE-2026-12590",
+     "ids": [
+      "CVE-2026-12590",
+      "GHSA-v422-hmwv-36x6"
+     ],
+     "severity": "low",
+     "summary": "body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement",
+     "packages": [
+      "body-parser@1.20.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v422-hmwv-36x6",
+     "kev": null,
+     "epss": 0.00376
+    },
+    {
+     "id": "CVE-2026-73086",
+     "ids": [
+      "CVE-2026-73086",
+      "GHSA-xwg4-73v4-xw9w"
+     ],
+     "severity": "high",
+     "summary": "nanoid: Integer Overflow or Wraparound",
+     "packages": [
+      "nanoid@3.3.11"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xwg4-73v4-xw9w",
+     "kev": null,
+     "epss": 0.00371
+    },
+    {
+     "id": "CVE-2026-67316",
+     "ids": [
+      "CVE-2026-67316",
+      "GHSA-mmx7-hfxf-jppx"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Prototype pollution gadgets can alter axios request construction",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mmx7-hfxf-jppx",
+     "kev": null,
+     "epss": 0.00367
+    },
+    {
+     "id": "CVE-2026-5038",
+     "ids": [
+      "CVE-2026-5038",
+      "GHSA-3p4h-7m6x-2hcm"
+     ],
+     "severity": "medium",
+     "summary": "Multer vulnerable to Denial of Service via incomplete cleanup of aborted uploads",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3p4h-7m6x-2hcm",
+     "kev": null,
+     "epss": 0.00367
+    },
+    {
+     "id": "CVE-2026-13149",
+     "ids": [
+      "CVE-2026-13149",
+      "GHSA-3jxr-9vmj-r5cp"
+     ],
+     "severity": "high",
+     "summary": "brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3jxr-9vmj-r5cp",
+     "kev": null,
+     "epss": 0.00364
+    },
+    {
+     "id": "CVE-2026-31808",
+     "ids": [
+      "CVE-2026-31808",
+      "GHSA-5v7r-6r5c-r473"
+     ],
+     "severity": "medium",
+     "summary": "file-type affected by infinite loop in ASF parser on malformed input with zero-size sub-header",
+     "packages": [
+      "file-type@16.5.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5v7r-6r5c-r473",
+     "kev": null,
+     "epss": 0.00363
+    },
+    {
+     "id": "CVE-2026-59724",
+     "ids": [
+      "CVE-2026-59724",
+      "GHSA-gr94-w7qr-f4j3"
+     ],
+     "severity": "high",
+     "summary": "Socket.IO: Engine.IO WebTransport SID DoS",
+     "packages": [
+      "engine.io@6.5.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gr94-w7qr-f4j3",
+     "kev": null,
+     "epss": 0.00358
+    },
+    {
+     "id": "CVE-2026-59725",
+     "ids": [
+      "CVE-2026-59725",
+      "GHSA-r635-g3xr-vw7x"
+     ],
+     "severity": "high",
+     "summary": "Socket.IO: Engine.IO Polling Transport Connection Exhaustion",
+     "packages": [
+      "engine.io@6.5.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r635-g3xr-vw7x",
+     "kev": null,
+     "epss": 0.00354
+    },
+    {
+     "id": "CVE-2026-93750",
+     "ids": [
+      "CVE-2026-93750",
+      "GHSA-f27v-pv5m-c5g6"
+     ],
+     "severity": "high",
+     "summary": "http-cache-semantics: improperly matches Vary wildcard values",
+     "packages": [
+      "http-cache-semantics@4.2.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f27v-pv5m-c5g6",
+     "kev": null,
+     "epss": 0.0035
+    },
+    {
+     "id": "CVE-2026-92599",
+     "ids": [
+      "CVE-2026-92599",
+      "GHSA-6h2x-m376-mqjq"
+     ],
+     "severity": "high",
+     "summary": "joi: Quadratic regular-expression backtracking in `Joi.string().isoDate()`",
+     "packages": [
+      "joi@17.13.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6h2x-m376-mqjq",
+     "kev": null,
+     "epss": 0.00339
+    },
+    {
+     "id": "CVE-2026-9358",
+     "ids": [
+      "CVE-2026-9358",
+      "GHSA-w9m9-85wc-3x92"
+     ],
+     "severity": "low",
+     "summary": "postcss-selector-parser allows denial of service through uncontrolled AST recursion",
+     "packages": [
+      "postcss-selector-parser@6.1.2",
+      "postcss-selector-parser@7.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w9m9-85wc-3x92",
+     "kev": null,
+     "epss": 0.00338
+    },
+    {
+     "id": "CVE-2026-42037",
+     "ids": [
+      "CVE-2026-42037",
+      "GHSA-445q-vr5w-6q77"
+     ],
+     "severity": "medium",
+     "summary": "Axios: CRLF Injection in multipart/form-data body via unsanitized blob.type in formDataToStream",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-445q-vr5w-6q77",
+     "kev": null,
+     "epss": 0.00334
+    },
+    {
+     "id": "CVE-2026-67213",
+     "ids": [
+      "CVE-2026-67213",
+      "GHSA-2v37-7h3g-55p8"
+     ],
+     "severity": "high",
+     "summary": "nanoid: custom generators can loop indefinitely when size is zero",
+     "packages": [
+      "nanoid@3.3.11"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2v37-7h3g-55p8",
+     "kev": null,
+     "epss": 0.00331
+    },
+    {
+     "id": "CVE-2026-84370",
+     "ids": [
+      "CVE-2026-84370",
+      "GHSA-w27v-7q3p-w38r"
+     ],
+     "severity": "high",
+     "summary": "SVGO: removeScripts allows executable links through namespace and control-character bypasses",
+     "packages": [
+      "svgo@2.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w27v-7q3p-w38r",
+     "kev": null,
+     "epss": 0.00331
+    },
+    {
+     "id": "CVE-2025-66400",
+     "ids": [
+      "CVE-2025-66400",
+      "GHSA-4fh9-h7wg-q85m"
+     ],
+     "severity": "medium",
+     "summary": "mdast-util-to-hast has unsanitized class attribute",
+     "packages": [
+      "mdast-util-to-hast@13.2.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4fh9-h7wg-q85m",
+     "kev": null,
+     "epss": 0.0033
+    },
+    {
+     "id": "CVE-2026-5079",
+     "ids": [
+      "CVE-2026-5079",
+      "GHSA-72gw-mp4g-v24j"
+     ],
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via deeply nested field names",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-72gw-mp4g-v24j",
+     "kev": null,
+     "epss": 0.00325
+    },
+    {
+     "id": "CVE-2026-115754",
+     "ids": [
+      "CVE-2026-115754",
+      "CVE-2026-115897",
+      "GHSA-m5mm-p8h7-m29v"
+     ],
+     "severity": "low",
+     "summary": "Serialize JavaScript: Cross-site scripting (XSS) via unescaped </script at the end of a serialized function body",
+     "packages": [
+      "serialize-javascript@5.0.1",
+      "serialize-javascript@6.0.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m5mm-p8h7-m29v",
+     "kev": null,
+     "epss": 0.00324
+    },
+    {
+     "id": "CVE-2026-16221",
+     "ids": [
+      "CVE-2026-16221",
+      "GHSA-v2hh-gcrm-f6hx"
+     ],
+     "severity": "high",
+     "summary": "fast-uri vulnerable to host confusion via literal backslash authority delimiter",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v2hh-gcrm-f6hx",
+     "kev": null,
+     "epss": 0.00318
+    },
+    {
+     "id": "CVE-2026-137201",
+     "ids": [
+      "CVE-2026-137201",
+      "GHSA-rfgr-cjwv-66j6"
+     ],
+     "severity": "medium",
+     "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+     "packages": [
+      "semver@5.7.2",
+      "semver@6.3.1",
+      "semver@7.7.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6",
+     "kev": null,
+     "epss": 0.0031
+    },
+    {
+     "id": "CVE-2026-48038",
+     "ids": [
+      "CVE-2026-48038",
+      "GHSA-q7cg-457f-vx79"
+     ],
+     "severity": "medium",
+     "summary": "joi has an uncaught RangeError on deeply nested input through recursive `link()` schemas",
+     "packages": [
+      "joi@17.13.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q7cg-457f-vx79",
+     "kev": null,
+     "epss": 0.00302
+    },
+    {
+     "id": "CVE-2026-110725",
+     "ids": [
+      "CVE-2026-110725",
+      "GHSA-333x-w4r6-6crp"
+     ],
+     "severity": "low",
+     "summary": "fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix references",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-333x-w4r6-6crp",
+     "kev": null,
+     "epss": 0.00302
+    },
+    {
+     "id": "CVE-2026-85062",
+     "ids": [
+      "CVE-2026-85062",
+      "GHSA-2wm5-q62r-hmrv"
+     ],
+     "severity": "medium",
+     "summary": "Colord: Slow rejection of oversized malformed color strings",
+     "packages": [
+      "colord@2.9.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2wm5-q62r-hmrv",
+     "kev": null,
+     "epss": 0.00292
+    },
+    {
+     "id": "CVE-2026-76172",
+     "ids": [
+      "CVE-2026-76172",
+      "GHSA-jqff-g426-hqxp"
+     ],
+     "severity": "high",
+     "summary": "fast-uri vulnerable to host confusion via percent-encoded scheme normalization",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jqff-g426-hqxp",
+     "kev": null,
+     "epss": 0.00291
+    },
+    {
+     "id": "CVE-2026-110095",
+     "ids": [
+      "CVE-2026-110095",
+      "GHSA-xhq7-xmqj-769h"
+     ],
+     "severity": "low",
+     "summary": "fast-uri vulnerable to improper path equivalence in relative reference normalization",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xhq7-xmqj-769h",
+     "kev": null,
+     "epss": 0.00289
+    },
+    {
+     "id": "CVE-2026-44490",
+     "ids": [
+      "CVE-2026-44490",
+      "GHSA-898c-q2cr-xwhg"
+     ],
+     "severity": "medium",
+     "summary": "axios has DoS & Header Injection via Prototype Pollution Read-Side Gadgets in axios merge functions",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-898c-q2cr-xwhg",
+     "kev": null,
+     "epss": 0.00283
+    },
+    {
+     "id": "CVE-2026-18446",
+     "ids": [
+      "CVE-2026-18446",
+      "GHSA-7p8r-x3mc-p8w7"
+     ],
+     "severity": "high",
+     "summary": "fast-uri vulnerable to host confusion via backslash authority introducer",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7p8r-x3mc-p8w7",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-75975",
+     "ids": [
+      "CVE-2026-75975",
+      "GHSA-f65p-4m7j-42xc"
+     ],
+     "severity": "high",
+     "summary": "fast-uri vulnerable to server-side request forgery via malformed IPv6 normalization",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f65p-4m7j-42xc",
+     "kev": null,
+     "epss": 0.00275
+    },
+    {
+     "id": "CVE-2026-41305",
+     "ids": [
+      "CVE-2026-41305",
+      "GHSA-qx2v-qp2m-jg93"
+     ],
+     "severity": "medium",
+     "summary": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output",
+     "packages": [
+      "postcss@8.5.5"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx2v-qp2m-jg93",
+     "kev": null,
+     "epss": 0.00275
+    },
+    {
+     "id": "CVE-2026-84369",
+     "ids": [
+      "CVE-2026-84369",
+      "GHSA-4vpr-x523-8j87"
+     ],
+     "severity": "medium",
+     "summary": "SVGO: removeScripts incompletely sanitizes executable HTML in SVG foreignObject elements",
+     "packages": [
+      "svgo@2.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4vpr-x523-8j87",
+     "kev": null,
+     "epss": 0.00275
+    },
+    {
+     "id": "CVE-2025-56648",
+     "ids": [
+      "CVE-2025-56648",
+      "GHSA-qm9p-f9j5-w83w"
+     ],
+     "severity": "medium",
+     "summary": "Parcel has an Origin Validation Error vulnerability",
+     "packages": [
+      "@parcel/reporter-dev-server@2.8.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qm9p-f9j5-w83w",
+     "kev": null,
+     "epss": 0.00272
+    },
+    {
+     "id": "CVE-2026-84367",
+     "ids": [
+      "CVE-2026-84367",
+      "GHSA-gg4h-3hg2-grpc"
+     ],
+     "severity": "low",
+     "summary": "joi: object().rename() with a template target can set the validated object's prototype",
+     "packages": [
+      "joi@17.13.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gg4h-3hg2-grpc",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "id": "CVE-2026-90711",
+     "ids": [
+      "CVE-2026-90711",
+      "GHSA-jqcg-44mw-7w3h"
+     ],
+     "severity": "critical",
+     "summary": "proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet",
+     "packages": [
+      "proxy-addr@2.0.7"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jqcg-44mw-7w3h",
+     "kev": null,
+     "epss": 0.0026
+    },
+    {
+     "id": "CVE-2026-90771",
+     "ids": [
+      "CVE-2026-90771",
+      "GHSA-wr44-6hxh-3jwq"
+     ],
+     "severity": "medium",
+     "summary": "joi messages compilation allows prototype replacement through __proto__ error codes",
+     "packages": [
+      "joi@17.13.3"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wr44-6hxh-3jwq",
+     "kev": null,
+     "epss": 0.00259
+    },
+    {
+     "id": "CVE-2026-110306",
+     "ids": [
+      "CVE-2026-110306",
+      "GHSA-w74x-v6f9-j3xg"
+     ],
+     "severity": "medium",
+     "summary": "fast-uri vulnerable to URI scheme spoofing via percent-encoded scheme decoding",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w74x-v6f9-j3xg",
+     "kev": null,
+     "epss": 0.0025
+    },
+    {
+     "id": "CVE-2026-114112",
+     "ids": [
+      "CVE-2026-114112",
+      "GHSA-rgj7-g3m4-5g8c"
+     ],
+     "severity": "high",
+     "summary": "sharp: Vulnerabilities in libheif: GHSA-g89c-p67h-r497 and GHSA-2jg2-4ch7-h545",
+     "packages": [
+      "sharp@0.32.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rgj7-g3m4-5g8c",
+     "kev": null,
+     "epss": 0.00242
+    },
+    {
+     "id": "CVE-2026-73650",
+     "ids": [
+      "CVE-2026-73650",
+      "GHSA-2p49-hgcm-8545"
+     ],
+     "severity": "high",
+     "summary": "SVGO removeScripts plugin leaves some executable scripts intact",
+     "packages": [
+      "svgo@2.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2p49-hgcm-8545",
+     "kev": null,
+     "epss": 0.00242
+    },
+    {
+     "id": "CVE-2026-84292",
+     "ids": [
+      "CVE-2026-84292",
+      "GHSA-qw65-cvwx-89v3"
+     ],
+     "severity": "high",
+     "summary": "fast-uri vulnerable to authority injection via an unvalidated port in serialize",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qw65-cvwx-89v3",
+     "kev": null,
+     "epss": 0.00239
+    },
+    {
+     "id": "CVE-2026-67319",
+     "ids": [
+      "CVE-2026-67319",
+      "GHSA-7q8q-rj6j-mhjq"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Nested axios option objects can consume polluted prototype values",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7q8q-rj6j-mhjq",
+     "kev": null,
+     "epss": 0.00238
+    },
+    {
+     "id": "CVE-2025-68458",
+     "ids": [
+      "CVE-2025-68458",
+      "GHSA-8fgc-7cc6-rx7x"
+     ],
+     "severity": "low",
+     "summary": "webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior",
+     "packages": [
+      "webpack@5.98.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8fgc-7cc6-rx7x",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "id": "CVE-2025-68157",
+     "ids": [
+      "CVE-2025-68157",
+      "GHSA-38r7-794h-5758"
+     ],
+     "severity": "low",
+     "summary": "webpack buildHttp HttpUriPlugin allowedUris bypass via HTTP redirects \u2192 SSRF + cache persistence",
+     "packages": [
+      "webpack@5.98.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-38r7-794h-5758",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "id": "CVE-2026-42040",
+     "ids": [
+      "CVE-2026-42040",
+      "GHSA-xhjh-pmcv-23jw"
+     ],
+     "severity": "low",
+     "summary": "Axios: Null Byte Injection via Reverse-Encoding in AxiosURLSearchParams",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xhjh-pmcv-23jw",
+     "kev": null,
+     "epss": 0.00225
+    },
+    {
+     "id": "CVE-2026-42042",
+     "ids": [
+      "CVE-2026-42042",
+      "GHSA-xx6v-rp6x-q39c"
+     ],
+     "severity": "medium",
+     "summary": "Axios: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xx6v-rp6x-q39c",
+     "kev": null,
+     "epss": 0.00223
+    },
+    {
+     "id": "CVE-2025-7339",
+     "ids": [
+      "CVE-2025-7339",
+      "GHSA-76c9-3jph-rj3q"
+     ],
+     "severity": "low",
+     "summary": "on-headers is vulnerable to http response header manipulation",
+     "packages": [
+      "on-headers@1.0.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-76c9-3jph-rj3q",
+     "kev": null,
+     "epss": 0.00215
+    },
+    {
+     "id": "CVE-2026-77063",
+     "ids": [
+      "CVE-2026-77063",
+      "GHSA-qvfw-j98x-7q72"
+     ],
+     "severity": "low",
+     "summary": "multer vulnerable to file size limit bypass via async fileFilter race condition",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qvfw-j98x-7q72",
+     "kev": null,
+     "epss": 0.002
+    },
+    {
+     "id": "CVE-2026-86472",
+     "ids": [
+      "CVE-2026-86472",
+      "GHSA-hrr3-gc8f-f4qj"
+     ],
+     "severity": "medium",
+     "summary": "fast-uri vulnerable to inconsistent host case normalization via percent-encoded octets",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hrr3-gc8f-f4qj",
+     "kev": null,
+     "epss": 0.0017
+    },
+    {
+     "id": "CVE-2026-114111",
+     "ids": [
+      "CVE-2026-114111",
+      "GHSA-wq5f-xc86-pv6w"
+     ],
+     "severity": "high",
+     "summary": "sharp : Vulnerability in librsvg dependency CVE-2026-96889",
+     "packages": [
+      "sharp@0.32.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wq5f-xc86-pv6w",
+     "kev": null,
+     "epss": 0.00162
+    },
+    {
+     "id": "CVE-2026-49356",
+     "ids": [
+      "CVE-2026-49356",
+      "GHSA-4x5r-pxfx-6jf8"
+     ],
+     "severity": "low",
+     "summary": "@babel/core: Arbitrary File Read via sourceMappingURL Comment",
+     "packages": [
+      "@babel/core@7.27.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4x5r-pxfx-6jf8",
+     "kev": null,
+     "epss": 0.00161
+    },
+    {
+     "id": "CVE-2026-114113",
+     "ids": [
+      "CVE-2026-114113",
+      "GHSA-f88m-g3jw-g9cj"
+     ],
+     "severity": "high",
+     "summary": "sharp inherited vulnerabilities in libvips: CVE-2026-33327, CVE-2026-33328, CVE-2026-35590, CVE-2026-35591",
+     "packages": [
+      "sharp@0.32.6"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f88m-g3jw-g9cj",
+     "kev": null,
+     "epss": 0.00138
+    },
+    {
+     "id": "CVE-2026-44728",
+     "ids": [
+      "CVE-2026-44728",
+      "GHSA-fv7c-fp4j-7gwp"
+     ],
+     "severity": "high",
+     "summary": "@babel/plugin-transform-modules-systemjs generates arbitrary code when compiling malicious input",
+     "packages": [
+      "@babel/plugin-transform-modules-systemjs@7.27.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fv7c-fp4j-7gwp",
+     "kev": null,
+     "epss": 0.00127
+    },
+    {
+     "id": "GHSA-5p4m-2wfm-xmqj",
+     "ids": [
+      "GHSA-5p4m-2wfm-xmqj"
+     ],
+     "severity": "high",
+     "summary": "JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) \u2014 CVE-2026-59870 fix not backported",
+     "packages": [
+      "js-yaml@3.14.1",
+      "js-yaml@4.1.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5p4m-2wfm-xmqj",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "id": "GHSA-5c6j-r48x-rmvq",
+     "ids": [
+      "GHSA-5c6j-r48x-rmvq"
+     ],
+     "severity": "high",
+     "summary": "Serialize JavaScript is Vulnerable to RCE via RegExp.flags and Date.prototype.toISOString()",
+     "packages": [
+      "serialize-javascript@5.0.1",
+      "serialize-javascript@6.0.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5c6j-r48x-rmvq",
+     "kev": null,
+     "epss": null
+    }
+   ]
+  },
+  "release": {
+   "score": 24,
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 3,
+    "exploitation": 0.2,
+    "practices": 40.4,
+    "maintenance": 100
+   },
+   "confidence": "High",
+   "dependencies": 11,
+   "exact": 11,
+   "vulnerabilities": [
+    {
+     "id": "CVE-2026-137940",
+     "ids": [
+      "CVE-2026-137940",
+      "GHSA-rr9w-vmjp-9cg9"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+     "packages": [
+      "pillow@13.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
+     "kev": null,
+     "epss": 0.00235
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1720 @@
+{
+ "name": "CrewAI",
+ "repo": "crewAIInc/crewAI",
+ "group": "App and agent frameworks",
+ "basis": "release",
+ "score": 0,
+ "range": [
+  0,
+  20
+ ],
+ "band": "Low",
+ "parts": {
+  "vulnerabilities": 0,
+  "exploitation": 0,
+  "practices": null,
+  "maintenance": 0
+ },
+ "confidence": "High",
+ "confidence_points": 80,
+ "exact_share": 1.0,
+ "scanned": "2026-12-28T17:22Z",
+ "errors": [],
+ "info": {
+  "full_name": "crewAIInc/crewAI",
+  "stars": 62339,
+  "archived": false,
+  "last_commit": "2026-12-27T21:56:12Z",
+  "days_since_commit": 0
+ },
+ "scorecard": null,
+ "installs": {
+  "type": "pypi",
+  "name": "crewai"
+ },
+ "release_version": "1.15.56",
+ "views": {
+  "repo": {
+   "score": 62,
+   "band": "High",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 49.6,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "Medium",
+   "dependencies": 653,
+   "exact": 543,
+   "vulnerabilities": [
+    {
+     "id": "CVE-2026-45829",
+     "ids": [
+      "CVE-2026-45829",
+      "GHSA-f4j7-r4q5-qw2c",
+      "PYSEC-2026-311"
+     ],
+     "severity": "critical",
+     "summary": "ChromaDB Python project has a pre-authentication code injection vulnerability",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f4j7-r4q5-qw2c",
+     "kev": null,
+     "epss": 0.21939
+    },
+    {
+     "id": "CVE-2026-120506",
+     "ids": [
+      "CVE-2026-120506",
+      "GHSA-x24x-6cph-g679",
+      "PYSEC-2026-4406"
+     ],
+     "severity": "critical",
+     "summary": "orjson: compact serializer can write past the output buffer when closing nested arrays",
+     "packages": [
+      "orjson@3.11.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x24x-6cph-g679",
+     "kev": null,
+     "epss": 0.02037
+    },
+    {
+     "id": "CVE-2026-112403",
+     "ids": [
+      "BIT-pillow-2026-112403",
+      "CVE-2026-112403",
+      "GHSA-8g5g-8vmr-9782",
+      "PYSEC-2026-4332"
+     ],
+     "severity": "critical",
+     "summary": "Pillow: Heap buffer overflow in ImagingJpegDecode",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8g5g-8vmr-9782",
+     "kev": null,
+     "epss": 0.01711
+    },
+    {
+     "id": "CVE-2026-112900",
+     "ids": [
+      "BIT-pillow-2026-112900",
+      "CVE-2026-112900",
+      "GHSA-w889-685w-c8fh"
+     ],
+     "severity": "critical",
+     "summary": "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w889-685w-c8fh",
+     "kev": null,
+     "epss": 0.01303
+    },
+    {
+     "id": "CVE-2026-112393",
+     "ids": [
+      "BIT-pillow-2026-112393",
+      "CVE-2026-112393",
+      "GHSA-332p-7hrc-92wf"
+     ],
+     "severity": "critical",
+     "summary": "Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-332p-7hrc-92wf",
+     "kev": null,
+     "epss": 0.01019
+    },
+    {
+     "id": "CVE-2023-45875",
+     "ids": [
+      "CVE-2023-45875",
+      "PYSEC-2023-235"
+     ],
+     "severity": "high",
+     "summary": "",
+     "packages": [
+      "couchbase@4.6.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2023-235",
+     "kev": null,
+     "epss": 0.0092
+    },
+    {
+     "id": "CVE-2026-141598",
+     "ids": [
+      "CVE-2026-141598",
+      "GHSA-5fhc-4v76-7q52"
+     ],
+     "severity": "medium",
+     "summary": "Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
+     "packages": [
+      "wcmatch@10.2.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5fhc-4v76-7q52",
+     "kev": null,
+     "epss": 0.00911
+    },
+    {
+     "id": "CVE-2026-132276",
+     "ids": [
+      "CVE-2026-132276",
+      "GHSA-53pm-wgxf-c6qf"
+     ],
+     "severity": "medium",
+     "summary": "wcmatch: Polynomial-time ReDoS when matching untrusted names against multi-star patterns (default flags)",
+     "packages": [
+      "wcmatch@10.2.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-53pm-wgxf-c6qf",
+     "kev": null,
+     "epss": 0.00881
+    },
+    {
+     "id": "CVE-2026-111182",
+     "ids": [
+      "CVE-2026-111182",
+      "GHSA-8w9h-qcf8-jg86",
+      "PYSEC-2026-4403"
+     ],
+     "severity": "high",
+     "summary": "orjson can reuse the wrong JSON object key after a hash collision",
+     "packages": [
+      "orjson@3.11.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8w9h-qcf8-jg86",
+     "kev": null,
+     "epss": 0.00728
+    },
+    {
+     "id": "CVE-2026-145808",
+     "ids": [
+      "CVE-2026-145808",
+      "GHSA-p9cj-vqc4-6qf6"
+     ],
+     "severity": "high",
+     "summary": "Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+     "packages": [
+      "transformers@5.20.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6",
+     "kev": null,
+     "epss": 0.00712
+    },
+    {
+     "id": "CVE-2026-96639",
+     "ids": [
+      "BIT-pillow-2026-96639",
+      "CVE-2026-96639",
+      "GHSA-v9pv-5gc8-w2m6",
+      "PYSEC-2026-4339"
+     ],
+     "severity": "critical",
+     "summary": "Pillow multi-frame loaders can reuse stale native image storage after mode transitions",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v9pv-5gc8-w2m6",
+     "kev": null,
+     "epss": 0.00697
+    },
+    {
+     "id": "CVE-2026-112398",
+     "ids": [
+      "BIT-pillow-2026-112398",
+      "CVE-2026-112398",
+      "GHSA-5x8w-8jj5-q52h",
+      "PYSEC-2026-4330"
+     ],
+     "severity": "critical",
+     "summary": "Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5x8w-8jj5-q52h",
+     "kev": null,
+     "epss": 0.00696
+    },
+    {
+     "id": "CVE-2026-112396",
+     "ids": [
+      "BIT-pillow-2026-112396",
+      "CVE-2026-112396",
+      "GHSA-4rr5-89j8-mwwm",
+      "PYSEC-2026-4328"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Heap use-after-free when encoding TIFF to an in-memory buffer",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4rr5-89j8-mwwm",
+     "kev": null,
+     "epss": 0.00694
+    },
+    {
+     "id": "CVE-2026-112401",
+     "ids": [
+      "BIT-pillow-2026-112401",
+      "CVE-2026-112401",
+      "GHSA-74r2-7ff9-mjj2"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-74r2-7ff9-mjj2",
+     "kev": null,
+     "epss": 0.00649
+    },
+    {
+     "id": "CVE-2026-112902",
+     "ids": [
+      "BIT-pillow-2026-112902",
+      "CVE-2026-112902",
+      "GHSA-xvh5-g6gv-559v",
+      "PYSEC-2026-4363"
+     ],
+     "severity": "critical",
+     "summary": " Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xvh5-g6gv-559v",
+     "kev": null,
+     "epss": 0.00638
+    },
+    {
+     "id": "CVE-2026-96640",
+     "ids": [
+      "BIT-pillow-2026-96640",
+      "CVE-2026-96640",
+      "GHSA-mrfp-p49p-3hf2"
+     ],
+     "severity": "high",
+     "summary": "Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mrfp-p49p-3hf2",
+     "kev": null,
+     "epss": 0.00604
+    },
+    {
+     "id": "CVE-2026-112404",
+     "ids": [
+      "BIT-pillow-2026-112404",
+      "CVE-2026-112404",
+      "GHSA-c6hw-5grf-ff96"
+     ],
+     "severity": "high",
+     "summary": "Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c6hw-5grf-ff96",
+     "kev": null,
+     "epss": 0.00603
+    },
+    {
+     "id": "CVE-2026-112394",
+     "ids": [
+      "BIT-pillow-2026-112394",
+      "CVE-2026-112394",
+      "GHSA-4558-3h8r-v8xp",
+      "PYSEC-2026-4327"
+     ],
+     "severity": "high",
+     "summary": "Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passed buffer size",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4558-3h8r-v8xp",
+     "kev": null,
+     "epss": 0.006
+    },
+    {
+     "id": "CVE-2026-112894",
+     "ids": [
+      "BIT-pillow-2026-112894",
+      "CVE-2026-112894",
+      "GHSA-jg86-v3jv-hrpm"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jg86-v3jv-hrpm",
+     "kev": null,
+     "epss": 0.00594
+    },
+    {
+     "id": "CVE-2026-112402",
+     "ids": [
+      "BIT-pillow-2026-112402",
+      "CVE-2026-112402",
+      "GHSA-7mwm-ghpf-9vrm",
+      "PYSEC-2026-4331"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7mwm-ghpf-9vrm",
+     "kev": null,
+     "epss": 0.00594
+    },
+    {
+     "id": "CVE-2026-112895",
+     "ids": [
+      "BIT-pillow-2026-112895",
+      "CVE-2026-112895",
+      "GHSA-p4wg-p73j-c528"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p4wg-p73j-c528",
+     "kev": null,
+     "epss": 0.00594
+    },
+    {
+     "id": "CVE-2026-112400",
+     "ids": [
+      "BIT-pillow-2026-112400",
+      "CVE-2026-112400",
+      "GHSA-65qm-jvmh-6pqg"
+     ],
+     "severity": "high",
+     "summary": "Pillow: GIF seek keeps rejected size after DecompressionBombError, allowing DoS",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-65qm-jvmh-6pqg",
+     "kev": null,
+     "epss": 0.00594
+    },
+    {
+     "id": "CVE-2026-112390",
+     "ids": [
+      "BIT-pillow-2026-112390",
+      "CVE-2026-112390",
+      "GHSA-22hg-r758-rrw9"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Infinite loop in MIC n_frames when the embedded TIFF",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-22hg-r758-rrw9",
+     "kev": null,
+     "epss": 0.00593
+    },
+    {
+     "id": "CVE-2026-112893",
+     "ids": [
+      "BIT-pillow-2026-112893",
+      "CVE-2026-112893",
+      "GHSA-j4m9-6w36-pw47"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Invalid free in FreeType glyph rendering when a stroker is active",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j4m9-6w36-pw47",
+     "kev": null,
+     "epss": 0.00592
+    },
+    {
+     "id": "CVE-2026-112391",
+     "ids": [
+      "BIT-pillow-2026-112391",
+      "CVE-2026-112391",
+      "GHSA-254f-3936-288h"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tree()",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-254f-3936-288h",
+     "kev": null,
+     "epss": 0.00581
+    },
+    {
+     "id": "CVE-2026-112406",
+     "ids": [
+      "BIT-pillow-2026-112406",
+      "CVE-2026-112406",
+      "GHSA-f2g6-542v-9j58"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f2g6-542v-9j58",
+     "kev": null,
+     "epss": 0.00573
+    },
+    {
+     "id": "CVE-2026-112399",
+     "ids": [
+      "BIT-pillow-2026-112399",
+      "CVE-2026-112399",
+      "GHSA-5xm2-6676-qcp9"
+     ],
+     "severity": "high",
+     "summary": "Pillow: APNG background disposal allocates full canvas before decompression bomb check",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5xm2-6676-qcp9",
+     "kev": null,
+     "epss": 0.00573
+    },
+    {
+     "id": "CVE-2026-126190",
+     "ids": [
+      "CVE-2026-126190",
+      "GHSA-mmhr-3c5m-f64f"
+     ],
+     "severity": "high",
+     "summary": "Soup Sieve: Polynomial-time denial of service in the descendant combinator",
+     "packages": [
+      "soupsieve@2.10"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mmhr-3c5m-f64f",
+     "kev": null,
+     "epss": 0.00573
+    },
+    {
+     "id": "CVE-2026-126191",
+     "ids": [
+      "CVE-2026-126191",
+      "GHSA-6655-6qjp-jx7x"
+     ],
+     "severity": "high",
+     "summary": "Soup Sieve: Exponential ReDoS in selector compilation via \\9-run in CSS_ESCAPES/IDENTIFIER",
+     "packages": [
+      "soupsieve@2.10"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6655-6qjp-jx7x",
+     "kev": null,
+     "epss": 0.00562
+    },
+    {
+     "id": "CVE-2026-112891",
+     "ids": [
+      "BIT-pillow-2026-112891",
+      "CVE-2026-112891",
+      "GHSA-fc9g-5qg7-mf45"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: Quadratic GIF comment copying during save",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fc9g-5qg7-mf45",
+     "kev": null,
+     "epss": 0.00549
+    },
+    {
+     "id": "CVE-2026-112405",
+     "ids": [
+      "BIT-pillow-2026-112405",
+      "CVE-2026-112405",
+      "GHSA-cp9v-662q-vvx9",
+      "PYSEC-2026-4333"
+     ],
+     "severity": "high",
+     "summary": "Pillow: NULL pointer dereference in Image.merge via an unvalidated band 0",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-cp9v-662q-vvx9",
+     "kev": null,
+     "epss": 0.00532
+    },
+    {
+     "id": "CVE-2026-112397",
+     "ids": [
+      "BIT-pillow-2026-112397",
+      "CVE-2026-112397",
+      "GHSA-58r4-6rv3-gfh8",
+      "PYSEC-2026-4329"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8",
+     "kev": null,
+     "epss": 0.00532
+    },
+    {
+     "id": "CVE-2026-112901",
+     "ids": [
+      "BIT-pillow-2026-112901",
+      "CVE-2026-112901",
+      "GHSA-xgh8-jp6q-p5x8",
+      "PYSEC-2026-4335"
+     ],
+     "severity": "high",
+     "summary": "Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() for minutes",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xgh8-jp6q-p5x8",
+     "kev": null,
+     "epss": 0.00532
+    },
+    {
+     "id": "CVE-2026-112392",
+     "ids": [
+      "BIT-pillow-2026-112392",
+      "CVE-2026-112392",
+      "GHSA-27h8-gf7j-v5hc",
+      "PYSEC-2026-4326"
+     ],
+     "severity": "high",
+     "summary": "Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-27h8-gf7j-v5hc",
+     "kev": null,
+     "epss": 0.0053
+    },
+    {
+     "id": "CVE-2026-112395",
+     "ids": [
+      "BIT-pillow-2026-112395",
+      "CVE-2026-112395",
+      "GHSA-462x-pgg6-55fp"
+     ],
+     "severity": "medium",
+     "summary": "Pillow tiled-TIFF decoder reads past tile buffer in copy4 (Unpack.c:1290)",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-462x-pgg6-55fp",
+     "kev": null,
+     "epss": 0.00518
+    },
+    {
+     "id": "CVE-2026-112892",
+     "ids": [
+      "BIT-pillow-2026-112892",
+      "CVE-2026-112892",
+      "GHSA-gg2r-wvfm-q9rx"
+     ],
+     "severity": "high",
+     "summary": "Pillow: MSP RLE decoder expands a tiny file into unbounded memory",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gg2r-wvfm-q9rx",
+     "kev": null,
+     "epss": 0.00503
+    },
+    {
+     "id": "CVE-2026-112899",
+     "ids": [
+      "BIT-pillow-2026-112899",
+      "CVE-2026-112899",
+      "GHSA-vx6w-vv9f-6gvg"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vx6w-vv9f-6gvg",
+     "kev": null,
+     "epss": 0.00502
+    },
+    {
+     "id": "CVE-2026-126193",
+     "ids": [
+      "CVE-2026-126193",
+      "GHSA-7g44-g9rc-x53w"
+     ],
+     "severity": "medium",
+     "summary": "Soup Sieve: Uncontrolled recursion in CSS parser lets nested pseudo-class selectors exhaust the Python call stack",
+     "packages": [
+      "soupsieve@2.10"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7g44-g9rc-x53w",
+     "kev": null,
+     "epss": 0.00499
+    },
+    {
+     "id": "CVE-2026-96778",
+     "ids": [
+      "BIT-pillow-2026-96778",
+      "CVE-2026-96778",
+      "GHSA-g7cr-3p24-7wf7"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Heap buffer overflow writing JPEG comment after ICC profile fills buffer",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g7cr-3p24-7wf7",
+     "kev": null,
+     "epss": 0.00492
+    },
+    {
+     "id": "CVE-2026-128066",
+     "ids": [
+      "BIT-pillow-2026-128066",
+      "CVE-2026-128066",
+      "GHSA-wqgw-9xfh-qf2g"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wqgw-9xfh-qf2g",
+     "kev": null,
+     "epss": 0.00489
+    },
+    {
+     "id": "CVE-2026-112897",
+     "ids": [
+      "BIT-pillow-2026-112897",
+      "CVE-2026-112897",
+      "GHSA-q45j-58j2-45rg"
+     ],
+     "severity": "high",
+     "summary": "Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q45j-58j2-45rg",
+     "kev": null,
+     "epss": 0.00479
+    },
+    {
+     "id": "CVE-2026-128067",
+     "ids": [
+      "BIT-pillow-2026-128067",
+      "CVE-2026-128067",
+      "GHSA-xcvg-w56q-r89m"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xcvg-w56q-r89m",
+     "kev": null,
+     "epss": 0.00477
+    },
+    {
+     "id": "CVE-2026-112896",
+     "ids": [
+      "BIT-pillow-2026-112896",
+      "CVE-2026-112896",
+      "GHSA-pchr-8j38-3x4p",
+      "PYSEC-2026-4334"
+     ],
+     "severity": "high",
+     "summary": "Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pchr-8j38-3x4p",
+     "kev": null,
+     "epss": 0.00475
+    },
+    {
+     "id": "CVE-2026-112898",
+     "ids": [
+      "BIT-pillow-2026-112898",
+      "CVE-2026-112898",
+      "GHSA-rfgq-q3w2-pmv2"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: Image.quantize() with empty palette leaks uninitialized stack memory",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rfgq-q3w2-pmv2",
+     "kev": null,
+     "epss": 0.0046
+    },
+    {
+     "id": "CVE-2026-45833",
+     "ids": [
+      "CVE-2026-45833",
+      "GHSA-36p7-vc44-83pf",
+      "PYSEC-2026-3814"
+     ],
+     "severity": "critical",
+     "summary": "ChromaDB has a code injection vulnerability",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-36p7-vc44-83pf",
+     "kev": null,
+     "epss": 0.00435
+    },
+    {
+     "id": "CVE-2026-111189",
+     "ids": [
+      "CVE-2026-111189",
+      "GHSA-xx49-6mph-j9xm",
+      "PYSEC-2026-4405"
+     ],
+     "severity": "medium",
+     "summary": "orjson: Use-after-free in orjson.loads() when decoding a released memoryview",
+     "packages": [
+      "orjson@3.11.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xx49-6mph-j9xm",
+     "kev": null,
+     "epss": 0.00434
+    },
+    {
+     "id": "CVE-2026-96644",
+     "ids": [
+      "BIT-pillow-2026-96644",
+      "CVE-2026-96644",
+      "GHSA-9v9v-9qvf-h2hj",
+      "PYSEC-2026-4343"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension truncation (Windows builds)",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9v9v-9qvf-h2hj",
+     "kev": null,
+     "epss": 0.00433
+    },
+    {
+     "id": "CVE-2026-114501",
+     "ids": [
+      "BIT-pillow-2026-114501",
+      "CVE-2026-114501",
+      "GHSA-654x-cwwv-5j9c",
+      "PYSEC-2026-4336"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: Arrow export leaks stale heap memory when PILLOW_ALIGNMENT > 1",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-654x-cwwv-5j9c",
+     "kev": null,
+     "epss": 0.004
+    },
+    {
+     "id": "CVE-2026-96642",
+     "ids": [
+      "BIT-pillow-2026-96642",
+      "CVE-2026-96642",
+      "GHSA-3j72-p6qg-6xp7",
+      "PYSEC-2026-4341"
+     ],
+     "severity": "high",
+     "summary": "Pillow: TarIO negative size field causes infinite CPU-spin loop",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3j72-p6qg-6xp7",
+     "kev": null,
+     "epss": 0.00395
+    },
+    {
+     "id": "CVE-2026-123859",
+     "ids": [
+      "CVE-2026-123859",
+      "GHSA-wfjf-896m-7r59"
+     ],
+     "severity": "high",
+     "summary": " Snowflake Connector for Python write_pandas SQL injection when identifier quoting is disabled",
+     "packages": [
+      "snowflake-connector-python@4.8.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wfjf-896m-7r59",
+     "kev": null,
+     "epss": 0.00374
+    },
+    {
+     "id": "CVE-2026-96643",
+     "ids": [
+      "BIT-pillow-2026-96643",
+      "CVE-2026-96643",
+      "GHSA-g4qv-2jxx-769h",
+      "PYSEC-2026-4342"
+     ],
+     "severity": "high",
+     "summary": "Pillow: PNG eXIf chunk makes EXIF parsing run in quadratic time",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g4qv-2jxx-769h",
+     "kev": null,
+     "epss": 0.00373
+    },
+    {
+     "id": "CVE-2026-96637",
+     "ids": [
+      "BIT-pillow-2026-96637",
+      "CVE-2026-96637",
+      "GHSA-g842-9rc4-69pw",
+      "PYSEC-2026-4338"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g842-9rc4-69pw",
+     "kev": null,
+     "epss": 0.00373
+    },
+    {
+     "id": "CVE-2026-96638",
+     "ids": [
+      "BIT-pillow-2026-96638",
+      "CVE-2026-96638",
+      "GHSA-24rc-8hj2-v98c"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-24rc-8hj2-v98c",
+     "kev": null,
+     "epss": 0.00364
+    },
+    {
+     "id": "CVE-2026-96636",
+     "ids": [
+      "BIT-pillow-2026-96636",
+      "CVE-2026-96636",
+      "GHSA-p8hx-v2p6-rp84",
+      "PYSEC-2026-4337"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: Decompression-bomb protection bypass via multi-frame seek() in MPO and DCX (MpoImageFile.seek / DcxImageFile.seek)",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p8hx-v2p6-rp84",
+     "kev": null,
+     "epss": 0.00364
+    },
+    {
+     "id": "CVE-2026-96641",
+     "ids": [
+      "BIT-pillow-2026-96641",
+      "CVE-2026-96641",
+      "GHSA-4rm8-3hmm-39fg",
+      "PYSEC-2026-4340"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4rm8-3hmm-39fg",
+     "kev": null,
+     "epss": 0.00364
+    },
+    {
+     "id": "CVE-2026-45830",
+     "ids": [
+      "CVE-2026-45830",
+      "GHSA-2wm9-hf6c-p5cr",
+      "PYSEC-2026-3813"
+     ],
+     "severity": "high",
+     "summary": "ChromaDB allows any authenticated users to arbitrarily read, write, update, or delete data in any tenant's collection",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2wm9-hf6c-p5cr",
+     "kev": null,
+     "epss": 0.00345
+    },
+    {
+     "id": "CVE-2026-144404",
+     "ids": [
+      "CVE-2026-144404",
+      "GHSA-qhq2-c99f-cqjv"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-only handles can strand strict lock claims on Windows",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qhq2-c99f-cqjv",
+     "kev": null,
+     "epss": 0.00308
+    },
+    {
+     "id": "CVE-2026-144340",
+     "ids": [
+      "CVE-2026-144340",
+      "GHSA-c7vg-7rqj-fjhq"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Untrusted lock waits can stall release of private async locks",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c7vg-7rqj-fjhq",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144387",
+     "ids": [
+      "CVE-2026-144387",
+      "GHSA-j77v-qg7h-37qr"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144336",
+     "ids": [
+      "CVE-2026-144336",
+      "GHSA-qg3h-xpfc-449f"
+     ],
+     "severity": "low",
+     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144333",
+     "ids": [
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
+     ],
+     "severity": "low",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144338",
+     "ids": [
+      "CVE-2026-144338",
+      "GHSA-5qxg-3g64-7g62"
+     ],
+     "severity": "low",
+     "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "id": "CVE-2026-144339",
+     "ids": [
+      "CVE-2026-144339",
+      "GHSA-57mc-wxv7-332q"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "id": "CVE-2026-144383",
+     "ids": [
+      "CVE-2026-144383",
+      "GHSA-8gxc-gmm5-cjc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Failed async release can unlock under a later holder",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "id": "CVE-2026-144334",
+     "ids": [
+      "CVE-2026-144334",
+      "GHSA-fmp2-7mgr-gp5h"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+     "kev": null,
+     "epss": 0.00268
+    },
+    {
+     "id": "CVE-2026-144335",
+     "ids": [
+      "CVE-2026-144335",
+      "GHSA-cx2x-xp53-fq3w"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w",
+     "kev": null,
+     "epss": 0.00268
+    },
+    {
+     "id": "CVE-2026-144388",
+     "ids": [
+      "CVE-2026-144388",
+      "GHSA-8f2v-28m2-26xx"
+     ],
+     "severity": "low",
+     "summary": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8f2v-28m2-26xx",
+     "kev": null,
+     "epss": 0.00264
+    },
+    {
+     "id": "CVE-2026-144342",
+     "ids": [
+      "CVE-2026-144342",
+      "GHSA-jcqr-c9r9-vgjh"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jcqr-c9r9-vgjh",
+     "kev": null,
+     "epss": 0.00261
+    },
+    {
+     "id": "CVE-2026-71428",
+     "ids": [
+      "CVE-2026-71428",
+      "GHSA-4mvj-m6j5-pmf7",
+      "PYSEC-2026-3930"
+     ],
+     "severity": "critical",
+     "summary": "unstructured: Server-Side Request Forgery in the URL-based partitioning",
+     "packages": [
+      "unstructured@0.18.32"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4mvj-m6j5-pmf7",
+     "kev": null,
+     "epss": 0.0025
+    },
+    {
+     "id": "CVE-2026-112936",
+     "ids": [
+      "CVE-2026-112936",
+      "GHSA-j8f7-rjxc-mr56"
+     ],
+     "severity": "medium",
+     "summary": "filelock: ReadWriteLock follows a symlink at the lock path into SQLite",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j8f7-rjxc-mr56",
+     "kev": null,
+     "epss": 0.00249
+    },
+    {
+     "id": "CVE-2026-144353",
+     "ids": [
+      "CVE-2026-144353",
+      "GHSA-hjx8-83j4-9x3q"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hjx8-83j4-9x3q",
+     "kev": null,
+     "epss": 0.00246
+    },
+    {
+     "id": "CVE-2026-144381",
+     "ids": [
+      "CVE-2026-144381",
+      "GHSA-gqj6-5294-r46r"
+     ],
+     "severity": "low",
+     "summary": "filelock: Strict soft lock can chmod unrelated directory",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gqj6-5294-r46r",
+     "kev": null,
+     "epss": 0.0024
+    },
+    {
+     "id": "CVE-2026-45831",
+     "ids": [
+      "CVE-2026-45831",
+      "GHSA-xph7-9rjv-w5fr",
+      "PYSEC-2026-3815"
+     ],
+     "severity": "high",
+     "summary": "ChromaDB's SimpleRBACAuthorizationProvider doesn't check which tenant, database, or collection a permission applies to",
+     "packages": [
+      "chromadb@1.5.9"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xph7-9rjv-w5fr",
+     "kev": null,
+     "epss": 0.00237
+    },
+    {
+     "id": "CVE-2026-144382",
+     "ids": [
+      "CVE-2026-144382",
+      "GHSA-7mx6-8qvh-pvc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7mx6-8qvh-pvc4",
+     "kev": null,
+     "epss": 0.00237
+    },
+    {
+     "id": "CVE-2026-112909",
+     "ids": [
+      "CVE-2026-112909",
+      "GHSA-69hj-f68j-2879"
+     ],
+     "severity": "medium",
+     "summary": "filelock: UnixFileLock truncates and chmods any regular file another user renames or hard-links onto the lock path",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-69hj-f68j-2879",
+     "kev": null,
+     "epss": 0.00236
+    },
+    {
+     "id": "CVE-2026-137940",
+     "ids": [
+      "CVE-2026-137940",
+      "GHSA-rr9w-vmjp-9cg9"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+     "packages": [
+      "pillow@12.3.0",
+      "pillow@13.0.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
+     "kev": null,
+     "epss": 0.00235
+    },
+    {
+     "id": "CVE-2026-104250",
+     "ids": [
+      "CVE-2026-104250",
+      "GHSA-v5mq-3xhg-98m9"
+     ],
+     "severity": "medium",
+     "summary": "unstructured: Stored XSS via unescaped HTML generation",
+     "packages": [
+      "unstructured@0.18.32"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v5mq-3xhg-98m9",
+     "kev": null,
+     "epss": 0.00234
+    },
+    {
+     "id": "CVE-2026-112915",
+     "ids": [
+      "CVE-2026-112915",
+      "GHSA-cwqr-hh33-gh44"
+     ],
+     "severity": "medium",
+     "summary": "filelock ReadWriteLock: a crafted lock database makes every acquire stall or hang regardless of timeout",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-cwqr-hh33-gh44",
+     "kev": null,
+     "epss": 0.00233
+    },
+    {
+     "id": "CVE-2026-144403",
+     "ids": [
+      "CVE-2026-144403",
+      "GHSA-6w8w-m5rc-xhvp"
+     ],
+     "severity": "low",
+     "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "id": "CVE-2026-144393",
+     "ids": [
+      "CVE-2026-144393",
+      "GHSA-jw9g-h6rh-jp8v"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "id": "CVE-2026-144391",
+     "ids": [
+      "CVE-2026-144391",
+      "GHSA-q5j8-xrw5-8mhf"
+     ],
+     "severity": "low",
+     "summary": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf",
+     "kev": null,
+     "epss": 0.00229
+    },
+    {
+     "id": "CVE-2026-144392",
+     "ids": [
+      "CVE-2026-144392",
+      "GHSA-f37p-fqrx-f498"
+     ],
+     "severity": "low",
+     "summary": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f37p-fqrx-f498",
+     "kev": null,
+     "epss": 0.00222
+    },
+    {
+     "id": "CVE-2026-144394",
+     "ids": [
+      "CVE-2026-144394",
+      "GHSA-fff3-xpx8-wvvv"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fff3-xpx8-wvvv",
+     "kev": null,
+     "epss": 0.0022
+    },
+    {
+     "id": "CVE-2026-112910",
+     "ids": [
+      "CVE-2026-112910",
+      "GHSA-8mx5-7m5m-r77g"
+     ],
+     "severity": "medium",
+     "summary": "filelock: WindowsFileLock ignores mode: a 0o600 lock file and the ReadWriteLock database inherit the directory ACL",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8mx5-7m5m-r77g",
+     "kev": null,
+     "epss": 0.00218
+    },
+    {
+     "id": "CVE-2026-144405",
+     "ids": [
+      "CVE-2026-144405",
+      "GHSA-386w-3w6q-9c53"
+     ],
+     "severity": "low",
+     "summary": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-386w-3w6q-9c53",
+     "kev": null,
+     "epss": 0.0021
+    },
+    {
+     "id": "CVE-2026-144389",
+     "ids": [
+      "CVE-2026-144389",
+      "GHSA-6hxh-7x44-pwfg"
+     ],
+     "severity": "low",
+     "summary": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6hxh-7x44-pwfg",
+     "kev": null,
+     "epss": 0.00209
+    },
+    {
+     "id": "CVE-2026-144384",
+     "ids": [
+      "CVE-2026-144384",
+      "GHSA-h4mc-mqxc-5vrm"
+     ],
+     "severity": "low",
+     "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm",
+     "kev": null,
+     "epss": 0.00205
+    },
+    {
+     "id": "CVE-2026-144386",
+     "ids": [
+      "CVE-2026-144386",
+      "GHSA-x3f4-g3q6-f985"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
+     "kev": null,
+     "epss": 0.00205
+    },
+    {
+     "id": "CVE-2026-144385",
+     "ids": [
+      "CVE-2026-144385",
+      "GHSA-vggp-mrgc-7g8j"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "id": "CVE-2026-144352",
+     "ids": [
+      "CVE-2026-144352",
+      "GHSA-v72p-9mx4-gh3c"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "id": "CVE-2026-144395",
+     "ids": [
+      "CVE-2026-144395",
+      "GHSA-22wc-j8c9-7gxg"
+     ],
+     "severity": "medium",
+     "summary": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-22wc-j8c9-7gxg",
+     "kev": null,
+     "epss": 0.00202
+    },
+    {
+     "id": "CVE-2026-112913",
+     "ids": [
+      "CVE-2026-112913",
+      "GHSA-9vhv-jxww-xfm5"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock on Windows acts on SQLite side files another local user places beside its database",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9vhv-jxww-xfm5",
+     "kev": null,
+     "epss": 0.00184
+    },
+    {
+     "id": "CVE-2026-112935",
+     "ids": [
+      "CVE-2026-112935",
+      "GHSA-fq56-3cx3-fjxp"
+     ],
+     "severity": "medium",
+     "summary": "filelock: SoftFileLock stale-lock break removes a live lock file on a reused inode number and admits two holders",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fq56-3cx3-fjxp",
+     "kev": null,
+     "epss": 0.00173
+    },
+    {
+     "id": "CVE-2026-112907",
+     "ids": [
+      "CVE-2026-112907",
+      "GHSA-567q-5qvw-pf92"
+     ],
+     "severity": "low",
+     "summary": "filelock: On Windows an oplock on a soft lock's marker holds SoftFileLock.acquire() past its timeout and blocks the stale break",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-567q-5qvw-pf92",
+     "kev": null,
+     "epss": 0.00173
+    },
+    {
+     "id": "CVE-2026-112939",
+     "ids": [
+      "CVE-2026-112939",
+      "GHSA-rfpc-qcw5-3pc4"
+     ],
+     "severity": "medium",
+     "summary": "filelock: SoftFileLock removes a live holder's marker when another user forges the PID in a writable marker",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rfpc-qcw5-3pc4",
+     "kev": null,
+     "epss": 0.0015
+    },
+    {
+     "id": "CVE-2026-112940",
+     "ids": [
+      "CVE-2026-112940",
+      "GHSA-v4x8-3wr5-3wq8"
+     ],
+     "severity": "high",
+     "summary": "filelock ReadWriteLock: SQLite reopens the lock database by name, so a planted symlink or journal file makes the lock user's process overwrite or unlink its own files",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v4x8-3wr5-3wq8",
+     "kev": null,
+     "epss": 0.00147
+    },
+    {
+     "id": "CVE-2026-116575",
+     "ids": [
+      "CVE-2026-116575",
+      "GHSA-5324-3w58-qpp2"
+     ],
+     "severity": "medium",
+     "summary": "Mem0: Cross-tenant conversation leak via unescaped delimiter collision in session-scope key (_build_session_scope)",
+     "packages": [
+      "mem0ai@2.0.4"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5324-3w58-qpp2",
+     "kev": null,
+     "epss": 0.00137
+    },
+    {
+     "id": "CVE-2026-106435",
+     "ids": [
+      "CVE-2026-106435",
+      "GHSA-98qm-wvgf-w4cf"
+     ],
+     "severity": "high",
+     "summary": "MongoDB Python Driver: Out-of-bounds read in BSON decoding via a malformed Regex element",
+     "packages": [
+      "pymongo@4.18.2"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-98qm-wvgf-w4cf",
+     "kev": null,
+     "epss": 0.00094
+    },
+    {
+     "id": "GHSA-78g4-xqwv-q3g8",
+     "ids": [
+      "GHSA-78g4-xqwv-q3g8"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow write reachable from Image.open().load()",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-78g4-xqwv-q3g8",
+     "kev": null,
+     "epss": null
+    }
+   ]
+  },
+  "release": {
+   "score": 0,
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "dependencies": 64,
+   "exact": 64,
+   "vulnerabilities": []
+  }
+ }
+}

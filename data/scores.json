@@ -1,0 +1,483 @@
+{
+ "scanned": "2026-12-28T17:22Z",
+ "kev_version": "2026.12.23",
+ "weights": {
+  "vulnerabilities": 35,
+  "exploitation": 30,
+  "practices": 20,
+  "maintenance": 15
+ },
+ "projects": [
+  {
+   "name": "Milvus",
+   "repo": "milvus-io/milvus",
+   "group": "Data and operations",
+   "basis": "release",
+   "score": 62,
+   "range": [
+    62,
+    62
+   ],
+   "band": "High",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 47.6,
+    "practices": 61.9,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "n8n",
+   "repo": "n8n-io/n8n",
+   "group": "Interfaces and workflow",
+   "basis": "release",
+   "score": 57,
+   "range": [
+    57,
+    57
+   ],
+   "band": "High",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 50.3,
+    "practices": 32.8,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "Open WebUI",
+   "repo": "open-webui/open-webui",
+   "group": "Interfaces and workflow",
+   "basis": "release",
+   "score": 55,
+   "range": [
+    44,
+    64
+   ],
+   "band": "High",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 29.4,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 80,
+   "exact_share": 1.0
+  },
+  {
+   "name": "Chroma",
+   "repo": "chroma-core/chroma",
+   "group": "Data and operations",
+   "basis": "release",
+   "score": 53,
+   "range": [
+    53,
+    53
+   ],
+   "band": "High",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 25.5,
+    "practices": 52.3,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "Ollama",
+   "repo": "ollama/ollama",
+   "group": "Model building and serving",
+   "basis": "release",
+   "score": 51,
+   "range": [
+    41,
+    61
+   ],
+   "band": "High",
+   "parts": {
+    "vulnerabilities": 89,
+    "exploitation": 32.7,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 80,
+   "exact_share": 1.0
+  },
+  {
+   "name": "AutoGen",
+   "repo": "microsoft/autogen",
+   "group": "App and agent frameworks",
+   "basis": "release",
+   "score": 24,
+   "range": [
+    24,
+    24
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 3,
+    "exploitation": 0.2,
+    "practices": 40.4,
+    "maintenance": 100
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "Qdrant",
+   "repo": "qdrant/qdrant",
+   "group": "Data and operations",
+   "basis": "release",
+   "score": 22,
+   "range": [
+    18,
+    38
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 50,
+    "exploitation": 0,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 80,
+   "exact_share": 1.0
+  },
+  {
+   "name": "Langfuse",
+   "repo": "langfuse/langfuse",
+   "group": "Data and operations",
+   "basis": "release",
+   "score": 18,
+   "range": [
+    15,
+    35
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 35,
+    "exploitation": 7.8,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 80,
+   "exact_share": 1.0
+  },
+  {
+   "name": "MLflow",
+   "repo": "mlflow/mlflow",
+   "group": "Data and operations",
+   "basis": "release",
+   "score": 11,
+   "range": [
+    11,
+    11
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 3,
+    "exploitation": 0.2,
+    "practices": 50.7,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "Gradio",
+   "repo": "gradio-app/gradio",
+   "group": "Interfaces and workflow",
+   "basis": "release",
+   "score": 10,
+   "range": [
+    10,
+    10
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 3,
+    "exploitation": 0.2,
+    "practices": 46.1,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "LangChain",
+   "repo": "langchain-ai/langchain",
+   "group": "App and agent frameworks",
+   "basis": "release",
+   "score": 9,
+   "range": [
+    9,
+    9
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": 45.5,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "PyTorch",
+   "repo": "pytorch/pytorch",
+   "group": "Model building and serving",
+   "basis": "release",
+   "score": 9,
+   "range": [
+    9,
+    9
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": 45.2,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "LiteLLM",
+   "repo": "BerriAI/litellm",
+   "group": "App and agent frameworks",
+   "basis": "release",
+   "score": 8,
+   "range": [
+    8,
+    8
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": 41.8,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "Transformers",
+   "repo": "huggingface/transformers",
+   "group": "Model building and serving",
+   "basis": "release",
+   "score": 8,
+   "range": [
+    8,
+    8
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": 42.4,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "Streamlit",
+   "repo": "streamlit/streamlit",
+   "group": "Interfaces and workflow",
+   "basis": "release",
+   "score": 7,
+   "range": [
+    7,
+    7
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 3,
+    "exploitation": 0.2,
+    "practices": 28.5,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "TensorFlow",
+   "repo": "tensorflow/tensorflow",
+   "group": "Model building and serving",
+   "basis": "release",
+   "score": 3,
+   "range": [
+    3,
+    3
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": 13.6,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0
+  },
+  {
+   "name": "vLLM",
+   "repo": "vllm-project/vllm",
+   "group": "Model building and serving",
+   "basis": "release",
+   "score": 3,
+   "range": [
+    3,
+    23
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 7,
+    "exploitation": 0.8,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 80,
+   "exact_share": 1.0
+  },
+  {
+   "name": "ComfyUI",
+   "repo": "Comfy-Org/ComfyUI",
+   "group": "Interfaces and workflow",
+   "basis": "release",
+   "score": 1,
+   "range": [
+    1,
+    21
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 3,
+    "exploitation": 0.2,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 80,
+   "exact_share": 1.0
+  },
+  {
+   "name": "LlamaIndex",
+   "repo": "run-llama/llama_index",
+   "group": "App and agent frameworks",
+   "basis": "release",
+   "score": 1,
+   "range": [
+    1,
+    21
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 3,
+    "exploitation": 0.2,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 80,
+   "exact_share": 1.0
+  },
+  {
+   "name": "CrewAI",
+   "repo": "crewAIInc/crewAI",
+   "group": "App and agent frameworks",
+   "basis": "release",
+   "score": 0,
+   "range": [
+    0,
+    20
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": null,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 80,
+   "exact_share": 1.0
+  }
+ ],
+ "sensitivity": {
+  "top5": [
+   "Milvus",
+   "n8n",
+   "Open WebUI",
+   "Chroma",
+   "Ollama"
+  ],
+  "tests": [
+   {
+    "weight": "vulnerabilities",
+    "change": 10,
+    "kept": 5
+   },
+   {
+    "weight": "vulnerabilities",
+    "change": -10,
+    "kept": 5
+   },
+   {
+    "weight": "exploitation",
+    "change": 10,
+    "kept": 5
+   },
+   {
+    "weight": "exploitation",
+    "change": -10,
+    "kept": 5
+   },
+   {
+    "weight": "practices",
+    "change": 10,
+    "kept": 5
+   },
+   {
+    "weight": "practices",
+    "change": -10,
+    "kept": 5
+   },
+   {
+    "weight": "maintenance",
+    "change": 10,
+    "kept": 5
+   },
+   {
+    "weight": "maintenance",
+    "change": -10,
+    "kept": 5
+   }
+  ]
+ }
+}
