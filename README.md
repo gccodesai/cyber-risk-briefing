@@ -12,7 +12,7 @@ what to do first. An AI app prototype built to learn.
 | 1. Prove the data | Collects public security data for 20 AI projects, scores them, tests the scoring | ✅ [Report](reports/phase1.md) |
 | 2. Portfolio site | Portfolio and briefing pages, daily refresh, business questions | ✅ [Live](https://cyber-risk-briefing.gccodesai.workers.dev/) |
 | 3. AI write-up | Board summary and action plan, with guardrails and evals | Built; AI text stays off until the evals on real models are run and read |
-| 4. Any repo | Scans on request, with daily limits | Built; needs a `GITHUB_TOKEN` secret in Cloudflare to switch on |
+| 4. Any repo | Scans on request, with daily limits | Built and tested; needs a `GITHUB_TOKEN` secret in Cloudflare to switch on |
 
 ## How the score works
 
