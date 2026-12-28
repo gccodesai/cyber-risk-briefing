@@ -1,0 +1,151 @@
+"""Scan the portfolio: collect, score, test the scoring, write JSON and a report."""
+import json
+import os
+import re
+import sys
+import traceback
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+
+from . import collect, score
+from .http import NotFound
+from .report import write_report
+
+ROOT = Path(__file__).resolve().parent.parent
+NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9._-]{1,100}$")
+
+
+def attempt(errors, label, fn, *args):
+    try:
+        return fn(*args)
+    except NotFound:
+        errors.append(f"{label}: not found")
+    except Exception as err:
+        errors.append(f"{label}: {type(err).__name__}: {err}"[:200])
+    return None
+
+
+def gather(item, token):
+    if not NAME.match(item["repo"]):
+        raise ValueError(f"bad repo name {item['repo']!r}")
+    errors = []
+    info = attempt(errors, "github", collect.repo_info, item["repo"], token)
+    name = info["full_name"] if info else item["repo"]
+    doc = attempt(errors, "sbom", collect.sbom, name, token)
+    return {**item, "errors": errors, "info": info, "repo": name,
+            "repo_deps": collect.parse_sbom(doc) if doc else [],
+            "published": attempt(errors, "deps.dev", collect.published, item["package"])
+            if item.get("package") else None,
+            "scorecard": attempt(errors, "scorecard", collect.scorecard, name, item["repo"])}
+
+
+def views(raw):
+    """The two ways to list what a project is built on."""
+    out = {}
+    if raw["repo_deps"]:
+        exact = sum(d["version"] is not None for d in raw["repo_deps"])
+        out["repo"] = {"deps": raw["repo_deps"], "total": len(raw["repo_deps"]), "exact": exact}
+    pub = raw["published"]
+    if pub and len(pub["dependencies"]) > 1:
+        out["published"] = {"deps": pub["dependencies"], "total": len(pub["dependencies"]),
+                            "exact": len(pub["dependencies"])}
+    return out
+
+
+def evaluate(raw, view, weights=score.WEIGHTS):
+    share = view["exact"] / view["total"] if view else 0
+    vulns = view["vulns"] if view and share >= score.MIN_EXACT else None
+    card, info = raw["scorecard"], raw["info"]
+    parts = {
+        "vulnerabilities": None if vulns is None else score.vulnerabilities(vulns),
+        "exploitation": None if vulns is None else score.exploitation(vulns),
+        "practices": score.practices(card["checks"]) if card else None,
+        "maintenance": score.maintenance(info["days_since_commit"], info["archived"]) if info else None,
+    }
+    points, level = score.confidence(share, card is not None, info is not None)
+    result = score.combine(parts, kev=bool(vulns) and any(v["kev"] for v in vulns), weights=weights)
+    return {**result, "parts": {k: None if v is None else round(v, 1) for k, v in parts.items()},
+            "confidence": level, "confidence_points": points, "exact_share": round(share, 3)}
+
+
+def choose(vs):
+    """Prefer the released package: it is what users install, with exact versions."""
+    return "published" if "published" in vs else "repo" if "repo" in vs else None
+
+
+def sensitivity(projects):
+    def top(weights):
+        rows = [(evaluate(p["raw"], p["views"].get(p["basis"]), weights)["exact"], p["name"]) for p in projects]
+        return [n for s, n in sorted((r for r in rows if r[0] is not None), key=lambda r: (-r[0], r[1]))[:5]]
+    base = top(score.WEIGHTS)
+    return {"top5": base, "tests": [
+        {"weight": k, "change": by, "kept": len(set(base) & set(top(score.shifted_weights(k, by))))}
+        for k in score.WEIGHTS for by in (10, -10)]}
+
+
+def main():
+    token = os.environ.get("GITHUB_TOKEN")
+    portfolio = json.loads((ROOT / "data/portfolio.json").read_text())
+    with ThreadPoolExecutor(4) as pool:
+        raws = list(pool.map(lambda i: gather(i, token), portfolio))
+    cache, projects = {}, []
+    for raw in raws:
+        vs = views(raw)
+        for label in list(vs):
+            hits = attempt(raw["errors"], f"osv ({label})", collect.osv_ids, vs[label]["deps"])
+            if hits is None:
+                del vs[label]  # unknown, never "no vulnerabilities"
+                continue
+            need = {v for ids in hits.values() for v in ids} - cache.keys()
+            with ThreadPoolExecutor(8) as pool:
+                list(pool.map(lambda v: collect.osv_record(v, cache), sorted(need)))
+            vs[label]["vulns"] = collect.merge_vulns(vs[label]["deps"], hits, cache)
+        projects.append({"name": raw["name"], "raw": raw, "views": vs, "basis": choose(vs)})
+        print(raw["repo"], {k: (v["exact"], v["total"], len(v["vulns"])) for k, v in vs.items()}, raw["errors"])
+
+    # KEV and EPSS are needed for every score, so a failure here stops the run.
+    known, kev_version = collect.kev()
+    every = [v for p in projects for view in p["views"].values() for v in view["vulns"]]
+    cve_ids = lambda v: [i for i in v["ids"] if i.startswith("CVE-")]
+    odds = collect.epss({c for v in every for c in cve_ids(v)})
+    for v in every:
+        v["kev"] = next((known[c] for c in cve_ids(v) if c in known), None)
+        v["epss"] = max((odds[c] for c in cve_ids(v) if c in odds), default=None)
+        v["rank"] = [bool(v["kev"]), v["epss"] or 0, collect.RANK[v["severity"]]]
+
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    (ROOT / "data/repos").mkdir(exist_ok=True)
+    rows = []
+    for p in projects:
+        raw = p["raw"]
+        results = {k: evaluate(raw, v) for k, v in p["views"].items()}
+        main_result = results.get(p["basis"]) or evaluate(raw, None)
+        row = {"name": p["name"], "repo": raw["repo"], "group": raw["group"], "basis": p["basis"],
+               **{k: v for k, v in main_result.items() if k != "exact"}}
+        rows.append(row)
+        detail = {**row, "scanned": now, "errors": raw["errors"], "info": raw["info"],
+                  "scorecard": raw["scorecard"], "package": raw["package"],
+                  "package_version": (raw["published"] or {}).get("version"),
+                  "views": {k: {"score": results[k]["score"], "band": results[k]["band"],
+                                "parts": results[k]["parts"], "confidence": results[k]["confidence"],
+                                "dependencies": v["total"], "exact": v["exact"],
+                                "vulnerabilities": [{a: b for a, b in x.items() if a != "rank"} for x in
+                                                    sorted(v["vulns"], key=lambda x: x["rank"], reverse=True)]}
+                            for k, v in p["views"].items()}}
+        path = ROOT / "data/repos" / f"{raw['repo'].replace('/', '__').lower()}.json"
+        path.write_text(json.dumps(detail, indent=1) + "\n")
+        p["detail"] = detail
+    rows.sort(key=lambda r: (-(r["score"] if r["score"] is not None else -1), r["name"]))
+    out = {"scanned": now, "kev_version": kev_version, "weights": score.WEIGHTS,
+           "projects": rows, "sensitivity": sensitivity(projects)}
+    (ROOT / "data/scores.json").write_text(json.dumps(out, indent=1) + "\n")
+    write_report(out, [p["detail"] for p in projects], ROOT / "reports/phase1.md")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception:
+        traceback.print_exc()
+        sys.exit(1)
