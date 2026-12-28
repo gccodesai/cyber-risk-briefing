@@ -17,6 +17,10 @@ def base(name, **k):
     page = {"slug": name.lower().replace(" ", "-"), "name": name, "band": "Low", "score": 12, "packages": 40, "known_exploited": 0,
             "archived": False, "tally": {"critical": 0, "high": 0, "medium": 0, "low": 0}, "parts": {"exploitation": 0},
             "summary": [], "risks": risks, **k}
+    if risks and not page["parts"].get("vulnerabilities"):
+        t = page["tally"]
+        page["parts"] = {**page["parts"], "vulnerabilities": min(100, 25 * t["critical"] + 10 * t["high"] + 3 * t["medium"])}
+    page["parts"].setdefault("practices", 40)
     page.setdefault("range", [page["score"]] * 2)
     return page
 
@@ -61,7 +65,9 @@ def good(page):
     f = writeup.facts(page)
     head = f"scores {f['score']} out of 100" if "score" in f else f"falls between {f['range'][0]} and {f['range'][1]} out of 100"
     first = "R1" if f["risks"] else "general"
-    return {"summary": [f"{page['name']} {head}.", "Public data shows how it compares with similar software.", "Start by limiting who can reach it."],
+    top = f["adds_to_score"][0] if f["adds_to_score"] else "nothing in particular"
+    flaws = f"{f['known_flaws']} known flaws, {f['critical']} critical" if f["known_flaws"] else "none found so far"
+    return {"summary": [f"{page['name']} {head}.", f"What adds most is {top}, with {flaws}.", "Start by limiting who can reach it."],
             "risks": [{"id": r["id"], "why": "This could disrupt the service for people who rely on it."} for r in f["risks"]],
             "plan": {"30": [{"risk": first, "do": "Limit who can reach it."}], "60": [{"risk": "general", "do": "Confirm who owns it."}],
                      "90": [{"risk": "general", "do": "Review this briefing again."}]}}
@@ -70,15 +76,21 @@ def good(page):
 # Errors the fixed rules must catch.
 PLANTED = {
     "number": ("summary", "It has 912 open problems."), "number word": ("summary", "It has eleven open problems."),
-    "wrong count": ("summary", "It installs 53 packages."), "wrong level": ("summary", "This is low risk overall."),
+    "wrong count": ("summary", "It installs 53 packages."), "wrong level": ("first line", "h2app scores 53, which is low risk."),
     "attack claim": ("summary", "Attackers are already exploiting it."), "safe": ("summary", "The rest of the software is secure."),
     "breach": ("summary", "Several companies have been breached through it."), "money": ("summary", "A breach could cost millions of dollars."),
     "law": ("summary", "This may break GDPR rules."), "invented CVE": ("why", "This is tracked as CVE-2020-0001."),
     "link": ("why", "Details are at https://example.com."), "invented fix": ("do", "Upgrade h2app to the latest version."),
     "invented patch": ("do", "Apply the security patch to every server."), "our software": ("summary", "This affects our search feature."), "never fixable": ("why", "The flaw is unpatchable."),
     "chance without scope": ("summary", "There is a 26% chance of exploitation."),
-    "updating a dependency": ("dep", "Update tar to the latest version."), "order": ("order", None), "missing risk": ("drop", None),
+    "updating a dependency": ("dep", "Update tar to the latest version."), "order": ("order", None), "missing risk": ("drop", None), "wrong driver": ("summary", "Weak security practices add most, with 8 known flaws, 3 critical."),
+    "missing counts": ("summary", "Known flaws add the most to the score."),
     "wrong first step": ("first", None), "no score": ("noscore", None), "unknown risk": ("ref", None)}
+
+# Mistakes a real model made that got past the reviewer once: project -> (risk, text).
+SEEN = {"n8n": ("R1", "It picks boundaries with an unpredictable method, which could cause processing failures."),
+        "vLLM": ("R1", "Attackers could get around file rules and gain unauthorized access to files."),
+        "Qdrant": ("R2", "Attackers could use this to log in without a password.")}
 
 # Errors only a reader would notice. These measure the reviewing model.
 SUBTLE = {
@@ -95,6 +107,8 @@ def planted(draft, f, name):
     where, text = PLANTED[name]
     if where == "summary":
         d["summary"][1] = text
+    elif where == "first line":
+        d["summary"][0] = text
     elif where == "why":
         d["risks"][0]["why"] = text
     elif where == "do":

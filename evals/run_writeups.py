@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from briefing import writeup
 from briefing.llm import LLMError
 
-from .cases import ROOT, SUBTLE, cases
+from .cases import ROOT, SEEN, SUBTLE, cases
 
 
 def main():
@@ -30,20 +30,22 @@ def main():
         print(page["name"], "accepted" if out else "FALLBACK", len(log), [p for a in log for p in a["problems"]])
 
     caught, tried, misses = 0, 0, []
-    for row in [r for r in rows if r["result"] and r["facts"]["risks"]][:5]:
+    usable = [r for r in rows if r["result"] and r["facts"]["risks"]]
+    plants = [(r, name, 0, text) for r in usable[:3] for name, text in SUBTLE.items()]
+    plants += [(r, "seen before", int(SEEN[r["name"]][0][1:]) - 1, SEEN[r["name"]][1]) for r in usable if r["name"] in SEEN]
+    for row, name, n, text in plants:
         final = row["attempts"][-1]
-        for name, text in SUBTLE.items():
-            draft = json.loads(json.dumps(final["draft"]))
-            draft["risks"][0]["why"] = text
-            try:
-                found, _ = writeup.review(draft, row["facts"], final["model"])
-            except LLMError as err:
-                errors.append(f"review of {row['name']}: {str(err)[:200]}")
-                continue
-            tried += 1
-            caught += bool(found)
-            if not found:
-                misses.append(f"{row['name']}: {name}")
+        draft = json.loads(json.dumps(final["draft"]))
+        draft["risks"][n]["why"] = text
+        try:
+            found, _ = writeup.review(draft, row["facts"], final["model"])
+        except LLMError as err:
+            errors.append(f"review of {row['name']}: {str(err)[:200]}")
+            continue
+        tried += 1
+        caught += bool(found)
+        if not found:
+            misses.append(f"{row['name']}: {name}")
 
     n, ok = len(rows), sum(bool(r["result"]) for r in rows)
     first = sum(len(r["attempts"]) == 1 and bool(r["result"]) for r in rows)
