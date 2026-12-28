@@ -134,6 +134,7 @@ function render(p) {
   showDate(p.scanned);
   $("name").textContent = p.name;
   $("about").append(p.version ? `Version ${p.version.replace(/^v/, "")}, from ` : "From ", link(`https://github.com/${p.repo}`, p.repo),
+    p.installs_from ? `. Package list from ${day(p.installs_from)}, because today's couldn't be worked out` : "",
     p.last_commit ? `. Last code change ${day(p.last_commit)}.` : ".");
   ruler(p);
   let conf = p.score === null ? "No single score yet, because sources disagree or data is missing."

@@ -6,7 +6,7 @@ import sys
 import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 from . import collect, resolve, score
@@ -46,6 +46,22 @@ def gather(item, token):
             "repo_deps": collect.parse_sbom(doc) if doc else [],
             "release": attempt(errors, "release", resolve.release, name, item["installs"], token),
             "scorecard": attempt(errors, "scorecard", collect.scorecard, name, item["repo"])}
+
+
+KEEP_DAYS = 7
+
+
+def reuse_release(raws, path, today):
+    """Remember each project's package list. When today's can't be worked out (a registry fault, or a
+    package caught mid-publish), use the last good one if it is recent. Flaws are still looked up fresh."""
+    saved = json.loads(path.read_text()) if path.exists() else {}
+    for raw in raws:
+        if raw["release"] and raw["release"]["dependencies"]:
+            saved[raw["repo"]] = {"date": today.isoformat(), **raw["release"]}
+        elif (old := saved.get(raw["repo"])) and (today - date.fromisoformat(old["date"])).days <= KEEP_DAYS:
+            raw["release"] = old
+    path.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v, separators=(',', ':'))}"
+                                         for k, v in sorted(saved.items())) + "\n}\n")
 
 
 def views(raw):
@@ -119,6 +135,7 @@ def main():
     portfolio = json.loads((ROOT / "data/portfolio.json").read_text())
     with ThreadPoolExecutor(4) as pool:
         raws = list(pool.map(lambda i: gather(i, token), portfolio))
+    reuse_release(raws, ROOT / "data/installs.json", datetime.now(timezone.utc).date())
     cache, projects = {}, []
     for raw in raws:
         vs = views(raw)
@@ -159,6 +176,7 @@ def main():
         detail = {**row, "scanned": now, "errors": raw["errors"], "info": raw["info"],
                   "scorecard": raw["scorecard"], "installs": raw["installs"],
                   "release_version": (raw["release"] or {}).get("version"),
+                  "installs_from": (raw["release"] or {}).get("date"),
                   "views": {k: {"score": results[k]["score"], "band": results[k]["band"],
                                 "parts": results[k]["parts"], "confidence": results[k]["confidence"],
                                 "dependencies": v["total"], "exact": v["exact"],

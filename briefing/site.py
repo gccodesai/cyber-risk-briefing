@@ -163,7 +163,7 @@ def export(root):
                "change": change(r["repo"], r, history, today)}
         rows.append(row)
         card = d["scorecard"]
-        page = {**row, "scanned": d["scanned"], "version": d["release_version"], "archived": bool(d["info"] and d["info"]["archived"]),
+        page = {**row, "scanned": d["scanned"], "version": d["release_version"], "installs_from": d.get("installs_from"), "archived": bool(d["info"] and d["info"]["archived"]),
                 "parts": d["parts"], "weights": WEIGHTS, "summary": summary(d, vulns, view), "risks": risks(d, vulns),
                 "tally": tally(vulns), "packages": view and view["dependencies"], "known_exploited": sum(bool(v["kev"]) for v in vulns), "last_commit": d["info"] and d["info"]["last_commit"][:10],
                 "practices": card and {"date": card["date"], "own_run": card["source"] == "own run", "checks": sorted(
