@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T18:11Z",
+ "scanned": "2026-12-28T18:16Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
@@ -165,24 +165,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-145168",
-     "ids": [
-      "CVE-2026-145168",
-      "GHSA-qx47-vpjg-465w"
-     ],
-     "severity": "medium",
-     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
-     "packages": [
-      "domutils@3.2.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
-     "kev": null,
-     "epss": 0.01069
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-145166",
      "ids": [
       "CVE-2026-145166",
@@ -196,6 +178,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-145168",
+     "ids": [
+      "CVE-2026-145168",
+      "GHSA-qx47-vpjg-465w"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
      "kev": null,
      "epss": 0.01069
     },
@@ -345,24 +345,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0338",
-     "ids": [
-      "GHSA-465w-v9q3-7j98",
-      "RUSTSEC-2026-0338"
-     ],
-     "severity": null,
-     "summary": "Remote peer can panic quinn-proto with zero-length STREAM frames during unordered reads",
-     "packages": [
-      "quinn-proto@0.11.17"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0338",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0523",
      "ids": [
       "GHSA-53rm-773f-4q8c",
@@ -376,6 +358,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0338",
+     "ids": [
+      "GHSA-465w-v9q3-7j98",
+      "RUSTSEC-2026-0338"
+     ],
+     "severity": null,
+     "summary": "Remote peer can panic quinn-proto with zero-length STREAM frames during unordered reads",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0338",
      "kev": null,
      "epss": null
     },
@@ -399,23 +399,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0649",
-     "ids": [
-      "RUSTSEC-2026-0649"
-     ],
-     "severity": null,
-     "summary": "Deserializing RawValue from Map skips JSON validation",
-     "packages": [
-      "serde_json@1.0.151"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0650",
      "ids": [
       "RUSTSEC-2026-0650"
@@ -428,6 +411,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0649",
+     "ids": [
+      "RUSTSEC-2026-0649"
+     ],
+     "severity": null,
+     "summary": "Deserializing RawValue from Map skips JSON validation",
+     "packages": [
+      "serde_json@1.0.151"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
      "kev": null,
      "epss": null
     },
@@ -519,24 +519,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-145168",
-     "ids": [
-      "CVE-2026-145168",
-      "GHSA-qx47-vpjg-465w"
-     ],
-     "severity": "medium",
-     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
-     "packages": [
-      "domutils@3.2.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
-     "kev": null,
-     "epss": 0.01069
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-145166",
      "ids": [
       "CVE-2026-145166",
@@ -550,6 +532,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-145168",
+     "ids": [
+      "CVE-2026-145168",
+      "GHSA-qx47-vpjg-465w"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
      "kev": null,
      "epss": 0.01069
     },
