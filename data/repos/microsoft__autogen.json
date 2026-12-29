@@ -19,7 +19,7 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T20:30Z",
+ "scanned": "2026-12-29T20:42Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
@@ -886,24 +886,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-3304",
-     "ids": [
-      "CVE-2026-3304",
-      "GHSA-xf7r-hgr6-v32p"
-     ],
-     "severity": "high",
-     "summary": "Multer vulnerable to Denial of Service via incomplete cleanup",
-     "packages": [
-      "multer@2.0.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
-     "kev": null,
-     "epss": 0.00727
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-2359",
      "ids": [
       "CVE-2026-2359",
@@ -917,6 +899,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
+     "kev": null,
+     "epss": 0.00727
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-3304",
+     "ids": [
+      "CVE-2026-3304",
+      "GHSA-xf7r-hgr6-v32p"
+     ],
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via incomplete cleanup",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
      "kev": null,
      "epss": 0.00727
     },
@@ -2314,24 +2314,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-42038",
-     "ids": [
-      "CVE-2026-42038",
-      "GHSA-m7pr-hjqh-92cm"
-     ],
-     "severity": "medium",
-     "summary": "Axios: no_proxy bypass via IP alias allows SSRF",
-     "packages": [
-      "axios@1.9.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
-     "kev": null,
-     "epss": 0.00379
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-67313",
      "ids": [
       "CVE-2026-67313",
@@ -2345,6 +2327,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
+     "kev": null,
+     "epss": 0.00379
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-42038",
+     "ids": [
+      "CVE-2026-42038",
+      "GHSA-m7pr-hjqh-92cm"
+     ],
+     "severity": "medium",
+     "summary": "Axios: no_proxy bypass via IP alias allows SSRF",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
      "kev": null,
      "epss": 0.00379
     },
