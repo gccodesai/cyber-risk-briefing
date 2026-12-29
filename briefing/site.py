@@ -133,7 +133,7 @@ def risks(d, vulns):
                     "about": worst.get("about", ""), "action": action, "url": worst["url"], "flaw": worst["id"]})
     if (d["parts"]["practices"] or 0) >= 50:
         zero = [CHECKS[c][0].lower() + CHECKS[c][1:] for c, s in d["scorecard"]["checks"].items() if c in CHECKS and s == 0]
-        out.append({"kind": "practices", "title": "Weak security practices", "detail": "Scored 0 out of 10 on: " + ", ".join(zero[:3]) + "." if zero else "Several checks scored low.",
+        out.append({"kind": "practices", "title": "Weak security practices", "detail": "Scored 0 out of 10, so missing or very weak: " + ", ".join(zero[:3]) + "." if zero else "Several checks scored low.",
                     "action": "Ask the maintainers about their plans, or add your own checks before adopting updates.",
                     "url": f"https://scorecard.dev/viewer/?uri=github.com/{d['repo']}"})
     return out[:3]

@@ -11,7 +11,7 @@ what to do first. An AI app prototype built to learn.
 |---|---|---|
 | 1. Prove the data | Collects public security data for 20 AI projects, scores them, tests the scoring | ✅ [Report](reports/phase1.md) |
 | 2. Portfolio site | Portfolio and briefing pages, daily refresh, business questions | ✅ [Live](https://cyber-risk-briefing.gccodesai.workers.dev/) |
-| 3. AI write-up | Board summary and action plan, with guardrails and evals | Built; AI text stays off until the evals on real models are run and read |
+| 3. AI write-up | Plain-language risk explanations and action plan, with guardrails and evals | Built; AI text stays off until the evals on real models are run and read |
 | 4. Any repo | Scans on request, with daily limits | Built and tested; needs a `GITHUB_TOKEN` secret in Cloudflare to switch on |
 
 ## How the score works
@@ -34,17 +34,20 @@ what to do first. An AI app prototype built to learn.
 
 ## AI write-up
 
-The model gets only the scored findings and writes a three-sentence summary, why each top risk matters, and a
-30/60/90-day plan. It never sets a score. Its text is published only after two checks:
+Fixed rules set the score and write the summary. The AI does the part rules can't: it reads each advisory and explains,
+in plain language, what the flaw could do, then drafts a 30/60/90-day plan. Its text is published only after two checks:
 
-1. **Fixed rules** ([`briefing/writeup.py`](briefing/writeup.py)): every number and flaw ID must be in the findings, the risk
-   level and order must match, and it can't claim attacks, fixes, costs, laws or safety that the findings don't show.
+1. **Fixed rules** ([`briefing/writeup.py`](briefing/writeup.py)): every number and flaw ID must be in the findings, a flaw
+   being exploited must be called that, and it can't claim attacks, fixes, costs, laws or safety that the findings don't show.
 2. **A second model** from another provider looks for statements the findings don't support.
+
+The first versions also had the AI write the summary. Every score looked good, but reading all the results showed it was vaguer
+than the rules, sometimes wrong, and twice left out that a flaw was already being exploited. So its job got smaller.
 
 A rejected draft gets up to two corrections. If those fail too, the page shows the rule-written version. Advisory text comes from
 outsiders, so it is treated as data, and the evals include advisories that try to give the model instructions.
 
-**Evals** ([`evals/`](evals)): 31 cases (the 20 projects plus 11 difficult ones), and planted errors that test the checks themselves, including mistakes a real model made.
+**Evals** ([`evals/`](evals)): every project with flaws to explain plus 11 difficult cases, and planted errors that test the checks themselves, including mistakes a real model made.
 Run with **Actions → Write-up evals**. The write-ups need two free keys as repository secrets: `GEMINI_API_KEY` and `GROQ_API_KEY`.
 
 ## Scan any repo

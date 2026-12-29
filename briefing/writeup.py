@@ -3,6 +3,9 @@
 The summary at the top of a briefing stays rule-written. In the evals the AI's version was vaguer and
 sometimes wrong, and twice left out that a flaw was already being exploited.
 
+It explains only software flaws, where it has a full advisory to work from. Archived projects, disputed
+flaws and weak practices already have a complete rule-written sentence, which the AI could only distort.
+
 The model only sees the scored findings and the advisories' own descriptions, and never sets a number.
 Its text is published only if it passes the rule checks below and then a review by a different model.
 After three failed drafts the rule-written version is shown instead.
@@ -17,7 +20,7 @@ from pathlib import Path
 
 from .llm import FallbackLLM, LLMClient, LLMError
 
-VERSION = 5  # raise it to rewrite everything after a change to the prompts or checks
+VERSION = 6  # raise it to rewrite everything after a change to the prompts or checks
 DRAFTS = 3
 HORIZONS = ("30", "60", "90")
 WRITERS = [
@@ -39,7 +42,7 @@ Reply with one JSON object and nothing else:
 
 Rules:
 - The reader's company uses this project but didn't make it. Never write "we", "our" or "us".
-- risks: one entry per risk, same ids, same order. "why" says in plain business language what could happen and
+- risks: one entry per risk whose "kind" is "flaws", same ids, same order. Leave the others out. "why" says in plain business language what could happen and
   under what condition, taken from that risk's "about" and "detail". Say "could", never "will".
   Name only effects the advisory states. If it doesn't state one, describe the fault itself in plain words and stop.
   Keep the advisory's meaning exactly. If the text was withheld or says nothing useful, say the advisory
@@ -52,6 +55,8 @@ Rules:
   watching for a fix, or planning an alternative. If "fix" is "some", say that only some have fixes.
 - If "own" is false, the flaw is in a package inside the project. The reader can't update that package. If a fix
   exists, say to ask the maintainers for, or watch for, a release of the project that includes it.
+- If "archived" is true, no more releases are coming: never say to watch for or ask for one. Suggest limiting
+  use or moving to an alternative.
 - For weak security practices, actions are things the reader's company can do itself, such as testing new
   versions before use or pinning a reviewed version.
 - "critical" is how many of that risk's flaws are critical. Don't call others critical.
@@ -70,7 +75,7 @@ a different kind is unsupported. For example, "files could be stolen" doesn't fo
 a packaging mistake.
 
 These are fine: ordinary security advice (limit access, monitor, plan a replacement, ask the maintainers,
-review again), plain-language rewording, general meanings of security terms (denial of service = the service
+watch for a future release or fix even when none exists yet, review again), plain-language rewording, general meanings of security terms (denial of service = the service
 could become slow or unavailable; code injection = an attacker could run their own code; memory errors =
 crashes or corrupted data), and rounding that the findings already contain.
 
@@ -117,6 +122,11 @@ def facts(page):
             item["count"] = r["count"]
         out["risks"].append(item)
     return out
+
+
+def explains(page):
+    """Only pages with software flaws get an AI write-up."""
+    return any(r["kind"] == "flaws" for r in page["risks"])
 
 
 def key(page):
@@ -215,7 +225,7 @@ def check(draft, f):
     except (KeyError, TypeError):
         return ["doesn't have the requested structure"]
     bad, by_id = [], {r["id"]: r for r in f["risks"]}
-    if ids != list(by_id):
+    if ids != [i for i, r in by_id.items() if r["kind"] == "flaws"]:
         bad.append("risks don't match the findings' risks and order")
     if any(not 1 <= len(steps[h]) <= 2 for h in HORIZONS):
         bad.append("plan doesn't have 1 or 2 actions per period")
@@ -235,6 +245,8 @@ def check(draft, f):
     for h in HORIZONS:
         for s in steps[h]:
             bad += check_text(s["do"], f, by_id.get(s["risk"]))
+            if f["archived"] and re.search(r"\b(releases?|updates?|maintainers?|new versions?|fixes)\b", s["do"], re.I):
+                bad.append("expects a new release, but the project is archived")
     return list(dict.fromkeys(bad))
 
 
@@ -256,6 +268,8 @@ def by_rules(page):
             now = ("Limit network access until a fix is released." if r["fix"] == "none"
                    else f"Move to a version of {name} that includes the available fixes.")
             later = "Check for a new release and confirm the flaws are resolved."
+        elif f["archived"]:
+            now, later = None, f"Limit how {name} is used until you have moved to an alternative."
         else:
             now = (f"Limit network access while {name} has no fix." if r["fix"] == "none"
                    else f"Ask the {f['project']} team when the available fix for {name} will be included.")
@@ -361,7 +375,7 @@ def main(root=Path(__file__).resolve().parent.parent):
     saved, failed = load(root), 0
     for path in sorted((root / "site/data/projects").glob("*.json")):
         page = json.loads(path.read_text())
-        if not page["risks"] or current(page, saved):  # nothing to explain, or already explained
+        if not explains(page) or current(page, saved):
             continue
         log = []
         try:
