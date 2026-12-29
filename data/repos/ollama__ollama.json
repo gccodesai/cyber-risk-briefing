@@ -5,38 +5,38 @@
  "basis": "release",
  "score": null,
  "range": [
-  10,
-  51
+  9,
+  50
  ],
  "band": "Unknown",
  "parts": {
   "vulnerabilities": 0,
   "exploitation": 0,
-  "practices": 48.9,
+  "practices": 46.8,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 9,
- "scanned": "2026-12-28T22:28Z",
+ "scanned": "2026-12-29T15:58Z",
  "errors": [],
  "info": {
   "full_name": "ollama/ollama",
-  "stars": 191745,
+  "stars": 191837,
   "archived": false,
-  "last_commit": "2026-12-28T08:47:09Z",
+  "last_commit": "2026-12-29T06:52:11Z",
   "days_since_commit": 0
  },
  "scorecard": {
-  "date": "2026-12-28",
-  "score": 5.1,
+  "date": "2026-12-29",
+  "score": 5.3,
   "source": "own run",
   "checks": {
    "Binary-Artifacts": 10,
    "Branch-Protection": -1,
    "CII-Best-Practices": 0,
-   "Code-Review": 1,
+   "Code-Review": 3,
    "Dangerous-Workflow": 10,
    "Fuzzing": 10,
    "License": 10,
@@ -62,7 +62,7 @@
    "parts": {
     "vulnerabilities": 100,
     "exploitation": 100,
-    "practices": 48.9,
+    "practices": 46.8,
     "maintenance": 0
    },
    "confidence": "High",
@@ -121,7 +121,7 @@
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5j98-mcp5-4vw2",
      "kev": null,
-     "epss": 0.03493
+     "epss": 0.03617
     },
     {
      "status": "affected",
@@ -434,24 +434,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140247",
-     "ids": [
-      "CVE-2026-140247",
-      "GHSA-gvrf-jx37-rjv5"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-     "packages": [
-      "tar@7.4.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140244",
      "ids": [
       "CVE-2026-140244",
@@ -465,6 +447,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140247",
+     "ids": [
+      "CVE-2026-140247",
+      "GHSA-gvrf-jx37-rjv5"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+     "packages": [
+      "tar@7.4.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
      "kev": null,
      "epss": 0.00929
     },
@@ -722,24 +722,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140234",
-     "ids": [
-      "CVE-2026-140234",
-      "GHSA-wpwg-r92p-fjjh"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
-     "packages": [
-      "tar@7.4.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
-     "kev": null,
-     "epss": 0.00691
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140231",
      "ids": [
       "CVE-2026-140231",
@@ -753,6 +735,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140234",
+     "ids": [
+      "CVE-2026-140234",
+      "GHSA-wpwg-r92p-fjjh"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+     "packages": [
+      "tar@7.4.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
      "kev": null,
      "epss": 0.00691
     },
@@ -811,6 +811,24 @@
      "url": "https://osv.dev/vulnerability/GHSA-mh99-v99m-4gvg",
      "kev": null,
      "epss": 0.00655
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-24842",
+     "ids": [
+      "CVE-2026-24842",
+      "GHSA-34x7-hfp2-rc4v"
+     ],
+     "severity": "high",
+     "summary": "node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal",
+     "packages": [
+      "tar@7.4.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-34x7-hfp2-rc4v",
+     "kev": null,
+     "epss": 0.00652
     },
     {
      "status": "affected",
@@ -1008,24 +1026,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-73wf-gq98-2v4g",
-     "kev": null,
-     "epss": 0.00608
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-24842",
-     "ids": [
-      "CVE-2026-24842",
-      "GHSA-34x7-hfp2-rc4v"
-     ],
-     "severity": "high",
-     "summary": "node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal",
-     "packages": [
-      "tar@7.4.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-34x7-hfp2-rc4v",
      "kev": null,
      "epss": 0.00608
     },
@@ -2378,24 +2378,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-31802",
-     "ids": [
-      "CVE-2026-31802",
-      "GHSA-9ppj-qmqm-q256"
-     ],
-     "severity": "high",
-     "summary": "node-tar Symlink Path Traversal via Drive-Relative Linkpath",
-     "packages": [
-      "tar@7.4.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9ppj-qmqm-q256",
-     "kev": null,
-     "epss": 0.00283
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-23950",
      "ids": [
       "CVE-2026-23950",
@@ -2409,6 +2391,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-r6q2-hw4h-h46w",
+     "kev": null,
+     "epss": 0.00283
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-31802",
+     "ids": [
+      "CVE-2026-31802",
+      "GHSA-9ppj-qmqm-q256"
+     ],
+     "severity": "high",
+     "summary": "node-tar Symlink Path Traversal via Drive-Relative Linkpath",
+     "packages": [
+      "tar@7.4.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9ppj-qmqm-q256",
      "kev": null,
      "epss": 0.00283
     },
@@ -2558,6 +2558,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-160497",
+     "ids": [
+      "CVE-2026-160497",
+      "GHSA-p498-v437-472g"
+     ],
+     "severity": "medium",
+     "summary": "humanfs: Recursive copy follows symlinked files and copies data from outside the source tree",
+     "packages": [
+      "@humanfs/node@0.16.6"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p498-v437-472g",
+     "kev": null,
+     "epss": 0.00231
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-65900",
      "ids": [
       "CVE-2026-65900",
@@ -2702,24 +2720,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-160497",
-     "ids": [
-      "CVE-2026-160497",
-      "GHSA-p498-v437-472g"
-     ],
-     "severity": "medium",
-     "summary": "humanfs: Recursive copy follows symlinked files and copies data from outside the source tree",
-     "packages": [
-      "@humanfs/node@0.16.6"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-p498-v437-472g",
-     "kev": null,
-     "epss": 0.00174
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-49356",
      "ids": [
       "CVE-2026-49356",
@@ -2814,7 +2814,7 @@
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 48.9,
+    "practices": 46.8,
     "maintenance": 0
    },
    "confidence": "High",
@@ -2838,7 +2838,7 @@
      "own": true,
      "url": "https://osv.dev/vulnerability/GO-2025-3824",
      "kev": null,
-     "epss": 0.16684
+     "epss": 0.16826
     },
     {
      "status": "unconfirmed",

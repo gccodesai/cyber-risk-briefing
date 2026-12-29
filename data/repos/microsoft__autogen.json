@@ -19,14 +19,14 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T22:28Z",
+ "scanned": "2026-12-29T15:58Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
-  "stars": 62046,
+  "stars": 62045,
   "archived": true,
   "last_commit": "2026-11-12T10:19:33Z",
-  "days_since_commit": 46
+  "days_since_commit": 47
  },
  "scorecard": {
   "date": "2026-11-16",
@@ -104,7 +104,7 @@
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5j98-mcp5-4vw2",
      "kev": null,
-     "epss": 0.03493
+     "epss": 0.03617
     },
     {
      "status": "affected",
@@ -2278,24 +2278,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-42036",
-     "ids": [
-      "CVE-2026-42036",
-      "GHSA-vf2m-468p-8v99"
-     ],
-     "severity": "medium",
-     "summary": "Axios: HTTP adapter streamed responses bypass maxContentLength",
-     "packages": [
-      "axios@1.9.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-vf2m-468p-8v99",
-     "kev": null,
-     "epss": 0.00383
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-42034",
      "ids": [
       "CVE-2026-42034",
@@ -2314,21 +2296,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-67313",
+     "id": "CVE-2026-42036",
      "ids": [
-      "CVE-2026-67313",
-      "GHSA-42h9-826w-cgv3"
+      "CVE-2026-42036",
+      "GHSA-vf2m-468p-8v99"
      ],
      "severity": "medium",
-     "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+     "summary": "Axios: HTTP adapter streamed responses bypass maxContentLength",
      "packages": [
       "axios@1.9.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
+     "url": "https://osv.dev/vulnerability/GHSA-vf2m-468p-8v99",
      "kev": null,
-     "epss": 0.00379
+     "epss": 0.00383
     },
     {
      "status": "affected",
@@ -2345,6 +2327,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
+     "kev": null,
+     "epss": 0.00379
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-67313",
+     "ids": [
+      "CVE-2026-67313",
+      "GHSA-42h9-826w-cgv3"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
      "kev": null,
      "epss": 0.00379
     },

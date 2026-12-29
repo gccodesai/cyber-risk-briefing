@@ -19,17 +19,17 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-28T22:28Z",
+ "scanned": "2026-12-29T15:58Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
-  "stars": 39152,
+  "stars": 39184,
   "archived": false,
-  "last_commit": "2026-12-28T17:21:59Z",
+  "last_commit": "2026-12-29T15:39:15Z",
   "days_since_commit": 0
  },
  "scorecard": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "score": 8.5,
   "source": "own run",
   "checks": {
@@ -70,8 +70,8 @@
     "maintenance": 0
    },
    "confidence": "High",
-   "dependencies": 2978,
-   "exact": 2759,
+   "dependencies": 2976,
+   "exact": 2758,
    "vulnerabilities": [
     {
      "status": "affected",
@@ -401,23 +401,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0659",
-     "ids": [
-      "RUSTSEC-2026-0659"
-     ],
-     "severity": null,
-     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
-     "packages": [
-      "serde_json@1.0.151"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0650",
      "ids": [
       "RUSTSEC-2026-0650"
@@ -430,6 +413,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0659",
+     "ids": [
+      "RUSTSEC-2026-0659"
+     ],
+     "severity": null,
+     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+     "packages": [
+      "serde_json@1.0.151"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
      "kev": null,
      "epss": null
     },
