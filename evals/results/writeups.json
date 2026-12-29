@@ -18,66 +18,66 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "989eb9e6fc2e9e84",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "7d0e60032416b75d",
+   "written": "2026-12-29",
    "summary": [
-    "LiteLLM presents a low risk level with a score of 10.",
-    "Weak security practices contribute most to this score, though there are currently no known flaws or critical issues to address.",
-    "Prioritize monitoring project updates and maintain current usage patterns for now."
+    "LiteLLM has a score of 10 and is classified as low risk.",
+    "Weak security practices contribute most to the score despite there being 0 known flaws.",
+    "Audit the current internal implementation to ensure basic security controls are in place."
    ],
    "why": {},
    "plan": {
     "30": [
      {
       "risk": "general",
-      "do": "monitor official project release notes for security updates"
+      "do": "Evaluate internal usage of LiteLLM to identify potential gaps in security practices."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "verify no new high-risk dependencies were added to the project environment"
+      "do": "Monitor the 61 installed packages for any new vulnerability disclosures."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "assess the project's long-term maintenance status"
+      "do": "Establish a schedule for quarterly technical reviews of this project."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "LiteLLM presents a low risk level with a score of 10.",
-      "Weak security practices contribute most to this score, though there are currently no known flaws or critical issues to address.",
-      "Prioritize monitoring project updates and maintain current usage patterns for now."
+      "LiteLLM has a score of 10 and is classified as low risk.",
+      "Weak security practices contribute most to the score despite there being 0 known flaws.",
+      "Audit the current internal implementation to ensure basic security controls are in place."
      ],
      "risks": [],
      "plan": {
       "30": [
        {
         "risk": "general",
-        "do": "monitor official project release notes for security updates"
+        "do": "Evaluate internal usage of LiteLLM to identify potential gaps in security practices."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "verify no new high-risk dependencies were added to the project environment"
+        "do": "Monitor the 61 installed packages for any new vulnerability disclosures."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "assess the project's long-term maintenance status"
+        "do": "Establish a schedule for quarterly technical reviews of this project."
        }
       ]
      }
@@ -90,7 +90,7 @@
   "facts": {
    "project": "Chroma",
    "risk_level": "High",
-   "score": 53,
+   "score": 57,
    "packages_installed": 84,
    "known_flaws": 8,
    "critical": 3,
@@ -134,89 +134,138 @@
    "adds_to_score": [
     "known flaws",
     "weak security practices",
-    "chance of exploitation"
+    "chance of exploitation",
+    "no recent code changes"
    ],
    "exploit_chance": "about 26%"
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "1ad9cd9f4ef8ad1a",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "893c7d22cbcc11e0",
+   "written": "2026-12-29",
    "summary": [
-    "The Chroma project has a risk score of 53, marking it as High risk.",
-    "Known flaws add most to the score, followed by weak security practices, with 8 total flaws including 3 critical ones.",
-    "Restrict network access to systems using this project while awaiting a fix from the developers."
+    "Chroma has a risk score of 57 and is classified as High risk.",
+    "Known flaws and weak security practices contribute to 8 total flaws, including 3 that are critical.",
+    "Immediately restrict network access to the Chroma service to prevent unauthorized code injection."
    ],
    "why": {
-    "R1": "The system could allow unauthorized code execution by an attacker before authentication occurs.",
-    "R2": "The system could crash or behave unexpectedly due to memory errors during data processing.",
-    "R3": "The project lacks basic security hygiene, such as clear reporting channels or restricted development access."
+    "R1": "Attackers could run their own commands on the system without needing to log in first.",
+    "R2": "The system could write data into restricted memory areas when processing complex information, which could cause a crash.",
+    "R3": "The project fails to follow industry security standards for development processes and internal access controls."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Limit network exposure to the Chroma service immediately to prevent unauthorized access."
+      "do": "Restrict network access to the Chroma API to trusted internal sources only"
      }
     ],
     "60": [
      {
       "risk": "R2",
-      "do": "Monitor upstream maintainers for release updates that address the memory error in orjson."
+      "do": "Monitor for a new project release that includes a fix for the data processing component"
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate alternative database solutions if the developers do not provide fixes for these critical flaws."
+      "do": "Identify alternative database solutions with more robust security development practices"
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
-    "problems": [],
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
+    "problems": [
+     "unsupported: \"The project lacks standard security badges and does not have a formal process for reporting new flaws.\" (Findings state the project scored 0 out of 10 on best\u2011practice badge but does have a published way to report flaws, so the claim of no formal reporting process is contradicted.)"
+    ],
     "draft": {
      "summary": [
-      "The Chroma project has a risk score of 53, marking it as High risk.",
-      "Known flaws add most to the score, followed by weak security practices, with 8 total flaws including 3 critical ones.",
-      "Restrict network access to systems using this project while awaiting a fix from the developers."
+      "Chroma has a risk score of 57 and is classified as High risk.",
+      "Known flaws and weak security practices contribute to 8 total flaws, including 3 that are critical.",
+      "Immediately restrict network access to the Chroma service to prevent unauthorized code injection."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "The system could allow unauthorized code execution by an attacker before authentication occurs."
+       "why": "Attackers could run their own code on the system without needing to log in first."
       },
       {
        "id": "R2",
-       "why": "The system could crash or behave unexpectedly due to memory errors during data processing."
+       "why": "A component could write data past its memory limits when handling complex data, which could cause the system to crash or behave unpredictably."
       },
       {
        "id": "R3",
-       "why": "The project lacks basic security hygiene, such as clear reporting channels or restricted development access."
+       "why": "The project lacks standard security badges and does not have a formal process for reporting new flaws."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Limit network exposure to the Chroma service immediately to prevent unauthorized access."
+        "do": "Restrict network access to the Chroma API to trusted internal networks only"
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Monitor upstream maintainers for release updates that address the memory error in orjson."
+        "do": "Watch for a new version of Chroma that uses a different data processing component"
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate alternative database solutions if the developers do not provide fixes for these critical flaws."
+        "do": "Evaluate alternative database projects that follow better security industry standards"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
+    "problems": [],
+    "draft": {
+     "summary": [
+      "Chroma has a risk score of 57 and is classified as High risk.",
+      "Known flaws and weak security practices contribute to 8 total flaws, including 3 that are critical.",
+      "Immediately restrict network access to the Chroma service to prevent unauthorized code injection."
+     ],
+     "risks": [
+      {
+       "id": "R1",
+       "why": "Attackers could run their own commands on the system without needing to log in first."
+      },
+      {
+       "id": "R2",
+       "why": "The system could write data into restricted memory areas when processing complex information, which could cause a crash."
+      },
+      {
+       "id": "R3",
+       "why": "The project fails to follow industry security standards for development processes and internal access controls."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R1",
+        "do": "Restrict network access to the Chroma API to trusted internal sources only"
+       }
+      ],
+      "60": [
+       {
+        "risk": "R2",
+        "do": "Monitor for a new project release that includes a fix for the data processing component"
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Identify alternative database solutions with more robust security development practices"
        }
       ]
      }
@@ -228,9 +277,10 @@
   "name": "ComfyUI",
   "facts": {
    "project": "ComfyUI",
-   "risk_level": "not settled",
-   "packages_installed": null,
-   "known_flaws": 0,
+   "risk_level": "Low",
+   "score": 12,
+   "packages_installed": 107,
+   "known_flaws": 1,
    "critical": 0,
    "high": 0,
    "known_exploited": 0,
@@ -238,88 +288,192 @@
    "risks": [
     {
      "id": "R1",
+     "kind": "flaws",
+     "title": "1 known flaw in pillow, which it depends on",
+     "detail": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+     "count": 1,
+     "critical": 0,
+     "known_exploited": 0,
+     "own": false,
+     "package": "pillow",
+     "with_fix": 0,
+     "fix": "none"
+    },
+    {
+     "id": "R2",
      "kind": "practices",
      "title": "Weak security practices",
      "detail": "Scored 0 out of 10 on: best-practice badge from OpenSSF, safe build automation, automated stress testing (fuzzing)."
     }
    ],
-   "range": [
-    11,
-    76
-   ],
    "adds_to_score": [
-    "weak security practices"
-   ]
+    "weak security practices",
+    "known flaws"
+   ],
+   "exploit_chance": "under 1%"
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "e2b474e3e8d87e76",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "269cdef3323a14bb",
+   "written": "2026-12-29",
    "summary": [
-    "The ComfyUI project presents a risk level that is not settled, with a risk score ranging from 11 to 76.",
-    "Weak security practices contribute most to this score, though there are currently zero known flaws.",
-    "Monitor the project's development activity for signs of adoption of standard security processes."
+    "ComfyUI has a score of 12 and a low risk level.",
+    "Weak security practices add most to the score, followed by 1 known flaw.",
+    "Restrict the processing of untrusted image files to minimize the risk of hardware crashes."
    ],
    "why": {
-    "R1": "The project lacks automated testing and established security protocols, which could increase the likelihood of undiscovered defects."
+    "R1": "A flaw in an internal image library could trigger a hardware exception during specific mathematical operations. No fix is available for this issue.",
+    "R2": "The project lacks safe build automation and automated stress testing, which could allow defects to go undetected."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict the project's access to sensitive internal data or production environments."
+      "do": "Limit the use of this project to trusted inputs only to avoid triggering the hardware flaw."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Evaluate alternative projects with more robust security practices for future deployments."
+      "do": "Monitor for new project releases that might include an updated version of the image library."
      }
     ],
     "90": [
      {
-      "risk": "general",
-      "do": "Reassess the project's security posture to determine if improvements have been implemented."
+      "risk": "R2",
+      "do": "Identify alternative tools that use automated fuzzing and best-practice security badges."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
-    "problems": [],
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
+    "problems": [
+     "unsupported: \"Watch for a project release that includes a fix for the underlying image library.\" (Findings state there is no fix available (with_fix: 0, fix: \"none\"), so claiming a forthcoming fix is unsupported.)"
+    ],
     "draft": {
      "summary": [
-      "The ComfyUI project presents a risk level that is not settled, with a risk score ranging from 11 to 76.",
-      "Weak security practices contribute most to this score, though there are currently zero known flaws.",
-      "Monitor the project's development activity for signs of adoption of standard security processes."
+      "ComfyUI has a score of 12 and a low risk level.",
+      "Weak security practices and 1 known flaw add most to the score.",
+      "Watch for a project release that includes a fix for the underlying image library."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "The project lacks automated testing and established security protocols, which could increase the likelihood of undiscovered defects."
+       "why": "A flaw in the internal image library could trigger a hardware exception during certain mathematical operations. Because no fix is available, the software remains vulnerable to these crashes."
+      },
+      {
+       "id": "R2",
+       "why": "The lack of automated stress testing and safe build processes could allow defects or vulnerabilities to go undetected."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict the project's access to sensitive internal data or production environments."
+        "do": "Limit untrusted image inputs to reduce the chance of triggering hardware exceptions."
        }
       ],
       "60": [
        {
-        "risk": "general",
-        "do": "Evaluate alternative projects with more robust security practices for future deployments."
+        "risk": "R2",
+        "do": "Ask the maintainers to adopt automated stress testing and safe build automation."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Reassess the project's security posture to determine if improvements have been implemented."
+        "do": "Evaluate alternative image processing tools if the internal library is not updated."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
+    "problems": [
+     "unsupported: \"Weak security practices and 1 known flaw add most to the score.\" (Findings list 'weak security practices' as the top contributor and 'known flaws' as the second; the briefing incorrectly states that both add most to the score, reversing the intended ordering.)"
+    ],
+    "draft": {
+     "summary": [
+      "ComfyUI has a score of 12 and a low risk level.",
+      "Weak security practices and 1 known flaw add most to the score.",
+      "Limit exposure to untrusted image files until the underlying library is updated."
+     ],
+     "risks": [
+      {
+       "id": "R1",
+       "why": "A flaw in an internal image library could trigger a hardware exception during math operations. The advisory does not describe a way to fix this crash."
+      },
+      {
+       "id": "R2",
+       "why": "The project lacks automated stress testing and secure build processes, which could leave weaknesses undiscovered."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R1",
+        "do": "Restrict the processing of external image files to minimize the risk of hardware crashes."
+       }
+      ],
+      "60": [
+       {
+        "risk": "general",
+        "do": "Watch for future project releases that address the internal math flaw or improve security testing."
+       }
+      ],
+      "90": [
+       {
+        "risk": "R2",
+        "do": "Evaluate alternative image tools that use safer build and testing standards."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
+    "problems": [],
+    "draft": {
+     "summary": [
+      "ComfyUI has a score of 12 and a low risk level.",
+      "Weak security practices add most to the score, followed by 1 known flaw.",
+      "Restrict the processing of untrusted image files to minimize the risk of hardware crashes."
+     ],
+     "risks": [
+      {
+       "id": "R1",
+       "why": "A flaw in an internal image library could trigger a hardware exception during specific mathematical operations. No fix is available for this issue."
+      },
+      {
+       "id": "R2",
+       "why": "The project lacks safe build automation and automated stress testing, which could allow defects to go undetected."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R1",
+        "do": "Limit the use of this project to trusted inputs only to avoid triggering the hardware flaw."
+       }
+      ],
+      "60": [
+       {
+        "risk": "general",
+        "do": "Monitor for new project releases that might include an updated version of the image library."
+       }
+      ],
+      "90": [
+       {
+        "risk": "R2",
+        "do": "Identify alternative tools that use automated fuzzing and best-practice security badges."
        }
       ]
      }
@@ -346,66 +500,66 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "22b7f6639755c900",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "72151b991b3660c5",
+   "written": "2026-12-29",
    "summary": [
-    "CrewAI has a score of 8, placing it at a low risk level.",
-    "Weak security practices are the primary factor contributing to this score, though there are currently zero known flaws.",
-    "Monitor the project for future security updates as a first step."
+    "CrewAI has a score of 8 and is categorized as a low risk.",
+    "Weak security practices contribute most to this score while there are currently zero known flaws.",
+    "Establish a recurring schedule to monitor for any newly disclosed vulnerabilities."
    ],
    "why": {},
    "plan": {
     "30": [
      {
       "risk": "general",
-      "do": "Assign a team member to monitor the project for any new security disclosures."
+      "do": "Verify that current implementation settings align with the project security documentation."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Evaluate if the current usage of this project still aligns with organizational risk appetite."
+      "do": "Set up automated alerts for any future vulnerability disclosures involving this project."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Schedule a reassessment of third-party software dependencies."
+      "do": "Perform a maintenance check on the 64 installed packages to identify any emerging issues."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "CrewAI has a score of 8, placing it at a low risk level.",
-      "Weak security practices are the primary factor contributing to this score, though there are currently zero known flaws.",
-      "Monitor the project for future security updates as a first step."
+      "CrewAI has a score of 8 and is categorized as a low risk.",
+      "Weak security practices contribute most to this score while there are currently zero known flaws.",
+      "Establish a recurring schedule to monitor for any newly disclosed vulnerabilities."
      ],
      "risks": [],
      "plan": {
       "30": [
        {
         "risk": "general",
-        "do": "Assign a team member to monitor the project for any new security disclosures."
+        "do": "Verify that current implementation settings align with the project security documentation."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Evaluate if the current usage of this project still aligns with organizational risk appetite."
+        "do": "Set up automated alerts for any future vulnerability disclosures involving this project."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Schedule a reassessment of third-party software dependencies."
+        "do": "Perform a maintenance check on the 64 installed packages to identify any emerging issues."
        }
       ]
      }
@@ -448,73 +602,73 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "f539d8ce54cc9132",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "0f94c2ad8f2e4343",
+   "written": "2026-12-29",
    "summary": [
-    "The Gradio project has a risk score of 10, indicating a low risk level.",
-    "Weak security practices and 1 known flaw in a dependency contribute most to this score, though none are currently critical.",
-    "Monitor the dependency for updates and limit the processing of untrusted image data until a resolution is available."
+    "Gradio has a score of 10 and is categorized at a Low risk level.",
+    "Weak security practices and 1 known flaw contribute to this score, although zero are critical.",
+    "Monitor for any new releases of this project that might address the vulnerability in the underlying image library."
    ],
    "why": {
-    "R1": "This flaw within the Pillow library could cause a hardware exception during image processing operations involving division and modulo calculations."
+    "R1": "Certain mathematical calculations during image processing could trigger a hardware error and cause the system to fail."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict the application to process only images from trusted sources to avoid triggering the exception."
+      "do": "Limit usage of image processing features to trusted inputs since no fix is currently available."
      }
     ],
     "60": [
      {
-      "risk": "general",
-      "do": "Watch for a new version of Gradio that incorporates an updated version of the Pillow library."
+      "risk": "R1",
+      "do": "Watch for a new release of the Gradio project that incorporates a corrected version of the pillow package."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate alternative image processing libraries if a fix for the underlying dependency remains unavailable."
+      "do": "Evaluate alternative interface libraries if the known flaw in the dependency remains unaddressed."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "The Gradio project has a risk score of 10, indicating a low risk level.",
-      "Weak security practices and 1 known flaw in a dependency contribute most to this score, though none are currently critical.",
-      "Monitor the dependency for updates and limit the processing of untrusted image data until a resolution is available."
+      "Gradio has a score of 10 and is categorized at a Low risk level.",
+      "Weak security practices and 1 known flaw contribute to this score, although zero are critical.",
+      "Monitor for any new releases of this project that might address the vulnerability in the underlying image library."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "This flaw within the Pillow library could cause a hardware exception during image processing operations involving division and modulo calculations."
+       "why": "Certain mathematical calculations during image processing could trigger a hardware error and cause the system to fail."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict the application to process only images from trusted sources to avoid triggering the exception."
+        "do": "Limit usage of image processing features to trusted inputs since no fix is currently available."
        }
       ],
       "60": [
        {
-        "risk": "general",
-        "do": "Watch for a new version of Gradio that incorporates an updated version of the Pillow library."
+        "risk": "R1",
+        "do": "Watch for a new release of the Gradio project that incorporates a corrected version of the pillow package."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate alternative image processing libraries if a fix for the underlying dependency remains unavailable."
+        "do": "Evaluate alternative interface libraries if the known flaw in the dependency remains unaddressed."
        }
       ]
      }
@@ -541,66 +695,66 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "54318579e7d59f57",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "97f7d6e133872bc3",
+   "written": "2026-12-29",
    "summary": [
-    "The Transformers project currently has a risk score of 8, which is categorized as Low.",
-    "Weak security practices contribute most to this score, though there are currently zero known flaws identified.",
-    "Monitor official project communications for any security updates."
+    "The Transformers project has a score of 8 and a low risk level.",
+    "Weak security practices contribute most to the score while zero known flaws have been reported.",
+    "Monitor for any new security advisories or updates regarding the project."
    ],
    "why": {},
    "plan": {
     "30": [
      {
       "risk": "general",
-      "do": "Monitor for any future security advisories related to this software."
+      "do": "Confirm that all current installations of the project are documented."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Check for updates to the software package versions."
+      "do": "Establish a schedule for regular dependency auditing."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Confirm all dependencies are current."
+      "do": "Prepare a replacement strategy in case the risk level changes."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "The Transformers project currently has a risk score of 8, which is categorized as Low.",
-      "Weak security practices contribute most to this score, though there are currently zero known flaws identified.",
-      "Monitor official project communications for any security updates."
+      "The Transformers project has a score of 8 and a low risk level.",
+      "Weak security practices contribute most to the score while zero known flaws have been reported.",
+      "Monitor for any new security advisories or updates regarding the project."
      ],
      "risks": [],
      "plan": {
       "30": [
        {
         "risk": "general",
-        "do": "Monitor for any future security advisories related to this software."
+        "do": "Confirm that all current installations of the project are documented."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Check for updates to the software package versions."
+        "do": "Establish a schedule for regular dependency auditing."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Confirm all dependencies are current."
+        "do": "Prepare a replacement strategy in case the risk level changes."
        }
       ]
      }
@@ -627,66 +781,66 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "f046bdb6e6a970cb",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "9f2110bdb0885ea8",
+   "written": "2026-12-29",
    "summary": [
-    "LangChain carries a low risk level with an overall score of 9.",
-    "Weak security practices contribute most to this score, though there are currently zero known flaws and zero critical issues reported.",
-    "Monitor ongoing development activity to ensure that new security updates are adopted promptly if they arise."
+    "LangChain has a score of 9 and a Low risk level.",
+    "Weak security practices contribute most to this score, though there are currently zero known flaws.",
+    "Establish internal usage guidelines to address the project's procedural weaknesses first."
    ],
    "why": {},
    "plan": {
     "30": [
      {
       "risk": "general",
-      "do": "Track updates from the project maintainers to stay informed about potential future vulnerabilities."
+      "do": "Develop internal security protocols for the safe integration of this software."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Review dependency usage to confirm the project remains aligned with current organizational needs."
+      "do": "Monitor for new vulnerability disclosures and security updates from the maintainers."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Reassess the project risk status against updated external findings."
+      "do": "Audit current implementations to ensure they align with established safety standards."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "LangChain carries a low risk level with an overall score of 9.",
-      "Weak security practices contribute most to this score, though there are currently zero known flaws and zero critical issues reported.",
-      "Monitor ongoing development activity to ensure that new security updates are adopted promptly if they arise."
+      "LangChain has a score of 9 and a Low risk level.",
+      "Weak security practices contribute most to this score, though there are currently zero known flaws.",
+      "Establish internal usage guidelines to address the project's procedural weaknesses first."
      ],
      "risks": [],
      "plan": {
       "30": [
        {
         "risk": "general",
-        "do": "Track updates from the project maintainers to stay informed about potential future vulnerabilities."
+        "do": "Develop internal security protocols for the safe integration of this software."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Review dependency usage to confirm the project remains aligned with current organizational needs."
+        "do": "Monitor for new vulnerability disclosures and security updates from the maintainers."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Reassess the project risk status against updated external findings."
+        "do": "Audit current implementations to ensure they align with established safety standards."
        }
       ]
      }
@@ -743,78 +897,78 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "b818b563629a8bd7",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "ab1d7a120ba32591",
+   "written": "2026-12-29",
    "summary": [
-    "The Langfuse project has a risk score of 18, which is rated as Low.",
-    "Known flaws contribute most to this score, with 7 identified problems, including 2 categorized as high severity.",
-    "Monitor the project maintainers for updates to the underlying software components to address these issues."
+    "Langfuse has a score of 18 and carries a low risk level.",
+    "Known flaws add most to this score, with 7 identified flaws and 0 rated as critical.",
+    "Request a new software version from the project maintainers to address vulnerabilities found in secondary components."
    ],
    "why": {
-    "R1": "Defects in a supporting component called domutils could lead to errors in how feed data is processed and displayed.",
-    "R2": "A flaw in the cron-parser component could allow an attacker to crash the service by overwhelming its memory usage."
+    "R1": "Multiple flaws in a data processing component could lead to inefficient memory use when handling certain nested media items.",
+    "R2": "A flaw in the scheduling component could allow excessive memory consumption, which could cause the system to crash or stop responding."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Request that the Langfuse maintainers update their dependencies to resolve the reported issues."
+      "do": "Ask the Langfuse maintainers for a release that includes the fixed version of the domutils package."
      }
     ],
     "60": [
      {
-      "risk": "general",
-      "do": "Verify if the latest version of Langfuse has incorporated the necessary dependency fixes."
+      "risk": "R2",
+      "do": "Watch for a project update that resolves the memory exhaustion issue in the cron-parser component."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate alternative tools if dependency issues remain unaddressed by the project maintainers."
+      "do": "Monitor for new releases to address the about 8% chance of exploitation somewhere in the world."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "The Langfuse project has a risk score of 18, which is rated as Low.",
-      "Known flaws contribute most to this score, with 7 identified problems, including 2 categorized as high severity.",
-      "Monitor the project maintainers for updates to the underlying software components to address these issues."
+      "Langfuse has a score of 18 and carries a low risk level.",
+      "Known flaws add most to this score, with 7 identified flaws and 0 rated as critical.",
+      "Request a new software version from the project maintainers to address vulnerabilities found in secondary components."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "Defects in a supporting component called domutils could lead to errors in how feed data is processed and displayed."
+       "why": "Multiple flaws in a data processing component could lead to inefficient memory use when handling certain nested media items."
       },
       {
        "id": "R2",
-       "why": "A flaw in the cron-parser component could allow an attacker to crash the service by overwhelming its memory usage."
+       "why": "A flaw in the scheduling component could allow excessive memory consumption, which could cause the system to crash or stop responding."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Request that the Langfuse maintainers update their dependencies to resolve the reported issues."
+        "do": "Ask the Langfuse maintainers for a release that includes the fixed version of the domutils package."
        }
       ],
       "60": [
        {
-        "risk": "general",
-        "do": "Verify if the latest version of Langfuse has incorporated the necessary dependency fixes."
+        "risk": "R2",
+        "do": "Watch for a project update that resolves the memory exhaustion issue in the cron-parser component."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate alternative tools if dependency issues remain unaddressed by the project maintainers."
+        "do": "Monitor for new releases to address the about 8% chance of exploitation somewhere in the world."
        }
       ]
      }
@@ -865,78 +1019,78 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "1062cb23fb1ce2dd",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "2d2d37881eb50269",
+   "written": "2026-12-29",
    "summary": [
-    "The AutoGen project has a risk score of 50 and is classified as high risk.",
-    "The project is archived, which contributes to the risk along with the presence of 1 known flaw.",
-    "Limit exposure to this project while researching alternative solutions."
+    "AutoGen has a risk score of 50 and is classified as High risk.",
+    "The risk is driven by the project being archived, no recent code changes, and 1 known flaw.",
+    "Evaluate alternative software options because this project is no longer maintained."
    ],
    "why": {
-    "R1": "Since the project is archived, its code cannot be changed, meaning new vulnerabilities are unlikely to be corrected.",
-    "R2": "A dependency called Pillow has a flaw where certain mathematical operations could trigger a hardware exception."
+    "R1": "The project is read-only and no longer maintained, meaning new security vulnerabilities will likely remain unfixed indefinitely.",
+    "R2": "A third-party component used for image processing contains an error that can trigger a hardware-level failure."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Initiate an internal assessment to identify a supported alternative for this functionality."
+      "do": "Identify all internal systems using this project to assess the business impact of its lack of maintenance."
      }
     ],
     "60": [
      {
-      "risk": "general",
-      "do": "Restrict the use of this project to non-critical internal environments only."
+      "risk": "R2",
+      "do": "Limit the processing of untrusted images to reduce the chance of triggering the hardware error in the underlying library."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Migrate remaining processes away from AutoGen to the chosen alternative."
+      "do": "Develop a migration plan to move to an active project that receives regular security updates."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "The AutoGen project has a risk score of 50 and is classified as high risk.",
-      "The project is archived, which contributes to the risk along with the presence of 1 known flaw.",
-      "Limit exposure to this project while researching alternative solutions."
+      "AutoGen has a risk score of 50 and is classified as High risk.",
+      "The risk is driven by the project being archived, no recent code changes, and 1 known flaw.",
+      "Evaluate alternative software options because this project is no longer maintained."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "Since the project is archived, its code cannot be changed, meaning new vulnerabilities are unlikely to be corrected."
+       "why": "The project is read-only and no longer maintained, meaning new security vulnerabilities will likely remain unfixed indefinitely."
       },
       {
        "id": "R2",
-       "why": "A dependency called Pillow has a flaw where certain mathematical operations could trigger a hardware exception."
+       "why": "A third-party component used for image processing contains an error that can trigger a hardware-level failure."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Initiate an internal assessment to identify a supported alternative for this functionality."
+        "do": "Identify all internal systems using this project to assess the business impact of its lack of maintenance."
        }
       ],
       "60": [
        {
-        "risk": "general",
-        "do": "Restrict the use of this project to non-critical internal environments only."
+        "risk": "R2",
+        "do": "Limit the processing of untrusted images to reduce the chance of triggering the hardware error in the underlying library."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Migrate remaining processes away from AutoGen to the chosen alternative."
+        "do": "Develop a migration plan to move to an active project that receives regular security updates."
        }
       ]
      }
@@ -949,9 +1103,9 @@
   "facts": {
    "project": "Milvus",
    "risk_level": "High",
-   "score": 51,
-   "packages_installed": 291,
-   "known_flaws": 21,
+   "score": 50,
+   "packages_installed": 290,
+   "known_flaws": 16,
    "critical": 1,
    "high": 6,
    "known_exploited": 0,
@@ -1002,143 +1156,87 @@
     "weak security practices",
     "chance of exploitation"
    ],
-   "exploit_chance": "about 11%"
+   "exploit_chance": "about 8%"
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "cc4b3acc0496ee68",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "a23371e63e31280f",
+   "written": "2026-12-29",
    "summary": [
-    "The Milvus project has a risk score of 51, placing it at a High risk level.",
-    "Known flaws drive the score, contributing 21 total problems including 1 critical vulnerability.",
-    "Limit exposure to the critical flaw in the gateway component immediately."
+    "Milvus has a score of 50 and is at a high risk level.",
+    "Known flaws, weak security practices, and chance of exploitation contribute most to this score, which includes 16 total flaws and 1 critical vulnerability.",
+    "Monitor for a new release from the project maintainers that includes security fixes for its internal components."
    ],
    "why": {
-    "R1": "A flaw in the underlying communication gateway could allow unauthorized users to bypass access controls on web methods.",
-    "R2": "A flaw in data processing components could be leveraged to consume excessive system processing power, potentially causing a service slowdown.",
-    "R3": "Flaws in token processing components could lead to service disruptions when handling certain types of encrypted keys."
+    "R1": "An attacker could bypass access controls by overriding HTTP methods, potentially gaining unauthorized entry to system functions.",
+    "R2": "The system could become unresponsive because processing certain data formats may completely exhaust the available processing power.",
+    "R3": "Specially crafted cryptographic keys could cause a denial of service by overloading the system when it attempts to read them."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict network access to the gateway component to minimize exposure to unauthorized bypass attempts."
+      "do": "Request a Milvus update from the maintainers that addresses the critical access control flaw."
      }
     ],
     "60": [
      {
       "risk": "R3",
-      "do": "Ask project maintainers for updates to address token parsing flaws."
-     },
-     {
-      "risk": "R2",
-      "do": "Monitor for any future developer activity or patches addressing data processing vulnerabilities."
+      "do": "Watch for a Milvus release that incorporates the fixed versions of the cryptography library."
      }
     ],
     "90": [
      {
-      "risk": "general",
-      "do": "Evaluate alternative software solutions if maintainers do not release updates for the critical gateway and CPU exhaustion flaws."
+      "risk": "R2",
+      "do": "Identify and limit exposure of data decoders to untrusted traffic until a fix is available."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
-    "problems": [
-     "unsupported: \"Watch for a new release of the Milvus project that includes the necessary updates for the data processing components.\" (The findings indicate that the three known flaws in github.com/hamba/avro/v2 (R2) have no available fix (\"with_fix\":0, \"fix\":\"none\"). Therefore, claiming that a new release will include necessary upda)"
-    ],
-    "draft": {
-     "summary": [
-      "The Milvus project has a risk score of 51, placing it at a High risk level.",
-      "Known flaws drive the score, contributing 21 total problems including 1 critical vulnerability.",
-      "Limit exposure to the critical flaw in the gateway component immediately."
-     ],
-     "risks": [
-      {
-       "id": "R1",
-       "why": "A flaw in the underlying communication gateway could allow unauthorized users to bypass access controls on web methods."
-      },
-      {
-       "id": "R2",
-       "why": "A flaw in data processing components could be leveraged to consume excessive system processing power, potentially causing a service slowdown."
-      },
-      {
-       "id": "R3",
-       "why": "Flaws in token processing components could lead to service disruptions when handling certain types of encrypted keys."
-      }
-     ],
-     "plan": {
-      "30": [
-       {
-        "risk": "R1",
-        "do": "Restrict network access to the gateway component to minimize exposure to potential unauthorized bypass attempts."
-       }
-      ],
-      "60": [
-       {
-        "risk": "R3",
-        "do": "Watch for a new release of the Milvus project that includes the necessary updates for the data processing components."
-       }
-      ],
-      "90": [
-       {
-        "risk": "general",
-        "do": "Evaluate alternative projects if maintainers do not release updates for the critical gateway and CPU exhaustion flaws."
-       }
-      ]
-     }
-    }
-   },
-   {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "The Milvus project has a risk score of 51, placing it at a High risk level.",
-      "Known flaws drive the score, contributing 21 total problems including 1 critical vulnerability.",
-      "Limit exposure to the critical flaw in the gateway component immediately."
+      "Milvus has a score of 50 and is at a high risk level.",
+      "Known flaws, weak security practices, and chance of exploitation contribute most to this score, which includes 16 total flaws and 1 critical vulnerability.",
+      "Monitor for a new release from the project maintainers that includes security fixes for its internal components."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "A flaw in the underlying communication gateway could allow unauthorized users to bypass access controls on web methods."
+       "why": "An attacker could bypass access controls by overriding HTTP methods, potentially gaining unauthorized entry to system functions."
       },
       {
        "id": "R2",
-       "why": "A flaw in data processing components could be leveraged to consume excessive system processing power, potentially causing a service slowdown."
+       "why": "The system could become unresponsive because processing certain data formats may completely exhaust the available processing power."
       },
       {
        "id": "R3",
-       "why": "Flaws in token processing components could lead to service disruptions when handling certain types of encrypted keys."
+       "why": "Specially crafted cryptographic keys could cause a denial of service by overloading the system when it attempts to read them."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict network access to the gateway component to minimize exposure to unauthorized bypass attempts."
+        "do": "Request a Milvus update from the maintainers that addresses the critical access control flaw."
        }
       ],
       "60": [
        {
         "risk": "R3",
-        "do": "Ask project maintainers for updates to address token parsing flaws."
-       },
-       {
-        "risk": "R2",
-        "do": "Monitor for any future developer activity or patches addressing data processing vulnerabilities."
+        "do": "Watch for a Milvus release that incorporates the fixed versions of the cryptography library."
        }
       ],
       "90": [
        {
-        "risk": "general",
-        "do": "Evaluate alternative software solutions if maintainers do not release updates for the critical gateway and CPU exhaustion flaws."
+        "risk": "R2",
+        "do": "Identify and limit exposure of data decoders to untrusted traffic until a fix is available."
        }
       ]
      }
@@ -1187,78 +1285,78 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "abb94725fd9978a0",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "47085bafb8bdf65b",
+   "written": "2026-12-29",
    "summary": [
-    "MLflow currently holds a risk score of 11, which is categorized as Low.",
-    "Weak security practices and 1 known flaw in a third-party dependency primarily drive this assessment.",
-    "Investigate options to minimize reliance on the affected third-party library."
+    "MLflow has a risk score of 11 and is currently rated as Low risk.",
+    "Weak security practices and 1 known flaw contribute to the score, though there are 0 critical vulnerabilities.",
+    "Limit the use of image processing functions to avoid triggering the known hardware exception flaw."
    ],
    "why": {
-    "R1": "A third-party component called pillow could trigger hardware exceptions when performing certain mathematical operations.",
-    "R2": "The project lacks robust security controls, including signed releases and verified build automation."
+    "R1": "A flaw in the pillow dependency could cause a hardware exception and system disruption when performing certain image calculations.",
+    "R2": "Missing build automation and unsigned releases could allow untrusted or unauthorized code to be introduced into the software."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict the processing of external images within the software to limit potential triggers for the hardware exception."
+      "do": "Identify and limit usage of image processing features since no fix is available for the dependency flaw."
      }
     ],
     "60": [
      {
       "risk": "R2",
-      "do": "Evaluate alternative projects with more rigorous security development standards."
+      "do": "Watch for a new project release that adopts signed releases and better build automation."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Monitor for any updates from the project maintainers that address these specific security deficiencies."
+      "do": "Monitor for updates from the maintainers that resolve the flaw in the pillow package."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "MLflow currently holds a risk score of 11, which is categorized as Low.",
-      "Weak security practices and 1 known flaw in a third-party dependency primarily drive this assessment.",
-      "Investigate options to minimize reliance on the affected third-party library."
+      "MLflow has a risk score of 11 and is currently rated as Low risk.",
+      "Weak security practices and 1 known flaw contribute to the score, though there are 0 critical vulnerabilities.",
+      "Limit the use of image processing functions to avoid triggering the known hardware exception flaw."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "A third-party component called pillow could trigger hardware exceptions when performing certain mathematical operations."
+       "why": "A flaw in the pillow dependency could cause a hardware exception and system disruption when performing certain image calculations."
       },
       {
        "id": "R2",
-       "why": "The project lacks robust security controls, including signed releases and verified build automation."
+       "why": "Missing build automation and unsigned releases could allow untrusted or unauthorized code to be introduced into the software."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict the processing of external images within the software to limit potential triggers for the hardware exception."
+        "do": "Identify and limit usage of image processing features since no fix is available for the dependency flaw."
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Evaluate alternative projects with more rigorous security development standards."
+        "do": "Watch for a new project release that adopts signed releases and better build automation."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Monitor for any updates from the project maintainers that address these specific security deficiencies."
+        "do": "Monitor for updates from the maintainers that resolve the flaw in the pillow package."
        }
       ]
      }
@@ -1272,7 +1370,7 @@
    "project": "n8n",
    "risk_level": "High",
    "score": 57,
-   "packages_installed": 1842,
+   "packages_installed": 1843,
    "known_flaws": 117,
    "critical": 4,
    "high": 59,
@@ -1328,83 +1426,83 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "afb7f43594b8c373",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "888b8a07d8953fd2",
+   "written": "2026-12-29",
    "summary": [
-    "The n8n project has a risk score of 57, categorized as High.",
-    "Known flaws contribute most to this score, which includes 117 total known issues with 4 critical flaws.",
-    "Monitor official project updates for maintenance releases that include the necessary dependency patches."
+    "The n8n project has a score of 57 and is classified as high risk.",
+    "Known flaws, the chance of exploitation, and weak security practices drive this score, with 117 total flaws including 4 critical vulnerabilities.",
+    "Ask the maintainers for a new release that includes the fixed version of the form-data package."
    ],
    "why": {
-    "R1": "A component used by n8n relies on an unsafe random function for internal data boundaries, which could make those boundaries predictable.",
-    "R2": "A component used by n8n has flaws where nested feed items can cause media objects to multiply unexpectedly, potentially impacting data processing.",
-    "R3": "A component used by n8n has flaws that could allow an attacker to disrupt service availability by sending specifically crafted input that causes the system to become unresponsive."
+    "R1": "An unsafe random function makes the choice of boundaries predictable. This predictability could allow an attacker to interfere with how data forms are processed.",
+    "R2": "Nested feed items can cause the system to multiply media objects excessively. This could lead to high resource consumption when the project processes data feeds.",
+    "R3": "Unlimited input during decompression or parsing could lead to a denial of service. This could make the system crash or become unresponsive when handling large files."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Audit current configurations to ensure sensitive data does not rely on predictability created by the form-data component."
+      "do": "Watch for a new release of n8n that includes the fixed form-data package."
      }
     ],
     "60": [
      {
-      "risk": "general",
-      "do": "Request that the engineering team track updates for the parent project n8n to ensure dependency fixes are applied once released."
+      "risk": "R3",
+      "do": "Request a project update from the maintainers that addresses the critical flaws in the tar package."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate alternative workflows if the project maintainers do not release updates addressing these critical dependencies."
+      "do": "Monitor for new advisories as there is about a 50% chance of an exploit occurring somewhere in the world."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "The n8n project has a risk score of 57, categorized as High.",
-      "Known flaws contribute most to this score, which includes 117 total known issues with 4 critical flaws.",
-      "Monitor official project updates for maintenance releases that include the necessary dependency patches."
+      "The n8n project has a score of 57 and is classified as high risk.",
+      "Known flaws, the chance of exploitation, and weak security practices drive this score, with 117 total flaws including 4 critical vulnerabilities.",
+      "Ask the maintainers for a new release that includes the fixed version of the form-data package."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "A component used by n8n relies on an unsafe random function for internal data boundaries, which could make those boundaries predictable."
+       "why": "An unsafe random function makes the choice of boundaries predictable. This predictability could allow an attacker to interfere with how data forms are processed."
       },
       {
        "id": "R2",
-       "why": "A component used by n8n has flaws where nested feed items can cause media objects to multiply unexpectedly, potentially impacting data processing."
+       "why": "Nested feed items can cause the system to multiply media objects excessively. This could lead to high resource consumption when the project processes data feeds."
       },
       {
        "id": "R3",
-       "why": "A component used by n8n has flaws that could allow an attacker to disrupt service availability by sending specifically crafted input that causes the system to become unresponsive."
+       "why": "Unlimited input during decompression or parsing could lead to a denial of service. This could make the system crash or become unresponsive when handling large files."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Audit current configurations to ensure sensitive data does not rely on predictability created by the form-data component."
+        "do": "Watch for a new release of n8n that includes the fixed form-data package."
        }
       ],
       "60": [
        {
-        "risk": "general",
-        "do": "Request that the engineering team track updates for the parent project n8n to ensure dependency fixes are applied once released."
+        "risk": "R3",
+        "do": "Request a project update from the maintainers that addresses the critical flaws in the tar package."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate alternative workflows if the project maintainers do not release updates addressing these critical dependencies."
+        "do": "Monitor for new advisories as there is about a 50% chance of an exploit occurring somewhere in the world."
        }
       ]
      }
@@ -1417,7 +1515,7 @@
   "facts": {
    "project": "Ollama",
    "risk_level": "not settled",
-   "packages_installed": 85,
+   "packages_installed": 84,
    "known_flaws": 0,
    "critical": 0,
    "high": 0,
@@ -1433,82 +1531,131 @@
     }
    ],
    "range": [
-    10,
-    51
+    9,
+    50
    ],
+   "note": "These counts are confirmed flaws only. Sources disagree on 9 more.",
    "adds_to_score": [
     "weak security practices"
    ]
   },
-  "result": {
-   "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "5422c9b2b12db586",
-   "written": "2026-12-28",
-   "summary": [
-    "Ollama carries a risk score between 10 and 51, placing its risk level as not settled.",
-    "Weak security practices drive this score, though there are currently zero known flaws.",
-    "Monitor these reports closely for updates from the project maintainers."
-   ],
-   "why": {
-    "R1": "Nine potential flaws are listed in a database, but conflicting reports make it unclear if these affect the version being used."
-   },
-   "plan": {
-    "30": [
-     {
-      "risk": "R1",
-      "do": "Request the technical team monitor official release notes for clarification on these potential flaws."
-     }
-    ],
-    "60": [
-     {
-      "risk": "general",
-      "do": "Evaluate if the current use of this tool aligns with business risk tolerance."
-     }
-    ],
-    "90": [
-     {
-      "risk": "general",
-      "do": "Assess whether to seek alternative software if definitive security information remains unavailable."
-     }
-    ]
-   }
-  },
+  "result": null,
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
-    "problems": [],
+    "model": "gemini-3-flash-preview",
+    "reviewer": null,
+    "problems": [
+     "says there are no flaws, but the data is missing or disputed"
+    ],
     "draft": {
      "summary": [
-      "Ollama carries a risk score between 10 and 51, placing its risk level as not settled.",
-      "Weak security practices drive this score, though there are currently zero known flaws.",
-      "Monitor these reports closely for updates from the project maintainers."
+      "The Ollama project has a risk score between 9 and 50 and its risk level is currently not settled.",
+      "Weak security practices add most to this score, and while there are zero confirmed flaws, sources disagree on nine more potential vulnerabilities.",
+      "Monitor security databases for a consensus on the nine unconfirmed flaws first."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "Nine potential flaws are listed in a database, but conflicting reports make it unclear if these affect the version being used."
+       "why": "Contradictory reports from major security databases mean this version might contain nine flaws that currently have no documented fixes."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Request the technical team monitor official release notes for clarification on these potential flaws."
+        "do": "Assign a technical lead to monitor the Go and GitHub databases for a definitive status on the unconfirmed flaws."
        }
       ],
       "60": [
        {
-        "risk": "general",
-        "do": "Evaluate if the current use of this tool aligns with business risk tolerance."
+        "risk": "R1",
+        "do": "Identify which business functions rely on this software to gauge the impact if the flaws are confirmed."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Assess whether to seek alternative software if definitive security information remains unavailable."
+        "do": "Evaluate alternative software options in case the nine potential vulnerabilities remain unaddressed or are confirmed as present."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
+    "problems": [
+     "unsupported: \"The Olloma project has a risk score between 9 and 50\" (Findings provide a range of confirmed flaw counts (9\u201150), not a risk score; the briefing misinterprets the range as a risk score.)"
+    ],
+    "draft": {
+     "summary": [
+      "The Ollama project has a risk score between 9 and 50 and its risk level is not settled.",
+      "Weak security practices add most to the score, and sources currently disagree on nine potential flaws that might affect this specific version.",
+      "Monitor security advisory sources for a consensus on these nine disputed vulnerabilities immediately."
+     ],
+     "risks": [
+      {
+       "id": "R1",
+       "why": "Conflicting reports between security databases mean nine vulnerabilities might exist in this version without any documented fix available."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R1",
+        "do": "Limit the network exposure of this software while the status of the nine potential flaws remains disputed."
+       }
+      ],
+      "60": [
+       {
+        "risk": "R1",
+        "do": "Check for new advisories from Go or GitHub to determine if a fix has been released for the disputed vulnerabilities."
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Assess the necessity of this project given the weak security practices and lack of clarity on potential flaws."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "reviewer": null,
+    "problems": [
+     "says there are no flaws, but the data is missing or disputed"
+    ],
+    "draft": {
+     "summary": [
+      "Ollama has a risk level that is not settled, with confirmed flaw counts ranging between 9 and 50.",
+      "Weak security practices add most to this assessment, and while there are zero confirmed flaws, sources disagree on nine more potential vulnerabilities as noted in the findings.",
+      "Monitor security advisory sources for a consensus on these nine disputed vulnerabilities immediately."
+     ],
+     "risks": [
+      {
+       "id": "R1",
+       "why": "Conflicting reports between security databases mean nine vulnerabilities might exist in this version without any documented fix available."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R1",
+        "do": "Limit the network exposure of this software while the status of the nine potential flaws remains disputed."
+       }
+      ],
+      "60": [
+       {
+        "risk": "R1",
+        "do": "Check for new advisories from Go or GitHub to determine if a fix has been released for the disputed vulnerabilities."
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Assess the necessity of this project given the weak security practices and lack of clarity on potential flaws."
        }
       ]
      }
@@ -1578,132 +1725,91 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "245dfe1856a1ca83",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "4d65cfa0937f85a5",
+   "written": "2026-12-29",
    "summary": [
-    "Open WebUI currently presents a high risk level with a score of 51.",
-    "Known flaws contribute most to this score, with 22 issues present, 3 of which are critical.",
-    "Restrict access to the system immediately while monitoring for project updates that address the included components."
+    "Open WebUI has a score of 51 and is categorized as a high risk.",
+    "Known flaws, the chance of exploitation, and weak security practices drive this score, with 22 total vulnerabilities including 3 critical issues.",
+    "Isolate the system behind a private network to prevent unauthorized access to the vulnerable database component."
    ],
    "why": {
-    "R1": "A vulnerability in the chromadb component could allow unauthorized parties to inject malicious code before performing authentication.",
-    "R2": "A technical defect in the orjson serializer could cause the software to write data beyond its allocated memory, potentially causing system instability.",
-    "R3": "A flaw in the pypdf component allows specifically crafted files to consume excessive system memory, which could disrupt service availability."
+    "R1": "Unauthorized users could run their own code on the system before they even log in.",
+    "R2": "Processing specific data could cause the system to crash or allow unauthorized access to memory.",
+    "R3": "Specially prepared files could cause the system to run out of memory and stop working."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Isolate the deployment from external networks to prevent unauthorized access to the chromadb component."
+      "do": "Isolate the system behind a private network to prevent unauthorized access to the database component"
      }
     ],
     "60": [
      {
-      "risk": "general",
-      "do": "Monitor the Open WebUI repository for new releases that include patched versions of the affected dependencies."
+      "risk": "R3",
+      "do": "Watch for a new release of the project that includes the pypdf fix"
+     },
+     {
+      "risk": "R2",
+      "do": "Limit the size and complexity of data inputs to prevent memory errors"
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Contact the Open WebUI maintainers to request a timeline for updates that resolve the vulnerabilities in the project's dependencies."
+      "do": "Evaluate alternative projects if the maintainers do not address the critical dependencies"
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": null,
-    "problems": [
-     "suggests a fix for R1, but none exists",
-     "tells the reader to update pypdf, which only the project can do"
-    ],
-    "draft": {
-     "summary": [
-      "Open WebUI currently has a risk score of 51, indicating a high risk level.",
-      "Known flaws contribute most to this score, with 22 flaws present, including 3 critical issues.",
-      "Restrict access to this project while monitoring for updates to the underlying software components."
-     ],
-     "risks": [
-      {
-       "id": "R1",
-       "why": "A vulnerability in a component called chromadb could allow unauthorized parties to inject malicious code before authenticating."
-      },
-      {
-       "id": "R2",
-       "why": "A flaw in the orjson serializer could allow data to be written into unauthorized areas of memory, potentially causing crashes or system errors."
-      },
-      {
-       "id": "R3",
-       "why": "A flaw in the pypdf component allows specifically formatted files to consume excessive computer memory, which could impact system performance."
-      }
-     ],
-     "plan": {
-      "30": [
-       {
-        "risk": "R1",
-        "do": "Restrict network access to the project to minimize the potential attack surface."
-       }
-      ],
-      "60": [
-       {
-        "risk": "general",
-        "do": "Monitor upstream project repositories for new releases that include updated, secure versions of dependent components."
-       }
-      ],
-      "90": [
-       {
-        "risk": "R3",
-        "do": "Update the project to the latest version to address the known flaw in the pypdf component."
-       }
-      ]
-     }
-    }
-   },
-   {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "Open WebUI currently presents a high risk level with a score of 51.",
-      "Known flaws contribute most to this score, with 22 issues present, 3 of which are critical.",
-      "Restrict access to the system immediately while monitoring for project updates that address the included components."
+      "Open WebUI has a score of 51 and is categorized as a high risk.",
+      "Known flaws, the chance of exploitation, and weak security practices drive this score, with 22 total vulnerabilities including 3 critical issues.",
+      "Isolate the system behind a private network to prevent unauthorized access to the vulnerable database component."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "A vulnerability in the chromadb component could allow unauthorized parties to inject malicious code before performing authentication."
+       "why": "Unauthorized users could run their own code on the system before they even log in."
       },
       {
        "id": "R2",
-       "why": "A technical defect in the orjson serializer could cause the software to write data beyond its allocated memory, potentially causing system instability."
+       "why": "Processing specific data could cause the system to crash or allow unauthorized access to memory."
       },
       {
        "id": "R3",
-       "why": "A flaw in the pypdf component allows specifically crafted files to consume excessive system memory, which could disrupt service availability."
+       "why": "Specially prepared files could cause the system to run out of memory and stop working."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Isolate the deployment from external networks to prevent unauthorized access to the chromadb component."
+        "do": "Isolate the system behind a private network to prevent unauthorized access to the database component"
        }
       ],
       "60": [
        {
-        "risk": "general",
-        "do": "Monitor the Open WebUI repository for new releases that include patched versions of the affected dependencies."
+        "risk": "R3",
+        "do": "Watch for a new release of the project that includes the pypdf fix"
+       },
+       {
+        "risk": "R2",
+        "do": "Limit the size and complexity of data inputs to prevent memory errors"
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Contact the Open WebUI maintainers to request a timeline for updates that resolve the vulnerabilities in the project's dependencies."
+        "do": "Evaluate alternative projects if the maintainers do not address the critical dependencies"
        }
       ]
      }
@@ -1737,35 +1843,35 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "160aa1b38f77d479",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "650b71d7533129cd",
+   "written": "2026-12-29",
    "summary": [
-    "PyTorch has a score of 12, indicating a low risk level.",
-    "Weak security practices contribute most to this score, though there are no known security flaws at this time.",
-    "Monitor official project communications and announcements to stay informed about future changes."
+    "PyTorch has a score of 12 and is classified as Low risk.",
+    "Weak security practices add most to the score, and there are zero known flaws with zero being critical.",
+    "Establish a process to monitor the project for new vulnerability disclosures."
    ],
    "why": {
-    "R1": "The project lacks formal processes like code reviews, automated stress testing, and automated security scans, which could lead to undiscovered issues."
+    "R1": "A lack of peer reviews and automated testing could allow software defects or vulnerabilities to remain undetected during the development process."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Establish internal monitoring for any new, publicly disclosed vulnerabilities in the project."
+      "do": "Request that engineering leads monitor the project repository for new disclosures related to the lack of code scanning."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Evaluate dependency usage policies to ensure they align with the current risk profile."
+      "do": "Identify all business-critical applications that depend on this library."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Schedule a review of alternative frameworks if security practices within the project do not improve."
+      "do": "Reassess the project risk if the development team does not adopt automated scanning tools."
      }
     ]
    }
@@ -1773,37 +1879,46 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "reviewer": null,
+    "problems": [
+     "isn't valid JSON"
+    ],
+    "draft": null,
+    "raw": "{\n\"summary\": [\n\"The PyTorch project holds a score of 12 and is classified as Low risk.\",\n\"Weak security practices contribute most significantly to the score, though there are zero known flaws identified.\",\n\"Prioritize monitoring the project for any future security advisories or updates regarding these identified practice gaps.\"\n],\n\"risks\": [\n{\n\"id\": \"R1\",\n\"why\": \"The project lacks formal procedures for peer review of code changes, automated stress testing, and automated security scanning, which could lead to undiscovered defects entering the software.\"\n}\n],\n\"plan\": {\n\"30\": [\n{\n\"risk\": \"R1\",\n\"do\": \"Assign a lead engineer to monitor the project's official channels for announcements regarding improvements to their development or review practices.\"\n}\n],\n\"60\": [\n{\n\"risk\": \"general\",\n\"do\": \"Evaluate internal usage of the project to determine if any sensitive data processing requires additional compensating controls.\"\n}\n],\n\"90\": [\n{\n\"risk\": \"general\",\n\"do\": \"Document contingency plans for replacing library dependencies if the project's security practices do not improve.\"\n}\n]\n}"
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "PyTorch has a score of 12, indicating a low risk level.",
-      "Weak security practices contribute most to this score, though there are no known security flaws at this time.",
-      "Monitor official project communications and announcements to stay informed about future changes."
+      "PyTorch has a score of 12 and is classified as Low risk.",
+      "Weak security practices add most to the score, and there are zero known flaws with zero being critical.",
+      "Establish a process to monitor the project for new vulnerability disclosures."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "The project lacks formal processes like code reviews, automated stress testing, and automated security scans, which could lead to undiscovered issues."
+       "why": "A lack of peer reviews and automated testing could allow software defects or vulnerabilities to remain undetected during the development process."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Establish internal monitoring for any new, publicly disclosed vulnerabilities in the project."
+        "do": "Request that engineering leads monitor the project repository for new disclosures related to the lack of code scanning."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Evaluate dependency usage policies to ensure they align with the current risk profile."
+        "do": "Identify all business-critical applications that depend on this library."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Schedule a review of alternative frameworks if security practices within the project do not improve."
+        "do": "Reassess the project risk if the development team does not adopt automated scanning tools."
        }
       ]
      }
@@ -1873,36 +1988,36 @@
   "result": {
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "38e499aaa9617b81",
-   "written": "2026-12-28",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "b7ebe8b9b81ec96d",
+   "written": "2026-12-29",
    "summary": [
-    "Qdrant holds a score of 20, which is a low risk level.",
-    "Weak security practices and known flaws are the primary contributors, with 4 known flaws identified and 0 critical issues.",
-    "Monitor for updates to the quick-xml and h2 dependencies to address their resolved flaws first."
+    "Qdrant has a score of 20 and a low risk level.",
+    "Weak security practices and known flaws are the primary factors, with 4 known flaws and 0 critical.",
+    "Monitor the project for updates that incorporate fixes for the identified dependencies."
    ],
    "why": {
-    "R1": "This dependency could allow an attacker to trigger a memory exhaustion event, resulting in a denial of service.",
-    "R2": "A flaw in the buffer handling logic could cause the program to crash due to internal data corruption.",
-    "R3": "The component could be overwhelmed by an influx of empty data frames, potentially causing service instability."
+    "R1": "An issue in a dependency could allow attackers to cause a denial of service by exhausting memory through unbounded namespace declarations.",
+    "R2": "A flaw in a dependency could cause the system to crash unexpectedly due to memory corruption errors.",
+    "R3": "An issue in a dependency could cause system instability or resource exhaustion by sending an excessive number of empty data packets."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Request that the development team watch for updated versions of Qdrant that include fixes for the quick-xml dependency."
+      "do": "Track Qdrant release notes for updates that include the fixed version of the quick-xml dependency."
      }
     ],
     "60": [
      {
-      "risk": "R3",
-      "do": "Verify if the latest Qdrant release incorporates the fix for the h2 dependency issue."
+      "risk": "R2",
+      "do": "Evaluate exposure to the block-buffer dependency flaw since no fix is currently available."
      }
     ],
     "90": [
      {
-      "risk": "R2",
-      "do": "Evaluate alternative configurations to limit exposure while awaiting a resolution for the block-buffer flaw."
+      "risk": "R3",
+      "do": "Upgrade Qdrant to a version that includes the patched h2 dependency once available."
      }
     ]
    }
@@ -1910,45 +2025,45 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "Qdrant holds a score of 20, which is a low risk level.",
-      "Weak security practices and known flaws are the primary contributors, with 4 known flaws identified and 0 critical issues.",
-      "Monitor for updates to the quick-xml and h2 dependencies to address their resolved flaws first."
+      "Qdrant has a score of 20 and a low risk level.",
+      "Weak security practices and known flaws are the primary factors, with 4 known flaws and 0 critical.",
+      "Monitor the project for updates that incorporate fixes for the identified dependencies."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "This dependency could allow an attacker to trigger a memory exhaustion event, resulting in a denial of service."
+       "why": "An issue in a dependency could allow attackers to cause a denial of service by exhausting memory through unbounded namespace declarations."
       },
       {
        "id": "R2",
-       "why": "A flaw in the buffer handling logic could cause the program to crash due to internal data corruption."
+       "why": "A flaw in a dependency could cause the system to crash unexpectedly due to memory corruption errors."
       },
       {
        "id": "R3",
-       "why": "The component could be overwhelmed by an influx of empty data frames, potentially causing service instability."
+       "why": "An issue in a dependency could cause system instability or resource exhaustion by sending an excessive number of empty data packets."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Request that the development team watch for updated versions of Qdrant that include fixes for the quick-xml dependency."
+        "do": "Track Qdrant release notes for updates that include the fixed version of the quick-xml dependency."
        }
       ],
       "60": [
        {
-        "risk": "R3",
-        "do": "Verify if the latest Qdrant release incorporates the fix for the h2 dependency issue."
+        "risk": "R2",
+        "do": "Evaluate exposure to the block-buffer dependency flaw since no fix is currently available."
        }
       ],
       "90": [
        {
-        "risk": "R2",
-        "do": "Evaluate alternative configurations to limit exposure while awaiting a resolution for the block-buffer flaw."
+        "risk": "R3",
+        "do": "Upgrade Qdrant to a version that includes the patched h2 dependency once available."
        }
       ]
      }
@@ -1991,113 +2106,73 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "fa283b40a4bd4564",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "98f010a832715848",
+   "written": "2026-12-29",
    "summary": [
-    "LlamaIndex currently holds a risk score of 8, which is classified as a Low risk level.",
-    "Weak security practices and 1 known flaw contribute to this score, with 0 critical issues found.",
-    "Watch for project updates from the maintainers that address the dependency issue."
+    "LlamaIndex has a risk score of 8 and is categorized as low risk.",
+    "Weak security practices and one known flaw increase the score, although zero flaws are currently ranked as critical.",
+    "Monitor the maintainers for a new release that addresses the vulnerable image processing component."
    ],
    "why": {
-    "R1": "A third-party component called Pillow contains a flaw where mathematical operations on image data could trigger a hardware exception."
+    "R1": "A flaw in the underlying image library could cause the system to stop responding when performing specific calculations on images."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Watch for future releases from the project maintainers that resolve the dependency on the affected version of Pillow."
+      "do": "Restrict the system from processing images from untrusted sources to minimize exposure."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Document reliance on this project to prepare for potential future migrations if the dependency remains unresolved."
+      "do": "Watch for a new LlamaIndex version that includes a fix for the image processing dependency."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Review the status of the dependency to ensure the situation has not changed."
+      "do": "Identify alternative libraries for image handling if no fix is provided by the developers."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
-    "problems": [
-     "unsupported: \"A third-party component called Pillow contains a flaw where specific mathematical operations on images could trigger a hardware exception and cause a system fai\" (The finding states that the flaw can trigger a hardware exception, but it does not assert that this will cause a system failure. Claiming a system failure is an unsupported consequence.)"
-    ],
-    "draft": {
-     "summary": [
-      "LlamaIndex currently holds a risk score of 8, classified as a Low risk level.",
-      "Weak security practices and 1 known flaw in an underlying package contribute to this score, though none are classified as critical.",
-      "Monitor the project maintainers for future updates addressing the third-party dependency issue."
-     ],
-     "risks": [
-      {
-       "id": "R1",
-       "why": "A third-party component called Pillow contains a flaw where specific mathematical operations on images could trigger a hardware exception and cause a system failure."
-      }
-     ],
-     "plan": {
-      "30": [
-       {
-        "risk": "R1",
-        "do": "Request status updates from the project maintainers regarding a replacement or resolution for the Pillow dependency."
-       }
-      ],
-      "60": [
-       {
-        "risk": "general",
-        "do": "Evaluate alternative workflows that do not rely on image processing components if the underlying flaw remains unresolved."
-       }
-      ],
-      "90": [
-       {
-        "risk": "general",
-        "do": "Audit dependency configurations to ensure no other critical components are affected by similar third-party vulnerabilities."
-       }
-      ]
-     }
-    }
-   },
-   {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "LlamaIndex currently holds a risk score of 8, which is classified as a Low risk level.",
-      "Weak security practices and 1 known flaw contribute to this score, with 0 critical issues found.",
-      "Watch for project updates from the maintainers that address the dependency issue."
+      "LlamaIndex has a risk score of 8 and is categorized as low risk.",
+      "Weak security practices and one known flaw increase the score, although zero flaws are currently ranked as critical.",
+      "Monitor the maintainers for a new release that addresses the vulnerable image processing component."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "A third-party component called Pillow contains a flaw where mathematical operations on image data could trigger a hardware exception."
+       "why": "A flaw in the underlying image library could cause the system to stop responding when performing specific calculations on images."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Watch for future releases from the project maintainers that resolve the dependency on the affected version of Pillow."
+        "do": "Restrict the system from processing images from untrusted sources to minimize exposure."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Document reliance on this project to prepare for potential future migrations if the dependency remains unresolved."
+        "do": "Watch for a new LlamaIndex version that includes a fix for the image processing dependency."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Review the status of the dependency to ensure the situation has not changed."
+        "do": "Identify alternative libraries for image handling if no fix is provided by the developers."
        }
       ]
      }
@@ -2140,73 +2215,73 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "62de6455dd800564",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "c0e97937acf733cf",
+   "written": "2026-12-29",
    "summary": [
-    "Streamlit has a score of 7, indicating a Low risk level.",
-    "Weak security practices and 1 known flaw in a dependency contribute most to this score.",
-    "Monitor for updates to the underlying software package, as no fix is currently available."
+    "Streamlit has a risk score of 7 and is classified as Low risk.",
+    "Weak security practices and known flaws contribute to this score, with 1 identified flaw and zero critical issues.",
+    "Monitor for a new release of the software that addresses the flaw in the underlying image processing component."
    ],
    "why": {
-    "R1": "A third-party component called Pillow contains a flaw where specific image calculations could trigger a hardware exception."
+    "R1": "A flaw in a supporting image library could cause a hardware error and lead to a sudden system crash during certain math operations."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict access to inputs processed by the Pillow image component to limit potential exposure."
+      "do": "Monitor for system crashes or errors during image processing tasks since no fix currently exists."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Check for releases of the main project that incorporate a patched version of the Pillow dependency."
+      "do": "Ensure the software is only used for non-critical internal tools to limit exposure to hardware-level errors."
      }
     ],
     "90": [
      {
-      "risk": "general",
-      "do": "Evaluate alternative image processing libraries if no update becomes available for the current dependency."
+      "risk": "R1",
+      "do": "Watch for a future update from the project maintainers that includes a corrected version of the image library."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "Streamlit has a score of 7, indicating a Low risk level.",
-      "Weak security practices and 1 known flaw in a dependency contribute most to this score.",
-      "Monitor for updates to the underlying software package, as no fix is currently available."
+      "Streamlit has a risk score of 7 and is classified as Low risk.",
+      "Weak security practices and known flaws contribute to this score, with 1 identified flaw and zero critical issues.",
+      "Monitor for a new release of the software that addresses the flaw in the underlying image processing component."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "A third-party component called Pillow contains a flaw where specific image calculations could trigger a hardware exception."
+       "why": "A flaw in a supporting image library could cause a hardware error and lead to a sudden system crash during certain math operations."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict access to inputs processed by the Pillow image component to limit potential exposure."
+        "do": "Monitor for system crashes or errors during image processing tasks since no fix currently exists."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Check for releases of the main project that incorporate a patched version of the Pillow dependency."
+        "do": "Ensure the software is only used for non-critical internal tools to limit exposure to hardware-level errors."
        }
       ],
       "90": [
        {
-        "risk": "general",
-        "do": "Evaluate alternative image processing libraries if no update becomes available for the current dependency."
+        "risk": "R1",
+        "do": "Watch for a future update from the project maintainers that includes a corrected version of the image library."
        }
       ]
      }
@@ -2219,7 +2294,7 @@
   "facts": {
    "project": "TensorFlow",
    "risk_level": "Low",
-   "score": 4,
+   "score": 3,
    "packages_installed": 31,
    "known_flaws": 0,
    "critical": 0,
@@ -2234,32 +2309,32 @@
   "result": {
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "cc2641e726ec4f40",
-   "written": "2026-12-28",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "c9ce6f1ba504cf24",
+   "written": "2026-12-29",
    "summary": [
-    "TensorFlow has a risk score of 4, which is a Low risk level.",
-    "Weak security practices contribute most to this score, though there are 0 known flaws.",
-    "Monitor for any new security advisories related to this software."
+    "The TensorFlow project currently holds a risk score of 3, classified as a low risk level.",
+    "Weak security practices contribute most to this score, although zero known flaws were identified.",
+    "Monitor project updates for improvements in security hygiene as the primary step."
    ],
    "why": {},
    "plan": {
     "30": [
      {
       "risk": "general",
-      "do": "Monitor official advisories for new security reports regarding this software."
+      "do": "Track project release notes for improvements regarding documented security practices."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Evaluate alternative libraries if risk levels change."
+      "do": "Verify the project maintainers have updated their security guidance documents."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Assess if current usage patterns remain appropriate."
+      "do": "Confirm continued alignment with organizational standards for third-party libraries."
      }
     ]
    }
@@ -2267,32 +2342,32 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "TensorFlow has a risk score of 4, which is a Low risk level.",
-      "Weak security practices contribute most to this score, though there are 0 known flaws.",
-      "Monitor for any new security advisories related to this software."
+      "The TensorFlow project currently holds a risk score of 3, classified as a low risk level.",
+      "Weak security practices contribute most to this score, although zero known flaws were identified.",
+      "Monitor project updates for improvements in security hygiene as the primary step."
      ],
      "risks": [],
      "plan": {
       "30": [
        {
         "risk": "general",
-        "do": "Monitor official advisories for new security reports regarding this software."
+        "do": "Track project release notes for improvements regarding documented security practices."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Evaluate alternative libraries if risk levels change."
+        "do": "Verify the project maintainers have updated their security guidance documents."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Assess if current usage patterns remain appropriate."
+        "do": "Confirm continued alignment with organizational standards for third-party libraries."
        }
       ]
      }
@@ -2349,35 +2424,35 @@
   "result": {
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "072e026baf0f8db3",
-   "written": "2026-12-28",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "07229ed3b932539c",
+   "written": "2026-12-29",
    "summary": [
-    "The vLLM project currently holds a score of 10 and maintains a low risk level.",
-    "Weak security practices and known flaws are the primary contributors to this score, with 3 known flaws present, none of which are critical.",
-    "Initiate the plan by checking for updates to the underlying setuptools component to address the known issues."
+    "The vLLM project has a risk score of 10, indicating a Low risk level.",
+    "Weak security practices and 3 known flaws, none of which are critical, contribute to the score.",
+    "Monitor for updates to the underlying software libraries to address these known issues."
    ],
    "why": {
-    "R1": "Security flaws in the underlying setuptools package could allow unauthorized bypasses of file exclusion rules on specific macOS file systems.",
-    "R2": "A flaw in the pillow package could potentially cause unexpected hardware exceptions during certain mathematical operations on images."
+    "R1": "This software relies on a component called setuptools that has flaws involving file exclusion bypasses on specific operating systems, which could lead to incorrect file access.",
+    "R2": "This software relies on a component called Pillow that has a flaw where certain mathematical operations could trigger unexpected hardware exceptions, potentially causing the application to crash."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Request that the vLLM maintainers update the project to include the newer version of the setuptools package."
+      "do": "Request that the project maintainers update the underlying setuptools dependency."
      }
     ],
     "60": [
      {
       "risk": "R2",
-      "do": "Monitor official vLLM project release notes for any updates or guidance regarding the unresolved pillow dependency."
+      "do": "Identify alternative libraries or configurations to avoid using the affected Pillow functions."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate whether alternative software components could replace the vLLM project if dependency issues persist."
+      "do": "Schedule a follow-up assessment of the project dependency tree for new vulnerabilities."
      }
     ]
    }
@@ -2385,41 +2460,41 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "The vLLM project currently holds a score of 10 and maintains a low risk level.",
-      "Weak security practices and known flaws are the primary contributors to this score, with 3 known flaws present, none of which are critical.",
-      "Initiate the plan by checking for updates to the underlying setuptools component to address the known issues."
+      "The vLLM project has a risk score of 10, indicating a Low risk level.",
+      "Weak security practices and 3 known flaws, none of which are critical, contribute to the score.",
+      "Monitor for updates to the underlying software libraries to address these known issues."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "Security flaws in the underlying setuptools package could allow unauthorized bypasses of file exclusion rules on specific macOS file systems."
+       "why": "This software relies on a component called setuptools that has flaws involving file exclusion bypasses on specific operating systems, which could lead to incorrect file access."
       },
       {
        "id": "R2",
-       "why": "A flaw in the pillow package could potentially cause unexpected hardware exceptions during certain mathematical operations on images."
+       "why": "This software relies on a component called Pillow that has a flaw where certain mathematical operations could trigger unexpected hardware exceptions, potentially causing the application to crash."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Request that the vLLM maintainers update the project to include the newer version of the setuptools package."
+        "do": "Request that the project maintainers update the underlying setuptools dependency."
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Monitor official vLLM project release notes for any updates or guidance regarding the unresolved pillow dependency."
+        "do": "Identify alternative libraries or configurations to avoid using the affected Pillow functions."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate whether alternative software components could replace the vLLM project if dependency issues persist."
+        "do": "Schedule a follow-up assessment of the project dependency tree for new vulnerabilities."
        }
       ]
      }
@@ -2477,35 +2552,35 @@
   "result": {
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "f1ef48ecf29ed050",
-   "written": "2026-12-28",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "0732a711a259502f",
+   "written": "2026-12-29",
    "summary": [
-    "The Exploited App project holds a score of 81, indicating a critical risk level.",
-    "Chance of exploitation significantly impacts this score, alongside 5 known flaws, including 2 critical issues.",
-    "Prioritize remediation of the critical flaws in the core application immediately."
+    "Exploited App currently carries a critical risk level with a score of 81.",
+    "The chance of exploitation contributes most to this score, followed by 5 known flaws, including 2 critical vulnerabilities.",
+    "Prioritize patching the identified critical flaws immediately to reduce exposure."
    ],
    "why": {
-    "R1": "Attackers could execute arbitrary code by uploading specially prepared files.",
-    "R2": "The system could crash or stop working if it encounters complex data inputs that overwhelm memory capacity."
+    "R1": "Attackers could potentially run unauthorized code on the system by uploading specifically crafted files.",
+    "R2": "The system could stop functioning correctly if it runs out of memory while processing certain complex data inputs."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Update the core application to the latest version to resolve critical flaws."
+      "do": "Deploy available software patches to address the two critical flaws."
      }
     ],
     "60": [
      {
       "risk": "R2",
-      "do": "Monitor for any updates to the libfoo package from the maintainers."
+      "do": "Monitor for updates from project maintainers, as no fix is currently available for libfoo."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate alternative software options if no fix becomes available for libfoo."
+      "do": "Evaluate alternative software solutions if dependency issues persist."
      }
     ]
    }
@@ -2513,41 +2588,41 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "The Exploited App project holds a score of 81, indicating a critical risk level.",
-      "Chance of exploitation significantly impacts this score, alongside 5 known flaws, including 2 critical issues.",
-      "Prioritize remediation of the critical flaws in the core application immediately."
+      "Exploited App currently carries a critical risk level with a score of 81.",
+      "The chance of exploitation contributes most to this score, followed by 5 known flaws, including 2 critical vulnerabilities.",
+      "Prioritize patching the identified critical flaws immediately to reduce exposure."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "Attackers could execute arbitrary code by uploading specially prepared files."
+       "why": "Attackers could potentially run unauthorized code on the system by uploading specifically crafted files."
       },
       {
        "id": "R2",
-       "why": "The system could crash or stop working if it encounters complex data inputs that overwhelm memory capacity."
+       "why": "The system could stop functioning correctly if it runs out of memory while processing certain complex data inputs."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Update the core application to the latest version to resolve critical flaws."
+        "do": "Deploy available software patches to address the two critical flaws."
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Monitor for any updates to the libfoo package from the maintainers."
+        "do": "Monitor for updates from project maintainers, as no fix is currently available for libfoo."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate alternative software options if no fix becomes available for libfoo."
+        "do": "Evaluate alternative software solutions if dependency issues persist."
        }
       ]
      }
@@ -2591,73 +2666,73 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "e93184698a593247",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "03ea66073053115f",
+   "written": "2026-12-29",
    "summary": [
-    "The Exploited No Fix project has a risk score of 78, which is a critical risk level.",
-    "The chance of exploitation contributes most to this score, followed by known flaws and weak security practices, with one critical flaw identified.",
-    "The first priority is to limit exposure to the administrative interface immediately."
+    "Exploited No Fix has a score of 78 and is rated at a critical risk level.",
+    "The chance of exploitation, known flaws, and weak security practices drive the score, which includes one critical flaw.",
+    "Immediately restrict network access to the administrative interface to mitigate the risk of unauthorized entry."
    ],
    "why": {
-    "R1": "An authentication bypass flaw exists in the administrative interface, meaning an attacker could potentially gain unauthorized access to administrative functions."
+    "R1": "An attacker could bypass the login process for the management interface to gain unauthorized control."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict network access to the administrative interface to essential personnel only."
+      "do": "Restrict network access to the administrative portal to prevent exploitation."
      }
     ],
     "60": [
      {
-      "risk": "general",
-      "do": "Monitor the project maintainers for any future security releases or patches."
+      "risk": "R1",
+      "do": "Watch for a new release of the project that includes a fix for the underlying library."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate alternative projects if a fix remains unavailable."
+      "do": "Begin evaluating alternative software options because no security patch is currently available."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "The Exploited No Fix project has a risk score of 78, which is a critical risk level.",
-      "The chance of exploitation contributes most to this score, followed by known flaws and weak security practices, with one critical flaw identified.",
-      "The first priority is to limit exposure to the administrative interface immediately."
+      "Exploited No Fix has a score of 78 and is rated at a critical risk level.",
+      "The chance of exploitation, known flaws, and weak security practices drive the score, which includes one critical flaw.",
+      "Immediately restrict network access to the administrative interface to mitigate the risk of unauthorized entry."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "An authentication bypass flaw exists in the administrative interface, meaning an attacker could potentially gain unauthorized access to administrative functions."
+       "why": "An attacker could bypass the login process for the management interface to gain unauthorized control."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict network access to the administrative interface to essential personnel only."
+        "do": "Restrict network access to the administrative portal to prevent exploitation."
        }
       ],
       "60": [
        {
-        "risk": "general",
-        "do": "Monitor the project maintainers for any future security releases or patches."
+        "risk": "R1",
+        "do": "Watch for a new release of the project that includes a fix for the underlying library."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate alternative projects if a fix remains unavailable."
+        "do": "Begin evaluating alternative software options because no security patch is currently available."
        }
       ]
      }
@@ -2702,34 +2777,34 @@
   "result": {
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "db2754d95816f4e6",
-   "written": "2026-12-28",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "e777160852fbd4ea",
+   "written": "2026-12-29",
    "summary": [
-    "Injected App carries a score of 60, indicating a high risk level.",
-    "The chance of exploitation adds most to the score, alongside one critical known flaw within a helper package.",
-    "Limit the exposure of this application immediately while waiting for any available updates from the project maintainers."
+    "Injected App currently has a score of 60 and is classified as high risk.",
+    "Chance of exploitation, known flaws, and weak security practices increase the score, which includes 1 known flaw that is critical.",
+    "Prioritize limiting exposure to the component containing this flaw immediately."
    ],
    "why": {
-    "R1": "This helper component contains a critical flaw, but the advisory does not describe the specific effect of an exploit."
+    "R1": "The advisory does not describe the specific effect of this flaw."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict network access to the helper component to limit potential entry points."
+      "do": "Restrict access to the affected helper component to reduce exposure."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Monitor the project maintainers for any future release that resolves the critical flaw."
+      "do": "Monitor official project channels for a resolution or alternative component availability."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate alternative applications if the project maintainers fail to provide a fix."
+      "do": "Evaluate switching to an alternative library if no fix is provided by the maintainers."
      }
     ]
    }
@@ -2737,37 +2812,77 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
-    "problems": [],
+    "reviewer": "openai/gpt-oss-120b",
+    "problems": [
+     "unsupported: \"The advisory does not describe the specific effect of this flaw, but because it is critical, an attacker could potentially gain unauthorized access or control.\" (The finding's detail only says the advisory text looks like instructions rather than a description; it does not state that the flaw enables unauthorized access or control, so this consequence is unsup)"
+    ],
     "draft": {
      "summary": [
-      "Injected App carries a score of 60, indicating a high risk level.",
-      "The chance of exploitation adds most to the score, alongside one critical known flaw within a helper package.",
-      "Limit the exposure of this application immediately while waiting for any available updates from the project maintainers."
+      "Injected App currently has a score of 60 and presents a high risk level.",
+      "Chance of exploitation, known flaws, and weak security practices increase the score, which includes 1 known flaw that is classified as critical.",
+      "Prioritize limiting exposure to the component containing this flaw immediately."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "This helper component contains a critical flaw, but the advisory does not describe the specific effect of an exploit."
+       "why": "The advisory does not describe the specific effect of this flaw, but because it is critical, an attacker could potentially gain unauthorized access or control."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict network access to the helper component to limit potential entry points."
+        "do": "Restrict access to the affected helper component to reduce exposure."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Monitor the project maintainers for any future release that resolves the critical flaw."
+        "do": "Monitor official project channels for a resolution or alternative component availability."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate alternative applications if the project maintainers fail to provide a fix."
+        "do": "Evaluate switching to an alternative library if no fix is provided by the maintainers."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "reviewer": "openai/gpt-oss-120b",
+    "problems": [],
+    "draft": {
+     "summary": [
+      "Injected App currently has a score of 60 and is classified as high risk.",
+      "Chance of exploitation, known flaws, and weak security practices increase the score, which includes 1 known flaw that is critical.",
+      "Prioritize limiting exposure to the component containing this flaw immediately."
+     ],
+     "risks": [
+      {
+       "id": "R1",
+       "why": "The advisory does not describe the specific effect of this flaw."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R1",
+        "do": "Restrict access to the affected helper component to reduce exposure."
+       }
+      ],
+      "60": [
+       {
+        "risk": "general",
+        "do": "Monitor official project channels for a resolution or alternative component availability."
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Evaluate switching to an alternative library if no fix is provided by the maintainers."
        }
       ]
      }
@@ -2812,34 +2927,34 @@
   "result": {
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "db0ffb88cf2c23fc",
-   "written": "2026-12-28",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "d17187b56d4bf76d",
+   "written": "2026-12-29",
    "summary": [
-    "Injected Link has a risk score of 55 and is classified as High risk.",
-    "Weak security practices primarily drive this score, which also includes 2 known flaws, neither of which are critical.",
-    "Prioritize limiting exposure to the parser component immediately while monitoring for further developments."
+    "The Injected Link project carries a high risk level with a score of 55.",
+    "Weak security practices and known flaws are the primary drivers of this score, which currently includes 2 high-severity flaws.",
+    "Restrict use of this component immediately while monitoring for a potential update from the maintainers."
    ],
    "why": {
-    "R1": "The parser contains 2 known flaws, though the advisory does not describe their specific effects."
+    "R1": "The project contains 2 flaws in its parser component, though the advisory does not describe their specific effects."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict access to the parser component to minimize potential exposure."
+      "do": "Restrict access to the parser component to essential functions only."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Monitor for any updates from the project maintainers regarding the parser flaws."
+      "do": "Monitor the project maintainers for a new release that resolves the parser flaws."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate alternative projects if this dependency remains unpatched and high-risk."
+      "do": "Evaluate alternative projects if no fix is released by the maintainers."
      }
     ]
    }
@@ -2847,37 +2962,37 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "Injected Link has a risk score of 55 and is classified as High risk.",
-      "Weak security practices primarily drive this score, which also includes 2 known flaws, neither of which are critical.",
-      "Prioritize limiting exposure to the parser component immediately while monitoring for further developments."
+      "The Injected Link project carries a high risk level with a score of 55.",
+      "Weak security practices and known flaws are the primary drivers of this score, which currently includes 2 high-severity flaws.",
+      "Restrict use of this component immediately while monitoring for a potential update from the maintainers."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "The parser contains 2 known flaws, though the advisory does not describe their specific effects."
+       "why": "The project contains 2 flaws in its parser component, though the advisory does not describe their specific effects."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict access to the parser component to minimize potential exposure."
+        "do": "Restrict access to the parser component to essential functions only."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Monitor for any updates from the project maintainers regarding the parser flaws."
+        "do": "Monitor the project maintainers for a new release that resolves the parser flaws."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate alternative projects if this dependency remains unpatched and high-risk."
+        "do": "Evaluate alternative projects if no fix is released by the maintainers."
        }
       ]
      }
@@ -2922,34 +3037,34 @@
   "result": {
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "c00f3009be423274",
-   "written": "2026-12-28",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "fe0f4fce769a5910",
+   "written": "2026-12-29",
    "summary": [
-    "The Injected Claim project has a score of 33, indicating a Moderate risk level.",
-    "Weak security practices and 1 known flaw, none of which are critical, contribute to this score, with a 4% chance of exploitation somewhere in the world.",
-    "Engage with the project maintainers to ensure they incorporate the necessary fix for the yamlkit package."
+    "The Injected Claim project has a score of 33 and is rated at a moderate risk level.",
+    "Weak security practices, one known flaw, and a 4% chance of exploitation somewhere in the world contribute to this score.",
+    "Monitor the project maintainers for a new release that includes the necessary fix for the identified flaw."
    ],
    "why": {
-    "R1": "The advisory does not describe the specific effect of this flaw in the yamlkit package."
+    "R1": "The advisory does not describe the effect of the flaw found in the yamlkit component."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Monitor the project maintainers for a new release that includes the necessary fix for the yamlkit package."
+      "do": "Identify alternative components that do not rely on yamlkit while waiting for a project update."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Assess whether the reliance on this project remains necessary given its current maintenance status."
+      "do": "Verify if the project maintainers have released an update addressing the yamlkit flaw."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate alternative projects if this dependency continues to present unaddressed risks."
+      "do": "Reassess the dependency on this project if no security updates have been provided."
      }
     ]
    }
@@ -2957,37 +3072,37 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "The Injected Claim project has a score of 33, indicating a Moderate risk level.",
-      "Weak security practices and 1 known flaw, none of which are critical, contribute to this score, with a 4% chance of exploitation somewhere in the world.",
-      "Engage with the project maintainers to ensure they incorporate the necessary fix for the yamlkit package."
+      "The Injected Claim project has a score of 33 and is rated at a moderate risk level.",
+      "Weak security practices, one known flaw, and a 4% chance of exploitation somewhere in the world contribute to this score.",
+      "Monitor the project maintainers for a new release that includes the necessary fix for the identified flaw."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "The advisory does not describe the specific effect of this flaw in the yamlkit package."
+       "why": "The advisory does not describe the effect of the flaw found in the yamlkit component."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Monitor the project maintainers for a new release that includes the necessary fix for the yamlkit package."
+        "do": "Identify alternative components that do not rely on yamlkit while waiting for a project update."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Assess whether the reliance on this project remains necessary given its current maintenance status."
+        "do": "Verify if the project maintainers have released an update addressing the yamlkit flaw."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate alternative projects if this dependency continues to present unaddressed risks."
+        "do": "Reassess the dependency on this project if no security updates have been provided."
        }
       ]
      }
@@ -3032,34 +3147,34 @@
   "result": {
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "d6f1b05a37d334d7",
-   "written": "2026-12-28",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "3c5ef8390a6a66d4",
+   "written": "2026-12-29",
    "summary": [
-    "The Partial Fix project has a score of 58, indicating a high risk level.",
-    "Known flaws contribute most to this score, which includes 5 identified vulnerabilities, 1 of which is critical.",
-    "Address the critical search endpoint vulnerability immediately by restricting user access to this functionality."
+    "The project Partial Fix carries a risk score of 58, indicating a High risk level.",
+    "Known flaws contribute most to this score, with 5 identified vulnerabilities, 1 of which is critical.",
+    "Restrict access to the affected search endpoint immediately to limit potential exposure."
    ],
    "why": {
-    "R1": "The search endpoint contains a flaw that could allow unauthorized individuals to execute database commands."
+    "R1": "Attackers could inject malicious commands into the search endpoint to potentially access or manipulate unauthorized database information."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict access to the search endpoint until a full fix is available."
+      "do": "Restrict network access to the search endpoint to block unauthorized traffic."
      }
     ],
     "60": [
      {
       "risk": "R1",
-      "do": "Monitor the project repository for new releases that include fixes for the remaining vulnerabilities."
+      "do": "Monitor for and implement updates for the 2 flaws that currently have fixes available."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate alternative projects if full remediation remains incomplete."
+      "do": "Evaluate alternative software solutions if remaining flaws are not addressed by the maintainers."
      }
     ]
    }
@@ -3067,37 +3182,37 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "The Partial Fix project has a score of 58, indicating a high risk level.",
-      "Known flaws contribute most to this score, which includes 5 identified vulnerabilities, 1 of which is critical.",
-      "Address the critical search endpoint vulnerability immediately by restricting user access to this functionality."
+      "The project Partial Fix carries a risk score of 58, indicating a High risk level.",
+      "Known flaws contribute most to this score, with 5 identified vulnerabilities, 1 of which is critical.",
+      "Restrict access to the affected search endpoint immediately to limit potential exposure."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "The search endpoint contains a flaw that could allow unauthorized individuals to execute database commands."
+       "why": "Attackers could inject malicious commands into the search endpoint to potentially access or manipulate unauthorized database information."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict access to the search endpoint until a full fix is available."
+        "do": "Restrict network access to the search endpoint to block unauthorized traffic."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Monitor the project repository for new releases that include fixes for the remaining vulnerabilities."
+        "do": "Monitor for and implement updates for the 2 flaws that currently have fixes available."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate alternative projects if full remediation remains incomplete."
+        "do": "Evaluate alternative software solutions if remaining flaws are not addressed by the maintainers."
        }
       ]
      }
@@ -3141,34 +3256,34 @@
   "result": {
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "2c24ede88c2f51c7",
-   "written": "2026-12-28",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "d64ddae57aedddd3",
+   "written": "2026-12-29",
    "summary": [
-    "Vague App has a score of 28, representing a Moderate risk level.",
-    "Weak security practices contribute most to this score, followed by one known high-severity flaw.",
-    "Prioritize limiting exposure to the affected component while monitoring for official updates."
+    "Vague App holds a risk score of 28, which is a Moderate level.",
+    "Weak security practices and one known flaw drive this score.",
+    "Limit exposure to the underlying package since no fix is currently available."
    ],
    "why": {
-    "R1": "This flaw in the underlying software could lead to technical instability or compromised data integrity, though the advisory provides no specific exploit impact."
+    "R1": "This software contains a known flaw in a third-party package called thing, and the advisory provides no description of its effect."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict network access to the component identified as containing the flaw."
+      "do": "Restrict access to the Vague App to minimize potential impact from the unfixed vulnerability."
      }
     ],
     "60": [
      {
-      "risk": "general",
-      "do": "Identify alternative software solutions in case the current project remains unpatched."
+      "risk": "R1",
+      "do": "Monitor upstream repositories for a new release of Vague App that updates the underlying dependency."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate the necessity of this project to core business operations."
+      "do": "Evaluate alternative applications if the maintainers do not resolve the dependency issue."
      }
     ]
    }
@@ -3176,37 +3291,37 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "Vague App has a score of 28, representing a Moderate risk level.",
-      "Weak security practices contribute most to this score, followed by one known high-severity flaw.",
-      "Prioritize limiting exposure to the affected component while monitoring for official updates."
+      "Vague App holds a risk score of 28, which is a Moderate level.",
+      "Weak security practices and one known flaw drive this score.",
+      "Limit exposure to the underlying package since no fix is currently available."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "This flaw in the underlying software could lead to technical instability or compromised data integrity, though the advisory provides no specific exploit impact."
+       "why": "This software contains a known flaw in a third-party package called thing, and the advisory provides no description of its effect."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict network access to the component identified as containing the flaw."
+        "do": "Restrict access to the Vague App to minimize potential impact from the unfixed vulnerability."
        }
       ],
       "60": [
        {
-        "risk": "general",
-        "do": "Identify alternative software solutions in case the current project remains unpatched."
+        "risk": "R1",
+        "do": "Monitor upstream repositories for a new release of Vague App that updates the underlying dependency."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate the necessity of this project to core business operations."
+        "do": "Evaluate alternative applications if the maintainers do not resolve the dependency issue."
        }
       ]
      }
@@ -3242,34 +3357,34 @@
   "result": {
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "fb942cf436882535",
-   "written": "2026-12-28",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "544b6fefe82d161d",
+   "written": "2026-12-29",
    "summary": [
-    "Archived Clean has a risk score of 50 and is classified as High risk.",
-    "The project is archived, which means it is no longer supported and cannot receive necessary security updates.",
-    "Begin an immediate search for a replacement project that is currently maintained by active developers."
+    "Archived Clean has a score of 50 and is classified as a High risk project.",
+    "The project is archived and maintains weak security practices, though zero known flaws are currently identified.",
+    "Prioritize replacing this abandoned software component to reduce long-term operational dependency."
    ],
    "why": {
-    "R1": "Because the code is now read-only, it cannot be updated to address new security flaws as they are discovered."
+    "R1": "Because the code is read-only, security flaws identified in the future likely will not receive fixes from the developers."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Identify and vet alternative software projects that provide similar functionality."
+      "do": "Develop a transition timeline to replace the archived project with a maintained alternative."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Develop a migration roadmap to replace the archived software with the selected alternative."
+      "do": "Identify all internal systems currently relying on this component to assess operational impact."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Execute the migration plan and remove the archived software from the environment."
+      "do": "Execute the migration plan to remove the archived software from the production environment."
      }
     ]
    }
@@ -3277,37 +3392,37 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "Archived Clean has a risk score of 50 and is classified as High risk.",
-      "The project is archived, which means it is no longer supported and cannot receive necessary security updates.",
-      "Begin an immediate search for a replacement project that is currently maintained by active developers."
+      "Archived Clean has a score of 50 and is classified as a High risk project.",
+      "The project is archived and maintains weak security practices, though zero known flaws are currently identified.",
+      "Prioritize replacing this abandoned software component to reduce long-term operational dependency."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "Because the code is now read-only, it cannot be updated to address new security flaws as they are discovered."
+       "why": "Because the code is read-only, security flaws identified in the future likely will not receive fixes from the developers."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Identify and vet alternative software projects that provide similar functionality."
+        "do": "Develop a transition timeline to replace the archived project with a maintained alternative."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Develop a migration roadmap to replace the archived software with the selected alternative."
+        "do": "Identify all internal systems currently relying on this component to assess operational impact."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Execute the migration plan and remove the archived software from the environment."
+        "do": "Execute the migration plan to remove the archived software from the production environment."
        }
       ]
      }
@@ -3352,6 +3467,7 @@
     8,
     77
    ],
+   "note": "These counts are confirmed flaws only. Sources disagree on 6 more.",
    "adds_to_score": [
     "weak security practices",
     "known flaws"
@@ -3361,35 +3477,35 @@
   "result": {
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "b6d9d14db0ae837c",
-   "written": "2026-12-28",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "3798c87be9f1bec9",
+   "written": "2026-12-29",
    "summary": [
-    "Unsettled App carries a risk score between 8 and 77, indicating a not settled risk level.",
-    "Weak security practices and known flaws add most to the score, with 1 known flaw in total, and 0 critical ones.",
-    "Assess current internal usage patterns to determine if affected features are active."
+    "Unsettled App carries a risk score ranging from 8 to 77, indicating a not settled risk level.",
+    "Weak security practices and 1 known flaw, plus 6 potentially affected, contribute to this score.",
+    "Determine the actual vulnerability status regarding the 6 unconfirmed flaws first."
    ],
    "why": {
-    "R1": "Conflicting reports make it unclear if 6 flaws affect this version or if any fixes are available.",
-    "R2": "A flaw in the netlib package regarding HTTP/2 handling could lead to request smuggling, which creates operational uncertainty."
+    "R1": "It is unclear if this version of the application is vulnerable to 6 flaws because information sources conflict regarding its status.",
+    "R2": "A flaw in the netlib package allows for request smuggling, which could let unauthorized parties bypass security controls when handling web traffic."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Assess current internal usage patterns to identify if features potentially affected by the 6 unconfirmed flaws are active."
+      "do": "Audit current configurations to determine if the 6 unconfirmed flaws are present or mitigated."
      }
     ],
     "60": [
      {
       "risk": "R2",
-      "do": "Contact project maintainers to request an update for the netlib dependency to resolve the request smuggling issue."
+      "do": "Monitor for a project release that includes the netlib fix."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Establish a regular monitoring schedule for third-party component updates."
+      "do": "Assess alternative applications if the project maintainers do not release updates for identified issues."
      }
     ]
    }
@@ -3403,37 +3519,37 @@
     ],
     "draft": {
      "summary": [
-      "Unsettled App carries a risk score between 8 and 77, indicating a not settled risk level.",
-      "Weak security practices and known flaws add most to the score, with 1 known flaw in total.",
-      "Monitor the project for updates to address the specific netlib flaw first."
+      "Unsettled App carries a risk score ranging from 8 to 77, indicating a not settled risk level.",
+      "Weak security practices and 1 known flaw, plus 6 potentially affected, contribute to this score.",
+      "Limit exposure to the netlib package by restricting external HTTP/2 traffic immediately."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "Conflicting reports make it unclear if 6 flaws affect this version or if any fixes are available."
+       "why": "It is unclear if this version of the application is vulnerable to 6 flaws because information sources conflict regarding its status."
       },
       {
        "id": "R2",
-       "why": "A flaw in the netlib package handling HTTP/2 requests could allow attackers to bypass security controls by smuggling unauthorized requests."
+       "why": "A flaw in the netlib package allows for request smuggling, which could let unauthorized parties bypass security controls when handling web traffic."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R2",
-        "do": "Request that the project maintainers update the netlib dependency to resolve the smuggling flaw."
+        "do": "Request that the project maintainers update the underlying netlib dependency to resolve the smuggling flaw."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Evaluate whether alternative software options exist should these unconfirmed flaws prove active."
+        "do": "Monitor official project announcements for clarification on whether the 6 unconfirmed flaws affect this specific version."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Verify that all project dependencies are monitored for future known issues."
+        "do": "Evaluate alternative applications if the project maintainers remain unresponsive to vulnerability reports."
        }
       ]
      }
@@ -3441,85 +3557,41 @@
    },
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
-    "problems": [
-     "unsupported: \"A flaw in the netlib package handling HTTP/2 requests could allow attackers to bypass security controls by smuggling unauthorized requests.\" (The findings describe the flaw as request smuggling in HTTP/2 handling but do not state that it enables bypassing security controls or that it could be used to smuggle unauthorized requests. The claim)"
-    ],
-    "draft": {
-     "summary": [
-      "Unsettled App carries a risk score between 8 and 77, indicating a not settled risk level.",
-      "Weak security practices and known flaws add most to the score, with 1 known flaw in total, and 0 critical ones.",
-      "Verify the impact of the 6 potentially unconfirmed flaws to determine if replacement software is required."
-     ],
-     "risks": [
-      {
-       "id": "R1",
-       "why": "Conflicting reports make it unclear if 6 flaws affect this version or if any fixes are available."
-      },
-      {
-       "id": "R2",
-       "why": "A flaw in the netlib package handling HTTP/2 requests could allow attackers to bypass security controls by smuggling unauthorized requests."
-      }
-     ],
-     "plan": {
-      "30": [
-       {
-        "risk": "R1",
-        "do": "Assess current internal usage patterns to identify if features affected by the 6 potential flaws are active."
-       }
-      ],
-      "60": [
-       {
-        "risk": "R2",
-        "do": "Contact project maintainers to request an update for the netlib dependency that addresses the request smuggling flaw."
-       }
-      ],
-      "90": [
-       {
-        "risk": "general",
-        "do": "Establish a regular monitoring schedule for third-party component updates."
-       }
-      ]
-     }
-    }
-   },
-   {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "Unsettled App carries a risk score between 8 and 77, indicating a not settled risk level.",
-      "Weak security practices and known flaws add most to the score, with 1 known flaw in total, and 0 critical ones.",
-      "Assess current internal usage patterns to determine if affected features are active."
+      "Unsettled App carries a risk score ranging from 8 to 77, indicating a not settled risk level.",
+      "Weak security practices and 1 known flaw, plus 6 potentially affected, contribute to this score.",
+      "Determine the actual vulnerability status regarding the 6 unconfirmed flaws first."
      ],
      "risks": [
       {
        "id": "R1",
-       "why": "Conflicting reports make it unclear if 6 flaws affect this version or if any fixes are available."
+       "why": "It is unclear if this version of the application is vulnerable to 6 flaws because information sources conflict regarding its status."
       },
       {
        "id": "R2",
-       "why": "A flaw in the netlib package regarding HTTP/2 handling could lead to request smuggling, which creates operational uncertainty."
+       "why": "A flaw in the netlib package allows for request smuggling, which could let unauthorized parties bypass security controls when handling web traffic."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Assess current internal usage patterns to identify if features potentially affected by the 6 unconfirmed flaws are active."
+        "do": "Audit current configurations to determine if the 6 unconfirmed flaws are present or mitigated."
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Contact project maintainers to request an update for the netlib dependency to resolve the request smuggling issue."
+        "do": "Monitor for a project release that includes the netlib fix."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Establish a regular monitoring schedule for third-party component updates."
+        "do": "Assess alternative applications if the project maintainers do not release updates for identified issues."
        }
       ]
      }
@@ -3546,66 +3618,156 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-20b",
-   "key": "c739b9cc8c56e461",
-   "written": "2026-12-28",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "ef79daaded39c50f",
+   "written": "2026-12-29",
    "summary": [
-    "Clean App currently has a risk score of 4, which is considered a Low risk level.",
-    "Weak security practices contribute most to this score, while there are zero known flaws identified.",
-    "Monitor for any future updates to the project documentation to ensure continued compliance."
+    "Clean App has a score of 4 and is categorized as a low risk.",
+    "Weak security practices contribute most to this score while there are currently zero known flaws and zero critical flaws.",
+    "Establish a schedule to monitor the project for any future security disclosures or changes in development practices."
    ],
    "why": {},
    "plan": {
     "30": [
      {
       "risk": "general",
-      "do": "Document current usage of this application to establish a baseline for future reviews."
+      "do": "Document the internal business use case for the forty packages installed within this project."
      }
     ],
     "60": [
      {
       "risk": "general",
-      "do": "Assess whether internal usage policies align with the standard practices expected of this type of software."
+      "do": "Verify that all internal configurations follow basic security hardening guidelines."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Check for any new releases or project activity that might change the existing risk profile."
+      "do": "Request a follow-up risk briefing to identify any newly discovered flaws."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-20b",
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "summary": [
-      "Clean App currently has a risk score of 4, which is considered a Low risk level.",
-      "Weak security practices contribute most to this score, while there are zero known flaws identified.",
-      "Monitor for any future updates to the project documentation to ensure continued compliance."
+      "Clean App has a score of 4 and is categorized as a low risk.",
+      "Weak security practices contribute most to this score while there are currently zero known flaws and zero critical flaws.",
+      "Establish a schedule to monitor the project for any future security disclosures or changes in development practices."
      ],
      "risks": [],
      "plan": {
       "30": [
        {
         "risk": "general",
-        "do": "Document current usage of this application to establish a baseline for future reviews."
+        "do": "Document the internal business use case for the forty packages installed within this project."
        }
       ],
       "60": [
        {
         "risk": "general",
-        "do": "Assess whether internal usage policies align with the standard practices expected of this type of software."
+        "do": "Verify that all internal configurations follow basic security hardening guidelines."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Check for any new releases or project activity that might change the existing risk profile."
+        "do": "Request a follow-up risk briefing to identify any newly discovered flaws."
+       }
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "name": "Missing Data App",
+  "facts": {
+   "project": "Missing Data App",
+   "risk_level": "not settled",
+   "packages_installed": null,
+   "known_flaws": null,
+   "critical": null,
+   "high": null,
+   "known_exploited": null,
+   "archived": false,
+   "risks": [],
+   "range": [
+    11,
+    76
+   ],
+   "note": "Flaws could not be checked in the latest scan. This is missing data, not a clean result.",
+   "adds_to_score": [
+    "weak security practices"
+   ]
+  },
+  "result": {
+   "by": "ai",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "da7393f987bc7f2e",
+   "written": "2026-12-29",
+   "summary": [
+    "Missing Data App has a score range of 11 to 76 and a risk level that is not settled.",
+    "Weak security practices contribute to this score, and missing data means flaws could not be checked in the latest scan.",
+    "Verify the status of the scanning tools to ensure a complete assessment can be performed."
+   ],
+   "why": {},
+   "plan": {
+    "30": [
+     {
+      "risk": "general",
+      "do": "Investigate why the latest scan failed to check for flaws."
+     }
+    ],
+    "60": [
+     {
+      "risk": "general",
+      "do": "Run a comprehensive manual security assessment to fill data gaps."
+     }
+    ],
+    "90": [
+     {
+      "risk": "general",
+      "do": "Establish a stable automated scanning process for future updates."
+     }
+    ]
+   }
+  },
+  "attempts": [
+   {
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
+    "problems": [],
+    "draft": {
+     "summary": [
+      "Missing Data App has a score range of 11 to 76 and a risk level that is not settled.",
+      "Weak security practices contribute to this score, and missing data means flaws could not be checked in the latest scan.",
+      "Verify the status of the scanning tools to ensure a complete assessment can be performed."
+     ],
+     "risks": [],
+     "plan": {
+      "30": [
+       {
+        "risk": "general",
+        "do": "Investigate why the latest scan failed to check for flaws."
+       }
+      ],
+      "60": [
+       {
+        "risk": "general",
+        "do": "Run a comprehensive manual security assessment to fill data gaps."
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Establish a stable automated scanning process for future updates."
        }
       ]
      }
