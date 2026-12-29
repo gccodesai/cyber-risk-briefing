@@ -12,42 +12,42 @@
  "parts": {
   "vulnerabilities": 0,
   "exploitation": 0,
-  "practices": 15.2,
+  "practices": 16.5,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T15:58Z",
+ "scanned": "2026-12-29T20:30Z",
  "errors": [],
  "info": {
   "full_name": "tensorflow/tensorflow",
-  "stars": 200445,
+  "stars": 200441,
   "archived": false,
-  "last_commit": "2026-12-29T13:54:11Z",
+  "last_commit": "2026-12-29T20:15:52Z",
   "days_since_commit": 0
  },
  "scorecard": {
   "date": "2026-12-29",
-  "score": 8.1,
+  "score": 8,
   "source": "published",
   "checks": {
-   "Code-Review": 9,
-   "Maintained": 10,
-   "Dependency-Update-Tool": 10,
    "Packaging": -1,
+   "Dependency-Update-Tool": 10,
+   "Code-Review": 8,
+   "Maintained": 10,
+   "Dangerous-Workflow": 10,
    "Token-Permissions": 9,
    "Security-Policy": 10,
-   "Dangerous-Workflow": 10,
-   "CII-Best-Practices": 5,
    "License": 10,
-   "Signed-Releases": -1,
+   "CII-Best-Practices": 5,
    "Binary-Artifacts": 8,
-   "Branch-Protection": -1,
+   "Signed-Releases": -1,
    "SAST": 10,
-   "CI-Tests": 10,
    "Fuzzing": 10,
+   "Branch-Protection": -1,
+   "CI-Tests": 10,
    "Pinned-Dependencies": 1,
    "Contributors": 10,
    "Vulnerabilities": 0
@@ -62,12 +62,12 @@
  "source": null,
  "views": {
   "repo": {
-   "score": 9,
+   "score": 10,
    "band": "Low",
    "parts": {
     "vulnerabilities": 17,
     "exploitation": 1.6,
-    "practices": 15.2,
+    "practices": 16.5,
     "maintenance": 0
    },
    "confidence": "Medium",
@@ -156,7 +156,7 @@
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 15.2,
+    "practices": 16.5,
     "maintenance": 0
    },
    "confidence": "High",

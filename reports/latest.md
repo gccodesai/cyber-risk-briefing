@@ -1,6 +1,6 @@
 # Latest scan
 
-Scanned 2026-12-29T15:58Z · KEV catalog 2026.12.28
+Scanned 2026-12-29T20:30Z · KEV catalog 2026.12.29
 
 - **Data gate:** 20 of 20 projects reach Medium confidence or better (needs 15): **pass**
 - **Weight sensitivity:** at least 5 of the top 5 stay when any weight moves by 10 points (needs 4): **pass**
@@ -11,14 +11,14 @@ Scanned 2026-12-29T15:58Z · KEV catalog 2026.12.28
 |---|---|---|---|---|---|---|---|---|---|
 | Chroma | 57 | High | High | 100 | 26 | 52 | 25 | 1.5.9 | 4 open in the project itself |
 | n8n | 57 | High | High | 100 | 50 | 33 | 0 | 2.50.21 |  |
-| Open WebUI | 51 | High | High | 100 | 29 | 35 | 0 | 0.14.3 | practices: own scan |
+| Open WebUI | 54 | High | High | 100 | 29 | 53 | 0 | 0.14.3 | practices: own scan |
 | AutoGen | 50 | High | High | 3 | 0 | 40 | 100 | 0.7.5 | archived |
 | Milvus | 50 | High | High | 100 | 8 | 62 | 0 | v3.0.8 |  |
 | Ollama | 9–50 | Unknown | High | 0 | 0 | 47 | 0 | v0.40.26 | practices: own scan, 9 unconfirmed flaws, so a range |
 | Qdrant | 20 | Low | High | 26 | 0 | 57 | 0 | v1.21.0 | practices: own scan |
-| Langfuse | 18 | Low | High | 35 | 8 | 15 | 0 | v4.106.0 | practices: own scan |
+| Langfuse | 18 | Low | High | 35 | 8 | 15 | 0 | v4.107.0 | practices: own scan |
+| PyTorch | 15 | Low | High | 0 | 0 | 75 | 0 | 2.16.0 | practices: own scan |
 | ComfyUI | 12 | Low | High | 3 | 0 | 54 | 0 | v0.50.0 | practices: own scan |
-| PyTorch | 12 | Low | High | 0 | 0 | 58 | 0 | 2.16.0 | practices: own scan |
 | MLflow | 11 | Low | High | 3 | 0 | 51 | 0 | 3.19.0 |  |
 | Gradio | 10 | Low | High | 3 | 0 | 46 | 0 | 6.34.0 |  |
 | LiteLLM | 10 | Low | High | 0 | 0 | 49 | 0 | 1.115.1 |  |
@@ -28,7 +28,7 @@ Scanned 2026-12-29T15:58Z · KEV catalog 2026.12.28
 | LlamaIndex | 8 | Low | High | 3 | 0 | 35 | 0 | 0.14.26 | practices: own scan |
 | Transformers | 8 | Low | High | 0 | 0 | 42 | 0 | 5.27.1 |  |
 | Streamlit | 7 | Low | High | 3 | 0 | 28 | 0 | 1.69.0 |  |
-| TensorFlow | 3 | Low | High | 0 | 0 | 15 | 0 | 2.22.1 |  |
+| TensorFlow | 3 | Low | High | 0 | 0 | 16 | 0 | 2.22.1 |  |
 
 ## Flaws left out of the score
 
@@ -54,26 +54,26 @@ Vulnerabilities are critical/high/medium/low.
 
 | Project | Repo: exact versions | Repo: vulns | Repo score | Release: deps | Release: vulns | Release score |
 |---|---|---|---|---|---|---|
-| Chroma | 3057/3234 | 31/178/207/40 | 78 | 84 | 3/4/1/0 | 57 |
-| n8n | 3755/4255 | 2/58/44/10 | 56 | 1843 | 4/59/49/5 | 57 |
-| Open WebUI | 1756/1756 | 11/67/72/32 | 75 | 243 | 3/13/6/0 | 51 |
+| Chroma | 3057/3234 | 31/178/208/43 | 78 | 84 | 3/4/1/0 | 57 |
+| n8n | 3755/4255 | 2/58/45/13 | 56 | 1843 | 4/59/50/8 | 57 |
+| Open WebUI | 1756/1756 | 11/67/73/35 | 76 | 243 | 3/13/6/0 | 54 |
 | AutoGen | 1677/1677 | 4/91/63/18 | 79 | 11 | 0/0/1/0 | 50 |
 | Milvus | 403/422 | 0/5/12/3 | 48 | 290 | 1/6/9/0 | 50 |
-| Ollama | 958/958 | 11/68/56/16 | 75 | 84 | 0/0/0/0 | ? |
+| Ollama | 958/958 | 11/68/57/19 | 75 | 84 | 0/0/0/0 | ? |
 | Qdrant | 998/1060 | 0/3/19/27 | 49 | 891 | 0/2/2/0 | 20 |
-| Langfuse | 2758/2976 | 0/6/15/0 | 42 | 1491 | 0/2/5/0 | 18 |
+| Langfuse | 2758/2976 | 0/6/15/0 | 42 | 1489 | 0/2/5/0 | 18 |
+| PyTorch | 217/257 | 0/2/5/2 | 29 | 29 | 0/0/0/0 | 15 |
 | ComfyUI | 6/41 | 0/0/0/0 | ? | 107 | 0/0/1/0 | 12 |
-| PyTorch | 217/257 | 0/2/5/2 | 26 | 29 | 0/0/0/0 | 12 |
-| MLflow | 5328/5551 | 51/353/298/90 | 75 | 86 | 0/0/1/0 | 11 |
-| Gradio | 1668/1852 | 14/131/102/45 | 75 | 52 | 0/0/1/0 | 10 |
+| MLflow | 5328/5551 | 51/354/303/93 | 75 | 86 | 0/0/1/0 | 11 |
+| Gradio | 1668/1852 | 14/131/103/48 | 75 | 52 | 0/0/1/0 | 10 |
 | LiteLLM | 2385/2482 | 8/45/73/32 | 60 | 61 | 0/0/0/0 | 10 |
-| vLLM | 1345/1449 | 1/13/13/28 | 48 | 200 | 0/0/2/1 | 10 |
+| vLLM | 1345/1449 | 1/13/14/28 | 48 | 200 | 0/0/2/1 | 10 |
 | LangChain | 498/498 | 3/6/3/0 | 52 | 39 | 0/0/0/0 | 9 |
 | CrewAI | 543/653 | 10/36/28/25 | 58 | 64 | 0/0/0/0 | 8 |
 | LlamaIndex | 3035/3083 | 39/302/254/59 | 75 | 71 | 0/0/1/0 | 8 |
 | Transformers | 2/37 | 0/0/1/0 | ? | 33 | 0/0/0/0 | 8 |
-| Streamlit | 1701/1878 | 0/0/2/1 | 8 | 34 | 0/0/1/0 | 7 |
-| TensorFlow | 99/169 | 0/1/2/1 | 9 | 31 | 0/0/0/0 | 3 |
+| Streamlit | 1689/1865 | 0/0/2/1 | 8 | 34 | 0/0/1/0 | 7 |
+| TensorFlow | 99/169 | 0/1/2/1 | 10 | 31 | 0/0/0/0 | 3 |
 
 ## Weight sensitivity
 
@@ -83,9 +83,9 @@ Top 5: Chroma, n8n, Open WebUI, AutoGen, Milvus
 |---|---|---|---|
 | vulnerabilities | +10 | 5 | none |
 | vulnerabilities | -10 | 5 | Milvus, Open WebUI |
-| exploitation | +10 | 5 | Milvus, Open WebUI |
+| exploitation | +10 | 5 | Milvus |
 | exploitation | -10 | 5 | none |
-| practices | +10 | 5 | Open WebUI, Qdrant |
+| practices | +10 | 5 | Qdrant |
 | practices | -10 | 5 | Milvus |
 | maintenance | +10 | 5 | Milvus, Open WebUI |
 | maintenance | -10 | 5 | none |

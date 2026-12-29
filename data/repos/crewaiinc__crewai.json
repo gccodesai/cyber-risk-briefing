@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T15:58Z",
+ "scanned": "2026-12-29T20:30Z",
  "errors": [],
  "info": {
   "full_name": "crewAIInc/crewAI",
-  "stars": 62381,
+  "stars": 62385,
   "archived": false,
   "last_commit": "2026-12-27T21:56:12Z",
   "days_since_commit": 1
@@ -415,25 +415,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112894",
-     "ids": [
-      "BIT-pillow-2026-112894",
-      "CVE-2026-112894",
-      "GHSA-jg86-v3jv-hrpm"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-jg86-v3jv-hrpm",
-     "kev": null,
-     "epss": 0.00594
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-112895",
      "ids": [
       "BIT-pillow-2026-112895",
@@ -448,6 +429,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-p4wg-p73j-c528",
+     "kev": null,
+     "epss": 0.00594
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-112894",
+     "ids": [
+      "BIT-pillow-2026-112894",
+      "CVE-2026-112894",
+      "GHSA-jg86-v3jv-hrpm"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jg86-v3jv-hrpm",
      "kev": null,
      "epss": 0.00594
     },
@@ -549,25 +549,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112406",
-     "ids": [
-      "BIT-pillow-2026-112406",
-      "CVE-2026-112406",
-      "GHSA-f2g6-542v-9j58"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f2g6-542v-9j58",
-     "kev": null,
-     "epss": 0.00573
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-112399",
      "ids": [
       "BIT-pillow-2026-112399",
@@ -582,6 +563,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5xm2-6676-qcp9",
+     "kev": null,
+     "epss": 0.00573
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-112406",
+     "ids": [
+      "BIT-pillow-2026-112406",
+      "CVE-2026-112406",
+      "GHSA-f2g6-542v-9j58"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f2g6-542v-9j58",
      "kev": null,
      "epss": 0.00573
     },
@@ -642,26 +642,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112397",
-     "ids": [
-      "BIT-pillow-2026-112397",
-      "CVE-2026-112397",
-      "GHSA-58r4-6rv3-gfh8",
-      "PYSEC-2026-4329"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8",
-     "kev": null,
-     "epss": 0.00532
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-112901",
      "ids": [
       "BIT-pillow-2026-112901",
@@ -697,6 +677,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-cp9v-662q-vvx9",
+     "kev": null,
+     "epss": 0.00532
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-112397",
+     "ids": [
+      "BIT-pillow-2026-112397",
+      "CVE-2026-112397",
+      "GHSA-58r4-6rv3-gfh8",
+      "PYSEC-2026-4329"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8",
      "kev": null,
      "epss": 0.00532
     },
@@ -1088,6 +1088,25 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-96638",
+     "ids": [
+      "BIT-pillow-2026-96638",
+      "CVE-2026-96638",
+      "GHSA-24rc-8hj2-v98c"
+     ],
+     "severity": "medium",
+     "summary": "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode",
+     "packages": [
+      "pillow@12.3.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-24rc-8hj2-v98c",
+     "kev": null,
+     "epss": 0.00364
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-96641",
      "ids": [
       "BIT-pillow-2026-96641",
@@ -1103,25 +1122,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4rm8-3hmm-39fg",
-     "kev": null,
-     "epss": 0.00364
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-96638",
-     "ids": [
-      "BIT-pillow-2026-96638",
-      "CVE-2026-96638",
-      "GHSA-24rc-8hj2-v98c"
-     ],
-     "severity": "medium",
-     "summary": "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode",
-     "packages": [
-      "pillow@12.3.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-24rc-8hj2-v98c",
      "kev": null,
      "epss": 0.00364
     },
@@ -1182,19 +1182,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144387",
+     "id": "CVE-2026-144336",
      "ids": [
-      "CVE-2026-144387",
-      "GHSA-j77v-qg7h-37qr"
+      "CVE-2026-144336",
+      "GHSA-qg3h-xpfc-449f"
      ],
      "severity": "low",
-     "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
      "packages": [
       "filelock@3.29.1"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
+     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
      "kev": null,
      "epss": 0.00277
     },
@@ -1218,24 +1218,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144336",
-     "ids": [
-      "CVE-2026-144336",
-      "GHSA-qg3h-xpfc-449f"
-     ],
-     "severity": "low",
-     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
-     "packages": [
-      "filelock@3.29.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144338",
      "ids": [
       "CVE-2026-144338",
@@ -1254,21 +1236,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144383",
+     "id": "CVE-2026-144387",
      "ids": [
-      "CVE-2026-144383",
-      "GHSA-8gxc-gmm5-cjc4"
+      "CVE-2026-144387",
+      "GHSA-j77v-qg7h-37qr"
      ],
      "severity": "low",
-     "summary": "filelock: Failed async release can unlock under a later holder",
+     "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
      "packages": [
       "filelock@3.29.1"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
+     "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
      "kev": null,
-     "epss": 0.0027
+     "epss": 0.00277
     },
     {
      "status": "affected",
@@ -1285,6 +1267,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144383",
+     "ids": [
+      "CVE-2026-144383",
+      "GHSA-8gxc-gmm5-cjc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Failed async release can unlock under a later holder",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
      "kev": null,
      "epss": 0.0027
     },
@@ -1725,24 +1725,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144385",
-     "ids": [
-      "CVE-2026-144385",
-      "GHSA-vggp-mrgc-7g8j"
-     ],
-     "severity": "low",
-     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
-     "packages": [
-      "filelock@3.29.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
-     "kev": null,
-     "epss": 0.00204
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144352",
      "ids": [
       "CVE-2026-144352",
@@ -1756,6 +1738,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144385",
+     "ids": [
+      "CVE-2026-144385",
+      "GHSA-vggp-mrgc-7g8j"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+     "packages": [
+      "filelock@3.29.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
      "kev": null,
      "epss": 0.00204
     },

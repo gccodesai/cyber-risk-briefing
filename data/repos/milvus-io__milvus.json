@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T15:58Z",
+ "scanned": "2026-12-29T20:30Z",
  "errors": [],
  "info": {
   "full_name": "milvus-io/milvus",
-  "stars": 46970,
+  "stars": 46969,
   "archived": false,
-  "last_commit": "2026-12-29T13:24:23Z",
+  "last_commit": "2026-12-29T18:46:23Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -110,25 +110,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-97044",
-     "ids": [
-      "BIT-golang-2026-97044",
-      "CVE-2026-97044",
-      "GO-2026-7051"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU consumption in IDNA processing in net/http",
-     "packages": [
-      "golang.org/x/net@v0.58.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7051",
-     "kev": null,
-     "epss": 0.01254
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-97047",
      "ids": [
       "BIT-golang-2026-97047",
@@ -143,6 +124,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7052",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97044",
+     "ids": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044",
+      "GO-2026-7051"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7051",
      "kev": null,
      "epss": 0.01254
     },
@@ -475,6 +475,7 @@
      ],
      "severity": "critical",
      "summary": "Milvus: Unauthenticated Access to Restful API on Metrics Port (9091) Leads to Critical System Compromise",
+     "about": "An unauthenticated remote attacker with network access to port 9091 can: 1. Exfiltrate secrets and credentials \u2014 MinIO keys, etcd credentials, user password hashes, and all internal configuration values. 2. Manipulate all data \u2014 Create, modify, and delete collections, insert or remove data, bypassing all application-level access controls. 3. Manage user accounts \u2014 Create administrative users, reset passwords, and escalate privileges. 4. Cause denial of service \u2014 Shut down proxy services, drop databases, or corrupt metadata. 5. Write arbitrary files \u2014 Potentially achieve remote code execution by writing malicious files to the filesystem via access log configuration manipulation. Milvus exposes TCP port 9091 by default with two critical authentication bypass vulnerabilities: 1. The /expr debug endpoint uses a weak, predictable default authentication token derived from etcd.rootPath...",
      "packages": [
       "github.com/milvus-io/milvus@v3.0.8"
      ],
@@ -494,6 +495,7 @@
      ],
      "severity": null,
      "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "about": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
      "packages": [
       "golang.org/x/net@v0.60.0"
      ],
@@ -513,6 +515,7 @@
      ],
      "severity": null,
      "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "about": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
      "packages": [
       "golang.org/x/net@v0.60.0"
      ],
@@ -533,6 +536,7 @@
      ],
      "severity": "critical",
      "summary": "Milvus Proxy has a Critical Authentication Bypass Vulnerability",
+     "about": "What kind of vulnerability is it? Who is impacted? An unauthenticated attacker can exploit this vulnerability to bypass all authentication mechanisms in the Milvus Proxy component, gaining full administrative access to the Milvus cluster. This grants the attacker the ability to read, modify, or delete data, and to perform privileged administrative operations such as database or collection management. All users running affected Milvus versions are strongly advised to upgrade immediately. Has the problem been patched? What versions should users upgrade to? This issue has been fixed in the following versions: \u2022 Milvus 2.4.24 \u2022 Milvus 2.5.21 \u2022 Milvus 2.6.5 Users should upgrade to these patched versions or later to mitigate the vulnerability. Is there a way for users to fix or remediate the vulnerability without upgrading? If immediate upgrade is not possible, a temporary mitigation can be...",
      "packages": [
       "github.com/milvus-io/milvus@v3.0.8"
      ],
@@ -552,6 +556,7 @@
      ],
      "severity": "high",
      "summary": "iskorotkov/avro: CPU Exhaustion in Decoder",
+     "about": "The Avro array and map decoders looped over an attacker-controlled block-count value without checking the underlying reader's error state inside the loop body. Reader.ReadBlockHeader returns the count as a Go int , which is 64-bit on amd64 / arm64 targets \u2014 so a producer can declare a block of up to math.MaxInt64 (~9.2 \u00d7 10\u00b9\u2078) elements followed by EOF (or any truncated payload), and the decoder will attempt that many no-op iterations before propagating the error. The realistic ceiling is \"indefinite until the worker is killed externally\" \u2014 a single hostile payload pins a CPU core until the process is OOM-killed, deadline-cancelled, or terminated. Remote, unauthenticated denial-of-service. The fix exits the loop on the first inner-decode error. It does not bound the loop length itself; for full coverage on untrusted inputs, also configure Config.MaxSliceAllocSize and...",
      "packages": [
       "github.com/hamba/avro/v2@v2.29.0"
      ],
@@ -571,6 +576,7 @@
      ],
      "severity": "high",
      "summary": "Go JOSE: DoS when parsing JWKs that contain RSA keys",
+     "about": "Denial of service vulnerability. Any application that uses go-jose to parse JWKs from untrusted sources is affected and should patch immediately. A crafted RSA key inside a JWK can cause operations that parse JWKs to consume excess CPU. go-jose does not check for bounds on RSA modulus and primes before validating them. Values are passed directly to crypto/rsa.PrivateKey.Validate() . On Go 1.24+, this takes cubic time complexity with respect to the RSA modulus and primes. This allows an attacker to supply a crafted JWK to consume excessive CPU. No special configuration of go-jose is required to reproduce this vulnerability. Reported by Yuval Saggie and Mor Weinberger (powered by Echo Frontier)",
      "packages": [
       "github.com/go-jose/go-jose/v4@v4.1.4"
      ],
@@ -590,6 +596,7 @@
      ],
      "severity": "high",
      "summary": "compress zstd: Panic on two-block frames",
+     "about": "This is a panic that callers cannot guard against with error handling. This should be a DOS for most users. A crafted ~27 KB two-block zstd frame makes DecodeAll and the streaming decoder panic with an out-of-range slice index instead of returning a decode error. The same bytes decode fine with the reference zstd. Any program that decompresses untrusted zstd input can be crashed by it. Reproduced on v1.20.0 and v1.20.1. Released in The panic is in the FSE decoder that huff0.ReadTable uses to read a block's Huffman-weight table. Three conditions have to hold at once, and the crafted frame arranges all three. 1. A count that doesn't fit is accepted. readNCount permits a tableLog up to 15 ( tablelogAbsoluteMax , checked at fse/decompress.go:54 ), so a symbol's normalized count can reach 32768 (2^15). The count is stored in an int16 at fse/decompress.go:126 , where 32768 wraps to \u221232768....",
      "packages": [
       "github.com/klauspost/compress@v1.18.7"
      ],
@@ -609,6 +616,7 @@
      ],
      "severity": "high",
      "summary": "iskorotkov/avro: Integer Overflow in Decoder",
+     "about": "Several Avro decoder paths read attacker-controlled 64-bit values from the wire format and either narrowed them to platform-sized int before bounds-checking, or summed them with overflow-prone signed- int arithmetic. On 32-bit targets ( GOARCH=386 , arm , mips , wasm , etc.), the truncation paths can silently bypass byte-slice limits, select the wrong union branch, or hit the OCF negative- make panic via wrap. Three sub-issues are not 32-bit-specific: cumulative-size arithmetic overflow in arrayDecoder.Decode / mapDecoder.Decode / mapDecoderUnmarshaler.Decode (wraps at math.MaxInt64 on amd64 / arm64 and bypasses MaxSliceAllocSize / MaxMapAllocSize ), math.MinInt negation in block-header handling, and make([]byte, size) with a negative size in OCF block reads \u2014 all three panic or bypass caps on any platform, giving an attacker a denial-of-service primitive there. Exploitation requires...",
      "packages": [
       "github.com/hamba/avro/v2@v2.29.0"
      ],
@@ -628,6 +636,7 @@
      ],
      "severity": "medium",
      "summary": "opentelemetry-go: AttributeValueLengthLimit is fully bypassed by attribute values composed of valid U+FFFD runes",
+     "about": "Applications that enable AttributeValueLengthLimit (or WithAttributeValueLengthLimit for logs) to bound attribute memory do not get that bound for values containing valid U+FFFD runes. Span and log-record attribute values are routinely derived from untrusted input (HTTP headers, request bodies, database fields), so an attacker can inflate per-span memory retention linearly, defeating the memory protection the operator explicitly enabled and accumulating increased memory usage over the span/log pipeline. Confidentiality and integrity are not affected. The AttributeValueLengthLimit span/log-record limit can be bypassed entirely with attribute values that consist of valid U+FFFD (REPLACEMENT CHARACTER) runes. The counting-based truncation introduced by the fix for GHSA-p9f8-wvj8-2fg8 (commit e016a78c9 , first released in v1.33.0) has an \"optimistic\" fast path that skips every U+FFFD...",
      "packages": [
       "go.opentelemetry.io/otel/sdk@v1.45.0",
       "go.opentelemetry.io/otel/trace@v1.45.0"
@@ -648,6 +657,7 @@
      ],
      "severity": "high",
      "summary": "golang.org/x/net/html has quadratic complexity when coalescing text nodes",
+     "about": "When coalescing adjacent text nodes in addText and fosterParent, appending to an existing TextNode's Data via string concatenation (n.Data += text) reallocated and copied the accumulated string on every token. Inputs containing many short text runs separated by ignored end tags (such as \"a \") caused O(n^2) allocations and byte copies. Accumulate coalesced text in per-node byte slices during parsing and materialize Data strings once at the end of parse.",
      "packages": [
       "golang.org/x/net@v0.60.0"
      ],
@@ -667,6 +677,7 @@
      ],
      "severity": "medium",
      "summary": "OpenTelemetry-Go: Eager W3C baggage-property materialization causes bounded memory-allocation amplification",
+     "about": "OpenTelemetry Go eagerly materializes W3C baggage metadata into property objects during parsing. Slice growth, serialization, and copying into the internal representation cause bounded but disproportionate memory-allocation amplification for a valid, densely populated header. In v1.46.0 and v1.47.0-rc.1, the 8,192-byte raw-input limit is checked before member parsing; this is not unlimited allocation or a bypass of that limit. A valid 8,191-byte value containing one member and 4,094 properties causes approximately 778 KB of cumulative allocation per parse. A corrected measurement with forced garbage collection before and after parsing retains approximately 164 KB per result while it remains live. These are different metrics: approximately 95 times the input in allocation traffic versus approximately 20 times in incremental live heap in the measured environment. The relevant security...",
      "packages": [
       "go.opentelemetry.io/otel@v1.45.0"
      ],
@@ -685,6 +696,7 @@
      ],
      "severity": "critical",
      "summary": "grpc-gateway: HTTP method override can bypass upstream method-based access controls",
+     "about": "grpc-gateway v2.28.0 is vulnerable to Incorrect Access Control. The application processes the X-HTTP-Method-Override header in ServeMux.ServeHTTP without restricting allowed methods. When a POST request with Content-Type application/x-www-form-urlencoded includes this header, the request method is rewritten to an arbitrary attacker-supplied value before routing. This allows bypassing method-based access controls enforced by upstream proxies or WAFs.",
      "packages": [
       "github.com/grpc-ecosystem/grpc-gateway@v1.16.0"
      ],
@@ -704,6 +716,7 @@
      ],
      "severity": "medium",
      "summary": "Go JOSE: Panics in JSON parsing",
+     "about": "Denial of service vulnerability. Any application that parses untrusted JSON via go-jose is exposed. Parsing deeply nested JSON structures can hit Go's stack limit, causing the application to crash. Note: this advisory is the same as Reject large inputs before parsing them. Thanks to Dohyun Kim (@azza999), Joshua Rogers of AISLE Research, and Sueun Cho for alerting us to the need to patch this.",
      "packages": [
       "github.com/go-jose/go-jose/v4@v4.1.4"
      ],
@@ -723,6 +736,7 @@
      ],
      "severity": "medium",
      "summary": "Go JOSE: Panic during CBC-HMAC processing",
+     "about": "Denial of service vulnerability. Any application which decrypts untrusted ciphertexts with the indicated algorithms is affected. Decrypting a ciphertext with \"A128CBC-HS256\", \"A192CBC-HS384\", or \"A256CBC-HS512\" can result in a panic on untrusted input. Note this advisory is the same as Insufficient validation of parameters can lead to attempting to index into an empty buffer. See If the application does not require the CBC-HMAC modes for content encryption, and is using github.com/go-jose/go-jose/v4, do not include them in the list of ContentEncryption algorithms passed to ParseEncrypted / ParseEncryptedJSON / ParseEncryptedCompact. Thanks to Joshua Rogers of AISLE Research for reporting this problem.",
      "packages": [
       "github.com/go-jose/go-jose/v4@v4.1.4"
      ],
@@ -741,6 +755,7 @@
      ],
      "severity": null,
      "summary": "Check all ancestor namespace transitions when rendering raw text in html in golang.org/x/net",
+     "about": "In childTextNodesAreLiteral, walking up the tree previously stopped at the nearest foreign ancestor once an HTML integration point was found. However, that integration point may itself be a descendant of an element that was foster-parented into a foreign namespace (such as or fostered under ), causing a parser to resolve the subtree in a different foreign namespace upon re-parsing the rendered output. Continue walking the full ancestor chain and verify that every transition from a non-empty namespace occurs at an HTML integration point before emitting literal text.",
      "packages": [
       "golang.org/x/net@v0.60.0"
      ],
@@ -759,6 +774,7 @@
      ],
      "severity": "high",
      "summary": "iskorotkov/avro: Denial-of-Service Vulnerability in Decoder",
+     "about": "The Avro map decoder accepted attacker-controlled block-element counts from the wire format and grew the destination map without enforcing an upper bound. The slice decoder already had Config.MaxSliceAllocSize for the equivalent attack against arrays; the map decoder had no analogous limit, so a producer could declare an arbitrarily large map (in one block, or chunked across many sub-limit blocks) and exhaust process memory until the OOM killer fired. The fix introduces Config.MaxMapAllocSize with cumulative enforcement across block boundaries. The new limit is opt-in : the field defaults to zero, which preserves the previous unbounded behavior for backward compatibility. Upgrading to v2.33.0 alone does not mitigate the issue \u2014 consumers of untrusted Avro data must explicitly set MaxMapAllocSize on their avro.Config . Avro maps are encoded as a sequence of blocks; each block declares a...",
      "packages": [
       "github.com/hamba/avro/v2@v2.29.0"
      ],
@@ -776,6 +792,7 @@
      ],
      "severity": null,
      "summary": "The golang.org/x/crypto/openpgp package is unmaintained, unsafe by design, and has known security issues",
+     "about": "The golang.org/x/crypto/openpgp package is unsafe by design, has numerous known security issues, is not maintained, and should not be used. If you are required to interoperate with OpenPGP systems and need a maintained package, consider github.com/ProtonMail/go-crypto/openpgp which is a maintained fork that aims to be a drop-in replacement for this package.",
      "packages": [
       "golang.org/x/crypto@v0.57.0"
      ],
@@ -794,6 +811,7 @@
      ],
      "severity": null,
      "summary": "Panics in JSON parsing and CBC-HMAC processing in github.com/go-jose/go-jose",
+     "about": "Parsing deeply nested JSON structures can exceed Go's stack limit, and decrypting a ciphertext with A128CBC-HS256, A192CBC-HS384, or A256CBC-HS512 can panic on untrusted input.",
      "packages": [
       "github.com/go-jose/go-jose/v4@v4.1.4"
      ],

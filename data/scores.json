@@ -1,6 +1,6 @@
 {
- "scanned": "2026-12-29T15:58Z",
- "kev_version": "2026.12.28",
+ "scanned": "2026-12-29T20:30Z",
+ "kev_version": "2026.12.29",
  "weights": {
   "vulnerabilities": 35,
   "exploitation": 30,
@@ -57,16 +57,16 @@
    "repo": "open-webui/open-webui",
    "group": "Interfaces and workflow",
    "basis": "release",
-   "score": 51,
+   "score": 54,
    "range": [
-    51,
-    51
+    54,
+    54
    ],
    "band": "High",
    "parts": {
     "vulnerabilities": 100,
     "exploitation": 29.4,
-    "practices": 35.2,
+    "practices": 52.9,
     "maintenance": 0
    },
    "confidence": "High",
@@ -185,6 +185,28 @@
    "unconfirmed": 0
   },
   {
+   "name": "PyTorch",
+   "repo": "pytorch/pytorch",
+   "group": "Model building and serving",
+   "basis": "release",
+   "score": 15,
+   "range": [
+    15,
+    15
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": 75.0,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0,
+   "unconfirmed": 0
+  },
+  {
    "name": "ComfyUI",
    "repo": "Comfy-Org/ComfyUI",
    "group": "Interfaces and workflow",
@@ -199,28 +221,6 @@
     "vulnerabilities": 3,
     "exploitation": 0.2,
     "practices": 54.5,
-    "maintenance": 0
-   },
-   "confidence": "High",
-   "confidence_points": 100,
-   "exact_share": 1.0,
-   "unconfirmed": 0
-  },
-  {
-   "name": "PyTorch",
-   "repo": "pytorch/pytorch",
-   "group": "Model building and serving",
-   "basis": "release",
-   "score": 12,
-   "range": [
-    12,
-    12
-   ],
-   "band": "Low",
-   "parts": {
-    "vulnerabilities": 0,
-    "exploitation": 0,
-    "practices": 57.7,
     "maintenance": 0
    },
    "confidence": "High",
@@ -440,7 +440,7 @@
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 15.2,
+    "practices": 16.5,
     "maintenance": 0
    },
    "confidence": "High",
@@ -478,8 +478,7 @@
     "change": 10,
     "kept": 5,
     "band_changes": [
-     "Milvus",
-     "Open WebUI"
+     "Milvus"
     ]
    },
    {
@@ -493,7 +492,6 @@
     "change": 10,
     "kept": 5,
     "band_changes": [
-     "Open WebUI",
      "Qdrant"
     ]
    },

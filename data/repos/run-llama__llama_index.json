@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T15:58Z",
+ "scanned": "2026-12-29T20:30Z",
  "errors": [],
  "info": {
   "full_name": "run-llama/llama_index",
-  "stars": 53425,
+  "stars": 53419,
   "archived": false,
   "last_commit": "2026-12-21T21:42:52Z",
   "days_since_commit": 7
@@ -1625,27 +1625,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2025-66471",
-     "ids": [
-      "CVE-2025-66471",
-      "GHSA-2xpw-w6gg-jr37",
-      "PYSEC-2026-1994"
-     ],
-     "severity": "high",
-     "summary": "urllib3 streaming API improperly handles highly compressed data",
-     "packages": [
-      "urllib3@1.26.20",
-      "urllib3@2.2.2",
-      "urllib3@2.3.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-2xpw-w6gg-jr37",
-     "kev": null,
-     "epss": 0.00731
-    },
-    {
-     "status": "affected",
      "id": "CVE-2025-66418",
      "ids": [
       "CVE-2025-66418",
@@ -1662,6 +1641,27 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-gm62-xv2j-4w53",
+     "kev": null,
+     "epss": 0.00731
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2025-66471",
+     "ids": [
+      "CVE-2025-66471",
+      "GHSA-2xpw-w6gg-jr37",
+      "PYSEC-2026-1994"
+     ],
+     "severity": "high",
+     "summary": "urllib3 streaming API improperly handles highly compressed data",
+     "packages": [
+      "urllib3@1.26.20",
+      "urllib3@2.2.2",
+      "urllib3@2.3.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2xpw-w6gg-jr37",
      "kev": null,
      "epss": 0.00731
     },
@@ -1756,6 +1756,29 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-128131",
+     "ids": [
+      "CVE-2026-128131",
+      "GHSA-h4cc-hm5h-fmm9",
+      "PYSEC-2026-4399"
+     ],
+     "severity": "high",
+     "summary": "AIOHTTP: Concatenated compressed streams cause excessive CPU use",
+     "packages": [
+      "aiohttp@3.10.5",
+      "aiohttp@3.11.11",
+      "aiohttp@3.13.4",
+      "aiohttp@3.13.5",
+      "aiohttp@3.14.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h4cc-hm5h-fmm9",
+     "kev": null,
+     "epss": 0.00704
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-128126",
      "ids": [
       "CVE-2026-128126",
@@ -1797,29 +1820,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-pw86-h8fm-j323",
-     "kev": null,
-     "epss": 0.00704
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-128131",
-     "ids": [
-      "CVE-2026-128131",
-      "GHSA-h4cc-hm5h-fmm9",
-      "PYSEC-2026-4399"
-     ],
-     "severity": "high",
-     "summary": "AIOHTTP: Concatenated compressed streams cause excessive CPU use",
-     "packages": [
-      "aiohttp@3.10.5",
-      "aiohttp@3.11.11",
-      "aiohttp@3.13.4",
-      "aiohttp@3.13.5",
-      "aiohttp@3.14.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-h4cc-hm5h-fmm9",
      "kev": null,
      "epss": 0.00704
     },
@@ -2696,14 +2696,15 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112894",
+     "id": "CVE-2026-112402",
      "ids": [
-      "BIT-pillow-2026-112894",
-      "CVE-2026-112894",
-      "GHSA-jg86-v3jv-hrpm"
+      "BIT-pillow-2026-112402",
+      "CVE-2026-112402",
+      "GHSA-7mwm-ghpf-9vrm",
+      "PYSEC-2026-4331"
      ],
      "severity": "high",
-     "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
+     "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform",
      "packages": [
       "pillow@10.4.0",
       "pillow@11.1.0",
@@ -2713,7 +2714,7 @@
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-jg86-v3jv-hrpm",
+     "url": "https://osv.dev/vulnerability/GHSA-7mwm-ghpf-9vrm",
      "kev": null,
      "epss": 0.00594
     },
@@ -2765,15 +2766,14 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112402",
+     "id": "CVE-2026-112894",
      "ids": [
-      "BIT-pillow-2026-112402",
-      "CVE-2026-112402",
-      "GHSA-7mwm-ghpf-9vrm",
-      "PYSEC-2026-4331"
+      "BIT-pillow-2026-112894",
+      "CVE-2026-112894",
+      "GHSA-jg86-v3jv-hrpm"
      ],
      "severity": "high",
-     "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform",
+     "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
      "packages": [
       "pillow@10.4.0",
       "pillow@11.1.0",
@@ -2783,7 +2783,7 @@
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-7mwm-ghpf-9vrm",
+     "url": "https://osv.dev/vulnerability/GHSA-jg86-v3jv-hrpm",
      "kev": null,
      "epss": 0.00594
     },
@@ -2918,25 +2918,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-0846",
-     "ids": [
-      "CVE-2026-0846",
-      "GHSA-h8wq-7xc4-p3qx",
-      "PYSEC-2026-97"
-     ],
-     "severity": "high",
-     "summary": "NLTK has Arbitrary File Read via Absolute Path Input in nltk.util.filestring()",
-     "packages": [
-      "nltk@3.9.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-h8wq-7xc4-p3qx",
-     "kev": null,
-     "epss": 0.00581
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-54293",
      "ids": [
       "CVE-2026-54293",
@@ -2952,6 +2933,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-p4gq-832x-fm9v",
+     "kev": null,
+     "epss": 0.00581
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-0846",
+     "ids": [
+      "CVE-2026-0846",
+      "GHSA-h8wq-7xc4-p3qx",
+      "PYSEC-2026-97"
+     ],
+     "severity": "high",
+     "summary": "NLTK has Arbitrary File Read via Absolute Path Input in nltk.util.filestring()",
+     "packages": [
+      "nltk@3.9.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h8wq-7xc4-p3qx",
      "kev": null,
      "epss": 0.00581
     },
@@ -3392,13 +3392,13 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-119195",
+     "id": "CVE-2026-119194",
      "ids": [
-      "CVE-2026-119195",
-      "GHSA-9m75-vc3g-4x39"
+      "CVE-2026-119194",
+      "GHSA-fm9c-5rcf-2q5p"
      ],
      "severity": "high",
-     "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
+     "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
      "packages": [
       "pyasn1@0.6.1",
       "pyasn1@0.6.3",
@@ -3406,7 +3406,7 @@
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9m75-vc3g-4x39",
+     "url": "https://osv.dev/vulnerability/GHSA-fm9c-5rcf-2q5p",
      "kev": null,
      "epss": 0.0055
     },
@@ -3452,13 +3452,13 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-119194",
+     "id": "CVE-2026-119195",
      "ids": [
-      "CVE-2026-119194",
-      "GHSA-fm9c-5rcf-2q5p"
+      "CVE-2026-119195",
+      "GHSA-9m75-vc3g-4x39"
      ],
      "severity": "high",
-     "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
+     "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
      "packages": [
       "pyasn1@0.6.1",
       "pyasn1@0.6.3",
@@ -3466,7 +3466,7 @@
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-fm9c-5rcf-2q5p",
+     "url": "https://osv.dev/vulnerability/GHSA-9m75-vc3g-4x39",
      "kev": null,
      "epss": 0.0055
     },
@@ -3652,26 +3652,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-129224",
-     "ids": [
-      "CVE-2026-129224",
-      "GHSA-3h95-x772-4765"
-     ],
-     "severity": "medium",
-     "summary": "NLTK: Uncontrolled recursion in CCG lexicon parser causes denial of service via deeply nested category input",
-     "packages": [
-      "nltk@3.10.3",
-      "nltk@3.9.1",
-      "nltk@3.9.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-3h95-x772-4765",
-     "kev": null,
-     "epss": 0.00536
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-129232",
      "ids": [
       "CVE-2026-129232",
@@ -3687,6 +3667,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-cj8f-5fp3-6m88",
+     "kev": null,
+     "epss": 0.00536
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-129224",
+     "ids": [
+      "CVE-2026-129224",
+      "GHSA-3h95-x772-4765"
+     ],
+     "severity": "medium",
+     "summary": "NLTK: Uncontrolled recursion in CCG lexicon parser causes denial of service via deeply nested category input",
+     "packages": [
+      "nltk@3.10.3",
+      "nltk@3.9.1",
+      "nltk@3.9.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3h95-x772-4765",
      "kev": null,
      "epss": 0.00536
     },
@@ -3732,30 +3732,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-112397",
-     "ids": [
-      "BIT-pillow-2026-112397",
-      "CVE-2026-112397",
-      "GHSA-58r4-6rv3-gfh8",
-      "PYSEC-2026-4329"
-     ],
-     "severity": "high",
-     "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
-     "packages": [
-      "pillow@10.4.0",
-      "pillow@11.1.0",
-      "pillow@12.2.0",
-      "pillow@12.3.0",
-      "pillow@9.5.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8",
-     "kev": null,
-     "epss": 0.00532
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-112901",
      "ids": [
       "BIT-pillow-2026-112901",
@@ -3775,6 +3751,30 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xgh8-jp6q-p5x8",
+     "kev": null,
+     "epss": 0.00532
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-112397",
+     "ids": [
+      "BIT-pillow-2026-112397",
+      "CVE-2026-112397",
+      "GHSA-58r4-6rv3-gfh8",
+      "PYSEC-2026-4329"
+     ],
+     "severity": "high",
+     "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+     "packages": [
+      "pillow@10.4.0",
+      "pillow@11.1.0",
+      "pillow@12.2.0",
+      "pillow@12.3.0",
+      "pillow@9.5.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8",
      "kev": null,
      "epss": 0.00532
     },
@@ -4505,6 +4505,26 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2025-55553",
+     "ids": [
+      "BIT-pytorch-2025-55553",
+      "CVE-2025-55553",
+      "PYSEC-2025-205"
+     ],
+     "severity": "high",
+     "summary": "",
+     "packages": [
+      "torch@2.3.1",
+      "torch@2.3.1+cpu"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2025-205",
+     "kev": null,
+     "epss": 0.00488
+    },
+    {
+     "status": "affected",
      "id": "CVE-2025-55560",
      "ids": [
       "BIT-pytorch-2025-55560",
@@ -4540,26 +4560,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/PYSEC-2025-207",
-     "kev": null,
-     "epss": 0.00488
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2025-55553",
-     "ids": [
-      "BIT-pytorch-2025-55553",
-      "CVE-2025-55553",
-      "PYSEC-2025-205"
-     ],
-     "severity": "high",
-     "summary": "",
-     "packages": [
-      "torch@2.3.1",
-      "torch@2.3.1+cpu"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/PYSEC-2025-205",
      "kev": null,
      "epss": 0.00488
     },
@@ -4701,13 +4701,13 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-129225",
+     "id": "CVE-2026-129231",
      "ids": [
-      "CVE-2026-129225",
-      "GHSA-xfcv-m889-fmqg"
+      "CVE-2026-129231",
+      "GHSA-q4c8-9gwf-255x"
      ],
      "severity": "medium",
-     "summary": "NLTK: Uncontrolled recursion in DependencyGraph traversal causes denial of service via deep dependency chains",
+     "summary": "NLTK: Quadratic-time DoS in SeekableUnicodeStreamReader.readline on an unterminated corpus line via per-iteration full-buffer rescan",
      "packages": [
       "nltk@3.10.3",
       "nltk@3.9.1",
@@ -4715,7 +4715,7 @@
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-xfcv-m889-fmqg",
+     "url": "https://osv.dev/vulnerability/GHSA-q4c8-9gwf-255x",
      "kev": null,
      "epss": 0.0048
     },
@@ -4741,26 +4741,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-129231",
-     "ids": [
-      "CVE-2026-129231",
-      "GHSA-q4c8-9gwf-255x"
-     ],
-     "severity": "medium",
-     "summary": "NLTK: Quadratic-time DoS in SeekableUnicodeStreamReader.readline on an unterminated corpus line via per-iteration full-buffer rescan",
-     "packages": [
-      "nltk@3.10.3",
-      "nltk@3.9.1",
-      "nltk@3.9.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-q4c8-9gwf-255x",
-     "kev": null,
-     "epss": 0.0048
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-129226",
      "ids": [
       "CVE-2026-129226",
@@ -4776,6 +4756,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-w3pv-xfw4-ghr7",
+     "kev": null,
+     "epss": 0.0048
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-129225",
+     "ids": [
+      "CVE-2026-129225",
+      "GHSA-xfcv-m889-fmqg"
+     ],
+     "severity": "medium",
+     "summary": "NLTK: Uncontrolled recursion in DependencyGraph traversal causes denial of service via deep dependency chains",
+     "packages": [
+      "nltk@3.10.3",
+      "nltk@3.9.1",
+      "nltk@3.9.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xfcv-m889-fmqg",
      "kev": null,
      "epss": 0.0048
     },
@@ -5420,25 +5420,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-115580",
-     "ids": [
-      "CVE-2026-115580",
-      "GHSA-gmh7-3g9r-mjh5"
-     ],
-     "severity": "high",
-     "summary": "pypdf: Possible long runtimes for large xref table header limits",
-     "packages": [
-      "pypdf@5.2.0",
-      "pypdf@6.16.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-gmh7-3g9r-mjh5",
-     "kev": null,
-     "epss": 0.00444
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-115585",
      "ids": [
       "CVE-2026-115585",
@@ -5453,6 +5434,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-jr96-gvgh-j3r4",
+     "kev": null,
+     "epss": 0.00444
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-115580",
+     "ids": [
+      "CVE-2026-115580",
+      "GHSA-gmh7-3g9r-mjh5"
+     ],
+     "severity": "high",
+     "summary": "pypdf: Possible long runtimes for large xref table header limits",
+     "packages": [
+      "pypdf@5.2.0",
+      "pypdf@6.16.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gmh7-3g9r-mjh5",
      "kev": null,
      "epss": 0.00444
     },
@@ -5500,26 +5500,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-59885",
-     "ids": [
-      "CVE-2026-59885",
-      "GHSA-8ppf-4f7h-5ppj",
-      "PYSEC-2026-3456"
-     ],
-     "severity": "high",
-     "summary": "pyasn1: Quadratic complexity in OBJECT IDENTIFIER and RELATIVE-OID processing allows denial of service",
-     "packages": [
-      "pyasn1@0.6.1",
-      "pyasn1@0.6.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8ppf-4f7h-5ppj",
-     "kev": null,
-     "epss": 0.0044
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-59886",
      "ids": [
       "CVE-2026-59886",
@@ -5535,6 +5515,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-hm4w-wwcw-mr6r",
+     "kev": null,
+     "epss": 0.0044
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-59885",
+     "ids": [
+      "CVE-2026-59885",
+      "GHSA-8ppf-4f7h-5ppj",
+      "PYSEC-2026-3456"
+     ],
+     "severity": "high",
+     "summary": "pyasn1: Quadratic complexity in OBJECT IDENTIFIER and RELATIVE-OID processing allows denial of service",
+     "packages": [
+      "pyasn1@0.6.1",
+      "pyasn1@0.6.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8ppf-4f7h-5ppj",
      "kev": null,
      "epss": 0.0044
     },
@@ -6710,24 +6710,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2025-14920",
-     "ids": [
-      "CVE-2025-14920",
-      "PYSEC-2025-211"
-     ],
-     "severity": "high",
-     "summary": "",
-     "packages": [
-      "transformers@4.41.2"
-     ],
-     "fix": false,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/PYSEC-2025-211",
-     "kev": null,
-     "epss": 0.00391
-    },
-    {
-     "status": "affected",
      "id": "CVE-2025-14921",
      "ids": [
       "CVE-2025-14921",
@@ -6741,6 +6723,24 @@
      "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/PYSEC-2025-212",
+     "kev": null,
+     "epss": 0.00391
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2025-14920",
+     "ids": [
+      "CVE-2025-14920",
+      "PYSEC-2025-211"
+     ],
+     "severity": "high",
+     "summary": "",
+     "packages": [
+      "transformers@4.41.2"
+     ],
+     "fix": false,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2025-211",
      "kev": null,
      "epss": 0.00391
     },
@@ -6826,15 +6826,15 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-59204",
+     "id": "CVE-2026-59199",
      "ids": [
-      "BIT-pillow-2026-59204",
-      "CVE-2026-59204",
-      "GHSA-vjc4-5qp5-m44j",
-      "PYSEC-2026-3496"
+      "BIT-pillow-2026-59199",
+      "CVE-2026-59199",
+      "GHSA-6r8x-57c9-28j4",
+      "PYSEC-2026-3451"
      ],
      "severity": "high",
-     "summary": "Pillow JPEG2000 tiled decode retains a growing scratch buffer and can be used for denial of service",
+     "summary": "Pillow: Heap out-of-bounds write `Image.paste()` / `Image.crop()` via signed coordinate overflow",
      "packages": [
       "pillow@10.4.0",
       "pillow@11.1.0",
@@ -6843,7 +6843,7 @@
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-vjc4-5qp5-m44j",
+     "url": "https://osv.dev/vulnerability/GHSA-6r8x-57c9-28j4",
      "kev": null,
      "epss": 0.00385
     },
@@ -6872,15 +6872,15 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-59199",
+     "id": "CVE-2026-59204",
      "ids": [
-      "BIT-pillow-2026-59199",
-      "CVE-2026-59199",
-      "GHSA-6r8x-57c9-28j4",
-      "PYSEC-2026-3451"
+      "BIT-pillow-2026-59204",
+      "CVE-2026-59204",
+      "GHSA-vjc4-5qp5-m44j",
+      "PYSEC-2026-3496"
      ],
      "severity": "high",
-     "summary": "Pillow: Heap out-of-bounds write `Image.paste()` / `Image.crop()` via signed coordinate overflow",
+     "summary": "Pillow JPEG2000 tiled decode retains a growing scratch buffer and can be used for denial of service",
      "packages": [
       "pillow@10.4.0",
       "pillow@11.1.0",
@@ -6889,7 +6889,7 @@
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6r8x-57c9-28j4",
+     "url": "https://osv.dev/vulnerability/GHSA-vjc4-5qp5-m44j",
      "kev": null,
      "epss": 0.00385
     },
@@ -7123,24 +7123,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2025-14927",
-     "ids": [
-      "CVE-2025-14927",
-      "PYSEC-2025-215"
-     ],
-     "severity": "high",
-     "summary": "",
-     "packages": [
-      "transformers@4.41.2"
-     ],
-     "fix": false,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/PYSEC-2025-215",
-     "kev": null,
-     "epss": 0.00371
-    },
-    {
-     "status": "affected",
      "id": "CVE-2025-14926",
      "ids": [
       "CVE-2025-14926",
@@ -7172,6 +7154,24 @@
      "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/PYSEC-2025-216",
+     "kev": null,
+     "epss": 0.00371
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2025-14927",
+     "ids": [
+      "CVE-2025-14927",
+      "PYSEC-2025-215"
+     ],
+     "severity": "high",
+     "summary": "",
+     "packages": [
+      "transformers@4.41.2"
+     ],
+     "fix": false,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2025-215",
      "kev": null,
      "epss": 0.00371
     },
@@ -7548,25 +7548,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-113794",
-     "ids": [
-      "CVE-2026-113794",
-      "GHSA-39mj-jf6j-2qj3"
-     ],
-     "severity": "medium",
-     "summary": "pypdf: Possible infinite loop when hitting EOF in standard xref table",
-     "packages": [
-      "pypdf@5.2.0",
-      "pypdf@6.16.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-39mj-jf6j-2qj3",
-     "kev": null,
-     "epss": 0.00354
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-113795",
      "ids": [
       "CVE-2026-113795",
@@ -7581,6 +7562,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-7mh2-4gg2-979f",
+     "kev": null,
+     "epss": 0.00354
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-113794",
+     "ids": [
+      "CVE-2026-113794",
+      "GHSA-39mj-jf6j-2qj3"
+     ],
+     "severity": "medium",
+     "summary": "pypdf: Possible infinite loop when hitting EOF in standard xref table",
+     "packages": [
+      "pypdf@5.2.0",
+      "pypdf@6.16.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-39mj-jf6j-2qj3",
      "kev": null,
      "epss": 0.00354
     },
@@ -8005,46 +8005,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-102994",
-     "ids": [
-      "CVE-2026-102994",
-      "GHSA-5jq2-8x83-x246",
-      "PYSEC-2026-4153"
-     ],
-     "severity": "high",
-     "summary": "pypdf: Possible long runtimes/large memory usage when parsing indirect objects",
-     "packages": [
-      "pypdf@5.2.0",
-      "pypdf@6.16.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5jq2-8x83-x246",
-     "kev": null,
-     "epss": 0.0034
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-102997",
-     "ids": [
-      "CVE-2026-102997",
-      "GHSA-jw7q-gvrg-4vj3",
-      "PYSEC-2026-4156"
-     ],
-     "severity": "high",
-     "summary": "pypdf: Possible long runtimes for partially malformed FlateDecode streams (Follow-up)",
-     "packages": [
-      "pypdf@5.2.0",
-      "pypdf@6.16.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-jw7q-gvrg-4vj3",
-     "kev": null,
-     "epss": 0.0034
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-102996",
      "ids": [
       "CVE-2026-102996",
@@ -8085,6 +8045,26 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-102998",
+     "ids": [
+      "CVE-2026-102998",
+      "GHSA-php9-fj8v-98fj",
+      "PYSEC-2026-4157"
+     ],
+     "severity": "high",
+     "summary": "pypdf: Possible long runtimes when generating appearance streams",
+     "packages": [
+      "pypdf@5.2.0",
+      "pypdf@6.16.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-php9-fj8v-98fj",
+     "kev": null,
+     "epss": 0.0034
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-59936",
      "ids": [
       "CVE-2026-59936",
@@ -8104,21 +8084,41 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-102998",
+     "id": "CVE-2026-102997",
      "ids": [
-      "CVE-2026-102998",
-      "GHSA-php9-fj8v-98fj",
-      "PYSEC-2026-4157"
+      "CVE-2026-102997",
+      "GHSA-jw7q-gvrg-4vj3",
+      "PYSEC-2026-4156"
      ],
      "severity": "high",
-     "summary": "pypdf: Possible long runtimes when generating appearance streams",
+     "summary": "pypdf: Possible long runtimes for partially malformed FlateDecode streams (Follow-up)",
      "packages": [
       "pypdf@5.2.0",
       "pypdf@6.16.2"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-php9-fj8v-98fj",
+     "url": "https://osv.dev/vulnerability/GHSA-jw7q-gvrg-4vj3",
+     "kev": null,
+     "epss": 0.0034
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-102994",
+     "ids": [
+      "CVE-2026-102994",
+      "GHSA-5jq2-8x83-x246",
+      "PYSEC-2026-4153"
+     ],
+     "severity": "high",
+     "summary": "pypdf: Possible long runtimes/large memory usage when parsing indirect objects",
+     "packages": [
+      "pypdf@5.2.0",
+      "pypdf@6.16.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5jq2-8x83-x246",
      "kev": null,
      "epss": 0.0034
     },
@@ -8358,25 +8358,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-119204",
-     "ids": [
-      "CVE-2026-119204",
-      "GHSA-cggf-277g-3q54"
-     ],
-     "severity": "high",
-     "summary": "pypdf has possible large memory usage when parsing page tree",
-     "packages": [
-      "pypdf@5.2.0",
-      "pypdf@6.16.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-cggf-277g-3q54",
-     "kev": null,
-     "epss": 0.00329
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-119205",
      "ids": [
       "CVE-2026-119205",
@@ -8391,6 +8372,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mfr5-77xh-9j7h",
+     "kev": null,
+     "epss": 0.00329
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-119207",
+     "ids": [
+      "CVE-2026-119207",
+      "GHSA-4vqv-7265-gm2w"
+     ],
+     "severity": "high",
+     "summary": "pypdf has possible large memory usage for exceptions in strict mode",
+     "packages": [
+      "pypdf@5.2.0",
+      "pypdf@6.16.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4vqv-7265-gm2w",
      "kev": null,
      "epss": 0.00329
     },
@@ -8415,20 +8415,20 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-119207",
+     "id": "CVE-2026-119204",
      "ids": [
-      "CVE-2026-119207",
-      "GHSA-4vqv-7265-gm2w"
+      "CVE-2026-119204",
+      "GHSA-cggf-277g-3q54"
      ],
      "severity": "high",
-     "summary": "pypdf has possible large memory usage for exceptions in strict mode",
+     "summary": "pypdf has possible large memory usage when parsing page tree",
      "packages": [
       "pypdf@5.2.0",
       "pypdf@6.16.2"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-4vqv-7265-gm2w",
+     "url": "https://osv.dev/vulnerability/GHSA-cggf-277g-3q54",
      "kev": null,
      "epss": 0.00329
     },
@@ -8537,25 +8537,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-113789",
-     "ids": [
-      "CVE-2026-113789",
-      "GHSA-6vvc-x485-93v7"
-     ],
-     "severity": "medium",
-     "summary": "pypdf: Possible long runtimes/large memory usage when retrieving form fields",
-     "packages": [
-      "pypdf@5.2.0",
-      "pypdf@6.16.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6vvc-x485-93v7",
-     "kev": null,
-     "epss": 0.00321
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-113791",
      "ids": [
       "CVE-2026-113791",
@@ -8570,6 +8551,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-cgf9-327m-v77c",
+     "kev": null,
+     "epss": 0.00321
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-113789",
+     "ids": [
+      "CVE-2026-113789",
+      "GHSA-6vvc-x485-93v7"
+     ],
+     "severity": "medium",
+     "summary": "pypdf: Possible long runtimes/large memory usage when retrieving form fields",
+     "packages": [
+      "pypdf@5.2.0",
+      "pypdf@6.16.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6vvc-x485-93v7",
      "kev": null,
      "epss": 0.00321
     },
@@ -9385,13 +9385,13 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144387",
+     "id": "CVE-2026-144336",
      "ids": [
-      "CVE-2026-144387",
-      "GHSA-j77v-qg7h-37qr"
+      "CVE-2026-144336",
+      "GHSA-qg3h-xpfc-449f"
      ],
      "severity": "low",
-     "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
      "packages": [
       "filelock@3.15.4",
       "filelock@3.18.0",
@@ -9401,7 +9401,7 @@
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
+     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
      "kev": null,
      "epss": 0.00277
     },
@@ -9429,28 +9429,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144336",
-     "ids": [
-      "CVE-2026-144336",
-      "GHSA-qg3h-xpfc-449f"
-     ],
-     "severity": "low",
-     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
-     "packages": [
-      "filelock@3.15.4",
-      "filelock@3.18.0",
-      "filelock@3.29.0",
-      "filelock@3.32.4",
-      "filelock@3.32.5"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144338",
      "ids": [
       "CVE-2026-144338",
@@ -9468,6 +9446,28 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144387",
+     "ids": [
+      "CVE-2026-144387",
+      "GHSA-j77v-qg7h-37qr"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+     "packages": [
+      "filelock@3.15.4",
+      "filelock@3.18.0",
+      "filelock@3.29.0",
+      "filelock@3.32.4",
+      "filelock@3.32.5"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
      "kev": null,
      "epss": 0.00277
     },
@@ -9530,28 +9530,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144383",
-     "ids": [
-      "CVE-2026-144383",
-      "GHSA-8gxc-gmm5-cjc4"
-     ],
-     "severity": "low",
-     "summary": "filelock: Failed async release can unlock under a later holder",
-     "packages": [
-      "filelock@3.15.4",
-      "filelock@3.18.0",
-      "filelock@3.29.0",
-      "filelock@3.32.4",
-      "filelock@3.32.5"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
-     "kev": null,
-     "epss": 0.0027
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144339",
      "ids": [
       "CVE-2026-144339",
@@ -9569,6 +9547,28 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144383",
+     "ids": [
+      "CVE-2026-144383",
+      "GHSA-8gxc-gmm5-cjc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Failed async release can unlock under a later holder",
+     "packages": [
+      "filelock@3.15.4",
+      "filelock@3.18.0",
+      "filelock@3.29.0",
+      "filelock@3.32.4",
+      "filelock@3.32.5"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
      "kev": null,
      "epss": 0.0027
     },
@@ -10312,6 +10312,25 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-44708",
+     "ids": [
+      "CVE-2026-44708",
+      "GHSA-8g87-j6q8-g93x",
+      "PYSEC-2026-2206"
+     ],
+     "severity": "medium",
+     "summary": "Mistune Math Plugin has an XSS Escape Bypass",
+     "packages": [
+      "mistune@3.0.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8g87-j6q8-g93x",
+     "kev": null,
+     "epss": 0.00237
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-44897",
      "ids": [
       "CVE-2026-44897",
@@ -10345,25 +10364,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/PYSEC-2026-2208",
-     "kev": null,
-     "epss": 0.00237
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-44708",
-     "ids": [
-      "CVE-2026-44708",
-      "GHSA-8g87-j6q8-g93x",
-      "PYSEC-2026-2206"
-     ],
-     "severity": "medium",
-     "summary": "Mistune Math Plugin has an XSS Escape Bypass",
-     "packages": [
-      "mistune@3.0.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8g87-j6q8-g93x",
      "kev": null,
      "epss": 0.00237
     },
@@ -10735,26 +10735,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-128134",
-     "ids": [
-      "CVE-2026-128134",
-      "GHSA-7mxv-7h3q-9324"
-     ],
-     "severity": "high",
-     "summary": "NLTK dot2img runs Graphviz 'dot' without the trusted-exec chokepoint, enabling local code execution via a writable PATH element",
-     "packages": [
-      "nltk@3.10.3",
-      "nltk@3.9.1",
-      "nltk@3.9.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-7mxv-7h3q-9324",
-     "kev": null,
-     "epss": 0.00225
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-129234",
      "ids": [
       "CVE-2026-129234",
@@ -10770,6 +10750,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-cc5r-64rf-75hg",
+     "kev": null,
+     "epss": 0.00225
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-128134",
+     "ids": [
+      "CVE-2026-128134",
+      "GHSA-7mxv-7h3q-9324"
+     ],
+     "severity": "high",
+     "summary": "NLTK dot2img runs Graphviz 'dot' without the trusted-exec chokepoint, enabling local code execution via a writable PATH element",
+     "packages": [
+      "nltk@3.10.3",
+      "nltk@3.9.1",
+      "nltk@3.9.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7mxv-7h3q-9324",
      "kev": null,
      "epss": 0.00225
     },
@@ -11385,28 +11385,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144385",
-     "ids": [
-      "CVE-2026-144385",
-      "GHSA-vggp-mrgc-7g8j"
-     ],
-     "severity": "low",
-     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
-     "packages": [
-      "filelock@3.15.4",
-      "filelock@3.18.0",
-      "filelock@3.29.0",
-      "filelock@3.32.4",
-      "filelock@3.32.5"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
-     "kev": null,
-     "epss": 0.00204
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144352",
      "ids": [
       "CVE-2026-144352",
@@ -11424,6 +11402,28 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144385",
+     "ids": [
+      "CVE-2026-144385",
+      "GHSA-vggp-mrgc-7g8j"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+     "packages": [
+      "filelock@3.15.4",
+      "filelock@3.18.0",
+      "filelock@3.29.0",
+      "filelock@3.32.4",
+      "filelock@3.32.5"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
      "kev": null,
      "epss": 0.00204
     },
@@ -11697,15 +11697,15 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-113721",
+     "id": "CVE-2026-113716",
      "ids": [
-      "BIT-virtualenv-2026-113721",
-      "CVE-2026-113721",
-      "GHSA-558c-9hv2-4prj",
-      "PYSEC-2026-4380"
+      "BIT-virtualenv-2026-113716",
+      "CVE-2026-113716",
+      "GHSA-cw65-gx24-rc82",
+      "PYSEC-2026-4375"
      ],
      "severity": "medium",
-     "summary": "virtualenv: Generated files can follow existing destination links",
+     "summary": "virtualenv: Builtin creation follows linked environment directories",
      "packages": [
       "virtualenv@20.26.3",
       "virtualenv@20.36.1",
@@ -11716,7 +11716,7 @@
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-558c-9hv2-4prj",
+     "url": "https://osv.dev/vulnerability/GHSA-cw65-gx24-rc82",
      "kev": null,
      "epss": 0.00196
     },
@@ -11747,15 +11747,15 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-113716",
+     "id": "CVE-2026-113721",
      "ids": [
-      "BIT-virtualenv-2026-113716",
-      "CVE-2026-113716",
-      "GHSA-cw65-gx24-rc82",
-      "PYSEC-2026-4375"
+      "BIT-virtualenv-2026-113721",
+      "CVE-2026-113721",
+      "GHSA-558c-9hv2-4prj",
+      "PYSEC-2026-4380"
      ],
      "severity": "medium",
-     "summary": "virtualenv: Builtin creation follows linked environment directories",
+     "summary": "virtualenv: Generated files can follow existing destination links",
      "packages": [
       "virtualenv@20.26.3",
       "virtualenv@20.36.1",
@@ -11766,7 +11766,7 @@
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-cw65-gx24-rc82",
+     "url": "https://osv.dev/vulnerability/GHSA-558c-9hv2-4prj",
      "kev": null,
      "epss": 0.00196
     },
@@ -11929,6 +11929,25 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-27025",
+     "ids": [
+      "CVE-2026-27025",
+      "GHSA-wgvp-vg3v-2xq3",
+      "PYSEC-2026-3024"
+     ],
+     "severity": "medium",
+     "summary": "pypdf has possible long runtimes/large memory usage for large /ToUnicode streams",
+     "packages": [
+      "pypdf@5.2.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wgvp-vg3v-2xq3",
+     "kev": null,
+     "epss": 0.00188
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-27024",
      "ids": [
       "CVE-2026-27024",
@@ -11962,25 +11981,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9mvc-8737-8j8h",
-     "kev": null,
-     "epss": 0.00188
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-27025",
-     "ids": [
-      "CVE-2026-27025",
-      "GHSA-wgvp-vg3v-2xq3",
-      "PYSEC-2026-3024"
-     ],
-     "severity": "medium",
-     "summary": "pypdf has possible long runtimes/large memory usage for large /ToUnicode streams",
-     "packages": [
-      "pypdf@5.2.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-wgvp-vg3v-2xq3",
      "kev": null,
      "epss": 0.00188
     },
@@ -12218,6 +12218,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-115920",
+     "ids": [
+      "CVE-2026-115920",
+      "GHSA-6pwm-x34p-fvj2"
+     ],
+     "severity": "medium",
+     "summary": "ONNX: Out-of-bounds read in ConvTranspose shape inference via undersized weight rank",
+     "packages": [
+      "onnx@1.21.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6pwm-x34p-fvj2",
+     "kev": null,
+     "epss": 0.00176
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-115919",
      "ids": [
       "CVE-2026-115919",
@@ -12249,24 +12267,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-m4pr-6v3c-6fgr",
-     "kev": null,
-     "epss": 0.00176
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-115920",
-     "ids": [
-      "CVE-2026-115920",
-      "GHSA-6pwm-x34p-fvj2"
-     ],
-     "severity": "medium",
-     "summary": "ONNX: Out-of-bounds read in ConvTranspose shape inference via undersized weight rank",
-     "packages": [
-      "onnx@1.21.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6pwm-x34p-fvj2",
      "kev": null,
      "epss": 0.00176
     },
@@ -13015,25 +13015,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-49461",
-     "ids": [
-      "CVE-2026-49461",
-      "GHSA-j543-4vmf-qm7v",
-      "PYSEC-2026-3020"
-     ],
-     "severity": "medium",
-     "summary": "pypdf: Possible large memory usage for form XObjects during text extraction",
-     "packages": [
-      "pypdf@5.2.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-j543-4vmf-qm7v",
-     "kev": null,
-     "epss": 0.00121
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-54530",
      "ids": [
       "CVE-2026-54530",
@@ -13048,6 +13029,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-52x6-gq3r-vpf4",
+     "kev": null,
+     "epss": 0.00121
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-49461",
+     "ids": [
+      "CVE-2026-49461",
+      "GHSA-j543-4vmf-qm7v",
+      "PYSEC-2026-3020"
+     ],
+     "severity": "medium",
+     "summary": "pypdf: Possible large memory usage for form XObjects during text extraction",
+     "packages": [
+      "pypdf@5.2.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j543-4vmf-qm7v",
      "kev": null,
      "epss": 0.00121
     },
@@ -13443,6 +13443,7 @@
      ],
      "severity": "medium",
      "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+     "about": "CWE-190 leading to SIGFPE. Any application that performs an ImageMath divide or modulo with a -1 operand on pixels from an untrusted mode- I image is crashed. ImageMath's integer divide and modulo operators guard against a zero divisor but not against INT32 MIN divided by -1 , which overflows and raises a hardware divide exception. A mode- I image carrying INT32 MIN is obtainable from a crafted TIFF, so an application that runs an ImageMath divide or modulo against a -1 operand can be crashed. The macros check only v2 != 0 : - src/ imagingmath.c:86 for DIV I - src/ imagingmath.c:89 for MOD I - src/ imagingmath.c:125-126 instantiate them over INT32 INT32 MIN % -1 and INT32 MIN / -1 overflow and trap. Mode I (signed 32-bit) comes from a TIFF with SampleFormat=2 and BitsPerSample=32 : - src/PIL/TiffImagePlugin.py:198 Run it: Observed on a source build of commit 3e2ab96 . Under...",
      "packages": [
       "pillow@13.0.0"
      ],

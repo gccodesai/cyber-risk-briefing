@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T15:58Z",
+ "scanned": "2026-12-29T20:30Z",
  "errors": [],
  "info": {
   "full_name": "Comfy-Org/ComfyUI",
-  "stars": 153766,
+  "stars": 153791,
   "archived": false,
-  "last_commit": "2026-12-28T20:04:46Z",
+  "last_commit": "2026-12-29T17:52:23Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -92,6 +92,7 @@
      ],
      "severity": "medium",
      "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+     "about": "CWE-190 leading to SIGFPE. Any application that performs an ImageMath divide or modulo with a -1 operand on pixels from an untrusted mode- I image is crashed. ImageMath's integer divide and modulo operators guard against a zero divisor but not against INT32 MIN divided by -1 , which overflows and raises a hardware divide exception. A mode- I image carrying INT32 MIN is obtainable from a crafted TIFF, so an application that runs an ImageMath divide or modulo against a -1 operand can be crashed. The macros check only v2 != 0 : - src/ imagingmath.c:86 for DIV I - src/ imagingmath.c:89 for MOD I - src/ imagingmath.c:125-126 instantiate them over INT32 INT32 MIN % -1 and INT32 MIN / -1 overflow and trap. Mode I (signed 32-bit) comes from a TIFF with SampleFormat=2 and BitsPerSample=32 : - src/PIL/TiffImagePlugin.py:198 Run it: Observed on a source build of commit 3e2ab96 . Under...",
      "packages": [
       "pillow@13.0.0"
      ],

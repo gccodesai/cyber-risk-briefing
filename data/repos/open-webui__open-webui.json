@@ -3,49 +3,49 @@
  "repo": "open-webui/open-webui",
  "group": "Interfaces and workflow",
  "basis": "release",
- "score": 51,
+ "score": 54,
  "range": [
-  51,
-  51
+  54,
+  54
  ],
  "band": "High",
  "parts": {
   "vulnerabilities": 100,
   "exploitation": 29.4,
-  "practices": 35.2,
+  "practices": 52.9,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T15:58Z",
+ "scanned": "2026-12-29T20:30Z",
  "errors": [],
  "info": {
   "full_name": "open-webui/open-webui",
-  "stars": 162429,
+  "stars": 162446,
   "archived": false,
   "last_commit": "2026-12-19T01:35:28Z",
   "days_since_commit": 10
  },
  "scorecard": {
   "date": "2026-12-29",
-  "score": 6.5,
+  "score": 4.7,
   "source": "own run",
   "checks": {
-   "Binary-Artifacts": 8,
+   "Binary-Artifacts": 10,
    "Branch-Protection": -1,
    "CII-Best-Practices": 0,
    "Code-Review": 9,
-   "Dangerous-Workflow": 10,
+   "Dangerous-Workflow": -1,
    "Fuzzing": 0,
    "License": 9,
-   "Packaging": 10,
-   "Pinned-Dependencies": 0,
+   "Packaging": -1,
+   "Pinned-Dependencies": -1,
    "SAST": 0,
-   "Security-Policy": 9,
+   "Security-Policy": 0,
    "Signed-Releases": -1,
-   "Token-Permissions": 8
+   "Token-Permissions": -1
   }
  },
  "installs": {
@@ -57,12 +57,12 @@
  "source": null,
  "views": {
   "repo": {
-   "score": 75,
+   "score": 76,
    "band": "Critical",
    "parts": {
     "vulnerabilities": 100,
     "exploitation": 100,
-    "practices": 35.2,
+    "practices": 52.9,
     "maintenance": 0
    },
    "confidence": "High",
@@ -492,6 +492,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140249",
+     "ids": [
+      "CVE-2026-140249",
+      "GHSA-4pf9-5fpx-xmr6"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4pf9-5fpx-xmr6",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140246",
      "ids": [
       "CVE-2026-140246",
@@ -528,6 +546,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140247",
+     "ids": [
+      "CVE-2026-140247",
+      "GHSA-gvrf-jx37-rjv5"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140244",
      "ids": [
       "CVE-2026-140244",
@@ -541,24 +577,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140249",
-     "ids": [
-      "CVE-2026-140249",
-      "GHSA-4pf9-5fpx-xmr6"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-4pf9-5fpx-xmr6",
      "kev": null,
      "epss": 0.00929
     },
@@ -582,24 +600,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140247",
-     "ids": [
-      "CVE-2026-140247",
-      "GHSA-gvrf-jx37-rjv5"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-137198",
      "ids": [
       "CVE-2026-137198",
@@ -618,24 +618,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140230",
-     "ids": [
-      "CVE-2026-140230",
-      "GHSA-xm6h-2993-3ch9"
-     ],
-     "severity": "high",
-     "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9",
-     "kev": null,
-     "epss": 0.00877
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140242",
      "ids": [
       "CVE-2026-140242",
@@ -649,6 +631,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-ph3c-p786-j4rp",
+     "kev": null,
+     "epss": 0.00877
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140230",
+     "ids": [
+      "CVE-2026-140230",
+      "GHSA-xm6h-2993-3ch9"
+     ],
+     "severity": "high",
+     "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9",
      "kev": null,
      "epss": 0.00877
     },
@@ -672,24 +672,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140229",
-     "ids": [
-      "CVE-2026-140229",
-      "GHSA-9239-v992-p74f"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
-     "kev": null,
-     "epss": 0.00854
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140240",
      "ids": [
       "CVE-2026-140240",
@@ -703,6 +685,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140229",
+     "ids": [
+      "CVE-2026-140229",
+      "GHSA-9239-v992-p74f"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
      "kev": null,
      "epss": 0.00854
     },
@@ -763,19 +763,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140118",
+     "id": "CVE-2026-140235",
      "ids": [
-      "CVE-2026-140118",
-      "GHSA-343g-5v7x-x325"
+      "CVE-2026-140235",
+      "GHSA-rgjp-p5j7-w36x"
      ],
      "severity": "high",
-     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
      "packages": [
       "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
      "kev": null,
      "epss": 0.00826
     },
@@ -799,6 +799,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140118",
+     "ids": [
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140241",
      "ids": [
       "CVE-2026-140241",
@@ -812,24 +830,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-72fp-85cc-g945",
-     "kev": null,
-     "epss": 0.00826
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140235",
-     "ids": [
-      "CVE-2026-140235",
-      "GHSA-rgjp-p5j7-w36x"
-     ],
-     "severity": "high",
-     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
      "kev": null,
      "epss": 0.00826
     },
@@ -944,24 +944,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140231",
-     "ids": [
-      "CVE-2026-140231",
-      "GHSA-9hmx-4f52-v64x"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
-     "kev": null,
-     "epss": 0.00691
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140234",
      "ids": [
       "CVE-2026-140234",
@@ -975,6 +957,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140231",
+     "ids": [
+      "CVE-2026-140231",
+      "GHSA-9hmx-4f52-v64x"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
      "kev": null,
      "epss": 0.00691
     },
@@ -1178,19 +1178,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-119195",
+     "id": "CVE-2026-119194",
      "ids": [
-      "CVE-2026-119195",
-      "GHSA-9m75-vc3g-4x39"
+      "CVE-2026-119194",
+      "GHSA-fm9c-5rcf-2q5p"
      ],
      "severity": "high",
-     "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
+     "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
      "packages": [
       "pyasn1@0.6.3"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9m75-vc3g-4x39",
+     "url": "https://osv.dev/vulnerability/GHSA-fm9c-5rcf-2q5p",
      "kev": null,
      "epss": 0.0055
     },
@@ -1232,19 +1232,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-119194",
+     "id": "CVE-2026-119195",
      "ids": [
-      "CVE-2026-119194",
-      "GHSA-fm9c-5rcf-2q5p"
+      "CVE-2026-119195",
+      "GHSA-9m75-vc3g-4x39"
      ],
      "severity": "high",
-     "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
+     "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
      "packages": [
       "pyasn1@0.6.3"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-fm9c-5rcf-2q5p",
+     "url": "https://osv.dev/vulnerability/GHSA-9m75-vc3g-4x39",
      "kev": null,
      "epss": 0.0055
     },
@@ -1618,25 +1618,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-59885",
-     "ids": [
-      "CVE-2026-59885",
-      "GHSA-8ppf-4f7h-5ppj",
-      "PYSEC-2026-3456"
-     ],
-     "severity": "high",
-     "summary": "pyasn1: Quadratic complexity in OBJECT IDENTIFIER and RELATIVE-OID processing allows denial of service",
-     "packages": [
-      "pyasn1@0.6.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8ppf-4f7h-5ppj",
-     "kev": null,
-     "epss": 0.0044
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-59886",
      "ids": [
       "CVE-2026-59886",
@@ -1651,6 +1632,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-hm4w-wwcw-mr6r",
+     "kev": null,
+     "epss": 0.0044
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-59885",
+     "ids": [
+      "CVE-2026-59885",
+      "GHSA-8ppf-4f7h-5ppj",
+      "PYSEC-2026-3456"
+     ],
+     "severity": "high",
+     "summary": "pyasn1: Quadratic complexity in OBJECT IDENTIFIER and RELATIVE-OID processing allows denial of service",
+     "packages": [
+      "pyasn1@0.6.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8ppf-4f7h-5ppj",
      "kev": null,
      "epss": 0.0044
     },
@@ -2210,19 +2210,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144387",
+     "id": "CVE-2026-144336",
      "ids": [
-      "CVE-2026-144387",
-      "GHSA-j77v-qg7h-37qr"
+      "CVE-2026-144336",
+      "GHSA-qg3h-xpfc-449f"
      ],
      "severity": "low",
-     "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
      "packages": [
       "filelock@3.29.4"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
+     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
      "kev": null,
      "epss": 0.00277
     },
@@ -2246,24 +2246,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144336",
-     "ids": [
-      "CVE-2026-144336",
-      "GHSA-qg3h-xpfc-449f"
-     ],
-     "severity": "low",
-     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
-     "packages": [
-      "filelock@3.29.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144338",
      "ids": [
       "CVE-2026-144338",
@@ -2282,21 +2264,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144383",
+     "id": "CVE-2026-144387",
      "ids": [
-      "CVE-2026-144383",
-      "GHSA-8gxc-gmm5-cjc4"
+      "CVE-2026-144387",
+      "GHSA-j77v-qg7h-37qr"
      ],
      "severity": "low",
-     "summary": "filelock: Failed async release can unlock under a later holder",
+     "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
      "packages": [
       "filelock@3.29.4"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
+     "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
      "kev": null,
-     "epss": 0.0027
+     "epss": 0.00277
     },
     {
      "status": "affected",
@@ -2313,6 +2295,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
+     "kev": null,
+     "epss": 0.0027
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144383",
+     "ids": [
+      "CVE-2026-144383",
+      "GHSA-8gxc-gmm5-cjc4"
+     ],
+     "severity": "low",
+     "summary": "filelock: Failed async release can unlock under a later holder",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
      "kev": null,
      "epss": 0.0027
     },
@@ -2865,24 +2865,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144385",
-     "ids": [
-      "CVE-2026-144385",
-      "GHSA-vggp-mrgc-7g8j"
-     ],
-     "severity": "low",
-     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
-     "packages": [
-      "filelock@3.29.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
-     "kev": null,
-     "epss": 0.00204
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144352",
      "ids": [
       "CVE-2026-144352",
@@ -2896,6 +2878,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144385",
+     "ids": [
+      "CVE-2026-144385",
+      "GHSA-vggp-mrgc-7g8j"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
      "kev": null,
      "epss": 0.00204
     },
@@ -3233,6 +3233,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-162093",
+     "ids": [
+      "CVE-2026-162093",
+      "GHSA-5vw7-xqq4-x9hg"
+     ],
+     "severity": "medium",
+     "summary": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "GHSA-xmj3-9gf7-h52w",
      "ids": [
       "GHSA-xmj3-9gf7-h52w"
@@ -3245,6 +3263,60 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xmj3-9gf7-h52w",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162095",
+     "ids": [
+      "CVE-2026-162095",
+      "GHSA-hjrx-998g-jwmr"
+     ],
+     "severity": "low",
+     "summary": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162021",
+     "ids": [
+      "CVE-2026-162021",
+      "GHSA-2h56-6pjq-xv8m"
+     ],
+     "severity": "low",
+     "summary": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162094",
+     "ids": [
+      "CVE-2026-162094",
+      "GHSA-9pfw-68pj-348w"
+     ],
+     "severity": "low",
+     "summary": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
      "kev": null,
      "epss": null
     },
@@ -3336,23 +3408,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0650",
-     "ids": [
-      "RUSTSEC-2026-0650"
-     ],
-     "severity": null,
-     "summary": "Parsing Value from untrusted input can overflow stack",
-     "packages": [
-      "serde_json@1.0.154"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0659",
      "ids": [
       "RUSTSEC-2026-0659"
@@ -3384,16 +3439,33 @@
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
      "kev": null,
      "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0650",
+     "ids": [
+      "RUSTSEC-2026-0650"
+     ],
+     "severity": null,
+     "summary": "Parsing Value from untrusted input can overflow stack",
+     "packages": [
+      "serde_json@1.0.154"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
+     "kev": null,
+     "epss": null
     }
    ]
   },
   "release": {
-   "score": 51,
+   "score": 54,
    "band": "High",
    "parts": {
     "vulnerabilities": 100,
     "exploitation": 29.4,
-    "practices": 35.2,
+    "practices": 52.9,
     "maintenance": 0
    },
    "confidence": "High",
@@ -3410,6 +3482,7 @@
      ],
      "severity": "critical",
      "summary": "ChromaDB Python project has a pre-authentication code injection vulnerability",
+     "about": "A pre-authentication, code injection vulnerability in version 1.0.0 or later of the ChromaDB Python project allows an unauthenticated attacker to run arbitrary code on the server by sending a malicious model repository and trust remote code set to true in the /api/v2/tenants/{tenant}/databases/{db}/collections endpoint.",
      "packages": [
       "chromadb@1.5.9"
      ],
@@ -3429,6 +3502,7 @@
      ],
      "severity": "critical",
      "summary": "orjson: compact serializer can write past the output buffer when closing nested arrays",
+     "about": "Out-of-bounds write in the compact serializer of orjson. In affected releases through 3.11.9 the flaw is in Formatter::end array; in versions 3.12.0 and 3.13.0 it is in CompactFormatter::array close. Affected versions include orjson 3.10.6 through 3.13.0 on all platforms, together with certain 3.8.x wheels published on PyPI: 3.8.4 through 3.8.9 on macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.6 on musl-based Linux (musllinux), and 3.8.4 and 3.8.6 on Windows. In versions 3.10.6 through 3.13.0 the buffer-capacity checks performed before writing each closing ] are implemented as debug assert! calls, which are compiled out in release builds and provide no protection; the affected 3.8.x wheels omit the capacity check entirely. When nested JSON arrays are serialized, they can consume the pre-reserved buffer space, causing closing brackets to be written beyond the allocated buffer...",
      "packages": [
       "orjson@3.13.0"
      ],
@@ -3447,6 +3521,7 @@
      ],
      "severity": "high",
      "summary": " pypdf allows excessive memory use through crafted CMap entries",
+     "about": "An attacker who uses this vulnerability can craft a PDF which leads to large memory usage. This requires loading the cmaps of the file, where too large entries were only rejected after already splitting the input. This has been fixed in pypdf==7.2.0. If you cannot upgrade yet, consider applying the changes from PR #4531.",
      "packages": [
       "pypdf@6.21.4"
      ],
@@ -3466,6 +3541,7 @@
      ],
      "severity": "high",
      "summary": "Apache Arrow: Potential use-after-free when reading IPC file with pre-buffering",
+     "about": "Use After Free vulnerability in Apache Arrow C++. This issue affects Apache Arrow C++ from 15.0.0 through 23.0.0. It can be triggered when reading an Arrow IPC file (but not an IPC stream) with pre-buffering enabled, if the IPC file contains data with variadic buffers (such as Binary View and String View data). Depending on the number of variadic buffers in a record batch column and on the temporal sequence of multi-threaded IO, a write to a dangling pointer could occur. The value (a std::shared ptr object) that is written to the dangling pointer is not under direct control of the attacker. Pre-buffering is disabled by default but can be enabled using a specific C++ API call ( RecordBatchFileReader::PreBufferMetadata ). The functionality is not exposed in language bindings (Python, Ruby, C GLib), so these bindings are not vulnerable. The most likely consequence of this issue would be...",
      "packages": [
       "pyarrow@20.0.0"
      ],
@@ -3485,6 +3561,7 @@
      ],
      "severity": "high",
      "summary": "orjson can reuse the wrong JSON object key after a hash collision",
+     "about": "Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for authorization, potentially bypassing access controls even when the application first verifies a signature over the byte-level contents as in a JWT. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
      "packages": [
       "orjson@3.13.0"
      ],
@@ -3503,6 +3580,7 @@
      ],
      "severity": "high",
      "summary": "Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+     "about": "Hugging Face Transformers before 5.25.0 fails to enforce the force model pin in the serve command's /load model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories that are never unloaded, exhausting host or GPU memory and, with trust remote code enabled, executing chosen repository code.",
      "packages": [
       "transformers@5.5.4"
      ],
@@ -3522,6 +3600,7 @@
      ],
      "severity": "medium",
      "summary": "Hugging Face Datasets folder-based builders allow path traversal through file_name metadata",
+     "about": "Datasets through 5.0.0, fixed in f989ef9, contains a path traversal vulnerability in folder-based dataset builders where the file name metadata field is not properly validated before being joined to the dataset directory. Attackers can supply crafted file name values with directory traversal sequences to read arbitrary local files, which are then embedded into output when save to disk or push to hub is called.",
      "packages": [
       "datasets@4.0.0"
      ],
@@ -3541,6 +3620,7 @@
      ],
      "severity": "high",
      "summary": "orjson: Heap buffer overflow in orjson.dumps() when serializing strings followed by numbers",
+     "about": "Affects orjson 3.12.0 and 3.13.0. The default compact serializer reserves output space for a Python list or tuple before writing its elements. Encoded strings can consume the space reserved for subsequent numbers, which the serializer writes without rechecking the remaining capacity in release builds. An attacker who can cause a service to serialize a crafted list of strings followed by numbers with orjson.dumps() can trigger a heap buffer overflow. The overflow can crash the process or disclose data from an earlier request in the returned JSON. With a suitable heap layout, subsequent use of a corrupted object can also allow the attacker to execute arbitrary code. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
      "packages": [
       "orjson@3.13.0"
      ],
@@ -3560,6 +3640,7 @@
      ],
      "severity": "high",
      "summary": "fsspec: Server-Side Template Injection in ReferenceFileSystem leads to Remote Code Execution",
+     "about": "fsspec.ReferenceFileSystem is the canonical entrypoint for the Kerchunk format, widely used in the Pangeo / Earth-observation / climate data-science ecosystem to provide cloud-optimised views of HDF5 / NetCDF / GRIB archives hosted on object storage. Realistic attack vectors: - A user opens a community-shared Kerchunk catalogue link via xarray/dask. - A managed data-science platform (notebook server, batch job runner) ingests user-submitted Kerchunk URLs. - A workflow downloads a catalogue from a bucket whose contents have been tampered with (supply chain). In every case, the victim performs no action beyond opening a \"reference filesystem\" \u2014 there is no documented expectation that a data catalogue can execute arbitrary Python code. fsspec.implementations.reference.ReferenceFileSystem parses a \"references\" JSON document (Kerchunk format) supplied either inline or via a URL. The parser...",
      "packages": [
       "fsspec@2025.3.0"
      ],
@@ -3579,6 +3660,7 @@
      ],
      "severity": "critical",
      "summary": "ChromaDB has a code injection vulnerability",
+     "about": "A code injection vulnerability in version 0.4.17 or later of the ChromaDB Python project allows an authenticated attacker to run arbitrary code on the server by sending a malicious model repository and trust remote code set to true in the /api/v2/tenants/default tenant/databases/default database/collections/{collection id} if they have the UPDATE COLLECTION permission.",
      "packages": [
       "chromadb@1.5.9"
      ],
@@ -3598,6 +3680,7 @@
      ],
      "severity": "medium",
      "summary": "orjson: Use-after-free in orjson.loads() when decoding a released memoryview",
+     "about": "Affects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview without checking whether the view has been released. If an application erroneously passes a released view after its backing storage has been freed, the decoder reads through a dangling pointer. This can crash the process or, if the allocator has reused the storage for another request, disclose that request\u2019s data to the caller. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
      "packages": [
       "orjson@3.13.0"
      ],
@@ -3617,6 +3700,7 @@
      ],
      "severity": "high",
      "summary": "Transformers save_pretrained path traversal allows arbitrary file writes through chat template names",
+     "about": "A vulnerability in huggingface/transformers versions < 5.10.0 allows an attacker to perform arbitrary file writes via path traversal. The issue resides in the save pretrained() methods of PreTrainedTokenizerBase and ProcessorMixin , where keys from the chat template dictionary are used directly as filenames without proper validation. An attacker can exploit this by publishing a malicious Hugging Face Hub repository with a crafted tokenizer config.json file. When a victim downloads and saves the tokenizer or processor, the attacker-controlled keys can escape the intended save directory, enabling arbitrary file writes with attacker-controlled content. This vulnerability affects multiple processors inheriting from ProcessorMixin , including Idefics, Florence, Gemma, Phi, and Qwen-VL.",
      "packages": [
       "transformers@5.5.4"
      ],
@@ -3636,6 +3720,7 @@
      ],
      "severity": "high",
      "summary": "ChromaDB allows any authenticated users to arbitrarily read, write, update, or delete data in any tenant's collection",
+     "about": "A lack of authorization validation in version 0.4.17 or later of the ChromaDB Python project allows any authenticated users to arbitrarily read, write, update, or delete data in any tenant's collection regardless of which tenant they belong to.",
      "packages": [
       "chromadb@1.5.9"
      ],
@@ -3655,6 +3740,7 @@
      ],
      "severity": "high",
      "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
+     "about": "This issue exposes an amplification pathway over data that in many applications may be user-controlled, leading to the possibility of a denial of service through resource exhaustion. As the correctness of validation is not affected, the integrity of a system cannot be compromised through this vector, only its availability. When resolving invalid certificate chains that include duplicate copies of self-signed certificates, the processing recursively invokes the same candidate, leading to an exponential blowup. Although the limitation that the chain depth cannot exceed a specified maximum depth prevents unbounded recursion and guarantees termination, an attacker-controlled certificate chain can lead the processing to easily take more than 5s to reject in testing. This amplification could form the basis for a resource exhaustion denial of service attack. This work was completed by Trail of...",
      "packages": [
       "cryptography@48.0.1"
      ],
@@ -3674,6 +3760,7 @@
      ],
      "severity": "medium",
      "summary": "python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees",
+     "about": "If an intermediate constrained CA permits the DNS name foo.example.com , and the leaf certificate has a wildcard in its DNS SAN of .example.com , python-cryptography's verifier accepts which allows escaping outside of the permitted names. Acceptance of invalid certificate chain.",
      "packages": [
       "cryptography@48.0.1"
      ],
@@ -3693,6 +3780,7 @@
      ],
      "severity": "high",
      "summary": "ChromaDB's SimpleRBACAuthorizationProvider doesn't check which tenant, database, or collection a permission applies to",
+     "about": "The SimpleRBACAuthorizationProvider authorization provider in versions 0.5.0 or later of the ChromaDB Python project evaluates whether a user holds a given permission but never checks which tenant, database, or collection that permission applies to allowing users to perform cross tenant actions.",
      "packages": [
       "chromadb@1.5.9"
      ],
@@ -3711,6 +3799,7 @@
      ],
      "severity": "medium",
      "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+     "about": "CWE-190 leading to SIGFPE. Any application that performs an ImageMath divide or modulo with a -1 operand on pixels from an untrusted mode- I image is crashed. ImageMath's integer divide and modulo operators guard against a zero divisor but not against INT32 MIN divided by -1 , which overflows and raises a hardware divide exception. A mode- I image carrying INT32 MIN is obtainable from a crafted TIFF, so an application that runs an ImageMath divide or modulo against a -1 operand can be crashed. The macros check only v2 != 0 : - src/ imagingmath.c:86 for DIV I - src/ imagingmath.c:89 for MOD I - src/ imagingmath.c:125-126 instantiate them over INT32 INT32 MIN % -1 and INT32 MIN / -1 overflow and trap. Mode I (signed 32-bit) comes from a TIFF with SampleFormat=2 and BitsPerSample=32 : - src/PIL/TiffImagePlugin.py:198 Run it: Observed on a source build of commit 3e2ab96 . Under...",
      "packages": [
       "pillow@13.0.0"
      ],
@@ -3730,6 +3819,7 @@
      ],
      "severity": "high",
      "summary": "cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing",
+     "about": "pkcs7 decrypt der , pkcs7 decrypt pem , and pkcs7 decrypt smime reported the outcome of decrypting a RecipientInfo 's encryptedKey in several distinguishable ways, one of which disclosed the exact length recovered from the RSA operation. The same distinction was also observable by timing. An application that decrypts attacker-supplied EnvelopedData and reflects the outcome gives the attacker a Bleichenbacher oracle against the content-encryption key. Introduced in 44.0.0. Fixed in 50.0.0. Decryption ran as: RSA PKCS#1 v1.5 decrypt of encryptedKey \u2192 build an AES cipher from the result \u2192 AES-CBC decrypt and PKCS#7 unpad. Each stage failed differently, with no RFC 3218 mitigation: 1. invalid RSA padding \u2192 Decryption failed 2. valid padding, bad key length \u2192 Invalid key size (N) for AES. , disclosing N 3. correct length, wrong key \u2192 Invalid padding bytes. 4. the real key \u2192 plaintext Case 1...",
      "packages": [
       "cryptography@48.0.1"
      ],
@@ -3749,6 +3839,7 @@
      ],
      "severity": "medium",
      "summary": "Claude SDK for Python: Memory Tool Path Validation Race Condition Allows Sandbox Escape",
+     "about": "The async local filesystem memory tool in the Anthropic Python SDK validated that model-supplied paths resolved inside the sandboxed memory directory, but then returned the unresolved path for subsequent file operations. A local attacker able to write to the memory directory could retarget a symlink between validation and use, causing reads or writes to escape the sandbox. The synchronous memory tool implementation was not affected. Users on the affected versions are advised to update to the latest version. Claude SDK for Python thanks hackerone.com/kasthelord for reporting this issue!",
      "packages": [
       "anthropic@0.86.0"
      ],
@@ -3768,6 +3859,7 @@
      ],
      "severity": "high",
      "summary": "Accelerate path traversal and denial of service via sharded checkpoint weight_map entries",
+     "about": "Hugging Face Accelerate through 1.14.0 contains a path traversal vulnerability in load checkpoint in model and load checkpoint and dispatch functions that fail to sanitize weight map entries from sharded checkpoint indexes. Attackers can supply relative paths with ../ sequences or absolute paths to read arbitrary files, or point shard entries at named pipes to cause indefinite blocking and denial of service.",
      "packages": [
       "accelerate@1.13.0"
      ],
@@ -3787,6 +3879,7 @@
      ],
      "severity": "medium",
      "summary": "Claude SDK for Python has Insecure Default File Permissions in Local Filesystem Memory Tool",
+     "about": "The local filesystem memory tool in the Anthropic Python SDK created memory files with mode 0o666, leaving them world-readable on systems with a standard umask and world-writable in environments with a permissive umask such as many Docker base images. A local attacker on a shared host could read persisted agent state, and in containerized deployments could modify memory files to influence subsequent model behavior. Both the synchronous and asynchronous memory tool implementations were affected. Users on the affected versions are advised to update to the latest version. Claude SDK for Python thanks lucasfutures on HackerOne for the report.",
      "packages": [
       "anthropic@0.86.0"
      ],
@@ -3806,6 +3899,7 @@
      ],
      "severity": "high",
      "summary": "Hugging Face Transformers downloads custom generation code before trust consent",
+     "about": "A vulnerability in Hugging Face Transformers (versions 4.49.0, <= 5.8.1) allows remote Python files to be written to local disk without user consent when using GenerativePreTrainedModel.load custom generate(). The function fetches and caches a remote module file before performing the required trust remote code consent check, inverting the security model enforced by other code-loading paths (such as AutoConfig, AutoModel, and AutoTokenizer). As a result, attacker\u2011controlled Python code from custom generate/generate.py is copied into the user\u2019s ~/.cache/huggingface/modules directory even if the user declines the trust prompt. Although execution is correctly gated, the file write is not reversible and can persist across sessions. This can lead to persistent, unauthorized files on disk and stale cache collisions where cached attacker code may later be executed during trusted model loads....",
      "packages": [
       "transformers@5.5.4"
      ],

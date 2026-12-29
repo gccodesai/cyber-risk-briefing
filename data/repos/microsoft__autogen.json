@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T15:58Z",
+ "scanned": "2026-12-29T20:30Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
-  "stars": 62045,
+  "stars": 62039,
   "archived": true,
   "last_commit": "2026-11-12T10:19:33Z",
   "days_since_commit": 47
@@ -1672,25 +1672,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-102278",
-     "ids": [
-      "CVE-2026-102278",
-      "GHSA-qhr7-859c-m2p7"
-     ],
-     "severity": "high",
-     "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
-     "packages": [
-      "brace-expansion@1.1.12",
-      "brace-expansion@2.0.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qhr7-859c-m2p7",
-     "kev": null,
-     "epss": 0.00491
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-102276",
      "ids": [
       "CVE-2026-102276",
@@ -1705,6 +1686,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6j4f-fj2g-mc7p",
+     "kev": null,
+     "epss": 0.00491
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-102278",
+     "ids": [
+      "CVE-2026-102278",
+      "GHSA-qhr7-859c-m2p7"
+     ],
+     "severity": "high",
+     "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qhr7-859c-m2p7",
      "kev": null,
      "epss": 0.00491
     },
@@ -2278,24 +2278,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-42034",
-     "ids": [
-      "CVE-2026-42034",
-      "GHSA-5c9x-8gcm-mpgx"
-     ],
-     "severity": "medium",
-     "summary": "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
-     "packages": [
-      "axios@1.9.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5c9x-8gcm-mpgx",
-     "kev": null,
-     "epss": 0.00383
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-42036",
      "ids": [
       "CVE-2026-42036",
@@ -2309,6 +2291,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-vf2m-468p-8v99",
+     "kev": null,
+     "epss": 0.00383
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-42034",
+     "ids": [
+      "CVE-2026-42034",
+      "GHSA-5c9x-8gcm-mpgx"
+     ],
+     "severity": "medium",
+     "summary": "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5c9x-8gcm-mpgx",
      "kev": null,
      "epss": 0.00383
     },
@@ -3296,6 +3296,7 @@
      ],
      "severity": "medium",
      "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+     "about": "CWE-190 leading to SIGFPE. Any application that performs an ImageMath divide or modulo with a -1 operand on pixels from an untrusted mode- I image is crashed. ImageMath's integer divide and modulo operators guard against a zero divisor but not against INT32 MIN divided by -1 , which overflows and raises a hardware divide exception. A mode- I image carrying INT32 MIN is obtainable from a crafted TIFF, so an application that runs an ImageMath divide or modulo against a -1 operand can be crashed. The macros check only v2 != 0 : - src/ imagingmath.c:86 for DIV I - src/ imagingmath.c:89 for MOD I - src/ imagingmath.c:125-126 instantiate them over INT32 INT32 MIN % -1 and INT32 MIN / -1 overflow and trap. Mode I (signed 32-bit) comes from a TIFF with SampleFormat=2 and BitsPerSample=32 : - src/PIL/TiffImagePlugin.py:198 Run it: Observed on a source build of commit 3e2ab96 . Under...",
      "packages": [
       "pillow@13.0.0"
      ],

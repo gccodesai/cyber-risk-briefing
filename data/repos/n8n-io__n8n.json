@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T15:58Z",
+ "scanned": "2026-12-29T20:30Z",
  "errors": [],
  "info": {
   "full_name": "n8n-io/n8n",
-  "stars": 215950,
+  "stars": 215958,
   "archived": false,
-  "last_commit": "2026-12-29T15:12:19Z",
+  "last_commit": "2026-12-29T17:50:33Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -275,6 +275,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140249",
+     "ids": [
+      "CVE-2026-140249",
+      "GHSA-4pf9-5fpx-xmr6"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4pf9-5fpx-xmr6",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140246",
      "ids": [
       "CVE-2026-140246",
@@ -311,6 +329,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140247",
+     "ids": [
+      "CVE-2026-140247",
+      "GHSA-gvrf-jx37-rjv5"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140244",
      "ids": [
       "CVE-2026-140244",
@@ -324,24 +360,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140249",
-     "ids": [
-      "CVE-2026-140249",
-      "GHSA-4pf9-5fpx-xmr6"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-4pf9-5fpx-xmr6",
      "kev": null,
      "epss": 0.00929
     },
@@ -365,24 +383,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140247",
-     "ids": [
-      "CVE-2026-140247",
-      "GHSA-gvrf-jx37-rjv5"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-106446",
      "ids": [
       "CVE-2026-106446",
@@ -398,24 +398,6 @@
      "url": "https://osv.dev/vulnerability/GHSA-8r5x-fm3f-whwj",
      "kev": null,
      "epss": 0.00904
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140230",
-     "ids": [
-      "CVE-2026-140230",
-      "GHSA-xm6h-2993-3ch9"
-     ],
-     "severity": "high",
-     "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9",
-     "kev": null,
-     "epss": 0.00877
     },
     {
      "status": "affected",
@@ -437,21 +419,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140229",
+     "id": "CVE-2026-140230",
      "ids": [
-      "CVE-2026-140229",
-      "GHSA-9239-v992-p74f"
+      "CVE-2026-140230",
+      "GHSA-xm6h-2993-3ch9"
      ],
      "severity": "high",
-     "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+     "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
      "packages": [
       "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
+     "url": "https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9",
      "kev": null,
-     "epss": 0.00854
+     "epss": 0.00877
     },
     {
      "status": "affected",
@@ -468,6 +450,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140229",
+     "ids": [
+      "CVE-2026-140229",
+      "GHSA-9239-v992-p74f"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
      "kev": null,
      "epss": 0.00854
     },
@@ -509,19 +509,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140118",
+     "id": "CVE-2026-140235",
      "ids": [
-      "CVE-2026-140118",
-      "GHSA-343g-5v7x-x325"
+      "CVE-2026-140235",
+      "GHSA-rgjp-p5j7-w36x"
      ],
      "severity": "high",
-     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
      "packages": [
       "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
      "kev": null,
      "epss": 0.00826
     },
@@ -545,6 +545,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140118",
+     "ids": [
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140241",
      "ids": [
       "CVE-2026-140241",
@@ -558,24 +576,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-72fp-85cc-g945",
-     "kev": null,
-     "epss": 0.00826
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140235",
-     "ids": [
-      "CVE-2026-140235",
-      "GHSA-rgjp-p5j7-w36x"
-     ],
-     "severity": "high",
-     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
      "kev": null,
      "epss": 0.00826
     },
@@ -655,6 +655,25 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-128131",
+     "ids": [
+      "CVE-2026-128131",
+      "GHSA-h4cc-hm5h-fmm9",
+      "PYSEC-2026-4399"
+     ],
+     "severity": "high",
+     "summary": "AIOHTTP: Concatenated compressed streams cause excessive CPU use",
+     "packages": [
+      "aiohttp@3.12.15"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h4cc-hm5h-fmm9",
+     "kev": null,
+     "epss": 0.00704
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-128126",
      "ids": [
       "CVE-2026-128126",
@@ -693,22 +712,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-128131",
+     "id": "CVE-2026-140234",
      "ids": [
-      "CVE-2026-128131",
-      "GHSA-h4cc-hm5h-fmm9",
-      "PYSEC-2026-4399"
+      "CVE-2026-140234",
+      "GHSA-wpwg-r92p-fjjh"
      ],
      "severity": "high",
-     "summary": "AIOHTTP: Concatenated compressed streams cause excessive CPU use",
+     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
      "packages": [
-      "aiohttp@3.12.15"
+      "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-h4cc-hm5h-fmm9",
+     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
      "kev": null,
-     "epss": 0.00704
+     "epss": 0.00691
     },
     {
      "status": "affected",
@@ -725,24 +743,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
-     "kev": null,
-     "epss": 0.00691
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140234",
-     "ids": [
-      "CVE-2026-140234",
-      "GHSA-wpwg-r92p-fjjh"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh",
      "kev": null,
      "epss": 0.00691
     },
@@ -2167,6 +2167,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-162093",
+     "ids": [
+      "CVE-2026-162093",
+      "GHSA-5vw7-xqq4-x9hg"
+     ],
+     "severity": "medium",
+     "summary": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "GHSA-xmj3-9gf7-h52w",
      "ids": [
       "GHSA-xmj3-9gf7-h52w"
@@ -2179,6 +2197,60 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xmj3-9gf7-h52w",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162095",
+     "ids": [
+      "CVE-2026-162095",
+      "GHSA-hjrx-998g-jwmr"
+     ],
+     "severity": "low",
+     "summary": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162021",
+     "ids": [
+      "CVE-2026-162021",
+      "GHSA-2h56-6pjq-xv8m"
+     ],
+     "severity": "low",
+     "summary": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162094",
+     "ids": [
+      "CVE-2026-162094",
+      "GHSA-9pfw-68pj-348w"
+     ],
+     "severity": "low",
+     "summary": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
      "kev": null,
      "epss": null
     }
@@ -2206,6 +2278,7 @@
      ],
      "severity": "critical",
      "summary": "form-data uses unsafe random function in form-data for choosing boundary",
+     "about": "For an application to be vulnerable, it must: - Use form-data to send data including user-controlled data to some other system. The attacker must be able to do something malicious by adding extra parameters (that were not intended to be user-controlled) to this request. Depending on the target system's handling of repeated parameters, the attacker might be able to overwrite values in addition to appending values (some multipart form handlers deal with repeats by overwriting values instead of representing them as an array) - Reveal values of Math.random(). It's easiest if the attacker can observe multiple sequential values, but more complex math could recover the PRNG state to some degree of confidence with non-sequential values. If an application is vulnerable, this allows an attacker to make arbitrary requests to internal systems. form-data uses Math.random() to select a boundary value...",
      "packages": [
       "form-data@4.0.0"
      ],
@@ -2224,6 +2297,7 @@
      ],
      "severity": "high",
      "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+     "about": "Applications that read RSS or Atom feeds from untrusted input with domutils' getFeed() , including through htmlparser2's parseFeed() , are affected. getFeed() collected item and entry elements at any depth, and the media elements at any depth below each of them. An item nested in another item became an item of its own, and its media were collected again for every item around it, so N nested items around M media elements give N \u00d7 M media objects. With domutils 4.0.2 on Node.js, a 74 KB feed (N = M = 2,000) produces 4,000,000 media objects, and a 296 KB feed (N = M = 8,000) exhausts the default heap after about 40 seconds and terminates the process, which try / catch cannot prevent. = 2.8.0, <= 4.0.2 . getFeed() was added in 2.8.0. Fixed in 4.1.0, which treats an item nested in another item as part of that item. Reject feeds that have an item or entry element inside another one before...",
      "packages": [
       "domutils@2.8.0",
       "domutils@3.2.2"
@@ -2243,6 +2317,7 @@
      ],
      "severity": "high",
      "summary": "ws: Memory exhaustion DoS from tiny fragments and data chunks",
+     "about": "A high volume of exceptionally small fragments and data chunks can be sent by a peer, with modest network traffic, to force the remote peer into allocating and holding structural wrappers that consume far more memory than the default documented message-size limit, leading to process termination due to OOM. The vulnerability was fixed in ws@8.21.0 ( and backported to ws@7.5.11 ( ws@6.2.4 ( and ws@5.2.5 ( In vulnerable versions, the issue can be mitigated by lowering the value of the maxPayload option if possible. The vulnerability was responsibly disclosed and fixed by Nadav Magier.",
      "packages": [
       "ws@8.20.1"
      ],
@@ -2261,6 +2336,7 @@
      ],
      "severity": "high",
      "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "about": "Applications that pass many nodes of untrusted HTML or XML documents to domutils' removeSubsets() are affected. css-select calls it on the context nodes whenever a query is given an array of roots, such as selectAll(query, nodes) and cheerio's .find() . For each node, removeSubsets() searched the whole array for the node and for each of its ancestors, and removed nodes with splice() , so its running time grew with the square of the number of nodes, times their depth. With domutils 4.0.2 on Node.js, 5,000 elements inside 5,000 nested elements (50 KB) take 15 seconds and 40,000 sibling elements (280 KB) take 1.5 seconds, blocking the event loop. With cheerio 1.2.0, $(\"i\").find(\"span\") takes about 1.5 seconds on 2,200 elements inside 2,200 nested elements (50 KB). = 1.3.0, <= 4.0.2 . Fixed in 4.1.0, which looks nodes up in a set and walks each shared ancestor once. There is no fix for...",
      "packages": [
       "domutils@2.8.0",
       "domutils@3.2.2"
@@ -2280,6 +2356,7 @@
      ],
      "severity": "low",
      "summary": "Nodemailer has SMTP command injection due to unsanitized `envelope.size` parameter",
+     "about": "This is an SMTP command injection vulnerability. An attacker who can influence the envelope.size property in a sendMail() call can: - Silently add hidden recipients to outgoing emails via injected RCPT TO commands, receiving copies of all emails sent through the affected transport - Inject arbitrary SMTP commands (e.g., RSET , additional MAIL FROM to send entirely separate emails through the server) - Leverage the sending organization's SMTP server reputation for spam or phishing delivery The severity is mitigated by the fact that the envelope object must be explicitly provided by the application. Nodemailer's default envelope construction from message headers does not include size . Applications that pass through user-controlled data to the envelope options (e.g., via API parameters, admin panels, or template configurations) are vulnerable. Affected versions: at least v8.0.3 (current);...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -2298,6 +2375,7 @@
      ],
      "severity": "high",
      "summary": "form-data: CRLF injection in form-data via unescaped multipart field names and filenames",
+     "about": "For an application that uses untrusted field names/filenames: - Field injection / override (integrity). Inject or override fields the backend trusts (e.g. is admin , role ) \u2014 the primary demonstrated impact. - Header injection into the generated multipart part. Claims of guaranteed privilege escalation, authentication bypass, high confidentiality impact, and availability impact are application-dependent downstream consequences, not properties of form-data itself, and are not demonstrated by the PoC. form-data builds multipart/form-data request bodies. Through v4.0.5, the field name passed to FormData#append and the filename option are concatenated directly into the Content-Disposition header with no escaping of CR ( \\r ), LF ( \\n ), or \" . An application that uses untrusted input as a field name or filename therefore lets an attacker terminate the header line and either inject...",
      "packages": [
       "form-data@4.0.0"
      ],
@@ -2316,6 +2394,7 @@
      ],
      "severity": "high",
      "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite \u2192 npm postinstall RCE on Windows)",
+     "about": "An attacker who controls part of the material being archived (e.g. a filename committed into a directory of a legitimate package) or who crafts an archive directly can forge the PAX attributes of extracted entries. The highest-impact use is forging an entry's path : - Direct node-tar use without strip (POSIX & Windows): files are written to locations the archive structure did not declare \u2014 e.g. escaping an intended prefix /subdirectory and overwriting arbitrary files under the extraction target (verified). Also enables entry smuggling (listing vs. extraction disagree) and silent content truncation. - npm install on Windows ( strip: 1 ): package.json of an installed package is overwritten and its injected postinstall script executes \u2014 arbitrary code execution during npm install . Verified end-to-end on real Windows. Anyone extracting archives built from partially-attacker-controlled...",
      "packages": [
       "tar@6.2.1",
       "tar@7.5.24"
@@ -2335,6 +2414,7 @@
      ],
      "severity": "medium",
      "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
+     "about": "Applications that extract text from untrusted HTML or XML documents with domutils' getText() , textContent() or innerText() are affected. These functions called themselves once per level of the document, so a deeply nested document exhausts the JavaScript call stack and makes them throw a RangeError . On Node.js with its default stack size, 10,000 nested tags (30 KB) are enough for domutils 4.0.2. If the application does not catch the error, it can fail the request or terminate the process. = 1.1.0, <= 4.0.2 : getText() from 1.1.0, textContent() and innerText() from 2.7.0. Fixed in 4.1.0, which collects text with an explicit stack instead of recursion. Catch errors thrown by these functions and treat the document as invalid, or reject documents nested deeper than the application needs before extracting text.",
      "packages": [
       "domutils@2.8.0",
       "domutils@3.2.2"
@@ -2354,6 +2434,7 @@
      ],
      "severity": "medium",
      "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "about": "Applications that search untrusted HTML or XML documents with domutils' find() or findAll() , or with the helpers built on find() ( filter() , getElements() , getElementsByTagName() , getElementsByClassName() and getElementsByTagType() ), are affected. These functions kept the child lists still to be searched on a stack that they grew and shrank at its front with unshift() and shift() , which moves every entry already on it, so searching a deeply nested document took time quadratic in its depth. 100,000 nested tags (300 KB) keep findAll() busy for about 2 seconds with domutils 4.0.2 on Node.js, blocking the event loop. = 3.1.0, <= 4.0.2 : getElementsByClassName() from 3.2.0, which added it, and the other functions from 3.1.0, which introduced these stacks. Fixed in 4.1.0, which grows and shrinks the stacks at their ends. Reject documents nested deeper than the application needs before...",
      "packages": [
       "domutils@3.2.2"
      ],
@@ -2372,6 +2453,7 @@
      ],
      "severity": "medium",
      "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "about": "Applications that search untrusted HTML or XML documents with domutils' findOne() , existsOne() or getElementById() are affected. These functions recursed once per level of the document, so a deeply nested document exhausts the JavaScript call stack and makes them throw a RangeError . On Node.js with its default stack size, 20,000 nested tags (60 KB) are enough for domutils 4.0.2. If the application does not catch the error, it can fail the request or terminate the process. = 1.0.0, <= 4.0.2 : getElementById() from 1.0.0, findOne() from 1.1.3 and existsOne() from 1.4.0. Fixed in 4.1.0, which bounds the recursion and continues deeper searches with an explicit stack. Catch errors thrown by these functions and treat the document as invalid, or reject documents nested deeper than the application needs before searching them.",
      "packages": [
       "domutils@2.8.0",
       "domutils@3.2.2"
@@ -2391,6 +2473,7 @@
      ],
      "severity": "high",
      "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+     "about": "A malicious peer can flood the other peer with Ping frames while stopping reads, forcing it to buffer Pong frames that are automatically sent in response until memory is exhausted, leading to process termination due to OOM. The vulnerability was fixed in ws@8.23.0 ( and backported to ws@7.5.14 ( ws@6.2.7 ( and ws@5.2.8 ( In vulnerable versions, the issue can be mitigated by enforcing rate-limiting combined with heartbeats, or by setting the autoPong option to false , if available. The vulnerability was responsibly disclosed by multiple reporters: - Younghun Ko - G0r4ni8 - fizzbeom - Huynh Cong Hieu - Joseph Devasia - elba.code - Eshan Singh - Zachariah Mithani",
      "packages": [
       "ws@8.20.1"
      ],
@@ -2409,6 +2492,7 @@
      ],
      "severity": "high",
      "summary": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+     "about": "A crafted archive can create a symlink pointing outside the extraction directory using default options and without any warning. node-tar 's own subsequent entries cannot follow the link \u2014 mkdir refuses symlink parents and file writes use O NOFOLLOW \u2014 so the outside write is consumer-mediated : a caller that later writes through the extracted path writes outside the destination. This is the same impact model as the accepted GHSA-9ppj-qmqm-q256 / CVE-2026-31802, and it is not claimed to be an in-library write or npm RCE. A relative symlink linkpath is validated against path.posix.dirname(entry.path) but created at path.resolve(cwd, entry.path). An entry named 'x/.' shifts the check's base one level shallower, so one '..' is absorbed by the check and the link still escapes the extraction directory, with default options and no warning. Regression in 7.5.5-7.5.22 (introduced by the #450...",
      "packages": [
       "tar@7.5.24"
      ],
@@ -2427,6 +2511,7 @@
      ],
      "severity": "medium",
      "summary": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+     "about": "Applications that call domutils' compareDocumentPosition() or uniqueSort() on nodes of untrusted HTML or XML documents are affected. compareDocumentPosition() built each node's chain of ancestors with unshift() , which moves every entry already in the chain, so comparing two nodes took time quadratic in their depth. A single comparison of two nodes below 100,000 nested tags (300 KB) takes about 1 second with domutils 4.0.2 on Node.js, blocking the event loop. uniqueSort() pays this cost on every comparison it makes. = 1.5.0, <= 4.0.2 . Fixed in 4.1.0, which builds the chains in linear time. Reject documents nested deeper than the application needs before comparing or sorting their nodes.",
      "packages": [
       "domutils@2.8.0",
       "domutils@3.2.2"
@@ -2446,6 +2531,7 @@
      ],
      "severity": "medium",
      "summary": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
+     "about": "Availability: a single crafted expression aborts the Node.js process (OOM), a denial of service against the host and every request/tenant it serves. No confidentiality or integrity impact. The attacker needs only the ability to submit a schedule string \u2014 far below the ability to kill the host process. A crafted cron expression whose single field repeats a wildcard-list token ( , , ,\u2026 ) makes CronExpressionParser.parse() expand that field, at parse time, into an array of ~30 elements per input byte (~240\u00d7 memory at 8 bytes/element), with no length or element cap. A ~1.6 MB expression materialises tens of millions of elements in one synchronous call and aborts the Node.js process with a fatal \"JavaScript heap out of memory\". One expression from an untrusted submitter denies service to the whole host process. An actor whose only capability is submitting a cron expression string (e.g. via...",
      "packages": [
       "cron-parser@4.9.0"
      ],
@@ -2457,6 +2543,25 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140249",
+     "ids": [
+      "CVE-2026-140249",
+      "GHSA-4pf9-5fpx-xmr6"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+     "about": "An attacker who supplies a tarball can make tar.x() with default options leave symlinks inside the extraction directory that point to any path on the system. tar itself does not write through them, but any later read or write of the extracted files by the application follows them: the PoC overwrites a file outside the extraction directory and resolves a link to /etc/hostname. This gives arbitrary file read and write as the extracting user, the same impact as GHSA-83g3-92jg-28cx and GHSA-9ppj-qmqm-q256. Applications that follow the README's advice to filter out link entries for untrusted input are not affected; npm itself filters links from package artifacts. Summary With default options, tar.x() in tar 7.5.5 through 7.5.23 (the latest release) creates a symbolic link that points outside the extraction directory, and raises no warning. The archive needs only a directory and two symlinks....",
+     "packages": [
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4pf9-5fpx-xmr6",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140246",
      "ids": [
       "CVE-2026-140246",
@@ -2464,6 +2569,7 @@
      ],
      "severity": "high",
      "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+     "about": "Arbitrary file read / extraction-containment escape (CWE-22 / CWE-59). A malicious tarball (for example an npm package, or any user-uploaded or third-party archive) extracted with default options plants a symlink that resolves to an arbitrary host path on the same filesystem. Any consumer that then reads, copies, or serves files from the \"contained\" extraction directory is induced to read arbitrary host files. node-tar is a dependency of npm itself and of a large fraction of the ecosystem, so the exposure is broad. Arbitrary WRITE is NOT achieved: mkdir rejects symlinked parent components (SymlinkError, src/mkdir.ts), a file written at the symlink's own path unlinks the symlink first, and hardlink entries reject any \"..\". So node-tar does not itself write outside the extraction target; the impact is the escaping symlink / arbitrary read. On a non-Windows host, extracting a crafted tar...",
      "packages": [
       "tar@6.2.1",
       "tar@7.5.24"
@@ -2483,67 +2589,13 @@
      ],
      "severity": "high",
      "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+     "about": "An attacker needs to supply a tar archive to an application that extracts links and later follows or serves files from the extracted tree. The resulting link crosses the documented default target confinement. The downstream read/write impact depends on that consumer. Validate link targets using filesystem semantics before accepting them, or conservatively reject a target that traverses .. after a symlink component. In particular, inspect the unsimplified components before path.resolve() removes them. Add a regression case with a symlink component followed by .. , and assert that the second link is rejected under default options. Credit goes to GitHub user @mikkel32 as finder/reporter in the published advisory. With default preservePaths: false , tar 7.5.22 can extract a symbolic link whose effective target is outside the extraction directory. A crafted archive first creates one in-root...",
      "packages": [
       "tar@7.5.24"
      ],
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140244",
-     "ids": [
-      "CVE-2026-140244",
-      "GHSA-mhqm-9wj8-w7r4"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140249",
-     "ids": [
-      "CVE-2026-140249",
-      "GHSA-4pf9-5fpx-xmr6"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
-     "packages": [
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-4pf9-5fpx-xmr6",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140250",
-     "ids": [
-      "CVE-2026-140250",
-      "GHSA-3wwj-8j6r-q339"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
-     "packages": [
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-3wwj-8j6r-q339",
      "kev": null,
      "epss": 0.00929
     },
@@ -2556,6 +2608,7 @@
      ],
      "severity": "high",
      "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+     "about": "An attacker-supplied tarball extracted with default options can plant symlinks inside the extraction directory that point to arbitrary files or directories outside it (any depth above the extraction root, controlled by the number of in-archive directories). Any subsequent read or write of the extracted tree by the application \u2014 serving files, reading a manifest, writing build output into an extracted folder \u2014 then reaches outside the root with the privileges of the extracting user. This is the same impact as GHSA-9ppj-qmqm-q256 and GHSA-8qq5-rm4j-mr97 (\"symlink poisoning\"), through a different bypass. Suggested CVSS 3.1: AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N (7.1), mirroring GHSA-83g3-92jg-28cx. With default options, tar.x() / Unpack / UnpackSync can be made to create SymbolicLink entries whose targets resolve outside the extraction directory, although the README states that \" Link and...",
      "packages": [
       "tar@6.2.1",
       "tar@7.5.24"
@@ -2568,6 +2621,45 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140244",
+     "ids": [
+      "CVE-2026-140244",
+      "GHSA-mhqm-9wj8-w7r4"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+     "about": "Hardlinks through s1/.. and writes through s2/ are still blocked. The result is a planted symlink pointing outside the extraction root. Anything that later reads, serves, copies or archives the extracted tree follows it, which gives arbitrary file read (for example package installers, build or CI systems, and archive previewers). Estimated CVSS 3.1 AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N (5.9). node-tar checks that a symlink's target stays inside cwd , but the check is lexical. It runs path.resolve(dirname, linkpath) , which collapses .. without following symlinks. Entry 1 s1 - . is accepted because its target is cwd. Entry 2 s2 - s1/../secret.txt resolves lexically to /secret.txt and is accepted too. On disk the kernel resolves s1 to cwd first and then applies .. , so s2 points to /../secret.txt , outside the extraction root. Repeating s1/ climbs further. node-tar rejects the direct form (...",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140250",
+     "ids": [
+      "CVE-2026-140250",
+      "GHSA-3wwj-8j6r-q339"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+     "about": "Vulnerability type: link following and path traversal in archive extraction (CWE-59, CWE-22). With default options, tar.x() creates a symlink inside the extraction directory that resolves outside it, up to / . This breaks the README's documented guarantee for SymbolicLink entries. Who is impacted: applications that extract attacker-controlled tarballs with tar 7.5.5\u20137.5.22 using default options and then access paths under the extraction directory. Examples: serving extracted files (as in the express.static example), reading or post-processing them, writing results or configuration into the extracted tree, or copying files out while following links. The README promises that link targets stay inside the extraction folder, so applications reasonably rely on that instead of adding their own link filter. What an attacker gains: read and write access to files outside the extraction root, with...",
+     "packages": [
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3wwj-8j6r-q339",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-26278",
      "ids": [
       "CVE-2026-26278",
@@ -2575,6 +2667,7 @@
      ],
      "severity": "high",
      "summary": "fast-xml-parser affected by DoS through entity expansion in DOCTYPE (no expansion limit)",
+     "about": "This is a straightforward denial-of-service issue. Any service that parses user-supplied XML using the default configuration is vulnerable. Since Node.js runs on a single thread, the moment the parser starts expanding entities, the event loop is blocked. While this is happening, the server can\u2019t handle any other requests. In testing, a payload of only a few kilobytes was enough to make a simple HTTP server completely unresponsive for several minutes, with all other requests timing out. The XML parser can be forced to do an unlimited amount of entity expansion. With a very small XML input, it\u2019s possible to make the parser spend seconds or even minutes processing a single request, effectively freezing the application. There is a check in DocTypeReader.js that tries to prevent entity expansion attacks by rejecting entities that reference other entities (it looks for & inside entity...",
      "packages": [
       "fast-xml-parser@4.4.1",
       "fast-xml-parser@5.2.5"
@@ -2594,6 +2687,7 @@
      ],
      "severity": "medium",
      "summary": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",
+     "about": "A single few-hundred-KB document sent to any service that validates or parses (with validation) attacker-controlled XML via fast xml-parser stalls the Node event loop for tens of seconds \u2014 a remote denial of service on the most-installed XML parser for Node, on the default code path. Reported by Nikhil Agrawal, Mettle Labs; reproduced only against a clean local install of fast-xml-parser@5.11.2 on their own machine. scanAttributeTokens in src/validator.js rescans a leading-whitespace run on every loop iteration when it hits a stray = , giving Theta(n^2) time. A few-hundred-KB input stalls the event loop for tens of seconds. Reachable on the default path via both XMLValidator.validate(xml) and new XMLParser().parse(xml, true) , no non-default options. src/validator.js , scanAttributeTokens \u2014 on a = with no attribute name before it, i is reset to one past the token start , not past the =...",
      "packages": [
       "fast-xml-parser@4.4.1",
       "fast-xml-parser@5.2.5"
@@ -2613,6 +2707,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer Vulnerable to SMTP Command Injection via CRLF in Transport name Option (EHLO/HELO) ",
+     "about": "Who is affected: Applications that allow users or external input to configure the name SMTP transport option. This includes: - Multi-tenant SaaS platforms with per-tenant SMTP configuration - Admin panels where SMTP hostname/name settings are stored in databases - Applications loading SMTP config from environment variables or external sources What can an attacker do: 1. Send unauthorized emails to arbitrary recipients by injecting MAIL FROM and RCPT TO commands 2. Spoof email senders by injecting arbitrary From headers in the DATA portion 3. Conduct phishing attacks using the legitimate SMTP server as a relay 4. Bypass application-level controls on email recipients, since the injected commands are processed before the application's intended MAIL FROM/RCPT TO 5. Perform SMTP reconnaissance by injecting commands like VRFY or EXPN The injection occurs at the EHLO stage (before...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -2631,6 +2726,7 @@
      ],
      "severity": "high",
      "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
+     "about": "Remote unauthenticated denial of service against any Node.js service accepting .tar or .tar.gz uploads. A 181-byte crafted file kills the entire process with no possibility of graceful recovery \u2014 try/catch, Promise rejection handlers, and uncaughtException all fail to intercept the V8 heap exhaustion. node-tar is the extraction engine behind npm install, making the affected surface extremely broad. node-tar's PathReservations.getDirs() materializes every parent-directory prefix of a given path as individual strings \u2014 an O(N\u00b2) operation. The existing maxDepth guard applies only to entry.path, not to entry.linkpath. A crafted archive with a shallow entry.path and a deeply-nested linkpath bypasses the guard entirely, forcing a catastrophic heap allocation. The resulting V8 OOM is uncatchable \u2014 try/catch, Promise .catch(), and process.on('uncaughtException') all fail to intercept it. A...",
      "packages": [
       "tar@6.2.1",
       "tar@7.5.24"
@@ -2650,6 +2746,7 @@
      ],
      "severity": "medium",
      "summary": "Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL",
+     "about": "Axios before 0.36.0 and 1.x before 1.22.0 contains an allowAbsoluteUrls bypass in combineURLs() that allows attackers to redirect browser requests to attacker-chosen hosts using backslash or tab-prefixed paths. Attackers controlling the start of a request path with a slash-only baseURL can send default credential headers such as bearer tokens to their server and return attacker-controlled responses.",
      "packages": [
       "axios@1.20.0"
      ],
@@ -2661,25 +2758,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140229",
-     "ids": [
-      "CVE-2026-140229",
-      "GHSA-9239-v992-p74f"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
-     "kev": null,
-     "epss": 0.00854
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140240",
      "ids": [
       "CVE-2026-140240",
@@ -2687,6 +2765,7 @@
      ],
      "severity": "high",
      "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+     "about": "Any service that extracts untrusted archives with the default async API can be made to exhaust memory or CPU, and crash, by a very small upload (VULN-002, VULN-023). The others raise memory use in long-running or large extractions. The GHSA-f5x3-32g6-xq36 fix bounded the depth (component count) of entry.path with maxDepth . The path-reservation code still computes every ancestor prefix of each reserved path, and its cost grows with the number of components multiplied by the path length. That bound doesn't apply to linkpath , nor to long components within the depth limit. Reservation state and some caches are also never released for the life of an extraction. # Issue Location Default options --- --- --- --- VULN-002 linkpath has no depth or length bound and is reserved for every entry type. getDirs cost is quadratic in its length, so an archive of a few hundred bytes compressed aborts...",
      "packages": [
       "tar@6.2.1",
       "tar@7.5.24"
@@ -2699,6 +2778,26 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140229",
+     "ids": [
+      "CVE-2026-140229",
+      "GHSA-9239-v992-p74f"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+     "about": "A remote, unauthenticated attacker who can get any service to run tar.t() / tar.x() on a supplied archive \u2014 registries, CI runners, artifact and backup services \u2014 denies service with a 65,608-byte zstd archive at default settings. The attacker sizes the allocation \u2014 the entry header declares it \u2014 so under a memory limit it is an immediate OOM kill, and without one, host-wide memory pressure. The maxDecompressionRatio guard tar added for GHSA-23hp-3jrh-7fpw is evaluated after node zlib has already materialized the inflated output, so it observes an allocation rather than bounding one. A remote, unauthenticated party who can hand tar.t() / tar.x() an archive can deny service with 65,608 bytes, at stock settings. The check runs from the decompressor's 'data' event, which fires once per call to node zlib's synchronous processChunk \u2014 by then that input chunk's entire inflated output is...",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-141400",
      "ids": [
       "CVE-2026-141400",
@@ -2706,6 +2805,7 @@
      ],
      "severity": "medium",
      "summary": "css-what: Deeply nested selectors overflow the parser call stack",
+     "about": "Applications that pass untrusted selectors to css-what's parse() are affected. parse() handled each nested selector-valued pseudo-class, such as :is() , :not() , :has() or :where() , with a recursive call. A selector nested a few thousand levels deep exhausts the JavaScript call stack and makes parse() throw a RangeError ; on Node.js with its default stack size, 6,000 levels (under 40 KB) are enough for css-what 8.0.0. If the application does not catch the error, it can fail the request or terminate the process. = 2.0.0, <= 8.0.0 , except the empty 6.2.0 package. 1.0.0 keeps nested selector arguments as strings and is not affected. Fixed in 8.1.0, which parses nested selectors iteratively. Catch errors thrown by parse() , and reject untrusted selectors that are longer or more deeply nested than the application needs before parsing them. css-what 2.x exports parse as the module itself;...",
      "packages": [
       "css-what@6.2.2"
      ],
@@ -2724,6 +2824,7 @@
      ],
      "severity": "medium",
      "summary": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+     "about": "An attacker who can influence ignore patterns can force disproportionate CPU consumption on the event loop. glob sets braceExpandMax: 10 000 when it parses pattern patterns, but the Ignore class builds its own minimatch options and omits braceExpandMax entirely, so ignore patterns fall back to minimatch's default of 100 000 . Both paths force optimizationLevel: 2 , which is the exact precondition for minimatch's globparts amplification (CVE-2026-118764, GHSA-g3hv-75wg-m249) \u2014 minimatch's own default is 1 . The consequence is that the same payload is rejected in milliseconds when passed as a pattern, but is accepted and burns far more CPU when passed as an ignore pattern. src/glob.ts:527-529 \u2014 pattern path, limit present: src/ignore.ts:71-83 \u2014 ignore path, limit missing: minimatch = 11.0.1 fixed CVE-2026-118764 by throwing a RangeError once globParts.length = braceExpandMax . The pattern...",
      "packages": [
       "glob@13.0.7"
      ],
@@ -2742,6 +2843,7 @@
      ],
      "severity": "high",
      "summary": "fast-xml-parser has RangeError DoS Numeric Entities Bug",
+     "about": "Denial of Service (DoS): Any application using fast-xml-parser to process untrusted XML input will crash when encountering malformed numeric entities. This affects: - API servers accepting XML payloads - File processors parsing uploaded XML files - Message queues consuming XML messages - RSS/Atom feed parsers - SOAP/XML-RPC services A single malicious request is sufficient to crash the entire Node.js process, causing service disruption until manual restart. A RangeError vulnerability exists in the numeric entity processing of fast-xml-parser when parsing XML with out-of-range entity code points (e.g., &#9999999; or &#xFFFFFF; ). This causes the parser to throw an uncaught exception, crashing any application that processes untrusted XML input. The vulnerability exists in /src/xmlparser/OrderedObjParser.js at lines 44-45: The String.fromCodePoint() method throws a RangeError when the code...",
      "packages": [
       "fast-xml-parser@5.2.5"
      ],
@@ -2753,20 +2855,20 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140118",
+     "id": "CVE-2026-140235",
      "ids": [
-      "CVE-2026-140118",
-      "GHSA-343g-5v7x-x325"
+      "CVE-2026-140235",
+      "GHSA-rgjp-p5j7-w36x"
      ],
      "severity": "high",
-     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+     "about": "Integrity via cross-implementation divergence. A single attacker-controlled filename in a directory that a victim archives with any length-compliant packer (GNU tar, bsdtar, Python tarfile), later extracted or listed by a node-tar consumer, or simply a hand-crafted archive, makes node-tar assign an arbitrary path , size , linkpath , mode , uid / gid , or mtime to an entry that every compliant reader sees differently. This defeats name-based and attribute-based inspection and provides an injection route into the two issues above. In default extraction mode the effect is confined to the extraction root (path sanitisation still applies); with preservePaths the forged path may be absolute or contain .. . node-tar also cannot round-trip archives it writes itself when filenames contain newlines. node-tar parses POSIX pax extended headers by splitting the header body on every newline and...",
      "packages": [
-      "tar@6.2.1",
       "tar@7.5.24"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
      "kev": null,
      "epss": 0.00826
     },
@@ -2779,6 +2881,7 @@
      ],
      "severity": "high",
      "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+     "about": "An unauthenticated remote attacker who can cause a service to extract an attacker-supplied tar archive with the default asynchronous API on a POSIX host can terminate the extracting Node.js process. The demonstrated capability is a hard, process-fatal out-of-memory abort (exit code 134) that a surrounding try/catch around await tar.extract(...) cannot intercept, because a V8 heap-exhaustion abort is not a catchable JavaScript exception. The attack requires no authentication, no privileges, and no user interaction, and is deterministic. It is a pure availability impact with no confidentiality or integrity consequence. The amplification is high and the cost is low: a 26 KB archive kills the process, and a roughly 400 KB linkpath (about 200000 segments, well under the 1 MiB metadata-entry size limit) scales the attack to much larger heaps. node-tar's default asynchronous extractor (...",
      "packages": [
       "tar@6.2.1",
       "tar@7.5.24"
@@ -2791,6 +2894,26 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140118",
+     "ids": [
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "about": "Remote unauthenticated denial of service (CWE-407 algorithmic complexity + CWE-400 uncontrolled resource consumption). The O(n^2) work runs synchronously on the main thread inside the 'entry' handler (full event-loop freeze), then triggers an uncatchable process crash. Amplification is high (~42 KB input crashes default Node) and the crash cannot be caught by application-level handlers, so this is not a run-of-the-mill \"slow request\" DoS. Affects any service that extracts untrusted tar archives on the default async path: CI artifact/cache restore, package installers, upload/import processors. POSIX-only ( reserve() is a no-op on Windows, src/path-reservations.ts:53-55 ). tar 's asynchronous extract path ( tar.x , tar.extract , new Unpack() ) runs an uncapped, quadratic PathReservations.getDirs() over entry.linkpath . An attacker who supplies a tar archive with a deeply-nested link...",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140241",
      "ids": [
       "CVE-2026-140241",
@@ -2798,30 +2921,13 @@
      ],
      "severity": "high",
      "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+     "about": "Availability-only denial of service via process crash. Four attacker-controlled bytes, with no tar structure, kill any pipeline on an affected Node runtime that lists or extracts an attacker-supplied archive through node-tar's async file API, including npm-style package installation and CI artifact processing. The impact is conditional on the Node version: it is present on Node 18.x, 20.x, 21.x, 22.0-22.14, and 23.0-23.7 (Node 20 is an Active LTS line in wide production use) and inert on Node 22.15+ / 23.8+ / 24+. Unauthenticated, remote, no user interaction. An unauthenticated remote-input denial of service allows a four-byte file to crash any process that lists or extracts it with node-tar's asynchronous file API, on any Node runtime without native zlib zstd support (Node 18.x, 20.x, 21.x, 22.0-22.14, 23.0-23.7, all of which satisfy the package's declared engines: node = 18 )....",
      "packages": [
       "tar@7.5.24"
      ],
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-72fp-85cc-g945",
-     "kev": null,
-     "epss": 0.00826
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140235",
-     "ids": [
-      "CVE-2026-140235",
-      "GHSA-rgjp-p5j7-w36x"
-     ],
-     "severity": "high",
-     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
-     "packages": [
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
      "kev": null,
      "epss": 0.00826
     },
@@ -2834,6 +2940,7 @@
      ],
      "severity": "medium",
      "summary": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+     "about": "Applications that serialize selector ASTs built from untrusted input with css-what's stringify() , for example stringify(parse(selector)) , are affected. In css-what 8.0.0, stringify() recursively processed nested selector-valued pseudo-classes and could throw a RangeError even when parse() successfully returned an AST. Catching parse errors therefore does not protect the serialization step. If the application does not catch the error, it can fail the request or terminate the process. = 3.0.0, <= 8.0.0 , except the empty 6.2.0 package. stringify() was first published in 3.0.0. Fixed in 8.1.0, which serializes nested selectors iteratively. Catch errors thrown by stringify() , and reject untrusted selectors that are longer or more deeply nested than the application needs before parsing them.",
      "packages": [
       "css-what@6.2.2"
      ],
@@ -2852,6 +2959,7 @@
      ],
      "severity": "high",
      "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+     "about": "An attacker who supplies an archive can make node-tar see different entries from other tar tools, for example a scanner or policy check run before extraction. A file the check didn't see can then be extracted. VULN-004 lets the meta-entry memory limit be exceeded. VULN-003 carries the inconsistency into archives node-tar itself produces from untrusted input. The GHSA-vmf3 fix (7.5.16, commit 21a8220) stopped Header.decode from applying extended-header values to non-file blocks. ReadEntry , however, still copies the PAX size onto meta entries (GNU long-name/long-link and PAX headers), and the parser uses that value to decide how many bytes belong to the meta entry. node-tar can therefore frame an archive differently from other tar implementations. Three related places in the same code take sizes or precedence from inconsistent sources. # Issue Location Default options --- --- --- ---...",
      "packages": [
       "tar@6.2.1",
       "tar@7.5.24"
@@ -2871,6 +2979,7 @@
      ],
      "severity": "high",
      "summary": "adm-zip: Crafted ZIP file triggers 4GB memory allocation",
+     "about": "adm-zip before 0.6.0 is vulnerable to denial of service via a crafted ZIP file with a manipulated uncompressed size header field. In zipEntry.js line 103, Buffer.alloc( centralHeader.size) allocates memory based on the declared uncompressed size from the ZIP central directory header without validating it against the actual compressed data size or imposing any upper bound. The size value is read directly from the binary header at entryHeader.js line 266 with no bounds check. An attacker can craft a ~120-byte ZIP file that declares ~4GB uncompressed size, causing a memory allocation amplification ratio of over 33 million to 1. The allocation occurs before CRC validation, so the malicious payload cannot be rejected early. All extraction and read methods are affected: readFile(), readAsText(), extractEntryTo(), extractAllTo(), extractAllToAsync(), test(), and entry.getData(). Any...",
      "packages": [
       "adm-zip@0.5.18"
      ],
@@ -2882,25 +2991,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140231",
-     "ids": [
-      "CVE-2026-140231",
-      "GHSA-9hmx-4f52-v64x"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
-     "kev": null,
-     "epss": 0.00691
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140234",
      "ids": [
       "CVE-2026-140234",
@@ -2908,6 +2998,7 @@
      ],
      "severity": "high",
      "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+     "about": "In async extraction, a name that still contains a NUL reaches fs and throws, which crashes a process that doesn't catch it (the outcome GHSA-gvwx-54wh-qm9j addressed). With strip , the surviving characters make node-tar's view of the name differ from other tools'. Names are cut at the first NUL with .replace(/\\0. /, '') . Without the s flag, . doesn't match \\n , \\r , U+2028 or U+2029. If one of these follows the NUL, only part of the name is removed, and the NUL remains. The GHSA-gvwx-54wh-qm9j fix (7.5.17, commit 7a635c2) added this regex for PAX values on the assumption that PAX lines can't contain line terminators. The same regex is also used for ustar names and for GNU long-name/long-link data. # Location Default options --- --- --- VULN-006 src/header.ts:358 (ustar names); src/parse.ts:390 (GNU L ), :397 (GNU K , same regex, not tested separately) Yes (crash in async x ); strip for...",
      "packages": [
       "tar@6.2.1",
       "tar@7.5.24"
@@ -2920,6 +3011,26 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140231",
+     "ids": [
+      "CVE-2026-140231",
+      "GHSA-9hmx-4f52-v64x"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+     "about": "A service that extracts or lists untrusted compressed archives can be made to use much more memory than the archive size suggests, without hitting the ratio limit. The GHSA-23hp-3jrh-7fp fix (7.5.19, commit 2812e93) aborts when the total decompressed size exceeds maxDecompressionRatio times the compressed size. That limits total work, not how much is held in memory at once. When reading from a file, each read chunk is inflated synchronously and its output is buffered in a paused ReadEntry , so memory use isn't bounded while staying under the ratio. In the same write, zero-size entries are queued without any limit. # Location Default options --- --- --- VULN-008 src/parse.ts:576-577, 551-555, 343 \u2192 src/read-entry.ts:131 Yes ( x({file}) , t({file}) ) VULN-011 src/parse.ts:268-273 (same root cause) Yes exploit tests/test vuln 008 and 011 measure memory for a control archive and an attack...",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
+     "kev": null,
+     "epss": 0.00691
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-82417",
      "ids": [
       "CVE-2026-82417",
@@ -2927,6 +3038,7 @@
      ],
      "severity": "medium",
      "summary": "qs: Denial of Service via Attacker Controlled isBuffer",
+     "about": "An unauthenticated request degrades any endpoint that re-serializes deserialized client data with qs.stringify . The primary impact is a per-request failure: the handler throws and the framework returns HTTP 500. Where the call sits in an unguarded async continuation, the throw escapes and the worker process exits, denying service to all requests it was handling, which means a higher impact that depends on the application's error handling, not on qs . qs.stringify() calls utils.isBuffer() on every value it serializes, and utils.isBuffer() invokes obj.constructor.isBuffer(obj) without checking that it is callable. A value whose own constructor.isBuffer is a non-function makes qs call a non-callable and throw TypeError . Such a value is produced by qs.parse itself from an untrusted query string when plainObjects: true or allowPrototypes: true is set, so a pure- qs parse \u2192 stringify...",
      "packages": [
       "qs@6.11.2"
      ],
@@ -2945,6 +3057,7 @@
      ],
      "severity": "low",
      "summary": "qs's arrayLimit bypass in comma parsing allows denial of service",
+     "about": "Denial of Service (DoS) via memory exhaustion. The arrayLimit option in qs does not enforce limits for comma-separated values when comma: true is enabled, allowing attackers to cause denial-of-service via memory exhaustion. This is a bypass of the array limit enforcement, similar to the bracket notation bypass addressed in GHSA-6rw7-vpxm-498p (CVE-2025-15284). When the comma option is set to true (not the default, but configurable in applications), qs allows parsing comma-separated strings as arrays (e.g., ?param=a,b,c becomes ['a', 'b', 'c'] ). However, the limit check for arrayLimit (default: 20) and the optional throwOnLimitExceeded occur after the comma-handling logic in parseArrayValue , enabling a bypass. This permits creation of arbitrarily large arrays from a single parameter, leading to excessive memory allocation. Vulnerable code (lib/parse.js: lines ~40-50): The split(',')...",
      "packages": [
       "qs@6.11.2"
      ],
@@ -2963,6 +3076,7 @@
      ],
      "severity": "high",
      "summary": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+     "about": "Availability denial of service (permanent stream hang after a warning). No confidentiality or integrity effect and no incorrect data is written. The affected surface is narrow: only consumers that pipe into new UnpackSync() or the stream returned by x({ sync: true }) (without file ) and await end / finish / close . The default asynchronous API and the common file-based synchronous API ( x({ sync: true, file }) , which returns void) are unaffected. A single 512-byte crafted or damaged entry is enough to wedge an affected consumer. When node-tar's synchronous stream extraction ( tar.x({ sync: true }) without the file option, or a directly-constructed UnpackSync stream) processes any archive entry that fails, the stream never emits end , finish , or close . A single failing entry, for example a hardlink whose target does not exist (one 512-byte entry), emits a TAR ENTRY ERROR warning and...",
      "packages": [
       "tar@7.5.24"
      ],
@@ -2981,6 +3095,7 @@
      ],
      "severity": "medium",
      "summary": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+     "about": "Applications that parse untrusted selectors with css-what and then put them into a stylesheet are affected. The parser accepts raw rule delimiters in names, and stringify() removes necessary escapes from names containing those characters. An attacker can use the resulting CSS to change rules outside the intended selector scope. = 3.0.0, <= 8.0.0 , except the empty 6.2.0 package. The escaped-input form affects this whole range; the raw-name form affects 3.3.0 through 8.0.0. Fixed in 8.1.0. Do not use successful parsing as a CSS validation check. Avoid emitting untrusted selectors into stylesheets.",
      "packages": [
       "css-what@6.2.2"
      ],
@@ -2999,6 +3114,7 @@
      ],
      "severity": "high",
      "summary": "node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal",
+     "about": "An attacker can craft a malicious TAR archive that, when extracted by an application using node-tar, creates hardlinks that escape the extraction directory. This enables: Immediate (Read Attack): If the application serves extracted files, attacker can read any file readable by the process. Conditional (Write Attack): If the application later writes to the hardlink path, it modifies the target file outside the extraction directory. node-tar contains a vulnerability where the security check for hardlink entries uses different path resolution semantics than the actual hardlink creation logic. This mismatch allows an attacker to craft a malicious TAR archive that bypasses path traversal protections and creates hardlinks to arbitrary files outside the extraction directory. The vulnerability exists in lib/unpack.js . When extracting a hardlink, two functions handle the linkpath differently:...",
      "packages": [
       "tar@6.2.1"
      ],
@@ -3017,6 +3133,7 @@
      ],
      "severity": "high",
      "summary": "fast-xml-parser affected by numeric entity expansion bypassing all entity expansion limits (incomplete fix for CVE-2026-26278)",
+     "about": "Denial of Service \u2014 An attacker who can provide XML input to applications using fast-xml-parser can cause: - Excessive memory allocation (147MB+ for 1M entity references) - CPU consumption during regex replacement - Potential process crash via OOM This is particularly dangerous because the application developer may have explicitly configured strict entity expansion limits believing they are protected, while numeric entities silently bypass all of them. The fix for CVE-2026-26278 added entity expansion limits ( maxTotalExpansions , maxExpandedLength , maxEntityCount , maxEntitySize ) to prevent XML entity expansion Denial of Service. However, these limits are only enforced for DOCTYPE-defined entities. Numeric character references ( &#NNN; and &#xHH; ) and standard XML entities ( &lt; , &gt; , etc.) are processed through a separate code path that does NOT enforce any expansion limits. An...",
      "packages": [
       "fast-xml-parser@4.4.1",
       "fast-xml-parser@5.2.5"
@@ -3036,6 +3153,7 @@
      ],
      "severity": "high",
      "summary": "parse5: denial of service through incorrect low-surrogate pairing",
+     "about": "parse5 7.0.0 before 8.1.1 contains an uncaught exception vulnerability in Preprocessor# processSurrogate that allows remote attackers to crash applications by supplying two consecutive low surrogates. Attackers can submit input such as U+DC00 U+DC00, which decodes to out-of-range code point 0x110000 and throws a RangeError from parse, parseFragment, or streaming parsers, crashing Node.js processes.",
      "packages": [
       "parse5@7.3.0"
      ],
@@ -3054,6 +3172,7 @@
      ],
      "severity": "high",
      "summary": "node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient Path Sanitization",
+     "about": "Arbitrary File Overwrite: An attacker can overwrite any file the extraction process has access to, bypassing path-based security restrictions. It does not grant write access to files that the extraction process does not otherwise have access to, such as root-owned configuration files. Remote Code Execution (RCE): In CI/CD environments or automated pipelines, overwriting configuration files, scripts, or binaries leads to code execution. (However, npm is unaffected, as it filters out all Link and SymbolicLink tar entries from extracted packages.) The node-tar library ( <= 7.5.2 ) fails to sanitize the linkpath of Link (hardlink) and SymbolicLink entries when preservePaths is false (the default secure behavior). This allows malicious archives to bypass the extraction root restriction, leading to Arbitrary File Overwrite via hardlinks and Symlink Poisoning via absolute symlink targets. The...",
      "packages": [
       "tar@6.2.1"
      ],
@@ -3072,6 +3191,7 @@
      ],
      "severity": "medium",
      "summary": "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)",
+     "about": "Prerequisites: the application calls qs.stringify with arrayFormat: 'comma' (a documented, supported option) on an object whose shape can be influenced by attacker input. Attacker-controllable sources include qs.parse(input, { allowPrototypes: true }) , which retains a toString segment (Express 4's default query parser, Express 5's extended query parser, and body-parser's extended urlencoded parser all set it), qs.parse(input, { plainObjects: true }) , whose null-prototype elements throw even without a toString key (eg, a[][b]=c ), and JSON.parse of a request body, which needs no qs parse option at all. No authentication or user interaction is required. Demonstrated capability: a single request forces an uncaught synchronous TypeError in the serialization call. In a naive single-process Node service with no synchronous error boundary, this crashes the process and takes the service...",
      "packages": [
       "qs@6.11.2"
      ],
@@ -3090,6 +3210,7 @@
      ],
      "severity": "high",
      "summary": "linkify-it: Quadratic-complexity DoS via the `mailto:` validator scan-loop on attacker text",
+     "about": "Reachable on arbitrary user text via the documented .test() / .match() API and through markdown-it's linkifier \u2014 comment systems, chat, forums, wikis, note apps that render user markdown with linkify enabled. A ~220 KB post hangs the event loop ~5 s; a few hundred KB \u2192 tens of seconds. Availability only. linkify-it 's schema-scan loop ( .test() / .match() , the documented public API) invokes the mailto: schema validator at every mailto: occurrence in the input text. For each occurrence the validator does text.slice(pos) (an O(n) copy) and runs an email regex whose local-part class src email name greedily scans the entire remaining tail (O(n)) before failing. With N mailto: occurrences that is N \u00d7 O(n) = O(n\u00b2) . Because linkify-it runs on arbitrary user text (markdown-it feeds it whole documents when linkify:true ), an unauthenticated attacker can block the single-threaded event loop for...",
      "packages": [
       "linkify-it@5.0.0"
      ],
@@ -3108,6 +3229,7 @@
      ],
      "severity": "medium",
      "summary": "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion",
+     "about": "Consistency bug in arrayLimit enforcement. With default parameterLimit , the practical DoS risk is negligible since parameterLimit already caps the total number of parsed parameters (and thus array elements from bracket notation). The risk increases only when parameterLimit is explicitly set to a very high value. The arrayLimit option in qs did not enforce limits for bracket notation ( a[]=1&a[]=2 ), only for indexed notation ( a[0]=1 ). This is a consistency bug; arrayLimit should apply uniformly across all array notations. Note: The default parameterLimit of 1000 effectively mitigates the DoS scenario originally described. With default options, bracket notation cannot produce arrays larger than parameterLimit regardless of arrayLimit , because each a[]=value consumes one parameter slot. The severity has been reduced accordingly. The arrayLimit option only checked limits for indexed...",
      "packages": [
       "qs@6.11.2"
      ],
@@ -3126,6 +3248,7 @@
      ],
      "severity": "critical",
      "summary": "node-tar: Decompression/parse DoS via unlimited input",
+     "about": "This is a Denial of Service (DoS) vulnerability. It impacts any application or service that uses node-tar to extract archives provided by untrusted users (e.g., npm registries, CI/CD pipelines, or file-sharing platforms). An unauthenticated attacker can send a small payload that expands to consume all available disk space, leading to system-wide failure and service outages. A Decompression/parse DoS via unlimited input vulnerability in node-tar allows an attacker to exhaust server resources (disk space and CPU). Because the library does not enforce hard upper bounds on total decompressed data or entry counts, a small, maliciously crafted \"Gzip Bomb\" can be used to fill a server's storage and crash services. The node-tar library does not enforce a hard upper bound on archive size or the volume of decompressed data processed during extraction. While the maxReadSize option exists, it only...",
      "packages": [
       "tar@6.2.1"
      ],
@@ -3144,6 +3267,7 @@
      ],
      "severity": "high",
      "summary": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+     "about": "Availability-only denial of service (no confidentiality or integrity effect, no extraction outside the target directory). Any pipeline that uses node-tar's default asynchronous extraction on POSIX and awaits completion can be wedged forever by a small crafted archive: npm and CI package installation, artifact processing, bundlers, and any service that extracts third-party tarballs. Impact is a permanent silent hang, with all subsequent entries in the archive never extracted. Unauthenticated, remote, no user interaction. An unauthenticated remote-input denial of service allows a crafted tar archive of about 1.5 KB to permanently and silently hang node-tar's default asynchronous extraction. When a Link or SymbolicLink entry has a linkpath that is an ancestor (or descendant) directory of the entry's own path , the internal path-reservation queue enters an unsatisfiable state. The promise...",
      "packages": [
       "tar@7.5.24"
      ],
@@ -3162,6 +3286,7 @@
      ],
      "severity": "high",
      "summary": "toml-node: Prototype Pollution Leads to `Object.prototype` Corruption via `__proto__` Key-Path Desynchronization",
+     "about": "- Any application that calls toml.parse() on a TOML document an attacker can influence \u2014 uploaded configuration, project manifests, multi-tenant settings, package metadata \u2014 allows the attacker to write arbitrary properties onto Object.prototype . - Injected properties become visible on every object in the process. Depending on application gadgets, this enables denial of service (corrupting properties the runtime relies on), logic and authorization bypass (overriding flags read from plain objects), and, with a suitable sink, remote code execution. - The blast radius is the whole Node.js process, not just the parsed result object. - toml reports roughly 14.8 million weekly downloads and around 1,340 dependents, so the transitive exposure is large. Dependents that pass toml as the engine to front-matter or configuration loaders inherit the issue. --- Credit: Duy Bui / @calif.io...",
      "packages": [
       "toml@3.0.0"
      ],
@@ -3180,6 +3305,7 @@
      ],
      "severity": "high",
      "summary": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+     "about": "The confirmed security impact is conditional denial of service in Node.js and similar runtimes where an uncaught microtask exception terminates the process. Affected applications must satisfy all of these conditions: - A separate primitive pollutes Object.prototype.unsubscribe with a truthy value. - axios uses the fetch adapter, either explicitly or because earlier default adapters are unavailable. - The request supplies a real AbortSignal through config.signal. - Signal cleanup is reached through completion, failure, abort, or streamed-response cleanup. Default Node.js requests normally use the HTTP adapter, and ordinary browser requests normally use XHR. Installing an affected axios version is therefore insufficient by itself. Browser runtimes typically surface the non-callable case as an uncaught script error rather than terminating the page; their practical impact should be assessed...",
      "packages": [
       "axios@1.20.0"
      ],
@@ -3198,6 +3324,7 @@
      ],
      "severity": "medium",
      "summary": "ajv has ReDoS when using `$data` option",
+     "about": "ajv (Another JSON Schema Validator) through version 8.17.1 is vulnerable to Regular Expression Denial of Service (ReDoS) when the $data option is enabled. The pattern keyword accepts runtime data via JSON Pointer syntax ( $data reference), which is passed directly to the JavaScript RegExp() constructor without validation. An attacker can inject a malicious regex pattern (e.g., \\\"^(a a) $\\\" ) combined with crafted input to cause catastrophic backtracking. A 31-character payload causes approximately 44 seconds of CPU blocking, with each additional character doubling execution time. This enables complete denial of service with a single HTTP request against any API using ajv with $data : true for dynamic schema validation.",
      "packages": [
       "ajv@7.2.4"
      ],
@@ -3216,6 +3343,7 @@
      ],
      "severity": "high",
      "summary": "Nodemailer: Quadratic (O(n\u00b2)) time complexity in addressparser allows remote denial of service via a crafted address list",
+     "about": "Who is impacted: any service that runs Nodemailer (or the standalone nodemailer/lib/addressparser ) on an address value that can be influenced by an untrusted party \u2014 a recipient field in a \"send email / invite / share\" feature, a Reply\u2011To / From derived from user input, a contact\u2011import or mailing\u2011list parser, or any endpoint that validates addresses with addressparser . No authentication, special option, or particular receiver is needed. Nodemailer's address parser ( lib/addressparser/index.js ) parses a list of comma\u2011separated addresses in quadratic time \u2014 O(n\u00b2) in the number of addresses. A single crafted address string (e.g. a To , Cc , Bcc , From , or Reply\u2011To value, or any value passed to the exported addressparser ) therefore consumes CPU proportional to the square of its length and blocks Node's single\u2011threaded event loop for the entire duration, denying service to every other...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -3234,6 +3362,7 @@
      ],
      "severity": "low",
      "summary": "fast-xml-parser has stack overflow in XMLBuilder with preserveOrder",
+     "about": "Application crashes with stack overflow when user use XML builder with prserveOrder:true for following or similar input Cause: arrToStr was not validating if the input is an array or a string and treating all non-array values as text content. What kind of vulnerability is it? Who is impacted? Yes in 5.3.8 Use XML builder with preserveOrder:false or check the input data before passing to builder. Are there any links users can visit to find out more?",
      "packages": [
       "fast-xml-parser@4.4.1",
       "fast-xml-parser@5.2.5"
@@ -3253,6 +3382,7 @@
      ],
      "severity": "critical",
      "summary": "fast-xml-parser has an entity encoding bypass via regex injection in DOCTYPE entity names",
+     "about": "This is a complete bypass of XML entity encoding. Any application that parses untrusted XML and uses the output in HTML, SQL, or other injection-sensitive contexts is affected. - Default config, no special options - Attacker can replace any &lt; / &gt; / &amp; / &quot; / &apos; with arbitrary strings - Direct XSS vector when parsed XML content is rendered in a page - v5 and v6 both affected A dot ( . ) in a DOCTYPE entity name is treated as a regex wildcard during entity replacement, allowing an attacker to shadow built-in XML entities ( &lt; , &gt; , &amp; , &quot; , &apos; ) with arbitrary values. This bypasses entity encoding and leads to XSS when parsed output is rendered. The fix for CVE-2023-34104 addressed some regex metacharacters in entity names but missed . (period), which is valid in XML names per the W3C spec. In DocTypeReader.js , entity names are passed directly to...",
      "packages": [
       "fast-xml-parser@4.4.1",
       "fast-xml-parser@5.2.5"
@@ -3272,6 +3402,7 @@
      ],
      "severity": "medium",
      "summary": "Entity Expansion Limits Bypassed When Set to Zero Due to JavaScript Falsy Evaluation in fast-xml-parser",
+     "about": "- Denial of Service: An attacker supplying crafted XML with thousands of large entity definitions can exhaust server memory in applications where the developer configured maxEntityCount: 0 or maxEntitySize: 0 , intending to prohibit entities entirely. - Security control bypass: Developers who explicitly set restrictive limits to 0 receive no protection \u2014 the opposite of their intent. This creates a false sense of security. - Scope: Only applications that explicitly set these limits to 0 are affected. The default configuration ( maxEntityCount: 100 , maxEntitySize: 10000 ) is not vulnerable. The enabled: false option correctly disables entity processing entirely and is not affected. The DocTypeReader in fast-xml-parser uses JavaScript truthy checks to evaluate maxEntityCount and maxEntitySize configuration limits. When a developer explicitly sets either limit to 0 \u2014 intending to disallow...",
      "packages": [
       "fast-xml-parser@4.4.1",
       "fast-xml-parser@5.2.5"
@@ -3291,6 +3422,7 @@
      ],
      "severity": "high",
      "summary": "toml-node: Prototype pollution: parsing a TOML document can write to Object.prototype",
+     "about": "Any application that parses a TOML document from an untrusted source is affected \u2014 a configuration file uploaded by a user, a manifest from a third-party package or repository, a document posted to an API. Prototype pollution of this kind commonly escalates to authentication or authorization bypass, denial of service, and in applications with a suitable gadget, remote code execution, because every object in the process inherits the injected property. Suggested fix: in assign() , apply the same check the intermediate descent already uses \u2014 after target = target[k] , reject when !isOwnedContainer(target) . Equivalently, apply isOwnedContainer to the value deepRef() returns. Separately, quoteDottedString() should escape \" inside a segment so that distinct key paths cannot render to the same string. CVE-2026-63376 described prototype pollution through proto key-path desynchronization and...",
      "packages": [
       "toml@3.0.0"
      ],
@@ -3309,6 +3441,7 @@
      ],
      "severity": "high",
      "summary": "tar has Hardlink Path Traversal via Drive-Relative Linkpath",
+     "about": "This is an arbitrary file overwrite primitive outside the intended extraction root, with the permissions of the process performing extraction. Realistic scenarios: - CLI tools unpacking untrusted tarballs into a working directory - build/update pipelines consuming third-party archives - services that import user-supplied tar files tar (npm) can be tricked into creating a hardlink that points outside the extraction directory by using a drive-relative link target such as C:../target.txt , which enables file overwrite outside cwd during normal tar.x() extraction. The extraction logic in Unpack[STRIPABSOLUTEPATH] checks for .. segments before stripping absolute roots. What happens with linkpath: \"C:../target.txt\" : 1. Split on / gives ['C:..', 'target.txt'] , so parts.includes('..') is false. 2. stripAbsolutePath() removes C: and rewrites the value to ../target.txt . 3. Hardlink creation...",
      "packages": [
       "tar@6.2.1"
      ],
@@ -3327,6 +3460,7 @@
      ],
      "severity": "high",
      "summary": "adm-zip: Uncontrolled memory allocation via the declared uncompressed size (DoS)",
+     "about": "On adm-zip 0.5.17 (latest), Node 24, a 105-byte ZIP with one stored entry declaring size = 1,774,399,200 makes new AdmZip(buf).getEntries()[0].getData() commit ~1.8 GB of resident memory in ~4.4 s before throwing Error: ADM-ZIP: CRC32 checksum failed , roughly 16 million times the input size. Because the buffer is committed before any validation, on a memory-constrained host (containers, serverless, small VMs) the allocation OOM-kills the process before the CRC check (uncatchable), and concurrent requests can exhaust memory even on larger hosts. Any service that reads entries from untrusted ZIPs is exposed to a remote denial of service. adm-zip allocates an entry's output buffer from the declared uncompressed size (central-directory size field) before validating it against the actual data. A tiny crafted ZIP that declares a huge uncompressed size forces a multi-gigabyte allocation from...",
      "packages": [
       "adm-zip@0.5.18"
      ],
@@ -3345,6 +3479,7 @@
      ],
      "severity": "high",
      "summary": "LinkifyIt#match scan loop has quadratic algorithmic complexity",
+     "about": "- Availability (High) : A single HTTP request containing tens of KB of repeated email-like strings blocks one worker thread for seconds to tens of seconds. Under moderate concurrency (10-50 requests), the entire rendering tier of an affected service is wedged. - No confidentiality or integrity impact. Real-world scenario : Any service that renders untrusted Markdown with linkify:true on the request path \u2014 Discourse, Mattermost, GitLab CE, AI chat UIs (Open WebUI, LibreChat), wiki/note apps using markdown-it \u2014 receives a post/comment containing 64 KB of \"a@b.com \" . The render call blocks the worker for 2.5+ seconds. Scripted at scale, this wedges the rendering tier. LinkifyIt.prototype.match \u2014 the package's primary public API \u2014 has O(N\u00b2) algorithmic complexity for inputs containing many fuzzy links or emails. This is not a regex backtrack bug; it's a structural issue in the JS-level...",
      "packages": [
       "linkify-it@5.0.0"
      ],
@@ -3363,6 +3498,7 @@
      ],
      "severity": "medium",
      "summary": "qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set",
+     "about": "Application code that calls qs.stringify with both arrayFormat: 'comma' and encodeValuesOnly: true (both non-default) on input that may contain a null or undefined array element will throw synchronously instead of producing a query string. In a typical Node.js HTTP framework (Express, Fastify, Koa, hapi) the sync throw is caught by the framework's error boundary and the affected request returns a 500; the worker process does not exit and subsequent requests are unaffected. The \"kills the worker process\" framing applies only to call sites outside a request-handler error boundary (background jobs, startup paths, stream pipelines) or to deployments with framework error handling explicitly disabled. The vulnerable input is a null or undefined entry inside an array; this is reachable from JSON request bodies or from application code constructing arrays from user input, but not from standard...",
      "packages": [
       "qs@6.11.2"
      ],
@@ -3374,24 +3510,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-114143",
-     "ids": [
-      "CVE-2026-114143",
-      "GHSA-9j65-hcg3-gc64"
-     ],
-     "severity": "high",
-     "summary": "toml-node: Quadratic-complexity DoS via long dotted keys or table paths in toml.parse()",
-     "packages": [
-      "toml@3.0.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9j65-hcg3-gc64",
-     "kev": null,
-     "epss": 0.00473
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-114141",
      "ids": [
       "CVE-2026-114141",
@@ -3399,12 +3517,32 @@
      ],
      "severity": "high",
      "summary": "toml-node: Quadratic-complexity DoS via many array-of-tables headers in toml.parse()",
+     "about": "Node.js is single-threaded \u2014 this synchronous, multi-second-to-tens-of-seconds compile blocks the entire process event loop, standard uncontested Node.js behavior. The triggering document shape \u2014 flat top-level config keys plus one or more array-of-tables sections (e.g. a [db] settings block plus a [[servers]] list) \u2014 is unremarkable, common real-world TOML, not an edge case. No authentication or special access is required; only the ability to get one TOML string parsed by an application using this library. toml.parse() is vulnerable to a quadratic-complexity (O(n\u00b2)) denial-of-service via many array-of-tables ( [[name]] ) headers. addTableArray() in lib/compiler.js rescans two entire bookkeeping Sets on every [[name]] header without pruning unrelated or distinct entries, so a document containing n such headers costs O(n\u00b2) compiler work. A ~321KB document of 20,000 distinct-named...",
      "packages": [
       "toml@3.0.0"
      ],
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4qx8-w7c3-pj3p",
+     "kev": null,
+     "epss": 0.00473
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-114143",
+     "ids": [
+      "CVE-2026-114143",
+      "GHSA-9j65-hcg3-gc64"
+     ],
+     "severity": "high",
+     "summary": "toml-node: Quadratic-complexity DoS via long dotted keys or table paths in toml.parse()",
+     "about": "Node.js is single-threaded \u2014 a synchronous multi-second-to-crashing parse() call blocks the entire event loop of the process calling it, stalling every other request/operation that process is handling, not just the attacker's own. At the upper end this is not merely a hang: an uncaught, process-terminating out-of-memory crash from a ~200KB attacker-supplied string is a full denial of service requiring no authentication \u2014 just the ability to get one string parsed by an application using this library (config upload, API request body, imported manifest, or any of this library's intended use cases). toml.parse() is vulnerable to a quadratic-complexity (O(n\u00b2)) denial-of-service via a single long dotted key, table header, or inline-table key. A ~100KB crafted document causes a multi-second synchronous hang; a ~200KB document crashes the Node.js process outright with an uncatchable...",
+     "packages": [
+      "toml@3.0.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9j65-hcg3-gc64",
      "kev": null,
      "epss": 0.00473
     },
@@ -3417,6 +3555,7 @@
      ],
      "severity": "high",
      "summary": "toml-node: Uncontrolled resource consumption (CPU DoS) via unbounded-length integer literals in toml.parse()",
+     "about": "Any application that calls toml.parse() on untrusted or third-party input \u2014 config upload endpoints, CI/CD tools ingesting user-supplied .toml files, package managers, linters, editors/language servers \u2014 is exposed. During the conversion, the event loop is fully blocked. In a typical single-threaded Node.js server this stalls all concurrent request handling, not just the request containing the malicious payload. A single ~5 MB request is sufficient to cause several seconds of full CPU denial of service. Suggested fix: Reject digit sequences above a reasonable length before calling BigInt() , analogous to the existing maxDepth option. A 64-bit signed integer requires at most 20 decimal digits or 16 hex digits, so any digit sequence significantly longer than that is guaranteed to fail the existing range check anyway, and can be rejected with a cheap .length comparison instead of paying...",
      "packages": [
       "toml@3.0.0"
      ],
@@ -3435,6 +3574,7 @@
      ],
      "severity": "medium",
      "summary": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+     "about": "This is an availability issue. Applications that expose globbing over attacker-influenced patterns or attacker-controlled directory trees and use AbortSignal / AbortSignal.timeout() as a traversal budget can still perform significant filesystem I/O and CPU work after a request has already timed out or been canceled. Repeated timed-out requests can stack background glob walks and degrade worker throughput or service availability. No confidentiality or integrity impact was observed. In glob 13.0.6, an aborted async walk rejects or emits an error but continues recursively reading directories in the background. The root cause is that abort branches in src/walker.ts call cb() without returning. As a result, callers that rely on signal or AbortSignal.timeout() to bound glob traversal cost can still incur filesystem I/O and CPU work after the request has already been rejected. This was...",
      "packages": [
       "glob@10.5.0",
       "glob@11.1.0"
@@ -3454,6 +3594,7 @@
      ],
      "severity": "high",
      "summary": "adm-zip: Unhandled error event in async DEFLATE decompression crashes Node.js process (DoS)",
+     "about": "Any Node.js service that accepts untrusted ZIP uploads and processes them via adm-zip's async API (the documented, recommended pattern for non-blocking servers) can be crashed by a single unauthenticated request containing one small malicious file. This is a full process-level denial of service, not a per-request error. Denial of Service in adm-zip 's async decompression API allows an unauthenticated attacker to crash the entire Node.js host process by supplying a single malformed ZIP file. Affected package : adm-zip Affected versions : at least 0.6.0 (current latest); likely all versions containing the current inflateAsync implementation in methods/inflater.js Patched version : 0.6.1 methods/inflater.js:12-32 ( inflateAsync ) creates a zlib.createInflateRaw(option) stream and feeds it attacker-controlled compressed bytes via tmp.end(inbuf) , but never registers an \"error\" listener on...",
      "packages": [
       "adm-zip@0.5.18"
      ],
@@ -3472,6 +3613,7 @@
      ],
      "severity": "high",
      "summary": "node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow DoS via crafted long-path tar with member selection",
+     "about": "Unauthenticated, remotely-triggerable denial of service: a ~188-byte gzip (\u224826 KB tar) crashes any service that lists or extracts selected members from an untrusted archive (package registries, CI artifact/cache restore, upload processors). On async ( await tar.t(...) / tar.x(...) ) and streaming/ pipe consumers the RangeError escapes the promise as an uncaughtException and terminates the process \u2014 standard defensive try/catch around the async call does NOT prevent it. (The synchronous API is catchable; the async/stream paths \u2014 the dominant server pattern \u2014 are not.) node-tar (npm tar ) contains an uncontrolled-recursion stack-exhaustion DoS in the internal mapHas helper used by filesFilter . When a consumer calls tar.t(...) or tar.x(...) with a non-empty member-selection list, node-tar installs a filter that closes over the recursive mapHas ( src/list.ts:33-44 ). mapHas walks an entry...",
      "packages": [
       "tar@6.2.1"
      ],
@@ -3490,6 +3632,7 @@
      ],
      "severity": "low",
      "summary": "fast-xml-parser: Quadratic CPU consumption scanning unterminated stop-node tags",
+     "about": "CPU-exhaustion DoS in Node.js services parsing untrusted XML with stopNodes enabled. A ~100KB payload is estimated at ~10\u2079 character operations (roughly a second or more of blocked event loop) \u2014 analytical estimate, not a benchmark. No confidentiality/integrity impact. CVSS 3.1: AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L (3.7, Low). With the non-default stopNodes option, a stop node's body with many \" \" anywhere after makes readStopNodeData() rescan the entire remaining input from every \" exists - OrderedObjParser.js:812-818 \u2014 on failure, i isn't advanced, so the next lookahead is neither cached nor bounded \u2014 n copies of means n scans over the remaining input, O(n\u00b2) work, before it finally throws. Fix 1. Throw immediately in readStopNodeData() when readTagExp() returns undefined 2. Or break the loop on the first failed scan 3. Or find the next once and reuse/bound that result 4. Add a test...",
      "packages": [
       "fast-xml-parser@4.4.1",
       "fast-xml-parser@5.2.5"
@@ -3510,6 +3653,7 @@
      ],
      "severity": "medium",
      "summary": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+     "about": "The v3() , v5() , and v6() API methods (not uuid release versions) accept external output buffers but do not reject out-of-range writes (small buf or large offset ). By contrast, v4() , v1() , and v7() API methods explicitly throw RangeError on invalid bounds. This inconsistency allows silent partial writes into caller-provided buffers. - src/v35.ts ( v3() / v5() path) writes buf[offset + i] without bounds validation. - src/v6.ts writes buf[offset + i] without bounds validation. Observed: - v4() THREW RangeError - v5() NO THROW - v6() NO THROW Example partial overwrite evidence captured during audit: - Primary : integrity/robustness issue (silent partial output). - If an application assumes full UUID writes into preallocated buffers, this can produce malformed/truncated/partially stale identifiers without error. - In systems where caller-controlled offsets/buffer sizes are exposed...",
      "packages": [
       "uuid@10.0.0",
       "uuid@8.3.2",
@@ -3530,6 +3674,7 @@
      ],
      "severity": "high",
      "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+     "about": "CWE-20: Improper Input Validation CWE-345: Insufficient Verification of Data Authenticity Impacted: any application or tool that uses tar.Parser or tar.list() directly and uses entry.linkpath to build filesystem paths, create symlinks, or make routing decisions without checking that the value stays within the expected directory . This includes archive inspection tools, CI/CD tarball scanners, and custom extraction logic built on top of the Parser API. It also breaks strict: true , which is supposed to throw on dangerous archive contents. Not impacted: applications that only use tar.x() / tar.extract() for extraction, because Unpack 's STRIPABSOLUTEPATH guard rejects an escaping linkpath at that layer. Impact on a vulnerable consumer is arbitrary file read and/or write outside the extraction directory via a crafted symlink. --- A tar archive with a Global Extended Header (PAX type g )...",
      "packages": [
       "tar@6.2.1",
       "tar@7.5.24"
@@ -3549,6 +3694,7 @@
      ],
      "severity": "high",
      "summary": "node-tar: Negative tar entry size causes infinite loop in archive replace",
+     "about": "An application that calls tar.replace() on an existing archive supplied or controlled by an attacker can be forced into a non-terminating archive scan. This can consume a worker process indefinitely and cause denial of service. Plain extraction-only workflows are not affected by this finding. A checksum-valid tar archive with a negative base-256 encoded entry size can make tar.replace() loop forever while scanning the existing archive. Applications that update attacker-controlled tar archives can have a worker process pinned indefinitely, causing denial of service. The public tar.replace() API scans the existing archive before appending replacement entries. During this scan, it parses each tar header and advances the archive position by the parsed entry size rounded to a 512-byte block boundary. Tar supports base-256 encoded numeric fields. A crafted header can encode the entry size as...",
      "packages": [
       "tar@6.2.1"
      ],
@@ -3567,6 +3713,7 @@
      ],
      "severity": "medium",
      "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+     "about": "The impact depends on how the application uses the result. The precondition for every case is an application that passes user-controlled text through escape() and uses the resulting pattern for an access, filter, or exclusion decision. Each case below follows that pattern. 1. Leading ! , allowlist. A file-sharing feature builds an allow pattern per shared file: allow.push(escape(fileName)) , then grants access when minimatch(requestedPath, p) is true for any p . A tenant uploads a file named !a.txt and shares it. The share grants access to every path except a.txt , including other files in the same scope. If the list is a denylist instead, the same file name blocks every other path. 2. Leading # , denylist or ignore list. A backup or publish step excludes user-selected files: exclude.push(escape(name)) . A file named #secret# (the Emacs autosave naming scheme) or #notes.md is never...",
      "packages": [
       "minimatch@10.2.6",
       "minimatch@9.0.9"
@@ -3586,6 +3733,7 @@
      ],
      "severity": "medium",
      "summary": "node-tar: Process crash via PAX numeric path type confusion",
+     "about": "Denial of service. Any application or tool that extracts untrusted tar archives crashes from a single small file. This includes npm (which uses node-tar to extract packages), CI/CD pipelines, file upload processors, and backup tools. The crash cannot be caught by application-level error handling. A crafted 2.5KB tar archive crashes any Node.js process that extracts it. The PAX header parser coerces all-digit path values to JavaScript numbers, which causes an uncaught TypeError when downstream code calls .split('/') on the numeric value. Error handlers and strict: false cannot intercept the crash. In pax.ts line 180, parseKV converts PAX values matching /^[0-9]+$/ to numbers via +v . This applies to all fields including path and linkpath . When a PAX header sets path to an all-digit string like \"12345\" , the value becomes the number 12345 . This number flows through Header - ReadEntry -...",
      "packages": [
       "tar@6.2.1"
      ],
@@ -3604,6 +3752,7 @@
      ],
      "severity": "medium",
      "summary": "minimatch has potential denial of service via globparts amplification",
+     "about": "minimatch 10.2.6 contains an attacker-controlled pattern amplification in firstPhasePreProcess() when optimizationLevel = 2. researcher: Reid Downing (b1nv0id) files: - src/index.ts: 690-770 - src/index.ts: 780-796 issue: input-controlled growth of globParts during first-phase preprocessing, followed by quadratic second-phase processing. the /../ transformation clones a globparts entry and appends the clone to the same globparts array: this occurs inside a do...while (didSomething) fixpoint loop, allowing generated entries to be processed again. the expanded globparts array is subsequently processed by secondPhasePreProcess(), which performs pairwise comparisons: an attacker who can supply a glob pattern can therefore cause additional pattern entries to be generated during preprocessing, followed by quadratic pairwise processing, resulting in excessive cpu and memory consumption.",
      "packages": [
       "minimatch@10.2.6",
       "minimatch@9.0.9"
@@ -3623,6 +3772,7 @@
      ],
      "severity": "medium",
      "summary": "adm-zip: getDataAsync() bypasses the maxOutputLength size guard enforced by the synchronous getData() path",
+     "about": "An application that validates a declared size before reading an entry, then uses the async API, gets no protection against a high-ratio DEFLATE payload. Repeated or larger requests could contribute to memory exhaustion. adm-zip enforces a maxOutputLength guard against decompression bombs on its synchronous getData() path, but the equivalent asynchronous getDataAsync() path does not enforce it \u2014 it accumulates and returns the entire decompressed output regardless of the entry's declared size. An application that checks an entry's declared size before deciding to process it, then reads the entry via getDataAsync() (a completely ordinary, often-recommended choice for I/O in Node.js), gets none of the protection it believes it has. - methods/inflater.js:3-10 passes {maxOutputLength: expectedLength} to inflateRawSync , which Node enforces. - methods/inflater.js:12-31 passes the same option...",
      "packages": [
       "adm-zip@0.5.18"
      ],
@@ -3641,6 +3791,7 @@
      ],
      "severity": "high",
      "summary": "adm-zip: Decompression-bomb protection (fix for CVE-2026-39244) can be bypassed by declaring uncompressed size as 0",
+     "about": "Any application that calls adm-zip's read/extract methods on an untrusted ZIP file (upload handlers, CI artifact extraction, email attachment scanning, etc.) can be made to allocate an amount of memory bounded only by zlib's own internal default rather than any limit the application or adm-zip intends -- a small (tens-of-MB) upload can trigger multi-GB memory consumption, risking process crash/OOM. Affected package: adm-zip (npm) Affected version: 0.6.0 The fix shipped for CVE-2026-39244 ( methods/inflater.js ) caps zlib's decompression output via maxOutputLength: expectedLength , where expectedLength is read directly from the ZIP entry's attacker-controlled \"uncompressed size\" header field ( CENLEN / LOCLEN ). This cap is only applied when expectedLength 0 : If an attacker sets the declared uncompressed-size field to exactly 0 , this condition is false, option becomes {} , and no...",
      "packages": [
       "adm-zip@0.5.18"
      ],
@@ -3659,6 +3810,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: Quadratic (O(n^2)) DKIM header unfolding lets a large folded header cause remote denial of service during signing",
+     "about": "An attacker or user who can make an outbound, DKIM-signed message carry a header that folds into a large number of continuation lines can freeze the sending Node.js process during signing. Because Node.js is single-threaded, the synchronous unfold loop starves the entire event loop, halting all other work in the process, and it is repeatable on every such message. The natural lever is a large recipient list: nodemailer's own MIME composer folds a To or Cc value at column 76 into space-prefixed continuation lines, and the count scales linearly with the number of recipients, so a caller-supplied recipient list (common in bulk-mail, notification, and multi-tenant email APIs) turns into tens of thousands of continuation lines. The single precondition is that DKIM signing is enabled, which is a mainstream deliverability configuration. Independent reproduction on Node.js 24 measured roughly...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -3677,6 +3829,7 @@
      ],
      "severity": "medium",
      "summary": "@hono/node-server: `serveStatic` decodes the request path a second time, leading to bypass of middleware on static paths",
+     "about": "An unauthenticated attacker may reach static files without the middleware on their prefix running, for example an authentication check. This affects applications that mount middleware on part of the directory served by serveStatic . Applications that serve only public files are not affected. serveStatic decodes the request path a second time after Hono has already decoded it for routing. A crafted request can be routed as one path and served as another, so middleware mounted on a static prefix does not run for a file under that prefix. Hono decodes the request path once before routing. serveStatic decoded it again before resolving the file. With a malformed percent-encoded sequence, the first decode leaves part of the path encoded, the router matches the encoded form, and the second decode resolves the real directory. The file is still resolved inside the configured root; this is not a...",
      "packages": [
       "@hono/node-server@1.19.20"
      ],
@@ -3695,6 +3848,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: Quadratic backtracking in SMTP AUTH mechanism detection regexes allows pre-auth remote denial of service",
+     "about": "Algorithmic-complexity denial of service against any Node.js process that opens an SMTP connection to an attacker-controlled or attacker-influenced host. Node.js is single threaded, so the process stalls entirely while the regex engine backtracks: no other requests are served, no timers fire, and the built-in socket timeout (10 minutes) cannot interrupt synchronous JavaScript. A 4,000-character whitespace run inside a single continuation line already blocks each regex for tens of seconds; the client bounds a response at 1 MB, which leaves headroom for blocking runs measured in hours across the four patterns. Two realistic attacker positions reach the sink pre-authentication: a hosted mailer that lets tenants configure their own SMTP server, and any network-adjacent attacker able to man-in-the-middle a cleartext SMTP connection (including before STARTTLS negotiation). Nodemailer's SMTP...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -3713,6 +3867,7 @@
      ],
      "severity": "medium",
      "summary": "LangSmith Client SDKs has Prototype Pollution in langsmith-sdk via Incomplete `__proto__` Guard in Internal lodash `set()`",
+     "about": "Prototype pollution in a Node.js process can enable: 1. Authentication bypass \u2014 if (user.isAdmin) checks succeed on all objects 2. Remote Code Execution \u2014 Exploitable in template engines (Pug, EJS, Handlebars, Nunjucks) via polluted prototype properties that reach eval() / Function() sinks 3. Denial of Service \u2014 Overwriting toString , valueOf , or hasOwnProperty on all objects 4. Data exfiltration \u2014 Polluting serialization methods to inject attacker-controlled values --- Severity: Medium (CVSS ~5.6) Status: Fixed in 0.5.18 --- The LangSmith JavaScript/TypeScript SDK ( langsmith ) contains an incomplete prototype pollution fix in its internally vendored lodash set() utility. The baseAssignValue() function only guards against the proto key, but fails to prevent traversal via constructor.prototype . This allows an attacker who controls keys in data processed by the createAnonymizer() API...",
      "packages": [
       "langsmith@0.4.12"
      ],
@@ -3731,6 +3886,7 @@
      ],
      "severity": "medium",
      "summary": "OpenTelemetry JavaScript: Insertion of Sensitive Information into Log File and Exposure of Sensitive Information to an Unauthorized Actor in @opentelemetry/instrumentation-http",
+     "about": "Information disclosure / credential leakage (CWE-200; CWE-532, insertion of sensitive information into telemetry data). Who is impacted: any Node.js service instrumented with @opentelemetry/instrumentation-http \u2014 directly or transitively via @opentelemetry/auto-instrumentations-node \u2014 that receives inbound requests carrying credentials in the query string. Common cases: services fronting presigned S3/GCS downloads, Azure SAS-token URLs, and signature-authenticated webhooks. Consequence: clients' still-valid credentials are written into server spans and stored by the tracing backend, readable by anyone with span-read access \u2014 observability vendor infrastructure, dashboard users, and internal audiences far broader than the credential's intended scope. Presigned-URL signatures typically remain valid for minutes to days after capture, so this is not merely historical exposure. Severity:...",
      "packages": [
       "@opentelemetry/instrumentation-http@0.221.0"
      ],
@@ -3749,6 +3905,7 @@
      ],
      "severity": "medium",
      "summary": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+     "about": "Node.js applications that accept connection strings from less trusted sources (e.g., the user) may share bearer tokens with the domain specified in the connection string, even if that domain is not allowed to receive these tokens. When constructing a MongoClient , a Node.js application may provide both an OIDC CALLBACK (or OIDC HUMAN CALLBACK ) and an ENVIRONMENT . In the situation where both a callback and environment are specified, tokens acquired from the callback may be inappropriately shared to the domain of the connection string, even if it is not in the list of ALLOWED HOSTS . Applications that use OIDC CALLBACK or OIDC HUMAN CALLBACK in affected versions can avoid this bearer token leak by refusing connection strings whose authMechanismProperties include ENVIRONMENT . When constructing a MongoClient : - ENVIRONMENT can be specified in either the connection string or the options...",
      "packages": [
       "mongodb@6.22.0"
      ],
@@ -3767,6 +3924,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: Quadratic (O(n^2)) SMTP client reply parsing lets a malicious server or MITM cause a pre-auth remote denial of service",
+     "about": "An attacker who is, or can impersonate, the SMTP peer the client connects to can freeze the connecting Node.js process. Because Node.js is single-threaded, event-loop starvation halts all other work in that process (every other connection, request, and timer), not just the offending SMTP session. The reply is parsed during the greeting and EHLO phases, before the client authenticates or issues any command, so no credentials on the client are required. The blocking duration scales with the volume of continuation data the attacker streams and can be sustained indefinitely by continuing to stream, and memory for the accumulated entry also grows without bound. Independent reproduction on Node.js 24 measured roughly 11.6 seconds of event-loop blocking for about 640 KB of continuation data and roughly 47 seconds for about 1.3 MB, scaling quadratically. This is a repeatable remote denial of...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -3785,6 +3943,7 @@
      ],
      "severity": "high",
      "summary": "MSAL Node authorization code flow may disclose parameters to an attacker-controlled endpoint",
+     "about": "Origin validation error in Microsoft Authentication Library (MSAL) for Node.js allows an unauthorized attacker to disclose information over a network. This affects the auth code flow. Version 7.1.0 and higher are patched. Ensure you pass in only the auth code to to acquireTokenByCode",
      "packages": [
       "@azure/msal-node@5.1.5"
      ],
@@ -3803,6 +3962,7 @@
      ],
      "severity": "high",
      "summary": "toml-node: Uncontrolled Recursion",
+     "about": "Any Node.js application that calls toml.parse() on untrusted input is exposed to a remote, unauthenticated denial of service via a small (~5\u20136 KB) deeply nested payload. toml.parse is the package's only public API, and TOML is commonly parsed from user-supplied config/upload endpoints. With ~47 million monthly downloads and 0 existing CVEs , the exposure is broad. RangeError is a subclass of Error (not of the parser's SyntaxError ), so it bypasses the usual \"is this a parse error?\" checks and propagates as an unexpected exception. --- toml.parse() crashes with an uncaught RangeError: Maximum call stack size exceeded when parsing deeply nested arrays or inline tables. The parser is generated by Peggy 5.1.0 (a PEG parser generator) as a recursive-descent parser; the value rule mutually recurses with the array and inline-table rules with no depth limit , so nesting depth equal to the input...",
      "packages": [
       "toml@3.0.0"
      ],
@@ -3821,6 +3981,7 @@
      ],
      "severity": "medium",
      "summary": "node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records",
+     "about": "node-tar strips trailing NUL bytes from long-name ( L ) and long-linkpath ( K ) GNU extended headers but does not apply the same sanitization to equivalent fields delivered via PAX ( x typeflag) extended headers. A PAX record of the form path=visible.txt\\x00hidden.txt is parsed verbatim into entry.path and flows into fs.lstat() / fs.open() , which Node.js core rejects with ERR INVALID ARG VALUE . The throw originates inside an FSReqCallback async chain that is not wrapped by the consumer's await/try-catch around tar.x() \u2014 it surfaces as uncaughtException and terminates the process. This is a remote denial-of-service primitive against any process that extracts attacker-supplied tarballs through tar.x / tar.extract / tar.t / tar.Parser , even when the consumer follows the documented try/catch error-handling pattern. A secondary parser-differential (CWE-436) exists because tar(1) , bsdtar...",
      "packages": [
       "tar@6.2.1"
      ],
@@ -3839,6 +4000,7 @@
      ],
      "severity": "high",
      "summary": "Nodemailer: Quadratic backtracking in the addressparser free-text fallback allows remote denial of service",
+     "about": "Algorithmic-complexity denial of service. Node is single threaded, so the block stalls the whole process. Reachable without authentication anywhere inbound header values are handed to this parser, mailparser being the notable case, and reachable from application input wherever a user-supplied string is used as a message address, since mime-node parses to , from and cc when composing. When addressparser finds no address by its strict reading, it falls back to pulling one out of the free text with /\\s \\b[^@\\s]+@[^\\s]+\\b\\s / . That pattern backtracks quadratically: [^@\\s]+ is retried from every offset and rescans the run to the next @ each time. A single header value holding a long whitespace-free run with no usable @ blocks the Node.js event loop for tens of seconds. It is cheaper to exploit than GHSA-prgh-xp8r-p3m5: 273KB is enough for ~43s, where the comment-joined shape needed ~1.5MB...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -3857,6 +4019,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: A nested comment ends early in addressparser, releasing the rest of the comment as a recipient",
+     "about": "RFC 5322 comments nest. addressparser ended a comment at the first ) , including the one that closes a nested comment, and parsed the rest of the outer comment as header text. Victim (x(y) ) names v@victim.com with x(y) as a comment, and Nodemailer read it as the address evil@evil.com . This is the same shape as the escaped parenthesis fixed in 10.1.2, reached through nesting instead of a quoted-pair. Affected: 3.0.0 through 10.1.3. The attacker controls the text of an address that an application passes to Nodemailer, or the From or To header of an inbound message parsed with mailparser. No access to the application, its configuration or its credentials is needed. The value is a syntactically valid RFC 5322 address that conformant parsers accept without defects. An application validates a submitted address with a conformant parser and allows only its own domain. The attacker submits...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -3875,6 +4038,7 @@
      ],
      "severity": "medium",
      "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+     "about": "Applications that inspect attacker-controlled tar archives with a parser that correctly consumes the second PAX metadata body, then extract them with node-tar, can be affected. A member absent from the inspected member set is treated by node-tar as a real entry and can create or truncate a file inside the configured extraction directory. This can bypass archive member allowlists, malware scanning, or policy checks when the inspection and extraction layers use different tar implementations. The demonstrated archive does not escape node-tar's extraction directory and does not provide standalone code execution. The issue is an interpretation conflict and file-smuggling primitive; its consequence depends on the role of the overwritten file in the consuming application. A crafted tar archive containing consecutive PAX headers can make node-tar interpret a block inside a PAX metadata body as...",
      "packages": [
       "tar@7.5.24"
      ],
@@ -3893,6 +4057,7 @@
      ],
      "severity": "medium",
      "summary": "adm-zip: Duplicate ZIP entry names: getEntry() and extractAllTo() resolve to different content",
+     "about": "An application that checks a named entry's content before trusting an untrusted ZIP, then extracts it, can be made to approve different bytes than what actually gets written to disk \u2014 the classic check/use split that this kind of validate-then-extract pattern relies on. A ZIP file can contain two entries with the identical name. adm-zip keeps both in its internal entry list, but its name-lookup table only retains the last one written. getEntry(name) and extractAllTo() walk these two different internal structures, so they can each resolve a duplicate name to a different entry. An application that validates a named entry's contents via getEntry() before trusting an archive, then extracts the whole archive, can end up approving one file's content while a different file's bytes are what actually land on disk under that name. - zipFile.js:58-83 retains both entries in entryList but...",
      "packages": [
       "adm-zip@0.5.18"
      ],
@@ -3911,6 +4076,7 @@
      ],
      "severity": "high",
      "summary": "Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction",
+     "about": "Vulnerability type: - Arbitrary file read/write via archive extraction path confusion and link resolution. Who is impacted: - Any application/service that extracts attacker-controlled tar archives with Node tar defaults. - Impact scope is the privileges of the extracting process user. Potential outcomes: - Read sensitive files reachable by the process user. - Overwrite writable files outside extraction root. - Escalate impact depending on deployment context (keys, configs, scripts, app data). tar.extract() in Node tar allows an attacker-controlled archive to create a hardlink inside the extraction directory that points to a file outside the extraction root, using default options. This enables arbitrary file read and write as the extracting user (no root, no chmod, no preservePaths ). Severity is high because the primitive bypasses path protections and turns archive extraction into a...",
      "packages": [
       "tar@6.2.1"
      ],
@@ -3929,6 +4095,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: IDN/Punycode domain allow-list bypass leads to email delivery to an attacker-controlled domain",
+     "about": "Any application that uses Nodemailer to send mail to a recipient whose domain is subjected to a security or trust decision made with a different (UTS\u201146\u2011conformant) parser, and then trusts Nodemailer to deliver to that domain. This includes: recipient allow\u2011list / block\u2011list / \u201csame corporate domain\u201d checks implemented with new URL() , url.domainToASCII , a browser\u2011side check, or an IDN library; flows that display or log the normalized recipient domain for human confirmation (the shown company.com differs from the delivered xn--company-pka.com ); any domain\u2011gated feature (employee\u2011only registration, \u201csend only to our tenant\u201d, notification routing). Nodemailer resolves an international (IDN / non-ASCII) recipient domain to a different Punycode xn-- label than every UTS\u201146\u2011conformant parser (web browsers, the WHATWG URL Standard, Node's url.domainToASCII , Python's idna ). Its address...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -3940,24 +4107,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-23950",
-     "ids": [
-      "CVE-2026-23950",
-      "GHSA-r6q2-hw4h-h46w"
-     ],
-     "severity": "high",
-     "summary": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
-     "packages": [
-      "tar@6.2.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-r6q2-hw4h-h46w",
-     "kev": null,
-     "epss": 0.00283
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-31802",
      "ids": [
       "CVE-2026-31802",
@@ -3965,12 +4114,32 @@
      ],
      "severity": "high",
      "summary": "node-tar Symlink Path Traversal via Drive-Relative Linkpath",
+     "about": "This is an arbitrary file overwrite primitive outside the intended extraction root, with the permissions of the process performing extraction. Realistic scenarios: - CLI tools unpacking untrusted tarballs into a working directory - build/update pipelines consuming third-party archives - services that import user-supplied tar files tar (npm) can be tricked into creating a symlink that points outside the extraction directory by using a drive-relative symlink target such as C:../../../target.txt , which enables file overwrite outside cwd during normal tar.x() extraction. The extraction logic in Unpack[STRIPABSOLUTEPATH] validates .. segments against a resolved path that still uses the original drive-relative value, and only afterwards rewrites the stored linkpath to the stripped value. What happens with linkpath: \"C:../../../target.txt\" : 1. stripAbsolutePath() removes C: and rewrites the...",
      "packages": [
       "tar@6.2.1"
      ],
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9ppj-qmqm-q256",
+     "kev": null,
+     "epss": 0.00283
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-23950",
+     "ids": [
+      "CVE-2026-23950",
+      "GHSA-r6q2-hw4h-h46w"
+     ],
+     "severity": "high",
+     "summary": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
+     "about": "This is a Race Condition which enables Arbitrary File Overwrite . This vulnerability affects users and systems using node-tar on macOS (APFS/HFS+) . Because of using NFD Unicode normalization (in which \u00df and ss are different), conflicting paths do not have their order properly preserved under filesystems that ignore Unicode normalization (e.g., APFS (in which \u00df causes an inode collision with ss )). This enables an attacker to circumvent internal parallelization locks ( PathReservations ) using conflicting filenames within a malicious tar archive. --- TITLE : Race Condition in node-tar Path Reservations via Unicode Sharp-S (\u00df) Collisions on macOS APFS AUTHOR : Tom\u00e1s Illuminati A race condition vulnerability exists in node-tar (v7.5.3) this is to an incomplete handling of Unicode path collisions in the path-reservations system. On case-insensitive or normalization-insensitive filesystems...",
+     "packages": [
+      "tar@6.2.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r6q2-hw4h-h46w",
      "kev": null,
      "epss": 0.00283
     },
@@ -3983,6 +4152,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: A \";\" inside a quoted string or comment ends an address group early in addressparser, turning display text into a recipient",
+     "about": "addressparser ends an RFC 5322 group at the first ; , including one inside a quoted display name or a comment. The text after it is parsed again as top level recipients with the quoting flipped, so text that every conformant parser reads as a display name or comment becomes a live address. G: (a; ) ; names only v@victim.com , and Nodemailer read it as the single recipient evil@evil.com . Affected: 3.0.0 through 10.1.3. The attacker controls the text of an address field that an application passes to Nodemailer, or the header of an inbound message parsed with mailparser. No access to the application, its configuration or its credentials is needed. The value is a syntactically valid RFC 5322 group that conformant parsers accept without defects. An application validates the recipients of a submitted address list with a conformant parser and only allows addresses at its own domain. The...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -4001,6 +4171,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: A \">\" inside a quoted local part ends an angle-addr early in addressparser, delivering to a domain the header does not name",
+     "about": "addressparser ends an angle-addr at the first it sees, including one inside a quoted local part, a comment or a domain literal. The domain is then read off the text in front of that . \"@good.com is the mailbox \"a@evil.com \"@good.com under RFC 5322, and Nodemailer read it as an address at evil.com . The unbracketed spelling of the same value was already read correctly. Affected: 3.0.0 through 10.1.3. The attacker controls the text of a recipient or sender address that an application passes to Nodemailer, for example a To value entered in a contact or invite form, or the header of an inbound message parsed with mailparser. No access to the application, its configuration or its credentials is needed. The value is a syntactically valid RFC 5322 address that conformant parsers accept without defects. An application lets users send invitations or notifications only to addresses at an allowed...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -4019,6 +4190,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: RFC 5322 comment inside an angle-bracket address is never stripped",
+     "about": "Confirmed, demonstrated impact: a recipient address that contains a perfectly legal RFC 5322 comment inside angle brackets \u2014 the single most common way a To / Cc / Bcc / From / Reply-To value is written ( Display Name ) \u2014 is parsed into a value containing SMTP-illegal characters ( ( , ) ) that a conformant receiving SMTP server rejects outright, silently failing message delivery to what the sender/application believed was a valid, already-validated recipient (CWE-20, availability/reliability impact on outbound mail). Demonstrated interpretation conflict (CWE-436): the malformed value that reaches envelope.to and the wire RCPT TO command disagrees with how other parsers, including ones explicitly called out as an at-risk validation pattern in GHSA-cc9r-2j5m-2m83 (Python's email.policy.default without defect inspection), read the exact same bytes. An application gating outbound mail on...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -4037,6 +4209,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: Recipient-domain validation bypass via RFC 5322 comment mis-parsing leads to email delivery to an attacker-controlled domain",
+     "about": "Who is impacted: applications that make a security or routing decision on the recipient domain using a parser that terminates the domain at the comment, while relying on Nodemailer for delivery \u2014 specifically those that validate with a strict RFC 5322 parser without inspecting parse defects , or with a prefix/substring/allow\u2011list check (e.g. \"only send to @good-corp.com \", employee\u2011only flows, \"same\u2011tenant\" routing). Applications that validate with Nodemailer's own addressparser , email.utils.getaddresses , or url.domainToASCII are not affected, which is why this is rated below the IDN/Punycode issue. Nodemailer's email-address parser treats an RFC 5322 comment ( ... ) inside the domain as a point to concatenate the surrounding text, rather than as folding whitespace (CFWS) that terminates the domain. Consequently a recipient address such as user@good-corp.com(x)evil.com is parsed and...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -4055,6 +4228,7 @@
      ],
      "severity": "high",
      "summary": "Nodemailer: Message-level raw option bypasses disableFileAccess/disableUrlAccess, enabling arbitrary file read and full-response SSRF in the delivered message",
+     "about": "- Confidentiality (High): arbitrary local file read disclosed in the outgoing message; full-response SSRF to internal/metadata endpoints, also disclosed in the message. - Integrity (Low): attacker-fetched/file content is injected into the delivered mail. - The two protective flags an application relies on to contain untrusted input are silently ineffective for raw . - Target: nodemailer/nodemailer, npm nodemailer v9.0.0 (HEAD 4e58450eb490e5097a74b2b2cce35a8d9e21856e ) - Verdict: CONFIRMED (local PoC, no network) Nodemailer exposes disableFileAccess and disableUrlAccess so an application that passes untrusted message data to the library can forbid that data from reading local files or fetching URLs. Every attachment, alternative, html / text / watchHtml / amp and icalEvent content node honors these flags. The message-level raw option does not. MailComposer.compile() builds the root MIME...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -4073,6 +4247,7 @@
      ],
      "severity": "medium",
      "summary": "fast-xml-parser XMLBuilder: XML Comment and CDATA Injection via Unescaped Delimiters",
+     "about": "An attacker who controls data that flows into XML comments or CDATA sections via XMLBuilder can: 1. XSS : Inject tags into XML/SVG/HTML documents served to browsers 2. SOAP injection : Modify SOAP message structure by injecting XML elements 3. RSS/Atom feed poisoning : Inject scripts into RSS feed items via CDATA breakout 4. XML document manipulation : Break XML structure by escaping comment/CDATA context This is practically exploitable whenever applications use XMLBuilder to generate XML from data that includes user-controlled content in comments or CDATA (e.g., RSS feeds, SOAP services, SVG generation, config files). fast-xml-parser v5.5.12 (latest) XMLBuilder does not escape the -- sequence in comment content or the ]] sequence in CDATA sections when building XML from JavaScript objects. This allows XML injection when user-controlled data flows into comments or CDATA elements,...",
      "packages": [
       "fast-xml-parser@4.4.1",
       "fast-xml-parser@5.2.5"
@@ -4093,6 +4268,7 @@
      ],
      "severity": "medium",
      "summary": "LangSmith SDK: Streaming token events bypass output redaction",
+     "about": "The LangSmith SDK's output redaction controls (hideOutputs in JS, hide outputs in Python) do not apply to streaming token events. When an LLM run produces streaming output, each chunk is recorded as a new token event containing the raw token value. These events bypass the redaction pipeline entirely \u2014 prepareRunCreateOrUpdateInputs (JS) and hide run outputs (Python) only process the inputs and outputs fields on a run, never the events array. As a result, applications relying on output redaction to prevent sensitive LLM output from being stored in LangSmith will still leak the full streamed content via run events. Both JS and Python SDKs are affected. The same pattern exists in both: - JS SDK : traceable.ts:997-1003 and traceable.ts:1044-1050 - Python SDK : run helpers.py:1924 and run helpers.py:1996 In both SDKs, new token events with raw kwargs.token values are added during streaming,...",
      "packages": [
       "langsmith@0.4.12"
      ],
@@ -4111,6 +4287,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: Nested structured recipient arrays bypass the parser depth limit and cause stack exhaustion DoS",
+     "about": "Field Value --- --- Ecosystem npm Package nodemailer Repository Tested commit 40d52215aac65b811d7e131bc916f68605efd9d2 Current tested version 10.0.1 Confirmed vulnerable versions 2.7.2 , 3.0.0 , 7.0.11 , 9.1.1 , 10.0.1 Proposed affected range = 2.7.2, = 2.7.2, <= 10.0.1 , representing the versions directly confirmed during testing and the continuous vulnerable implementation observed in source history. Earlier releases were not assessed and should not be considered confirmed safe. The previous advisory used a crafted address string containing nested RFC 5322 groups: Its recursive path was: That issue was mitigated by adding and propagating a parser recursion-depth counter capped by MAX NESTED GROUP DEPTH . This report instead supplies a structured JSON array through the public recipient input: The array conversion happens before any RFC 5322 group parsing. Consequently: - No sequence of...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -4129,6 +4306,7 @@
      ],
      "severity": "critical",
      "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+     "about": "Users of mongodb+srv:// are susceptible to a crafted SRV record (specifically its target ) that would redirect their traffic through an attacker-controlled host. TLS does not mitigate this: the driver verifies the certificate against the host it was redirected to, which the attacker owns. Applications using \u201cmongodb://\u201d connection strings are not impacted. Use a mongodb:// connection string with a list of hosts. This avoids SRV lookups. The only other mitigation is upgrading the Node Driver to v7.8.0. Reproducing this issue requires control of the DNS responses the driver receives. This issue cannot be triggered from the connection string or application input. 1. Point an application at a mongodb+srv:// connection string with a host that is a domain you control, for example mongodb+srv://cluster.example.com 2. Serve an SRV response for mongodb. tcp.cluster.example.com whose target is...",
      "packages": [
       "mongodb@6.22.0"
      ],
@@ -4147,6 +4325,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: resolveContent() on a MailMessage bypasses disableFileAccess/disableUrlAccess when called with the legacy signature",
+     "about": "An application that enables disableFileAccess / disableUrlAccess to contain untrusted message content and that resolves content through the documented plugin API ( mail.resolveContent(data, key, callback) ) has its sandbox silently bypassed: - Arbitrary local file disclosure: a message html /attachment path pointing at a server file ( /etc/passwd , .env , key material) is read and returned to the caller / delivered in the message. - Server-side request forgery: a message href pointing at an internal or loopback URL is fetched from the application host. Reachability precondition: the sandbox flags must be enabled (default off) and the application or its plugin must invoke the documented legacy-signature API on attacker-influenced data. The default transporter.sendMail() path remains protected, so this is a defense-in-depth gap in the library's own access-control enforcement rather than a...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -4165,6 +4344,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: CRLF injection in Nodemailer List-* header comments allows arbitrary message header injection",
+     "about": "A lower-privileged attacker who can influence list. .comment fields in an application using Nodemailer can inject arbitrary additional headers into generated email messages. This can alter message semantics and downstream mail-client or mail-filter behavior, including adding attacker-controlled metadata headers. The PoC confirms header-boundary injection in the generated RFC822 output; it does not demonstrate SMTP command injection, recipient injection, or code execution. Nodemailer constructs List- headers from the caller-provided list message option using internally prepared header values. The list. .comment field is inserted into those prepared values without removing CR ( \\r ) or LF ( \\n ) characters. Because prepared headers bypass the normal header-value sanitizer and are passed to mimeFuncs.foldLines() , a CRLF sequence in a list comment is emitted as an actual header boundary in...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -4183,6 +4363,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer jsonTransport bypasses disableFileAccess and disableUrlAccess during message normalization",
+     "about": "If an application uses jsonTransport to safely serialize or queue partially user-controlled Nodemailer message objects while relying on disableFileAccess / disableUrlAccess , an attacker can bypass those protections. The file-read variant can copy local file contents into the generated JSON message output. The URL-fetch variant can force outbound HTTP requests from the application host to local or internal services despite URL access being disabled. The impact depends on what message fields the embedding application exposes and where it stores or returns the generated JSON, but the local PoC confirms both protected sink operations are reached. Nodemailer's disableFileAccess and disableUrlAccess options are intended to prevent message content and attachments from reading local files or fetching URLs. The normal MIME streaming path enforces those options in MimeNode. getStream() ....",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -4204,6 +4385,7 @@
      ],
      "severity": "high",
      "summary": "LangSmith SDK: Public prompt pull deserializes untrusted manifests without trust boundary warning",
+     "about": "An attacker who publishes a malicious prompt to LangSmith Hub may be able to affect applications that pull that prompt by owner/name . If the prompt manifest reaches the SDK's deserialization path, the SDK will instantiate the referenced LangChain objects with the attacker-supplied constructor arguments rather than treating the manifest as inert data. Realistic impacts include: - Server-side request forgery (SSRF), outbound request redirection, and interception of LLM traffic if a prompt manifest configures an LLM client with an attacker-controlled base url , proxy, or equivalent endpoint-setting parameter. In typical deployments, redirected requests may include prompt contents, system prompts, retrieved context, model parameters, provider credentials, or other secrets and may disclose them to the attacker-controlled endpoint. - Prompt injection or behavior manipulation if a manifest...",
      "packages": [
       "langsmith@0.4.12"
      ],
@@ -4222,6 +4404,7 @@
      ],
      "severity": "high",
      "summary": "adm-zip extraction preserves SUID/SGID bits from untrusted ZIPs -> local privilege escalation",
+     "about": "Privilege escalation. The vulnerability class is CWE-732 (incorrect permission assignment): permission bits taken from untrusted input are applied with no filtering. Realistic chain: 1. Attacker supplies a zip (upload endpoint, fetched dependency archive, artifact in a build script \u2014 no special access needed to produce the file). 2. A pipeline or service extracts it as root with keepOriginalPermission=true . Docker builds run as root by default and CI/install steps commonly do too; this flag is specifically the tooling used in permission-preserving deploy flows. 3. The root-owned setuid file leaves the build, typically preserved by cp -a /rsync mode-bit propagation, into the runtime environment. 4. An unprivileged app user or service account executes it (the standard build-as-root/run-as-user model) \u2014 the attacker's code runs as root. Who is impacted: applications and pipelines that...",
      "packages": [
       "adm-zip@0.5.18"
      ],
@@ -4240,6 +4423,7 @@
      ],
      "severity": "medium",
      "summary": "node-tar applies PAX size override to intermediary GNU long-name/long-link headers, causing tar parser interpretation differential (file smuggling)",
+     "about": "- CWE-436 Interpretation Conflict / inconsistent tar parsing (the same class as the prior tar \"smuggling\" advisories GHSA-j5gw-2vrg-8fgx and GHSA-fp55-jw48-c537). - A crafted archive can present one logical member list to a tool that lists or scans with node-tar and a different member list to GNU tar / libarchive / Python tarfile (and vice versa). This lets a malicious file be hidden from a scanner that uses a different parser than the eventual extractor, or hidden from node-tar-based inspection while still landing on disk via a system tar . - No authentication is required; the only precondition is that a victim parses an attacker-supplied tar with node-tar. Tar archives are routinely fetched from untrusted sources (package registries, user uploads, CI artifacts, container layers). - Severity: Medium. Impact is integrity-of-archive-interpretation, not direct RCE; it is a building block...",
      "packages": [
       "tar@6.2.1"
      ],
@@ -4258,6 +4442,7 @@
      ],
      "severity": "high",
      "summary": "Nodemailer: Improper TLS Certificate Validation in OAuth2 Token Fetch Enables Credential Interception",
+     "about": "- OAuth credential theft - unauthorized email access - persistent token abuse - unauthorized mail sending - mailbox compromise - interception/tampering of OAuth responses The issue effectively downgrades HTTPS security protections for sensitive OAuth credential exchanges. Nodemailer disables TLS certificate verification in its internal HTTPS fetch client through the use of rejectUnauthorized: false inside lib/fetch/index.js. As a result, OAuth2 token requests trust invalid or self-signed HTTPS certificates and transmit sensitive OAuth credentials over connections that should fail TLS validation. An attacker in a machine-in-the-middle position can intercept OAuth2 credential exchanges and capture: - OAuth client secret - refresh token - access tokens The issue was verified through runtime testing using a self-signed HTTPS OAuth endpoint. Root Cause The issue originates from the internal...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -4276,6 +4461,7 @@
      ],
      "severity": "medium",
      "summary": "adm-zip extraction follows destination symlinks, allowing arbitrary file overwrite",
+     "about": "adm-zip 0.5.9 through 0.6.0 follows symbolic links at the extraction destination. Utils.sanitize in util/utils.js enforces containment by comparing only the string form of an archive entry name against the resolved extraction root, and Utils.writeFileTo opens the computed destination with fs.openSync(path, \"w\", 0o666), which resolves symbolic links and carries neither O NOFOLLOW nor a pre-write fs.lstatSync check. When a path component at the destination already exists as a symbolic link pointing outside the extraction root, extractAllTo, extractAllToAsync and extractEntryTo write the entry contents through that link and then chmod its target, placing attacker-controlled content in a file outside the root without any traversal sequence appearing in the archive. Reaching the write requires overwrite to be enabled, because the preceding fs.existsSync check also resolves the link and...",
      "packages": [
       "adm-zip@0.5.18"
      ],
@@ -4294,6 +4480,7 @@
      ],
      "severity": "low",
      "summary": "@tootallnate/once vulnerable to Incorrect Control Flow Scoping",
+     "about": "Versions of the package @tootallnate/once before 3.0.1 are vulnerable to Incorrect Control Flow Scoping in promise resolving when AbortSignal option is used. The Promise remains in a permanently pending state after the signal is aborted, causing any await or .then() usage to hang indefinitely. This can cause a control-flow leak that can lead to stalled requests, blocked workers, or degraded application availability.",
      "packages": [
       "@tootallnate/once@1.1.2"
      ],
@@ -4312,6 +4499,7 @@
      ],
      "severity": "medium",
      "summary": "Nodemailer: Process-global DNS cache reuses TLS `servername` across transports, enabling cross-tenant SMTP credential disclosure",
+     "about": "The vulnerability affects long-running applications that create multiple Nodemailer transports in one process and let separate tenants or security domains configure transports that share a DNS host . A practical example is an email platform whose SMTP gateway uses SNI to route several customer-specific SMTP endpoints behind one hostname. An attacker who can create or exercise one transport can prime the global cache with the shared host and the attacker's tls.servername . During the cache lifetime, a victim's direct SMTPS connection to that host can: 1. send the attacker's server name as SNI; 2. be routed to the attacker's TLS virtual host; 3. validate the attacker's certificate against the stale name, even though strict certificate validation is enabled; and 4. transmit the victim's SMTP username and password to that endpoint. Possession of SMTP credentials may also let the attacker...",
      "packages": [
       "nodemailer@7.0.13"
      ],
@@ -4330,6 +4518,7 @@
      ],
      "severity": "high",
      "summary": "Zod can exhaust memory while validating oversized constrained collections",
+     "about": "Zod schema-validation library through 4.6.5 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust memory by submitting a large array to an application using an array schema without a length constraint. Attackers can exploit the handleArrayResult parse logic in $ZodArray, which accumulates every validation issue for each failing element with no cap or early termination, causing the process to allocate excessive issue objects and crash due to out-of-memory conditions.",
      "packages": [
       "zod@3.25.75",
       "zod@3.25.76"
@@ -4337,6 +4526,85 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mrhx-c7xc-m3w5",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162093",
+     "ids": [
+      "CVE-2026-162093",
+      "GHSA-5vw7-xqq4-x9hg"
+     ],
+     "severity": "medium",
+     "summary": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
+     "about": "CPU-exhaustion denial of service from untrusted archive bytes. Synchronous APIs block the event loop entirely; asynchronous APIs stall inside a single synchronous encode call. Memory stays bounded (1 MiB/entry meta cap), so this is availability-only (no RCE, no path escape). node-tar re-encodes tar entry headers without any bound on path length or depth. Header.encode() unconditionally calls splitPrefix() , whose component-splitting loop re-normalizes the entire growing path string on every iteration, giving O(N^2) CPU cost in the path length. A crafted archive containing one entry with an extreme-depth path (delivered via a GNU long-name meta entry, comfortably under the 1 MiB meta cap) forces this quadratic loop whenever the archive is re-packed. A 62 KB archive burns ~24 seconds of blocking CPU per retained entry; scaling the path toward the meta cap extrapolates to minutes-to-hours...",
+     "packages": [
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162095",
+     "ids": [
+      "CVE-2026-162095",
+      "GHSA-hjrx-998g-jwmr"
+     ],
+     "severity": "low",
+     "summary": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
+     "about": "parser differential; no demonstrated security decision affected. (Verified effect only: on the positive fixture, v8.1.0 extract() writes smuggled.txt inside the extraction directory, whereas GNU tar 1.34 writes only sp and x. No confidentiality or availability impact and no concrete consumer that gates a security decision on node-tar's entry list and then extracts with another tool was demonstrated. Do not state otherwise.) Affected package: npm tar (node-tar). Runtime-tested: 4.4.19, 5.0.11, 6.1.15, 8.1.0 (HEAD d91968321ecaed7a2d014465a919a16898beb627). When an old-GNU sparse header (typeflag 'S') has isextended = 1 (offset 482), GNU tar places one or more 512-byte sparse-map continuation blocks between the header and the stored data; node-tar ignores isextended and reads the body immediately after the header by size, so it parses 512 N bytes too early and can surface a tar header...",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162021",
+     "ids": [
+      "CVE-2026-162021",
+      "GHSA-2h56-6pjq-xv8m"
+     ],
+     "severity": "low",
+     "summary": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
+     "about": "This is the type that SECURITY.md describes in \"Archives that tar programs read in different ways\". It can do harm only if a person or a tool examines the archive with one tar program and extracts it with this package. The checks on the path and the link target of each entry still apply, so the hidden entry cannot write outside of the extraction directory. The severity is low. The parser reads the 8-byte checksum field of a tar header as 12 bytes. A checksum of 8 octal digits with no end byte is valid for bsdtar, GNU tar, and Python tarfile . This package reads the digits and then the type byte after the field. If the type is a digit, such as 0 for a file, the value is 8 times too large, and the header fails with a checksum failure warning. The parser then reads the body of that entry as headers. An attacker can put a complete entry in that body. This package shows and extracts that...",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162094",
+     "ids": [
+      "CVE-2026-162094",
+      "GHSA-9pfw-68pj-348w"
+     ],
+     "severity": "low",
+     "summary": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
+     "about": "Interpretation differential (CWE-436) between node-tar and GNU tar. A GNU-tar-based component writes LEADSPACE ; a node-tar/Python scanner records the ustar name hdrname . Affects a node-tar/Python-scanner GNU-extractor pipeline. Unauthenticated \u2014 the victim parses an untrusted tar. node-tar matches PAX record keys with an exact switch(k) after stripping only a SCHILY.(dev ino nlink) prefix; it never trims surrounding whitespace. A record 19 path=LEADSPACE\\n (key = \" path\" , leading space) matches no case and is ignored, so node-tar (and Python tarfile ) fall back to the ustar name, while GNU tar 1.35 trims the keyword and applies LEADSPACE . This is a clean entry-name differential between node-tar and GNU tar. src/pax.ts parseKVLine : const k = r.replace(/^SCHILY\\.(dev ino nlink)/, '$1') then switch (k) { case 'path': ... } . With a leading space the key is \" path\" , which matches no...",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
      "kev": null,
      "epss": null
     }

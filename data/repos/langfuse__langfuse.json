@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T15:58Z",
+ "scanned": "2026-12-29T20:30Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
-  "stars": 39184,
+  "stars": 39191,
   "archived": false,
-  "last_commit": "2026-12-29T15:39:15Z",
+  "last_commit": "2026-12-29T17:55:15Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -56,7 +56,7 @@
    "worker"
   ]
  },
- "release_version": "v4.106.0",
+ "release_version": "v4.107.0",
  "installs_from": null,
  "source": null,
  "views": {
@@ -347,6 +347,24 @@
     },
     {
      "status": "affected",
+     "id": "RUSTSEC-2026-0338",
+     "ids": [
+      "GHSA-465w-v9q3-7j98",
+      "RUSTSEC-2026-0338"
+     ],
+     "severity": null,
+     "summary": "Remote peer can panic quinn-proto with zero-length STREAM frames during unordered reads",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0338",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0523",
      "ids": [
       "GHSA-53rm-773f-4q8c",
@@ -383,41 +401,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0338",
-     "ids": [
-      "GHSA-465w-v9q3-7j98",
-      "RUSTSEC-2026-0338"
-     ],
-     "severity": null,
-     "summary": "Remote peer can panic quinn-proto with zero-length STREAM frames during unordered reads",
-     "packages": [
-      "quinn-proto@0.11.17"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0338",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0650",
-     "ids": [
-      "RUSTSEC-2026-0650"
-     ],
-     "severity": null,
-     "summary": "Parsing Value from untrusted input can overflow stack",
-     "packages": [
-      "serde_json@1.0.151"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0659",
      "ids": [
       "RUSTSEC-2026-0659"
@@ -449,6 +432,23 @@
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
      "kev": null,
      "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0650",
+     "ids": [
+      "RUSTSEC-2026-0650"
+     ],
+     "severity": null,
+     "summary": "Parsing Value from untrusted input can overflow stack",
+     "packages": [
+      "serde_json@1.0.151"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
+     "kev": null,
+     "epss": null
     }
    ]
   },
@@ -462,8 +462,8 @@
     "maintenance": 0
    },
    "confidence": "High",
-   "dependencies": 1491,
-   "exact": 1491,
+   "dependencies": 1489,
+   "exact": 1489,
    "vulnerabilities": [
     {
      "status": "affected",
@@ -474,6 +474,7 @@
      ],
      "severity": "high",
      "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+     "about": "Applications that read RSS or Atom feeds from untrusted input with domutils' getFeed() , including through htmlparser2's parseFeed() , are affected. getFeed() collected item and entry elements at any depth, and the media elements at any depth below each of them. An item nested in another item became an item of its own, and its media were collected again for every item around it, so N nested items around M media elements give N \u00d7 M media objects. With domutils 4.0.2 on Node.js, a 74 KB feed (N = M = 2,000) produces 4,000,000 media objects, and a 296 KB feed (N = M = 8,000) exhausts the default heap after about 40 seconds and terminates the process, which try / catch cannot prevent. = 2.8.0, <= 4.0.2 . getFeed() was added in 2.8.0. Fixed in 4.1.0, which treats an item nested in another item as part of that item. Reject feeds that have an item or entry element inside another one before...",
      "packages": [
       "domutils@3.2.2"
      ],
@@ -492,6 +493,7 @@
      ],
      "severity": "high",
      "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "about": "Applications that pass many nodes of untrusted HTML or XML documents to domutils' removeSubsets() are affected. css-select calls it on the context nodes whenever a query is given an array of roots, such as selectAll(query, nodes) and cheerio's .find() . For each node, removeSubsets() searched the whole array for the node and for each of its ancestors, and removed nodes with splice() , so its running time grew with the square of the number of nodes, times their depth. With domutils 4.0.2 on Node.js, 5,000 elements inside 5,000 nested elements (50 KB) take 15 seconds and 40,000 sibling elements (280 KB) take 1.5 seconds, blocking the event loop. With cheerio 1.2.0, $(\"i\").find(\"span\") takes about 1.5 seconds on 2,200 elements inside 2,200 nested elements (50 KB). = 1.3.0, <= 4.0.2 . Fixed in 4.1.0, which looks nodes up in a set and walks each shared ancestor once. There is no fix for...",
      "packages": [
       "domutils@3.2.2"
      ],
@@ -510,6 +512,7 @@
      ],
      "severity": "medium",
      "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
+     "about": "Applications that extract text from untrusted HTML or XML documents with domutils' getText() , textContent() or innerText() are affected. These functions called themselves once per level of the document, so a deeply nested document exhausts the JavaScript call stack and makes them throw a RangeError . On Node.js with its default stack size, 10,000 nested tags (30 KB) are enough for domutils 4.0.2. If the application does not catch the error, it can fail the request or terminate the process. = 1.1.0, <= 4.0.2 : getText() from 1.1.0, textContent() and innerText() from 2.7.0. Fixed in 4.1.0, which collects text with an explicit stack instead of recursion. Catch errors thrown by these functions and treat the document as invalid, or reject documents nested deeper than the application needs before extracting text.",
      "packages": [
       "domutils@3.2.2"
      ],
@@ -528,6 +531,7 @@
      ],
      "severity": "medium",
      "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "about": "Applications that search untrusted HTML or XML documents with domutils' find() or findAll() , or with the helpers built on find() ( filter() , getElements() , getElementsByTagName() , getElementsByClassName() and getElementsByTagType() ), are affected. These functions kept the child lists still to be searched on a stack that they grew and shrank at its front with unshift() and shift() , which moves every entry already on it, so searching a deeply nested document took time quadratic in its depth. 100,000 nested tags (300 KB) keep findAll() busy for about 2 seconds with domutils 4.0.2 on Node.js, blocking the event loop. = 3.1.0, <= 4.0.2 : getElementsByClassName() from 3.2.0, which added it, and the other functions from 3.1.0, which introduced these stacks. Fixed in 4.1.0, which grows and shrinks the stacks at their ends. Reject documents nested deeper than the application needs before...",
      "packages": [
       "domutils@3.2.2"
      ],
@@ -546,6 +550,7 @@
      ],
      "severity": "medium",
      "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "about": "Applications that search untrusted HTML or XML documents with domutils' findOne() , existsOne() or getElementById() are affected. These functions recursed once per level of the document, so a deeply nested document exhausts the JavaScript call stack and makes them throw a RangeError . On Node.js with its default stack size, 20,000 nested tags (60 KB) are enough for domutils 4.0.2. If the application does not catch the error, it can fail the request or terminate the process. = 1.0.0, <= 4.0.2 : getElementById() from 1.0.0, findOne() from 1.1.3 and existsOne() from 1.4.0. Fixed in 4.1.0, which bounds the recursion and continues deeper searches with an explicit stack. Catch errors thrown by these functions and treat the document as invalid, or reject documents nested deeper than the application needs before searching them.",
      "packages": [
       "domutils@3.2.2"
      ],
@@ -564,6 +569,7 @@
      ],
      "severity": "medium",
      "summary": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+     "about": "Applications that call domutils' compareDocumentPosition() or uniqueSort() on nodes of untrusted HTML or XML documents are affected. compareDocumentPosition() built each node's chain of ancestors with unshift() , which moves every entry already in the chain, so comparing two nodes took time quadratic in their depth. A single comparison of two nodes below 100,000 nested tags (300 KB) takes about 1 second with domutils 4.0.2 on Node.js, blocking the event loop. uniqueSort() pays this cost on every comparison it makes. = 1.5.0, <= 4.0.2 . Fixed in 4.1.0, which builds the chains in linear time. Reject documents nested deeper than the application needs before comparing or sorting their nodes.",
      "packages": [
       "domutils@3.2.2"
      ],
@@ -582,6 +588,7 @@
      ],
      "severity": "medium",
      "summary": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
+     "about": "Availability: a single crafted expression aborts the Node.js process (OOM), a denial of service against the host and every request/tenant it serves. No confidentiality or integrity impact. The attacker needs only the ability to submit a schedule string \u2014 far below the ability to kill the host process. A crafted cron expression whose single field repeats a wildcard-list token ( , , ,\u2026 ) makes CronExpressionParser.parse() expand that field, at parse time, into an array of ~30 elements per input byte (~240\u00d7 memory at 8 bytes/element), with no length or element cap. A ~1.6 MB expression materialises tens of millions of elements in one synchronous call and aborts the Node.js process with a fatal \"JavaScript heap out of memory\". One expression from an untrusted submitter denies service to the whole host process. An actor whose only capability is submitting a cron expression string (e.g. via...",
      "packages": [
       "cron-parser@4.9.0"
      ],

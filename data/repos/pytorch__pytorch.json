@@ -3,49 +3,49 @@
  "repo": "pytorch/pytorch",
  "group": "Model building and serving",
  "basis": "release",
- "score": 12,
+ "score": 15,
  "range": [
-  12,
-  12
+  15,
+  15
  ],
  "band": "Low",
  "parts": {
   "vulnerabilities": 0,
   "exploitation": 0,
-  "practices": 57.7,
+  "practices": 75.0,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T15:58Z",
+ "scanned": "2026-12-29T20:30Z",
  "errors": [],
  "info": {
   "full_name": "pytorch/pytorch",
   "stars": 106553,
   "archived": false,
-  "last_commit": "2026-12-29T15:09:53Z",
+  "last_commit": "2026-12-29T20:20:23Z",
   "days_since_commit": 0
  },
  "scorecard": {
   "date": "2026-12-29",
-  "score": 4.2,
+  "score": 2.5,
   "source": "own run",
   "checks": {
-   "Binary-Artifacts": 9,
+   "Binary-Artifacts": 10,
    "Branch-Protection": 3,
    "CII-Best-Practices": 2,
    "Code-Review": 0,
-   "Dangerous-Workflow": 10,
+   "Dangerous-Workflow": -1,
    "Fuzzing": 0,
    "License": 9,
-   "Packaging": 10,
-   "Pinned-Dependencies": 2,
+   "Packaging": -1,
+   "Pinned-Dependencies": -1,
    "SAST": 0,
-   "Security-Policy": 10,
+   "Security-Policy": 0,
    "Signed-Releases": 0,
-   "Token-Permissions": 0
+   "Token-Permissions": -1
   }
  },
  "installs": {
@@ -57,12 +57,12 @@
  "source": null,
  "views": {
   "repo": {
-   "score": 26,
+   "score": 29,
    "band": "Moderate",
    "parts": {
     "vulnerabilities": 37,
     "exploitation": 3.8,
-    "practices": 57.7,
+    "practices": 75.0,
     "maintenance": 0
    },
    "confidence": "High",
@@ -237,12 +237,12 @@
    ]
   },
   "release": {
-   "score": 12,
+   "score": 15,
    "band": "Low",
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 57.7,
+    "practices": 75.0,
     "maintenance": 0
    },
    "confidence": "High",
