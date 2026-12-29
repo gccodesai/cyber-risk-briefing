@@ -93,6 +93,8 @@ Found a mistake? Please open an issue.
 
 In Cloudflare: **Workers & Pages → Create → Import a repository → cyber-risk-briefing → Deploy**.
 [`wrangler.jsonc`](wrangler.jsonc) tells it to serve `site/`. Every daily scan commits new data, which redeploys it.
+If new commits don't start a build, give the **Cloudflare Workers and Pages** GitHub app access to this repo
+(GitHub **Settings → Applications → Installed GitHub Apps → Configure**).
 
 ## Run it
 
