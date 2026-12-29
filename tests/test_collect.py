@@ -92,3 +92,11 @@ def test_fix_needs_every_range_closed():
     assert not collect.has_fix(go_record("A", zero + [{"fixed": "2"}, {"introduced": "3"}]), {"m"})
     assert not collect.has_fix(go_record("A", zero + [{"last_affected": "2"}]), {"m"})
     assert not collect.has_fix(go_record("A", zero + [{"fixed": "2"}]), {"other"})
+
+
+def test_plain_description():
+    text = "### Summary\nBad `x`.\n```py\nexploit()\n```\n### Impact\nAn attacker can make the *service* slow by sending large files. See [here](https://a.b).\n### Fix\nUpdate."
+    out = collect.plain(text)
+    assert out.startswith("An attacker can make the service slow by sending large files. See here.")
+    assert "exploit()" not in out and "http" not in out and "#" not in out and "Bad" in out
+    assert len(collect.plain("word " * 500)) <= 903 and collect.plain(None) == ""

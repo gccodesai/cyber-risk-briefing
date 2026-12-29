@@ -130,7 +130,7 @@ def risks(d, vulns):
         out.append({"kind": "flaws", "count": len(vs), "critical": t["critical"], "fixable": fixed,
                     "known_exploited": sum(bool(v["kev"]) for v in vs), "package": name or d["name"],
                     "title": f"{count(len(vs), 'known flaw')} {where}{crit}", "detail": worst["summary"].strip().rstrip(".") or worst["id"],
-                    "action": action, "url": worst["url"], "flaw": worst["id"]})
+                    "about": worst.get("about", ""), "action": action, "url": worst["url"], "flaw": worst["id"]})
     if (d["parts"]["practices"] or 0) >= 50:
         zero = [CHECKS[c][0].lower() + CHECKS[c][1:] for c, s in d["scorecard"]["checks"].items() if c in CHECKS and s == 0]
         out.append({"kind": "practices", "title": "Weak security practices", "detail": "Scored 0 out of 10 on: " + ", ".join(zero[:3]) + "." if zero else "Several checks scored low.",

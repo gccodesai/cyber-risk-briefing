@@ -181,6 +181,19 @@ def has_fix(rec, packages):
     return bool(ranges) and all("fixed" in r[-1] for r in ranges)
 
 
+def plain(text, limit=900):
+    """An advisory's description as plain text: no code samples, links or headings. The part that says
+    what the flaw does to you comes first when the advisory has one."""
+    text = re.sub(r"```.*?(```|$)", " ", text or "", flags=re.S)
+    impact = re.search(r"^#+\s*Impact\b.*?$(.*?)(?=^#+\s|\Z)", text, re.S | re.M | re.I)
+    if impact and len(impact[1].strip()) > 40:
+        text = impact[1] + "\n" + text.replace(impact[0], "")
+    text = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"https?://\S+|<[^>]+>|^#+.*$|[`*_|>]", " ", text, flags=re.M)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + "..."
+
+
 def merge_vulns(deps, hits, cache):
     """One entry per real-world vulnerability. The same flaw often has a GHSA, a CVE and a
     PyPI or Go ID; those are joined through their aliases."""
@@ -222,6 +235,7 @@ def merge_vulns(deps, hits, cache):
             "id": next((n for n in sorted(names) if n.startswith("CVE-")), sorted(hit)[0]),
             "ids": sorted(names), "severity": severity,
             "summary": next((r["summary"] for r in recs if r.get("summary")), ""),
+            "about": plain(next((r["details"] for r in recs if r.get("details")), "")),
             "packages": sorted({f"{deps[i]['name']}@{deps[i]['version']}" for i in users}),
             "fix": any(has_fix(osv_record(n, cache), {deps[i]["name"] for i in live[n]}) for n in hit),
             "own": any(deps[i].get("self") for i in users),

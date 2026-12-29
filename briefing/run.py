@@ -178,7 +178,7 @@ def describe(p, now):
               "views": {k: {"score": results[k]["score"], "band": results[k]["band"],
                             "parts": results[k]["parts"], "confidence": results[k]["confidence"],
                             "dependencies": v["total"], "exact": v["exact"],
-                            "vulnerabilities": [{a: b for a, b in x.items() if a != "rank"} for x in
+                            "vulnerabilities": [{a: b for a, b in x.items() if a != "rank" and not (a == "about" and k == "repo")} for x in
                                                 sorted(v["vulns"], key=lambda x: x["rank"], reverse=True)]}
                         for k, v in p["views"].items()}}
     return row, detail

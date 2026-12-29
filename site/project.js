@@ -41,7 +41,7 @@ function writeup(p) {
   const w = p.writeup;
   $("summary").append(...w.summary.map((t) => el("p", {}, t)));
   $("by").textContent = w.by === "ai"
-    ? `The summary, risk explanations and plan were written by AI (${w.model}) on ${day(w.written)}, from the findings on this page only. Fixed rules and a second AI model (${w.reviewer}) checked them.`
+    ? `The risk explanations and the 90-day plan below were written by AI (${w.model}) on ${day(w.written)}, from the findings on this page and the public advisories. Fixed rules and a second AI model (${w.reviewer}) checked them. Fixed rules wrote this summary and set the score.`
     : "Written by fixed rules from the findings on this page.";
   for (const days of ["30", "60", "90"]) {
     $("plan").append(el("div", {}, el("h3", {}, `By day ${days}`), el("ul", {}, ...w.plan[days].map((s) => {
