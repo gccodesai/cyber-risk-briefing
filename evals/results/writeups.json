@@ -44,161 +44,91 @@
      "id": "R3",
      "kind": "practices",
      "title": "Weak security practices",
-     "detail": "Scored 0 out of 10 on: best-practice badge from OpenSSF, build access kept to a minimum, published way to report flaws."
+     "detail": "Scored 0 out of 10, so missing or very weak: best-practice badge from OpenSSF, build access kept to a minimum, published way to report flaws."
     }
    ],
    "exploit_chance": "about 26%"
   },
-  "result": null,
+  "result": {
+   "by": "ai",
+   "model": "gemini-3-flash-preview",
+   "reviewer": "openai/gpt-oss-120b",
+   "key": "14fe443d95439d9e",
+   "written": "2026-12-30",
+   "why": {
+    "R1": "An unauthenticated attacker could run unauthorized code on the server by sending a malicious request to specific database endpoints. This risk includes 2 critical flaws and currently has no available fix.",
+    "R2": "The system could write data outside of its intended memory limits when processing complex nested data structures. This flaw is in a secondary component with 1 critical issue and no current fix available."
+   },
+   "plan": {
+    "30": [
+     {
+      "risk": "R1",
+      "do": "Limit network access to the Chroma server to minimize exposure to unauthenticated code injection attempts."
+     },
+     {
+      "risk": "R1",
+      "do": "Evaluate alternatives to the Chroma project since the identified critical flaws currently have no available fixes."
+     }
+    ],
+    "60": [
+     {
+      "risk": "R2",
+      "do": "Watch for a release of the Chroma project that includes a fixed version of the orjson component."
+     },
+     {
+      "risk": "R2",
+      "do": "Restrict the complexity of nested data structures processed by the orjson serializer to reduce memory error risks."
+     }
+    ],
+    "90": [
+     {
+      "risk": "general",
+      "do": "Review the security briefing again to verify if any new fixes have been released for Chroma or its components."
+     }
+    ]
+   }
+  },
   "attempts": [
    {
     "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
-    "problems": [
-     "unsupported: \"The project lacks a public way to report flaws and does not follow industry security badge standards for software maintenance.\" (Findings state that a way to report flaws is published, contradicting the briefing's claim that such a way is lacking.)"
-    ],
+    "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "Unauthenticated attackers could run their own code on the server by sending a malicious database request. This affects four flaws in Chroma, two of which are critical."
+       "why": "An unauthenticated attacker could run unauthorized code on the server by sending a malicious request to specific database endpoints. This risk includes 2 critical flaws and currently has no available fix."
       },
       {
        "id": "R2",
-       "why": "Four flaws in the orjson component, including one critical flaw, could allow data to be written outside of intended memory areas when processing nested lists."
-      },
-      {
-       "id": "R3",
-       "why": "The project lacks a public way to report flaws and does not follow industry security badge standards for software maintenance."
+       "why": "The system could write data outside of its intended memory limits when processing complex nested data structures. This flaw is in a secondary component with 1 critical issue and no current fix available."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict access to the Chroma collection endpoints to trusted users only since no fix exists."
-       }
-      ],
-      "60": [
-       {
-        "risk": "R2",
-        "do": "Watch for a new Chroma release that includes a corrected version of the orjson package."
+        "do": "Limit network access to the Chroma server to minimize exposure to unauthenticated code injection attempts."
        },
-       {
-        "risk": "R3",
-        "do": "Pin the current version of Chroma to prevent automatic updates until a security review is finished."
-       }
-      ],
-      "90": [
-       {
-        "risk": "R3",
-        "do": "Review the security briefing again to evaluate if the risk level or exploit chance has changed."
-       },
-       {
-        "risk": "general",
-        "do": "Evaluate alternative database projects that maintain an OpenSSF security badge and a flaw reporting process."
-       }
-      ]
-     }
-    }
-   },
-   {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-120b",
-    "problems": [
-     "unsupported: \"does not limit build access\" (Findings state that build access is kept to a minimum, indicating it is limited, which contradicts the briefing's claim that it does not limit build access.)"
-    ],
-    "draft": {
-     "risks": [
-      {
-       "id": "R1",
-       "why": "Unauthenticated attackers could run their own code on the server by sending a malicious database request. This involves four flaws in Chroma, two of which are critical."
-      },
-      {
-       "id": "R2",
-       "why": "Four flaws in the orjson component, including one critical flaw, could allow data to be written outside of intended memory areas when processing nested lists."
-      },
-      {
-       "id": "R3",
-       "why": "The project lacks an OpenSSF security badge and does not limit build access, although it does have a published way to report security flaws."
-      }
-     ],
-     "plan": {
-      "30": [
        {
         "risk": "R1",
-        "do": "Restrict access to the Chroma collection endpoints to trusted users only since no fix exists."
+        "do": "Evaluate alternatives to the Chroma project since the identified critical flaws currently have no available fixes."
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Watch for a new Chroma release that includes a corrected version of the orjson package."
+        "do": "Watch for a release of the Chroma project that includes a fixed version of the orjson component."
        },
-       {
-        "risk": "R3",
-        "do": "Pin the current version of Chroma to prevent automatic updates until a security review is finished."
-       }
-      ],
-      "90": [
-       {
-        "risk": "R3",
-        "do": "Review the security briefing again to evaluate if the risk level or exploit chance has changed."
-       },
-       {
-        "risk": "general",
-        "do": "Evaluate alternative database projects that meet industry standards for security maintenance and build access controls."
-       }
-      ]
-     }
-    }
-   },
-   {
-    "model": "gemini-3-flash-preview",
-    "reviewer": "openai/gpt-oss-120b",
-    "problems": [
-     "unsupported: \"Watch for a future release of Chroma that includes a fixed version of the orjson package.\" (The findings state that the orjson flaws have no fix (with_fix: 0, fix: \"none\") and are independent of Chroma; claiming a future Chroma release will contain a fixed orjson version is unsupported and s)"
-    ],
-    "draft": {
-     "risks": [
-      {
-       "id": "R1",
-       "why": "Unauthenticated attackers could run their own code on the server by sending a malicious database request. This affects four flaws in Chroma, including two critical vulnerabilities."
-      },
-      {
-       "id": "R2",
-       "why": "Four flaws in the orjson component, including one critical flaw, could allow data to be written outside of intended memory areas when processing nested lists."
-      },
-      {
-       "id": "R3",
-       "why": "The project lacks a security badge from OpenSSF, though it does publish a way to report flaws and keeps build access to a minimum."
-      }
-     ],
-     "plan": {
-      "30": [
-       {
-        "risk": "R1",
-        "do": "Restrict access to the Chroma collection endpoints to trusted users only since no fix is available."
-       }
-      ],
-      "60": [
        {
         "risk": "R2",
-        "do": "Watch for a future release of Chroma that includes a fixed version of the orjson package."
-       },
-       {
-        "risk": "R3",
-        "do": "Pin the current version of Chroma to prevent automatic updates until a manual security review is finished."
+        "do": "Restrict the complexity of nested data structures processed by the orjson serializer to reduce memory error risks."
        }
       ],
       "90": [
        {
-        "risk": "R3",
-        "do": "Review the security briefing again to evaluate if the risk level or exploit chance has changed."
-       },
-       {
         "risk": "general",
-        "do": "Evaluate alternative database projects that follow OpenSSF security badge standards for software maintenance."
+        "do": "Review the security briefing again to verify if any new fixes have been released for Chroma or its components."
        }
       ]
      }
@@ -237,7 +167,7 @@
      "id": "R2",
      "kind": "practices",
      "title": "Weak security practices",
-     "detail": "Scored 0 out of 10 on: best-practice badge from OpenSSF, safe build automation, automated stress testing (fuzzing)."
+     "detail": "Scored 0 out of 10, so missing or very weak: best-practice badge from OpenSSF, safe build automation, automated stress testing (fuzzing)."
     }
    ],
    "exploit_chance": "under 1%"
@@ -246,29 +176,28 @@
    "by": "ai",
    "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "fdacaa5bb689ab4d",
-   "written": "2026-12-29",
+   "key": "1b6dcea41306c427",
+   "written": "2026-12-30",
    "why": {
-    "R1": "A flaw in the pillow package could allow an attacker to crash the application by providing a specifically crafted image. No fix is currently available for this software flaw.",
-    "R2": "The project lacks automated stress testing and standardized security badges. This could mean that errors are not caught before they reach the software."
+    "R1": "A flaw in the pillow package could cause the application to crash when processing a specially crafted image file. This occurs if the system performs specific mathematical calculations on untrusted data containing certain negative values."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict the processing of untrusted TIFF images in ComfyUI to prevent potential application crashes."
+      "do": "Limit the processing of untrusted image files in ComfyUI to reduce the chance of a system crash."
      }
     ],
     "60": [
      {
-      "risk": "R2",
-      "do": "Evaluate the risks of the weak build automation and testing practices before deploying ComfyUI to critical environments."
+      "risk": "general",
+      "do": "Review this briefing again to assess if the low risk level and weak security practices meet internal requirements."
      }
     ],
     "90": [
      {
-      "risk": "general",
-      "do": "Review this briefing again to check if the pillow maintainers have released a fix for the image processing flaw."
+      "risk": "R1",
+      "do": "Monitor the ComfyUI project for a future release that incorporates a fix for the pillow package flaw."
      }
     ]
    }
@@ -282,30 +211,26 @@
      "risks": [
       {
        "id": "R1",
-       "why": "A flaw in the pillow package could allow an attacker to crash the application by providing a specifically crafted image. No fix is currently available for this software flaw."
-      },
-      {
-       "id": "R2",
-       "why": "The project lacks automated stress testing and standardized security badges. This could mean that errors are not caught before they reach the software."
+       "why": "A flaw in the pillow package could cause the application to crash when processing a specially crafted image file. This occurs if the system performs specific mathematical calculations on untrusted data containing certain negative values."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict the processing of untrusted TIFF images in ComfyUI to prevent potential application crashes."
+        "do": "Limit the processing of untrusted image files in ComfyUI to reduce the chance of a system crash."
        }
       ],
       "60": [
        {
-        "risk": "R2",
-        "do": "Evaluate the risks of the weak build automation and testing practices before deploying ComfyUI to critical environments."
+        "risk": "general",
+        "do": "Review this briefing again to assess if the low risk level and weak security practices meet internal requirements."
        }
       ],
       "90": [
        {
-        "risk": "general",
-        "do": "Review this briefing again to check if the pillow maintainers have released a fix for the image processing flaw."
+        "risk": "R1",
+        "do": "Monitor the ComfyUI project for a future release that incorporates a fix for the pillow package flaw."
        }
       ]
      }
@@ -345,63 +270,63 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "017e3a42d794a4d4",
-   "written": "2026-12-29",
+   "key": "a89a5e1193c19c6b",
+   "written": "2026-12-30",
    "why": {
-    "R1": "Applications processing untrusted image files with specific mathematical operations could crash due to a hardware calculation error in the Pillow dependency."
+    "R1": "An attacker could crash applications using Gradio by providing a specially crafted image file. This occurs because the underlying image processing component incorrectly handles certain mathematical calculations."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict the application from processing untrusted TIFF image files to prevent potential crashes."
+      "do": "Limit the processing of untrusted image files within Gradio to prevent potential application crashes."
      }
     ],
     "60": [
      {
       "risk": "R1",
-      "do": "Monitor for any updates to the Gradio project that might include a resolution for the Pillow dependency issue."
+      "do": "Watch for a future release of Gradio that includes a version of the pillow package with this flaw fixed."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Review this briefing to assess if project updates or operational changes have reduced the identified dependency risk."
+      "do": "Review this briefing to see if any of the 10 score metrics or known flaws have changed."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "Applications processing untrusted image files with specific mathematical operations could crash due to a hardware calculation error in the Pillow dependency."
+       "why": "An attacker could crash applications using Gradio by providing a specially crafted image file. This occurs because the underlying image processing component incorrectly handles certain mathematical calculations."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict the application from processing untrusted TIFF image files to prevent potential crashes."
+        "do": "Limit the processing of untrusted image files within Gradio to prevent potential application crashes."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Monitor for any updates to the Gradio project that might include a resolution for the Pillow dependency issue."
+        "do": "Watch for a future release of Gradio that includes a version of the pillow package with this flaw fixed."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Review this briefing to assess if project updates or operational changes have reduced the identified dependency risk."
+        "do": "Review this briefing to see if any of the 10 score metrics or known flaws have changed."
        }
       ]
      }
@@ -414,9 +339,9 @@
   "facts": {
    "project": "Langfuse",
    "risk_level": "Low",
-   "score": 18,
+   "score": 19,
    "packages_installed": 1489,
-   "known_flaws": 7,
+   "known_flaws": 9,
    "critical": 0,
    "high": 2,
    "known_exploited": 0,
@@ -449,6 +374,20 @@
      "package": "cron-parser",
      "with_fix": 1,
      "fix": "all"
+    },
+    {
+     "id": "R3",
+     "kind": "flaws",
+     "title": "1 known flaw in @grpc/grpc-js, which it depends on",
+     "detail": "@grpc/grpc-js: The server transmits some error messages thrown by method handlers to the client in status messages",
+     "about": "If an application method handler crashes, the error message is included in the status message sent to the client. This can leak to the client any sensitive data that may be included in the error message. This impacts anyone using @grpc/grpc-js to run servers. Patches are available in versions 1.13.7 and 1.14.6. This can be avoided by using a top-level error handler in method handlers to strip out sensitive error information.",
+     "count": 1,
+     "critical": 0,
+     "known_exploited": 0,
+     "own": false,
+     "package": "@grpc/grpc-js",
+     "with_fix": 1,
+     "fix": "all"
     }
    ],
    "exploit_chance": "about 8%"
@@ -457,74 +396,39 @@
    "by": "ai",
    "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "44fc257d6cc60324",
-   "written": "2026-12-29",
+   "key": "6a5bc02aa5b6914f",
+   "written": "2026-12-30",
    "why": {
-    "R1": "Processing maliciously nested web feeds could exhaust system memory and crash the application.",
-    "R2": "An attacker could submit a manipulated schedule string to trigger a memory failure and stop the service."
+    "R1": "Processing maliciously nested RSS or Atom feeds could cause the system to crash by exhausting memory. This occurs because the software creates millions of unnecessary objects from small inputs.",
+    "R2": "A single crafted schedule string could exhaust system memory and stop the service for all users. This could allow an attacker to shut down the host process.",
+    "R3": "Sensitive data could be leaked to external clients if a server method crashes. The system might include internal error details in the messages it sends back to users."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Watch for a new Langfuse release that includes the corrected domutils package."
+      "do": "Watch for a release of Langfuse that incorporates the fixed version of the domutils package to prevent feed-related crashes."
      }
     ],
     "60": [
      {
       "risk": "R2",
-      "do": "Ask the Langfuse maintainers to provide a version that incorporates the fixed cron-parser package."
+      "do": "Monitor for Langfuse updates that include the cron-parser fix to protect against memory-based service interruptions."
+     },
+     {
+      "risk": "R3",
+      "do": "Implement top-level error handlers in method handlers to strip sensitive information from messages sent by grpc-js."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Review this security briefing to verify if the necessary updates were released."
+      "do": "Review this briefing to ensure the 1489 installed packages remain monitored for new flaws."
      }
     ]
    }
   },
   "attempts": [
-   {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-120b",
-    "problems": [
-     "unsupported: \"Check for a Langfuse release containing the fix for the domutils feed processing vulnerability.\" (Findings state the fix exists in domutils 4.1.0, but do not confirm that a Langfuse release includes this fix.)",
-     "unsupported: \"Check for a Langfuse release containing the fix for the cron-parser scheduling vulnerability.\" (Findings state the fix exists for cron-parser, but do not confirm that a Langfuse release incorporates this fix.)"
-    ],
-    "draft": {
-     "risks": [
-      {
-       "id": "R1",
-       "why": "Processing specially crafted, nested feed data could exhaust system memory, causing the application process to crash."
-      },
-      {
-       "id": "R2",
-       "why": "An untrusted user could submit a crafted schedule string that exhausts memory, resulting in a denial of service."
-      }
-     ],
-     "plan": {
-      "30": [
-       {
-        "risk": "R1",
-        "do": "Check for a Langfuse release containing the fix for the domutils feed processing vulnerability."
-       }
-      ],
-      "60": [
-       {
-        "risk": "R2",
-        "do": "Check for a Langfuse release containing the fix for the cron-parser scheduling vulnerability."
-       }
-      ],
-      "90": [
-       {
-        "risk": "general",
-        "do": "Review the project update status to confirm if dependency fixes have been incorporated."
-       }
-      ]
-     }
-    }
-   },
    {
     "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
@@ -533,30 +437,38 @@
      "risks": [
       {
        "id": "R1",
-       "why": "Processing maliciously nested web feeds could exhaust system memory and crash the application."
+       "why": "Processing maliciously nested RSS or Atom feeds could cause the system to crash by exhausting memory. This occurs because the software creates millions of unnecessary objects from small inputs."
       },
       {
        "id": "R2",
-       "why": "An attacker could submit a manipulated schedule string to trigger a memory failure and stop the service."
+       "why": "A single crafted schedule string could exhaust system memory and stop the service for all users. This could allow an attacker to shut down the host process."
+      },
+      {
+       "id": "R3",
+       "why": "Sensitive data could be leaked to external clients if a server method crashes. The system might include internal error details in the messages it sends back to users."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Watch for a new Langfuse release that includes the corrected domutils package."
+        "do": "Watch for a release of Langfuse that incorporates the fixed version of the domutils package to prevent feed-related crashes."
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Ask the Langfuse maintainers to provide a version that incorporates the fixed cron-parser package."
+        "do": "Monitor for Langfuse updates that include the cron-parser fix to protect against memory-based service interruptions."
+       },
+       {
+        "risk": "R3",
+        "do": "Implement top-level error handlers in method handlers to strip sensitive information from messages sent by grpc-js."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Review this security briefing to verify if the necessary updates were released."
+        "do": "Review this briefing to ensure the 1489 installed packages remain monitored for new flaws."
        }
       ]
      }
@@ -600,70 +512,108 @@
    ],
    "exploit_chance": "under 1%"
   },
-  "result": {
-   "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-120b",
-   "key": "f8ee60618a25d567",
-   "written": "2026-12-29",
-   "why": {
-    "R1": "The project is archived and no longer maintained. This means flaws found in the future are unlikely to receive repairs.",
-    "R2": "A component called Pillow contains a flaw. An attacker could use a specially prepared image file to crash the application."
-   },
-   "plan": {
-    "30": [
-     {
-      "risk": "R1",
-      "do": "Plan a transition to an active software alternative since this project is archived."
-     }
-    ],
-    "60": [
-     {
-      "risk": "R2",
-      "do": "Watch for any project releases from the maintainers that might address the Pillow component flaw."
-     }
-    ],
-    "90": [
-     {
-      "risk": "general",
-      "do": "Review this briefing to confirm if the status of the project or available repairs has changed."
-     }
-    ]
-   }
-  },
+  "result": null,
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-120b",
-    "problems": [],
+    "model": "gemini-3-flash-preview",
+    "reviewer": null,
+    "problems": [
+     "expects a new release, but the project is archived"
+    ],
     "draft": {
      "risks": [
       {
-       "id": "R1",
-       "why": "The project is archived and no longer maintained. This means flaws found in the future are unlikely to receive repairs."
-      },
-      {
        "id": "R2",
-       "why": "A component called Pillow contains a flaw. An attacker could use a specially prepared image file to crash the application."
+       "why": "Processing a specially crafted image file could cause the application to crash due to a calculation error in the pillow package. This occurs when the tool handles certain untrusted data formats."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Plan a transition to an active software alternative since this project is archived."
+        "do": "Identify a replacement for AutoGen because it is archived and will not receive any further security updates."
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Watch for any project releases from the maintainers that might address the Pillow component flaw."
+        "do": "Limit the processing of untrusted TIFF images within the pillow package to prevent potential application crashes."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Review this briefing to confirm if the status of the project or available repairs has changed."
+        "do": "Review the briefing again to confirm the transition from the archived AutoGen project to a supported alternative is complete."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "reviewer": null,
+    "problems": [
+     "expects a new release, but the project is archived"
+    ],
+    "draft": {
+     "risks": [
+      {
+       "id": "R2",
+       "why": "Processing a crafted TIFF image could crash the application due to a calculation error in the pillow package. This fault occurs when the software handles untrusted data."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R1",
+        "do": "Plan a move to an alternative project because AutoGen is archived and will not receive any more releases."
+       }
+      ],
+      "60": [
+       {
+        "risk": "R2",
+        "do": "Limit the processing of untrusted images in the pillow package to reduce the risk of application crashes."
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Review the briefing again to verify the progress of moving to a supported alternative for AutoGen."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "reviewer": null,
+    "problems": [
+     "expects a new release, but the project is archived"
+    ],
+    "draft": {
+     "risks": [
+      {
+       "id": "R2",
+       "why": "Processing a specially crafted TIFF image could crash the application due to a math error in the pillow package when handling certain untrusted data."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R1",
+        "do": "Begin moving to a different project because AutoGen is archived and will not receive any more updates or releases."
+       }
+      ],
+      "60": [
+       {
+        "risk": "R2",
+        "do": "Restrict the pillow package from processing untrusted images to prevent potential application crashes while an alternative is found."
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Review the briefing again."
        }
       ]
      }
@@ -678,7 +628,7 @@
    "risk_level": "High",
    "score": 50,
    "packages_installed": 290,
-   "known_flaws": 16,
+   "known_flaws": 19,
    "critical": 1,
    "high": 6,
    "known_exploited": 0,
@@ -731,128 +681,81 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "7c230a9dd7d0d7ab",
-   "written": "2026-12-29",
+   "key": "371ecd3289ddb92e",
+   "written": "2026-12-30",
    "why": {
-    "R1": "This critical flaw in grpc-ecosystem/grpc-gateway could allow unauthorized access to methods. An attacker could bypass existing access controls by manipulating specific HTTP headers when sending requests.",
-    "R2": "This flaw in hamba/avro could allow remote, unauthenticated attackers to cause a denial-of-service. Hostile data can overload a CPU core until the process stops.",
-    "R3": "This issue in go-jose/go-jose could cause a denial-of-service. A specially crafted key can consume excess CPU resources during validation."
+    "R1": "Attackers could bypass security filters by sending specifically crafted web headers that change how commands are processed. This critical flaw in a sub-component currently has no fix.",
+    "R2": "Malicious data could force the system into an endless loop, exhausting processor power and crashing the service. There is currently no fix available for this component.",
+    "R3": "Specially crafted security keys could consume excessive processing power, leading to a total service shutdown. While fixes exist for this component, Milvus must still incorporate them."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Watch for a new Milvus release that addresses the grpc-ecosystem/grpc-gateway dependency."
+      "do": "Restrict the X-HTTP-Method-Override header at the network perimeter to prevent attackers from bypassing access controls in grpc-gateway."
      }
     ],
     "60": [
      {
+      "risk": "R3",
+      "do": "Watch for a new Milvus release that includes the fixed version of the go-jose package."
+     },
+     {
       "risk": "R2",
-      "do": "Monitor for updates from Milvus maintainers regarding the hamba/avro package."
+      "do": "Limit exposure to untrusted Avro data and consider alternative processing tools until a fix is released for the hamba package."
      }
     ],
     "90": [
      {
-      "risk": "R3",
-      "do": "Ask Milvus maintainers to update the go-jose/go-jose dependency, which has available fixes for its 4 flaws."
-     },
-     {
       "risk": "general",
-      "do": "Review this briefing to ensure all identified dependencies are being tracked for updates."
+      "do": "Review this security briefing again to evaluate the status of the 19 known flaws across 290 packages."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-120b",
-    "problems": [
-     "unsupported: \"It enables unauthorized access by ignoring protections from network firewalls.\" (The finding describes bypassing method-based access controls via X-HTTP-Method-Override, not ignoring network firewall protections. The statement about firewalls is not supported by the finding.)"
-    ],
-    "draft": {
-     "risks": [
-      {
-       "id": "R1",
-       "why": "This critical flaw in grpc-ecosystem/grpc-gateway could allow attackers to bypass access controls. It enables unauthorized access by ignoring protections from network firewalls."
-      },
-      {
-       "id": "R2",
-       "why": "This flaw in hamba/avro could allow remote, unauthenticated attackers to cause a denial-of-service. Hostile data can overload a CPU core until the process stops."
-      },
-      {
-       "id": "R3",
-       "why": "This issue in go-jose/go-jose could cause a denial-of-service. A specially crafted key can consume excess CPU resources during validation."
-      }
-     ],
-     "plan": {
-      "30": [
-       {
-        "risk": "R1",
-        "do": "Watch for a new Milvus release that addresses the grpc-ecosystem/grpc-gateway dependency."
-       }
-      ],
-      "60": [
-       {
-        "risk": "R2",
-        "do": "Monitor for updates from Milvus maintainers regarding the hamba/avro package."
-       }
-      ],
-      "90": [
-       {
-        "risk": "R3",
-        "do": "Ask Milvus maintainers to update the go-jose/go-jose dependency, which has available fixes for its 4 flaws."
-       },
-       {
-        "risk": "general",
-        "do": "Review this briefing to ensure all identified dependencies are being tracked for updates."
-       }
-      ]
-     }
-    }
-   },
-   {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "This critical flaw in grpc-ecosystem/grpc-gateway could allow unauthorized access to methods. An attacker could bypass existing access controls by manipulating specific HTTP headers when sending requests."
+       "why": "Attackers could bypass security filters by sending specifically crafted web headers that change how commands are processed. This critical flaw in a sub-component currently has no fix."
       },
       {
        "id": "R2",
-       "why": "This flaw in hamba/avro could allow remote, unauthenticated attackers to cause a denial-of-service. Hostile data can overload a CPU core until the process stops."
+       "why": "Malicious data could force the system into an endless loop, exhausting processor power and crashing the service. There is currently no fix available for this component."
       },
       {
        "id": "R3",
-       "why": "This issue in go-jose/go-jose could cause a denial-of-service. A specially crafted key can consume excess CPU resources during validation."
+       "why": "Specially crafted security keys could consume excessive processing power, leading to a total service shutdown. While fixes exist for this component, Milvus must still incorporate them."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Watch for a new Milvus release that addresses the grpc-ecosystem/grpc-gateway dependency."
+        "do": "Restrict the X-HTTP-Method-Override header at the network perimeter to prevent attackers from bypassing access controls in grpc-gateway."
        }
       ],
       "60": [
        {
+        "risk": "R3",
+        "do": "Watch for a new Milvus release that includes the fixed version of the go-jose package."
+       },
+       {
         "risk": "R2",
-        "do": "Monitor for updates from Milvus maintainers regarding the hamba/avro package."
+        "do": "Limit exposure to untrusted Avro data and consider alternative processing tools until a fix is released for the hamba package."
        }
       ],
       "90": [
        {
-        "risk": "R3",
-        "do": "Ask Milvus maintainers to update the go-jose/go-jose dependency, which has available fixes for its 4 flaws."
-       },
-       {
         "risk": "general",
-        "do": "Review this briefing to ensure all identified dependencies are being tracked for updates."
+        "do": "Review this security briefing again to evaluate the status of the 19 known flaws across 290 packages."
        }
       ]
      }
@@ -891,75 +794,70 @@
      "id": "R2",
      "kind": "practices",
      "title": "Weak security practices",
-     "detail": "Scored 0 out of 10 on: safe build automation, best-practice badge from OpenSSF, releases signed."
+     "detail": "Scored 0 out of 10, so missing or very weak: safe build automation, best-practice badge from OpenSSF, releases signed."
     }
    ],
    "exploit_chance": "under 1%"
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "9873f8b85bc7b7ce",
-   "written": "2026-12-29",
+   "key": "65fa6fe1bf0313dc",
+   "written": "2026-12-30",
    "why": {
-    "R1": "A component named Pillow could crash when processing specific image files. This happens because a calculation error triggers a system fault when an image contains certain manipulated data values.",
-    "R2": "The project lacks documented security practices such as signed software releases and independent security audits. This increases uncertainty regarding the integrity and verification of the software build process."
+    "R1": "Processing a malicious TIFF image could crash the application because of a mathematical error in the underlying pillow package."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Monitor the MLflow project for updates that replace or upgrade the Pillow component, as no fix is currently available."
+      "do": "Limit the processing of TIFF images from untrusted sources within MLflow to prevent potential application crashes."
      }
     ],
     "60": [
      {
       "risk": "R2",
-      "do": "Restrict the use of this project to non-critical internal environments until its development and release practices improve."
+      "do": "Pin the current version of MLflow to ensure any future updates are manually reviewed for security practice improvements."
      }
     ],
     "90": [
      {
-      "risk": "R2",
-      "do": "Review the current status of the project's security practices again to determine if it meets organizational requirements."
+      "risk": "general",
+      "do": "Conduct a general review of this security briefing to determine if the pillow package has received a fix."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "A component named Pillow could crash when processing specific image files. This happens because a calculation error triggers a system fault when an image contains certain manipulated data values."
-      },
-      {
-       "id": "R2",
-       "why": "The project lacks documented security practices such as signed software releases and independent security audits. This increases uncertainty regarding the integrity and verification of the software build process."
+       "why": "Processing a malicious TIFF image could crash the application because of a mathematical error in the underlying pillow package."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Monitor the MLflow project for updates that replace or upgrade the Pillow component, as no fix is currently available."
+        "do": "Limit the processing of TIFF images from untrusted sources within MLflow to prevent potential application crashes."
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Restrict the use of this project to non-critical internal environments until its development and release practices improve."
+        "do": "Pin the current version of MLflow to ensure any future updates are manually reviewed for security practice improvements."
        }
       ],
       "90": [
        {
-        "risk": "R2",
-        "do": "Review the current status of the project's security practices again to determine if it meets organizational requirements."
+        "risk": "general",
+        "do": "Conduct a general review of this security briefing to determine if the pillow package has received a fix."
        }
       ]
      }
@@ -974,7 +872,7 @@
    "risk_level": "High",
    "score": 57,
    "packages_installed": 1843,
-   "known_flaws": 121,
+   "known_flaws": 129,
    "critical": 4,
    "high": 59,
    "known_exploited": 0,
@@ -1011,15 +909,15 @@
     {
      "id": "R3",
      "kind": "flaws",
-     "title": "38 known flaws in tar, which it depends on (1 critical)",
+     "title": "46 known flaws in tar, which it depends on (1 critical)",
      "detail": "node-tar: Decompression/parse DoS via unlimited input",
      "about": "This is a Denial of Service (DoS) vulnerability. It impacts any application or service that uses node-tar to extract archives provided by untrusted users (e.g., npm registries, CI/CD pipelines, or file-sharing platforms). An unauthenticated attacker can send a small payload that expands to consume all available disk space, leading to system-wide failure and service outages. A Decompression/parse DoS via unlimited input vulnerability in node-tar allows an attacker to exhaust server resources (disk space and CPU). Because the library does not enforce hard upper bounds on total decompressed data or entry counts, a small, maliciously crafted \"Gzip Bomb\" can be used to fill a server's storage and crash services. The node-tar library does not enforce a hard upper bound on archive size or the volume of decompressed data processed during extraction. While the maxReadSize option exists, it only...",
-     "count": 38,
+     "count": 46,
      "critical": 1,
      "known_exploited": 0,
      "own": false,
      "package": "tar",
-     "with_fix": 38,
+     "with_fix": 46,
      "fix": "all"
     }
    ],
@@ -1027,181 +925,128 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "94456f25b278a602",
-   "written": "2026-12-29",
+   "key": "6c5493c217beaeb5",
+   "written": "2026-12-30",
    "why": {
-    "R1": "If this application sends user-controlled data to internal systems using the form-data package, an attacker could trick it into making unauthorized requests. This risk includes 1 critical flaw.",
-    "R2": "When processing untrusted RSS or Atom feeds using the domutils package, malicious input could cause the system to exhaust memory and stop working.",
-    "R3": "If the system extracts archives from untrusted sources using the tar package, an attacker could send a malicious file that consumes all disk space and crashes services. This risk includes 1 critical flaw."
+    "R1": "An attacker could make unauthorized requests to internal systems if the application sends user-controlled data. This occurs because the package uses an unsafe random function to separate data fields.",
+    "R2": "Processing untrusted web feeds could exhaust memory and crash the application. This happens when the package incorrectly handles nested items in RSS or Atom feeds, creating millions of objects.",
+    "R3": "An attacker could cause a total system failure by sending a small archive file that consumes all disk space. This package lacks limits on the size of decompressed data."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Monitor the project maintainers for a release that updates the form-data package."
+      "do": "Watch for a release of n8n that includes the fixes for the form-data package."
      },
      {
-      "risk": "R2",
-      "do": "Limit the processing of untrusted RSS or Atom feeds within the application."
+      "risk": "R3",
+      "do": "Limit the use of n8n features that extract tar archives from untrusted users."
      }
     ],
     "60": [
      {
-      "risk": "R3",
-      "do": "Restrict the extraction of archives from untrusted sources to prevent potential system outages."
-     },
-     {
-      "risk": "general",
-      "do": "Watch for project updates that include fixes for the domutils and tar dependencies."
+      "risk": "R2",
+      "do": "Ask the maintainers for an update to n8n that includes the fixed version of domutils."
      }
     ],
     "90": [
      {
-      "risk": "R1",
-      "do": "Upgrade the project to the latest version if it includes patches for all identified dependencies."
+      "risk": "general",
+      "do": "Review this briefing again to check for progress on the 129 known flaws."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
-    "problems": [],
+    "problems": [
+     "unsupported: \"An attacker could make unauthorized requests to internal systems if the application sends user-controlled data using this package. This occurs because the softw\" (The findings state that the vulnerability stems from using an unsafe, unpredictable random function (Math.random) to generate multipart boundaries, not a predictable method. Claiming the method is pre)"
+    ],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "If this application sends user-controlled data to internal systems using the form-data package, an attacker could trick it into making unauthorized requests. This risk includes 1 critical flaw."
+       "why": "An attacker could make unauthorized requests to internal systems if the application sends user-controlled data using this package. This occurs because the software uses a predictable method for separating data fields."
       },
       {
        "id": "R2",
-       "why": "When processing untrusted RSS or Atom feeds using the domutils package, malicious input could cause the system to exhaust memory and stop working."
+       "why": "Processing specially crafted web feeds could exhaust system memory and crash the application. This happens when the package incorrectly handles nested items within RSS or Atom feeds."
       },
       {
        "id": "R3",
-       "why": "If the system extracts archives from untrusted sources using the tar package, an attacker could send a malicious file that consumes all disk space and crashes services. This risk includes 1 critical flaw."
+       "why": "An attacker could crash the server or cause service outages by providing a small, malicious archive file that consumes all available disk space. One of the 46 flaws in this package is critical."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Monitor the project maintainers for a release that updates the form-data package."
+        "do": "Watch for a new n8n release that includes updated form-data versions to address the critical flaw."
        },
        {
-        "risk": "R2",
-        "do": "Limit the processing of untrusted RSS or Atom feeds within the application."
+        "risk": "R3",
+        "do": "Limit the processing of archive files from untrusted sources to avoid disk space exhaustion."
        }
       ],
       "60": [
        {
-        "risk": "R3",
-        "do": "Restrict the extraction of archives from untrusted sources to prevent potential system outages."
-       },
-       {
-        "risk": "general",
-        "do": "Watch for project updates that include fixes for the domutils and tar dependencies."
+        "risk": "R2",
+        "do": "Ask the n8n maintainers for a version containing the domutils fix to prevent feed-based crashes."
        }
       ],
       "90": [
        {
-        "risk": "R1",
-        "do": "Upgrade the project to the latest version if it includes patches for all identified dependencies."
+        "risk": "general",
+        "do": "Review the status of the 129 known flaws to verify if n8n has integrated the available fixes."
        }
       ]
      }
     }
-   }
-  ]
- },
- {
-  "name": "Ollama",
-  "facts": {
-   "project": "Ollama",
-   "risk_level": "not settled",
-   "packages_installed": 84,
-   "known_flaws": 0,
-   "critical": 0,
-   "high": 0,
-   "known_exploited": 0,
-   "archived": false,
-   "risks": [
-    {
-     "id": "R1",
-     "kind": "unconfirmed",
-     "title": "9 flaws may or may not affect this version",
-     "detail": "The Go database lists every version as affected. GitHub's advisories give a range that leaves this one out, but name no fix.",
-     "count": 9
-    }
-   ],
-   "range": [
-    9,
-    50
-   ],
-   "note": "These counts are confirmed flaws only. Sources disagree on 9 more."
-  },
-  "result": {
-   "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-120b",
-   "key": "beaf69b3f1f960c5",
-   "written": "2026-12-29",
-   "why": {
-    "R1": "Public sources disagree on whether 9 potential flaws affect this software version. Because experts do not agree, it is unclear if these flaws could create security issues."
    },
-   "plan": {
-    "30": [
-     {
-      "risk": "R1",
-      "do": "Monitor official project updates for clarifications regarding these disputed flaws."
-     }
-    ],
-    "60": [
-     {
-      "risk": "R1",
-      "do": "Review internal logs for unusual activity involving the Ollama installation."
-     }
-    ],
-    "90": [
-     {
-      "risk": "R1",
-      "do": "Consider conducting a general security review of all third-party software dependencies."
-     }
-    ]
-   }
-  },
-  "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "Public sources disagree on whether 9 potential flaws affect this software version. Because experts do not agree, it is unclear if these flaws could create security issues."
+       "why": "An attacker could make unauthorized requests to internal systems if the application sends user-controlled data. This occurs because the package uses an unsafe random function to separate data fields."
+      },
+      {
+       "id": "R2",
+       "why": "Processing untrusted web feeds could exhaust memory and crash the application. This happens when the package incorrectly handles nested items in RSS or Atom feeds, creating millions of objects."
+      },
+      {
+       "id": "R3",
+       "why": "An attacker could cause a total system failure by sending a small archive file that consumes all disk space. This package lacks limits on the size of decompressed data."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Monitor official project updates for clarifications regarding these disputed flaws."
+        "do": "Watch for a release of n8n that includes the fixes for the form-data package."
+       },
+       {
+        "risk": "R3",
+        "do": "Limit the use of n8n features that extract tar archives from untrusted users."
        }
       ],
       "60": [
        {
-        "risk": "R1",
-        "do": "Review internal logs for unusual activity involving the Ollama installation."
+        "risk": "R2",
+        "do": "Ask the maintainers for an update to n8n that includes the fixed version of domutils."
        }
       ],
       "90": [
        {
-        "risk": "R1",
-        "do": "Consider conducting a general security review of all third-party software dependencies."
+        "risk": "general",
+        "do": "Review this briefing again to check for progress on the 129 known flaws."
        }
       ]
      }
@@ -1213,17 +1058,31 @@
   "name": "Open WebUI",
   "facts": {
    "project": "Open WebUI",
-   "risk_level": "High",
-   "score": 54,
+   "risk_level": "Critical",
+   "score": 75,
    "packages_installed": 243,
-   "known_flaws": 22,
-   "critical": 3,
+   "known_flaws": 23,
+   "critical": 4,
    "high": 13,
-   "known_exploited": 0,
+   "known_exploited": 1,
    "archived": false,
    "risks": [
     {
      "id": "R1",
+     "kind": "flaws",
+     "title": "2 known flaws in pyarrow, which it depends on (1 critical)",
+     "detail": "Brotli: Out-of-bounds write in the Brotli decoder (\"Node2Shell\") also affects the PyPI Brotli package",
+     "about": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream. Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1.2.1.",
+     "count": 2,
+     "critical": 1,
+     "known_exploited": 1,
+     "own": false,
+     "package": "pyarrow",
+     "with_fix": 2,
+     "fix": "all"
+    },
+    {
+     "id": "R2",
      "kind": "flaws",
      "title": "4 known flaws in chromadb, which it depends on (2 critical)",
      "detail": "ChromaDB Python project has a pre-authentication code injection vulnerability",
@@ -1237,7 +1096,7 @@
      "fix": "none"
     },
     {
-     "id": "R2",
+     "id": "R3",
      "kind": "flaws",
      "title": "4 known flaws in orjson, which it depends on (1 critical)",
      "detail": "orjson: compact serializer can write past the output buffer when closing nested arrays",
@@ -1249,188 +1108,103 @@
      "package": "orjson",
      "with_fix": 0,
      "fix": "none"
-    },
-    {
-     "id": "R3",
-     "kind": "flaws",
-     "title": "1 known flaw in pypdf, which it depends on",
-     "detail": "pypdf allows excessive memory use through crafted CMap entries",
-     "about": "An attacker who uses this vulnerability can craft a PDF which leads to large memory usage. This requires loading the cmaps of the file, where too large entries were only rejected after already splitting the input. This has been fixed in pypdf==7.2.0. If you cannot upgrade yet, consider applying the changes from PR #4531.",
-     "count": 1,
-     "critical": 0,
-     "known_exploited": 0,
-     "own": false,
-     "package": "pypdf",
-     "with_fix": 1,
-     "fix": "all"
     }
    ],
-   "exploit_chance": "about 29%"
+   "exploit_chance": "about 100%"
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "9aa2120f02701dd5",
-   "written": "2026-12-29",
+   "key": "cdf684af775f1033",
+   "written": "2026-12-30",
    "why": {
-    "R1": "The chromadb component contains flaws that could allow an attacker to run unauthorized commands on the server without authentication by sending malicious model data.",
-    "R2": "The orjson component contains flaws that could allow data to be written outside of allowed memory areas when processing complex information, potentially causing crashes or system instability.",
-    "R3": "The pypdf component contains a flaw that could allow an attacker to create a specially designed file to consume excessive system memory, potentially slowing down or crashing the service."
+    "R1": "Attackers are already exploiting a flaw in the pyarrow library. A remote attacker could use malicious files to steal sensitive data, crash the system, or run unauthorized code.",
+    "R2": "A flaw in the chromadb library could allow an unauthenticated attacker to run unauthorized code on the server. This could occur by sending malicious data to specific database components.",
+    "R3": "The orjson library contains flaws where processing nested data structures could cause the system to write data into prohibited memory locations. The advisory does not describe specific consequences."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict network access to the server running Open WebUI to prevent unauthorized external connections to the affected chromadb interface."
+      "do": "Watch for a release of Open WebUI that includes updated versions of the pyarrow library."
+     },
+     {
+      "risk": "R2",
+      "do": "Limit network access to the Open WebUI server to reduce exposure to the chromadb flaw while no fix exists."
      }
     ],
     "60": [
      {
+      "risk": "R3",
+      "do": "Monitor for any new Open WebUI announcements regarding the unpatched flaws in the orjson and chromadb libraries."
+     },
+     {
+      "risk": "general",
+      "do": "Review this security briefing again to verify if any new library updates have been released."
+     }
+    ],
+    "90": [
+     {
       "risk": "R2",
-      "do": "Monitor for any announcements or releases of Open WebUI that include an update for the orjson package, as there is currently no direct fix available."
+      "do": "Evaluate alternative projects if the maintainers do not address the long term risks in the chromadb dependency."
      },
      {
       "risk": "R3",
-      "do": "Request that the project maintainers update the pypdf component to version 7.2.0 or later to resolve the memory usage issue."
-     }
-    ],
-    "90": [
-     {
-      "risk": "general",
-      "do": "Review the status of these dependencies and consider moving to an alternative solution if the critical vulnerabilities in chromadb remain unaddressed."
+      "do": "Review the internal use of features that rely on the orjson library to minimize the processing of untrusted data."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "The chromadb component contains flaws that could allow an attacker to run unauthorized commands on the server without authentication by sending malicious model data."
+       "why": "Attackers are already exploiting a flaw in the pyarrow library. A remote attacker could use malicious files to steal sensitive data, crash the system, or run unauthorized code."
       },
       {
        "id": "R2",
-       "why": "The orjson component contains flaws that could allow data to be written outside of allowed memory areas when processing complex information, potentially causing crashes or system instability."
+       "why": "A flaw in the chromadb library could allow an unauthenticated attacker to run unauthorized code on the server. This could occur by sending malicious data to specific database components."
       },
       {
        "id": "R3",
-       "why": "The pypdf component contains a flaw that could allow an attacker to create a specially designed file to consume excessive system memory, potentially slowing down or crashing the service."
+       "why": "The orjson library contains flaws where processing nested data structures could cause the system to write data into prohibited memory locations. The advisory does not describe specific consequences."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict network access to the server running Open WebUI to prevent unauthorized external connections to the affected chromadb interface."
+        "do": "Watch for a release of Open WebUI that includes updated versions of the pyarrow library."
+       },
+       {
+        "risk": "R2",
+        "do": "Limit network access to the Open WebUI server to reduce exposure to the chromadb flaw while no fix exists."
        }
       ],
       "60": [
        {
+        "risk": "R3",
+        "do": "Monitor for any new Open WebUI announcements regarding the unpatched flaws in the orjson and chromadb libraries."
+       },
+       {
+        "risk": "general",
+        "do": "Review this security briefing again to verify if any new library updates have been released."
+       }
+      ],
+      "90": [
+       {
         "risk": "R2",
-        "do": "Monitor for any announcements or releases of Open WebUI that include an update for the orjson package, as there is currently no direct fix available."
+        "do": "Evaluate alternative projects if the maintainers do not address the long term risks in the chromadb dependency."
        },
        {
         "risk": "R3",
-        "do": "Request that the project maintainers update the pypdf component to version 7.2.0 or later to resolve the memory usage issue."
-       }
-      ],
-      "90": [
-       {
-        "risk": "general",
-        "do": "Review the status of these dependencies and consider moving to an alternative solution if the critical vulnerabilities in chromadb remain unaddressed."
-       }
-      ]
-     }
-    }
-   }
-  ]
- },
- {
-  "name": "PyTorch",
-  "facts": {
-   "project": "PyTorch",
-   "risk_level": "Low",
-   "score": 15,
-   "packages_installed": 29,
-   "known_flaws": 0,
-   "critical": 0,
-   "high": 0,
-   "known_exploited": 0,
-   "archived": false,
-   "risks": [
-    {
-     "id": "R1",
-     "kind": "practices",
-     "title": "Weak security practices",
-     "detail": "Scored 0 out of 10 on: changes reviewed by a second person, automated stress testing (fuzzing), automated code scanning."
-    }
-   ]
-  },
-  "result": {
-   "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-120b",
-   "key": "5b8536511451bfd2",
-   "written": "2026-12-29",
-   "why": {
-    "R1": "The project lacks formal reviews by a second person, automated stress testing, and automated security scanning. This means flaws in the codebase could remain undiscovered because these validation processes are not currently in place."
-   },
-   "plan": {
-    "30": [
-     {
-      "risk": "R1",
-      "do": "Review the current reliance on PyTorch to understand the potential impact of these missing security checks."
-     }
-    ],
-    "60": [
-     {
-      "risk": "R1",
-      "do": "Implement independent testing within internal workflows when using PyTorch to catch potential errors before they reach production."
-     }
-    ],
-    "90": [
-     {
-      "risk": "R1",
-      "do": "Establish a general policy for regularly monitoring the project for signs of improved security practices."
-     }
-    ]
-   }
-  },
-  "attempts": [
-   {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-120b",
-    "problems": [],
-    "draft": {
-     "risks": [
-      {
-       "id": "R1",
-       "why": "The project lacks formal reviews by a second person, automated stress testing, and automated security scanning. This means flaws in the codebase could remain undiscovered because these validation processes are not currently in place."
-      }
-     ],
-     "plan": {
-      "30": [
-       {
-        "risk": "R1",
-        "do": "Review the current reliance on PyTorch to understand the potential impact of these missing security checks."
-       }
-      ],
-      "60": [
-       {
-        "risk": "R1",
-        "do": "Implement independent testing within internal workflows when using PyTorch to catch potential errors before they reach production."
-       }
-      ],
-      "90": [
-       {
-        "risk": "R1",
-        "do": "Establish a general policy for regularly monitoring the project for signs of improved security practices."
+        "do": "Review the internal use of features that rely on the orjson library to minimize the processing of untrusted data."
        }
       ]
      }
@@ -1455,8 +1229,8 @@
      "id": "R1",
      "kind": "flaws",
      "title": "2 known flaws in quick-xml, which it depends on",
-     "detail": "Quadratic run time when checking a start tag for duplicate attribute names",
-     "about": "Any code that parses untrusted XML and iterates a start tag's attributes with the default duplicate check enabled can be made to spend CPU time quadratic in the number of attributes on a single tag. Because the check is pure computation with no .await /I/O, an I/O-based timeout on the consumer (for example a read or request timeout) cannot interrupt it while it runs. Measured cost of a single start tag, release build: Attributes on one tag Time --- --- 80,000 ~6 s 800,000 ~10 min The cost grows with the square of the attribute count, so a start tag of a few tens of megabytes can stall a parsing thread for hours. No memory is exhausted and the parser does not crash; the effect is CPU exhaustion on the thread doing the parsing: a single crafted start tag can pin a CPU core for minutes to hours, denying service to that worker. A deployment that places a wall-clock bound on parsing, or...",
+     "detail": "Unbounded namespace-declaration allocation in `NsReader` enables memory-exhaustion denial of service",
+     "about": "A start tag with N namespace declarations drove roughly 3\u00d7 the tag's byte size in NamespaceResolver heap, allocated inside quick-xml before the NsReader consumer ever received the event and could inspect or reject it. A consumer that bounds its input size therefore still cannot bound this allocation: an M -byte start tag yields on the order of 3 \u00d7 M bytes of resolver heap the caller never sees. On untrusted XML this lets a remote, unauthenticated attacker force large heap allocations with a single start tag. With several NsReader s running concurrently on independent inputs (a common server pattern), the allocations stack and can exhaust process memory, causing the operating system to kill the process (OOM). This was confirmed against a real-world RPKI relying party (NLnet Labs Routinator), where concurrent RRDP validation workers parsing a crafted snapshot.xml exceeded the memory limit...",
      "count": 2,
      "critical": 0,
      "known_exploited": 0,
@@ -1498,81 +1272,89 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "fdbb8fc13857a4d5",
-   "written": "2026-12-29",
+   "key": "1b5621ae8c1c52c0",
+   "written": "2026-12-30",
    "why": {
-    "R1": "A third-party component could allow an attacker to consume excessive CPU resources, potentially causing a service denial.",
-    "R2": "A third-party component has a flaw that could lead to memory corruption or crashes if specific input conditions occur.",
-    "R3": "A third-party component could allow excessive memory usage by accepting too many empty data messages, potentially causing a crash."
+    "R1": "A remote attacker could send a specially crafted file that forces the system to use all available memory. This could cause the operating system to shut down the service.",
+    "R2": "If certain internal errors are not handled correctly, an attacker could potentially read or write data to unauthorized memory locations. No fix currently exists for this component.",
+    "R3": "A remote party could send a continuous stream of empty data, which could lead to excessive memory use or an unexpected system crash."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Request that the project maintainers update the quick-xml dependency to include the available fixes."
+      "do": "Watch for a new Qdrant release that includes the 2 fixed versions of the quick-xml component."
+     },
+     {
+      "risk": "R3",
+      "do": "Request a Qdrant update from the maintainers that incorporates the fixed h2 package version 0.4.16."
      }
     ],
     "60": [
      {
-      "risk": "R3",
-      "do": "Request that the project maintainers update the h2 dependency to include the available fix."
+      "risk": "R2",
+      "do": "Monitor for any security announcements or future fixes regarding the block-buffer component within Qdrant."
      },
      {
-      "risk": "R2",
-      "do": "Monitor for updates regarding the block-buffer dependency since no fix is currently available."
+      "risk": "general",
+      "do": "Review the status of all 4 known flaws to ensure the project remains within the low risk level."
      }
     ],
     "90": [
      {
       "risk": "R2",
-      "do": "Review the status of the block-buffer flaw to determine if an alternative dependency or architecture change is required."
+      "do": "Evaluate alternative configurations or tools if the block-buffer flaw remains without a fix."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "A third-party component could allow an attacker to consume excessive CPU resources, potentially causing a service denial."
+       "why": "A remote attacker could send a specially crafted file that forces the system to use all available memory. This could cause the operating system to shut down the service."
       },
       {
        "id": "R2",
-       "why": "A third-party component has a flaw that could lead to memory corruption or crashes if specific input conditions occur."
+       "why": "If certain internal errors are not handled correctly, an attacker could potentially read or write data to unauthorized memory locations. No fix currently exists for this component."
       },
       {
        "id": "R3",
-       "why": "A third-party component could allow excessive memory usage by accepting too many empty data messages, potentially causing a crash."
+       "why": "A remote party could send a continuous stream of empty data, which could lead to excessive memory use or an unexpected system crash."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Request that the project maintainers update the quick-xml dependency to include the available fixes."
+        "do": "Watch for a new Qdrant release that includes the 2 fixed versions of the quick-xml component."
+       },
+       {
+        "risk": "R3",
+        "do": "Request a Qdrant update from the maintainers that incorporates the fixed h2 package version 0.4.16."
        }
       ],
       "60": [
        {
-        "risk": "R3",
-        "do": "Request that the project maintainers update the h2 dependency to include the available fix."
+        "risk": "R2",
+        "do": "Monitor for any security announcements or future fixes regarding the block-buffer component within Qdrant."
        },
        {
-        "risk": "R2",
-        "do": "Monitor for updates regarding the block-buffer dependency since no fix is currently available."
+        "risk": "general",
+        "do": "Review the status of all 4 known flaws to ensure the project remains within the low risk level."
        }
       ],
       "90": [
        {
         "risk": "R2",
-        "do": "Review the status of the block-buffer flaw to determine if an alternative dependency or architecture change is required."
+        "do": "Evaluate alternative configurations or tools if the block-buffer flaw remains without a fix."
        }
       ]
      }
@@ -1612,63 +1394,63 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "8f673134766da951",
-   "written": "2026-12-29",
+   "key": "0984ebccfd8c26b3",
+   "written": "2026-12-30",
    "why": {
-    "R1": "An external library named pillow has a flaw where processing specially crafted image files could cause the application to crash unexpectedly."
+    "R1": "The application could crash if LlamaIndex processes a specifically crafted TIFF image using the pillow library. This happens when the software performs mathematical operations on malformed image data."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Limit exposure by avoiding the use of untrusted TIFF image files when processing data with this project."
+      "do": "Restrict LlamaIndex from processing TIFF images from untrusted sources to prevent the application from crashing."
      }
     ],
     "60": [
      {
       "risk": "R1",
-      "do": "Monitor for any updates to the project that include a fix for the underlying pillow library."
+      "do": "Watch for a future release of the pillow package that addresses this mathematical calculation flaw."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Review this briefing to assess if the project usage still aligns with business requirements."
+      "do": "Review the status of the pillow flaw and consider alternative image processing libraries if no fix is available."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "An external library named pillow has a flaw where processing specially crafted image files could cause the application to crash unexpectedly."
+       "why": "The application could crash if LlamaIndex processes a specifically crafted TIFF image using the pillow library. This happens when the software performs mathematical operations on malformed image data."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Limit exposure by avoiding the use of untrusted TIFF image files when processing data with this project."
+        "do": "Restrict LlamaIndex from processing TIFF images from untrusted sources to prevent the application from crashing."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Monitor for any updates to the project that include a fix for the underlying pillow library."
+        "do": "Watch for a future release of the pillow package that addresses this mathematical calculation flaw."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Review this briefing to assess if the project usage still aligns with business requirements."
+        "do": "Review the status of the pillow flaw and consider alternative image processing libraries if no fix is available."
        }
       ]
      }
@@ -1708,30 +1490,30 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "51222073ab938a17",
-   "written": "2026-12-29",
+   "key": "c7ef4ca9a191c8c1",
+   "written": "2026-12-30",
    "why": {
-    "R1": "The project relies on a component that could crash when processing a specially crafted image file. This fault occurs during certain mathematical operations on untrusted data."
+    "R1": "The application could crash when processing a specially crafted image file. This happens if the software performs specific mathematical calculations on pixel data from an untrusted source."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Limit the processing of untrusted TIFF images within Streamlit applications to prevent potential crashes."
+      "do": "Restrict the Streamlit application from processing untrusted TIFF images to prevent the pillow package from crashing."
      }
     ],
     "60": [
      {
       "risk": "R1",
-      "do": "Monitor for any future updates regarding the pillow package, as there is currently no fix available."
+      "do": "Identify if any specific features in the project use mathematical operations on images and limit their exposure."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Review this security briefing again to determine if a fix has been developed."
+      "do": "Monitor for future releases of the pillow package that might include a fix for this mathematical error."
      }
     ]
    }
@@ -1740,66 +1522,31 @@
    {
     "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
-    "problems": [
-     "unsupported: \"Watch for a future Streamlit release that includes a resolution for this flaw in the pillow package.\" (The findings state there is currently no fix (with_fix: 0, fix: \"none\"); claiming a future release will contain a resolution is not supported by the provided data.)"
-    ],
-    "draft": {
-     "risks": [
-      {
-       "id": "R1",
-       "why": "The project relies on a component that could crash when processing a specially crafted image file. This fault occurs during certain mathematical operations on untrusted data."
-      }
-     ],
-     "plan": {
-      "30": [
-       {
-        "risk": "R1",
-        "do": "Limit the processing of untrusted TIFF images within Streamlit applications to prevent potential crashes."
-       }
-      ],
-      "60": [
-       {
-        "risk": "R1",
-        "do": "Watch for a future Streamlit release that includes a resolution for this flaw in the pillow package."
-       }
-      ],
-      "90": [
-       {
-        "risk": "general",
-        "do": "Review this security briefing again to check if any new fixes or alternatives have been identified."
-       }
-      ]
-     }
-    }
-   },
-   {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "The project relies on a component that could crash when processing a specially crafted image file. This fault occurs during certain mathematical operations on untrusted data."
+       "why": "The application could crash when processing a specially crafted image file. This happens if the software performs specific mathematical calculations on pixel data from an untrusted source."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Limit the processing of untrusted TIFF images within Streamlit applications to prevent potential crashes."
+        "do": "Restrict the Streamlit application from processing untrusted TIFF images to prevent the pillow package from crashing."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Monitor for any future updates regarding the pillow package, as there is currently no fix available."
+        "do": "Identify if any specific features in the project use mathematical operations on images and limit their exposure."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Review this security briefing again to determine if a fix has been developed."
+        "do": "Monitor for future releases of the pillow package that might include a fix for this mathematical error."
        }
       ]
      }
@@ -1853,68 +1600,68 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "0c1c7d82c6561469",
-   "written": "2026-12-29",
+   "key": "7f94e4dffa02b0e2",
+   "written": "2026-12-30",
    "why": {
-    "R1": "A library used by this project, setuptools, could accidentally reveal private files during the distribution process when certain non-ASCII filenames are used on macOS.",
-    "R2": "The library pillow could crash if a specifically crafted image file triggers a mathematical error."
+    "R1": "Sensitive files or configuration secrets could be accidentally published to public repositories if developers use certain non-English characters in filenames on macOS systems.",
+    "R2": "The application could crash when processing a specially crafted TIFF image file during specific mathematical calculations."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Ask the project maintainers to update the setuptools package to include the available fixes."
+      "do": "Watch for a new release of vLLM that includes the fixed version of the setuptools package."
      }
     ],
     "60": [
      {
       "risk": "R2",
-      "do": "Monitor for any updates from the project maintainers regarding the pillow library, as no fix currently exists."
+      "do": "Limit or disable the processing of untrusted TIFF image files to prevent application crashes while no fix is available for pillow."
      }
     ],
     "90": [
      {
-      "risk": "R2",
-      "do": "Review the project update status and consider restricted inputs if no fix becomes available."
+      "risk": "general",
+      "do": "Review this security briefing to see if updated versions of vLLM have addressed these underlying package flaws."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "A library used by this project, setuptools, could accidentally reveal private files during the distribution process when certain non-ASCII filenames are used on macOS."
+       "why": "Sensitive files or configuration secrets could be accidentally published to public repositories if developers use certain non-English characters in filenames on macOS systems."
       },
       {
        "id": "R2",
-       "why": "The library pillow could crash if a specifically crafted image file triggers a mathematical error."
+       "why": "The application could crash when processing a specially crafted TIFF image file during specific mathematical calculations."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Ask the project maintainers to update the setuptools package to include the available fixes."
+        "do": "Watch for a new release of vLLM that includes the fixed version of the setuptools package."
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Monitor for any updates from the project maintainers regarding the pillow library, as no fix currently exists."
+        "do": "Limit or disable the processing of untrusted TIFF image files to prevent application crashes while no fix is available for pillow."
        }
       ],
       "90": [
        {
-        "risk": "R2",
-        "do": "Review the project update status and consider restricted inputs if no fix becomes available."
+        "risk": "general",
+        "do": "Review this security briefing to see if updated versions of vLLM have addressed these underlying package flaws."
        }
       ]
      }
@@ -1966,68 +1713,123 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "5163c88ed7af99e3",
-   "written": "2026-12-29",
+   "key": "84c22126655600cd",
+   "written": "2026-12-30",
    "why": {
-    "R1": "Attackers are already exploiting flaws in the application to execute unauthorized code through malicious file uploads. Two critical vulnerabilities allow this potential compromise.",
-    "R2": "The component libfoo suffers from memory exhaustion when processing certain inputs. This could disrupt the application by consuming excessive system resources."
+    "R1": "Attackers are already exploiting a critical flaw in Exploited App. An attacker could remotely execute code by uploading a crafted file to the application.",
+    "R2": "An attacker could cause memory exhaustion when the libfoo package parses nested input. The advisory does not describe a fix for these 3 flaws."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Update the Exploited App to the latest version to address the two critical flaws."
+      "do": "Update Exploited App to versions that fix the 2 critical flaws."
      }
     ],
     "60": [
      {
       "risk": "R2",
-      "do": "Monitor libfoo for any available updates or future releases of the project that include a resolution for this component."
+      "do": "Limit usage of the libfoo feature that parses nested input to reduce the risk of memory exhaustion."
+     },
+     {
+      "risk": "R2",
+      "do": "Plan a move to an alternative for libfoo because no fix is available for these 3 flaws."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Review security practices and testing procedures for third-party components integrated into the software."
+      "do": "Review this security briefing again to confirm the 5 known flaws are addressed."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
-    "problems": [],
+    "problems": [
+     "unsupported: \"Attackers are already exploiting these 2 critical flaws.\" (Findings indicate only 1 of the 2 critical flaws is known to be exploited (known_exploited: 1), not both.)"
+    ],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "Attackers are already exploiting flaws in the application to execute unauthorized code through malicious file uploads. Two critical vulnerabilities allow this potential compromise."
+       "why": "Attackers are already exploiting these 2 critical flaws. An attacker could remotely execute code by uploading a crafted file to Exploited App."
       },
       {
        "id": "R2",
-       "why": "The component libfoo suffers from memory exhaustion when processing certain inputs. This could disrupt the application by consuming excessive system resources."
+       "why": "An attacker could cause memory exhaustion when libfoo parses nested input. These 3 flaws have no available fix and exist within a package the reader cannot update directly."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Update the Exploited App to the latest version to address the two critical flaws."
+        "do": "Update Exploited App to versions that fix the 2 critical flaws."
+       },
+       {
+        "risk": "R2",
+        "do": "Limit exposure to the 3 libfoo flaws by restricting features that process nested input."
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Monitor libfoo for any available updates or future releases of the project that include a resolution for this component."
+        "do": "Plan a move to an alternative for libfoo because no fix is available for these 3 flaws."
+       },
+       {
+        "risk": "R1",
+        "do": "Audit all file upload points in Exploited App for unauthorized activity."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Review security practices and testing procedures for third-party components integrated into the software."
+        "do": "Review this security briefing again to confirm the 5 known flaws are addressed."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
+    "problems": [],
+    "draft": {
+     "risks": [
+      {
+       "id": "R1",
+       "why": "Attackers are already exploiting a critical flaw in Exploited App. An attacker could remotely execute code by uploading a crafted file to the application."
+      },
+      {
+       "id": "R2",
+       "why": "An attacker could cause memory exhaustion when the libfoo package parses nested input. The advisory does not describe a fix for these 3 flaws."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R1",
+        "do": "Update Exploited App to versions that fix the 2 critical flaws."
+       }
+      ],
+      "60": [
+       {
+        "risk": "R2",
+        "do": "Limit usage of the libfoo feature that parses nested input to reduce the risk of memory exhaustion."
+       },
+       {
+        "risk": "R2",
+        "do": "Plan a move to an alternative for libfoo because no fix is available for these 3 flaws."
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Review this security briefing again to confirm the 5 known flaws are addressed."
        }
       ]
      }
@@ -2068,32 +1870,28 @@
    "by": "ai",
    "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "a82252ef25ded7a0",
-   "written": "2026-12-29",
+   "key": "9ac9143059c1ed1e",
+   "written": "2026-12-30",
    "why": {
-    "R1": "Attackers are already exploiting this flaw. It could allow unauthorized individuals to bypass authentication in the corelib admin interface."
+    "R1": "Attackers are already exploiting this critical flaw. An unauthorized person could bypass security checks to gain access to the admin interface of corelib."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Limit exposure by disabling the corelib admin interface where possible"
+      "do": "Restrict access to the admin interface of corelib to limit exposure while no fix exists."
      }
     ],
     "60": [
      {
       "risk": "R1",
-      "do": "Watch for a new release of the project that includes a version of corelib with a fix"
+      "do": "Plan for an alternative to this project as there is currently no fix for the flaw in corelib."
      }
     ],
     "90": [
      {
-      "risk": "R1",
-      "do": "Plan for alternative software if the maintainers do not provide a fix for this critical flaw"
-     },
-     {
       "risk": "general",
-      "do": "Review this briefing to confirm if the corelib risk status has changed"
+      "do": "Review this briefing again to see if a fix for the corelib flaw has been released."
      }
     ]
    }
@@ -2107,30 +1905,26 @@
      "risks": [
       {
        "id": "R1",
-       "why": "Attackers are already exploiting this flaw. It could allow unauthorized individuals to bypass authentication in the corelib admin interface."
+       "why": "Attackers are already exploiting this critical flaw. An unauthorized person could bypass security checks to gain access to the admin interface of corelib."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Limit exposure by disabling the corelib admin interface where possible"
+        "do": "Restrict access to the admin interface of corelib to limit exposure while no fix exists."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Watch for a new release of the project that includes a version of corelib with a fix"
+        "do": "Plan for an alternative to this project as there is currently no fix for the flaw in corelib."
        }
       ],
       "90": [
        {
-        "risk": "R1",
-        "do": "Plan for alternative software if the maintainers do not provide a fix for this critical flaw"
-       },
-       {
         "risk": "general",
-        "do": "Review this briefing to confirm if the corelib risk status has changed"
+        "do": "Review this briefing again to see if a fix for the corelib flaw has been released."
        }
       ]
      }
@@ -2169,63 +1963,63 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "77c356387d37615d",
-   "written": "2026-12-29",
+   "key": "cc2fc334227cbccb",
+   "written": "2026-12-30",
    "why": {
-    "R1": "The advisory for this flaw in the helper component does not describe the specific effect of the problem."
+    "R1": "The advisory for this critical flaw in the helper package does not describe the effect it could have on the system."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Limit the use of the helper component while waiting for a version of the project that addresses this flaw."
+      "do": "Restrict access to features using the helper package to limit potential exposure to the critical flaw."
      }
     ],
     "60": [
      {
       "risk": "R1",
-      "do": "Check for updates to the helper component to see if a solution becomes available."
+      "do": "Watch for a new release of Injected App that includes a fix for the helper package."
      }
     ],
     "90": [
      {
-      "risk": "general",
-      "do": "Review this briefing to assess the current status of the helper component."
+      "risk": "R1",
+      "do": "Evaluate alternative software to replace Injected App if the flaw in the helper package is not resolved."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "The advisory for this flaw in the helper component does not describe the specific effect of the problem."
+       "why": "The advisory for this critical flaw in the helper package does not describe the effect it could have on the system."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Limit the use of the helper component while waiting for a version of the project that addresses this flaw."
+        "do": "Restrict access to features using the helper package to limit potential exposure to the critical flaw."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Check for updates to the helper component to see if a solution becomes available."
+        "do": "Watch for a new release of Injected App that includes a fix for the helper package."
        }
       ],
       "90": [
        {
-        "risk": "general",
-        "do": "Review this briefing to assess the current status of the helper component."
+        "risk": "R1",
+        "do": "Evaluate alternative software to replace Injected App if the flaw in the helper package is not resolved."
        }
       ]
      }
@@ -2264,99 +2058,63 @@
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "5fe724ff13a0f386",
-   "written": "2026-12-29",
+   "key": "1b153a735296a2b6",
+   "written": "2026-12-30",
    "why": {
-    "R1": "The advisory does not describe the effect of these two flaws found in the parser package."
+    "R1": "The parser package used by Injected Link contains two flaws. The public advisory does not describe the specific effects of these vulnerabilities."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Limit exposure by restricting data inputs processed by the parser package."
+      "do": "Identify where Injected Link uses the parser feature and limit its exposure to untrusted data."
      }
     ],
     "60": [
      {
       "risk": "R1",
-      "do": "Evaluate alternative software options to replace the parser package."
+      "do": "Monitor for a new release of Injected Link that addresses the flaws in the parser sub-package."
      }
     ],
     "90": [
      {
-      "risk": "R1",
-      "do": "Review this briefing to assess if current risks remain within business tolerance."
+      "risk": "general",
+      "do": "Review this security briefing again to check for updated information on the parser vulnerabilities."
      }
     ]
    }
   },
   "attempts": [
    {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-120b",
-    "problems": [
-     "unsupported: \"Limit the use of the parser package within the system while waiting for a fix.\" (Findings indicate there is no fix available (with_fix: 0, fix: \"none\"), so claiming a pending fix is unsupported.)",
-     "unsupported: \"Monitor for any updates to the project that address the parser flaws.\" (Findings show no known fix or update that addresses the flaws, making the expectation of such updates unsupported.)"
-    ],
-    "draft": {
-     "risks": [
-      {
-       "id": "R1",
-       "why": "The advisory does not describe the effect of these two flaws found in the parser package."
-      }
-     ],
-     "plan": {
-      "30": [
-       {
-        "risk": "R1",
-        "do": "Limit the use of the parser package within the system while waiting for a fix."
-       }
-      ],
-      "60": [
-       {
-        "risk": "R1",
-        "do": "Monitor for any updates to the project that address the parser flaws."
-       }
-      ],
-      "90": [
-       {
-        "risk": "R1",
-        "do": "Review this briefing to assess if current exposure levels remain acceptable."
-       }
-      ]
-     }
-    }
-   },
-   {
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "The advisory does not describe the effect of these two flaws found in the parser package."
+       "why": "The parser package used by Injected Link contains two flaws. The public advisory does not describe the specific effects of these vulnerabilities."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Limit exposure by restricting data inputs processed by the parser package."
+        "do": "Identify where Injected Link uses the parser feature and limit its exposure to untrusted data."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Evaluate alternative software options to replace the parser package."
+        "do": "Monitor for a new release of Injected Link that addresses the flaws in the parser sub-package."
        }
       ],
       "90": [
        {
-        "risk": "R1",
-        "do": "Review this briefing to assess if current risks remain within business tolerance."
+        "risk": "general",
+        "do": "Review this security briefing again to check for updated information on the parser vulnerabilities."
        }
       ]
      }
@@ -2397,28 +2155,28 @@
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "0dac650f154dda45",
-   "written": "2026-12-29",
+   "key": "19a1e25f30642765",
+   "written": "2026-12-30",
    "why": {
-    "R1": "The advisory for the yamlkit package does not describe the specific effect of this flaw."
+    "R1": "The advisory does not describe the effect of this flaw in the yamlkit package."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Ask the maintainers of the project for a new release that includes the fix for yamlkit."
+      "do": "Ask the project maintainers for a new release that includes the fix for the yamlkit package."
      }
     ],
     "60": [
      {
-      "risk": "general",
-      "do": "Review this briefing to ensure the project update schedule matches the project maintainers timeline."
+      "risk": "R1",
+      "do": "Review the project update logs to confirm the yamlkit package fix is included."
      }
     ],
     "90": [
      {
-      "risk": "R1",
-      "do": "Confirm the project has released an update incorporating the yamlkit fix."
+      "risk": "general",
+      "do": "Review the status of the project dependencies to ensure all packages receive updates."
      }
     ]
    }
@@ -2432,26 +2190,26 @@
      "risks": [
       {
        "id": "R1",
-       "why": "The advisory for the yamlkit package does not describe the specific effect of this flaw."
+       "why": "The advisory does not describe the effect of this flaw in the yamlkit package."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Ask the maintainers of the project for a new release that includes the fix for yamlkit."
+        "do": "Ask the project maintainers for a new release that includes the fix for the yamlkit package."
        }
       ],
       "60": [
        {
-        "risk": "general",
-        "do": "Review this briefing to ensure the project update schedule matches the project maintainers timeline."
+        "risk": "R1",
+        "do": "Review the project update logs to confirm the yamlkit package fix is included."
        }
       ],
       "90": [
        {
-        "risk": "R1",
-        "do": "Confirm the project has released an update incorporating the yamlkit fix."
+        "risk": "general",
+        "do": "Review the status of the project dependencies to ensure all packages receive updates."
        }
       ]
      }
@@ -2492,33 +2250,69 @@
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "27ec917a73d51040",
-   "written": "2026-12-29",
+   "key": "835c37ab607cc03a",
+   "written": "2026-12-30",
    "why": {
-    "R1": "The search function could allow unauthorized access to the database because of a flaw known as SQL injection. Only some of these flaws have fixes available."
+    "R1": "Attackers could use the search tool to view or change sensitive data within the database. Only two of the five flaws currently have available fixes."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Restrict access to the search feature for users until the developers release a complete fix."
+      "do": "Apply the two available fixes provided for the Partial Fix search tool."
      }
     ],
     "60": [
      {
       "risk": "R1",
-      "do": "Monitor for new updates to the project that resolve the remaining flaws."
+      "do": "Limit exposure of the search feature while monitoring the project for remaining updates."
      }
     ],
     "90": [
      {
       "risk": "general",
-      "do": "Evaluate alternative search tools if the project maintainers do not release further fixes."
+      "do": "Evaluate alternative software if the remaining flaws in Partial Fix are not addressed."
      }
     ]
    }
   },
   "attempts": [
+   {
+    "model": "gemini-3-flash-preview",
+    "reviewer": null,
+    "problems": [
+     "uses the number 'three', which isn't in the findings",
+     "says 3 flaws, which doesn't match the findings"
+    ],
+    "draft": {
+     "risks": [
+      {
+       "id": "R1",
+       "why": "An attacker could use the search tool to view or change data in the database. Only two of these five flaws have available fixes."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R1",
+        "do": "Apply the two available fixes for the Partial Fix search tool."
+       }
+      ],
+      "60": [
+       {
+        "risk": "R1",
+        "do": "Limit exposure of the search feature until the project releases fixes for the three remaining flaws."
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Evaluate alternative software if the remaining critical and high flaws in Partial Fix are not addressed."
+       }
+      ]
+     }
+    }
+   },
    {
     "model": "gemini-3.1-flash-lite",
     "reviewer": "openai/gpt-oss-120b",
@@ -2527,26 +2321,26 @@
      "risks": [
       {
        "id": "R1",
-       "why": "The search function could allow unauthorized access to the database because of a flaw known as SQL injection. Only some of these flaws have fixes available."
+       "why": "Attackers could use the search tool to view or change sensitive data within the database. Only two of the five flaws currently have available fixes."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Restrict access to the search feature for users until the developers release a complete fix."
+        "do": "Apply the two available fixes provided for the Partial Fix search tool."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Monitor for new updates to the project that resolve the remaining flaws."
+        "do": "Limit exposure of the search feature while monitoring the project for remaining updates."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Evaluate alternative search tools if the project maintainers do not release further fixes."
+        "do": "Evaluate alternative software if the remaining flaws in Partial Fix are not addressed."
        }
       ]
      }
@@ -2587,28 +2381,28 @@
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "1d79a4d726f11642",
-   "written": "2026-12-29",
+   "key": "8d66494087bb05b4",
+   "written": "2026-12-30",
    "why": {
-    "R1": "This project uses the thing package, which has a known technical fault that does not currently have a fix available."
+    "R1": "The underlying thing component contains a flaw. The advisory does not describe a specific effect for this issue."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Limit exposure by restricting access to the features of the project that utilize the thing package."
+      "do": "Limit the use of the thing component within business processes."
      }
     ],
     "60": [
      {
       "risk": "R1",
-      "do": "Watch for a new release of this project that includes a fix from the original maintainers."
+      "do": "Monitor for any updates to the Vague App project that might address this component."
      }
     ],
     "90": [
      {
-      "risk": "general",
-      "do": "Evaluate alternative software options if the maintainers do not provide a fix."
+      "risk": "R1",
+      "do": "Evaluate alternative software options if a solution remains unavailable."
      }
     ]
    }
@@ -2622,26 +2416,26 @@
      "risks": [
       {
        "id": "R1",
-       "why": "This project uses the thing package, which has a known technical fault that does not currently have a fix available."
+       "why": "The underlying thing component contains a flaw. The advisory does not describe a specific effect for this issue."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Limit exposure by restricting access to the features of the project that utilize the thing package."
+        "do": "Limit the use of the thing component within business processes."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Watch for a new release of this project that includes a fix from the original maintainers."
+        "do": "Monitor for any updates to the Vague App project that might address this component."
        }
       ],
       "90": [
        {
-        "risk": "general",
-        "do": "Evaluate alternative software options if the maintainers do not provide a fix."
+        "risk": "R1",
+        "do": "Evaluate alternative software options if a solution remains unavailable."
        }
       ]
      }
@@ -2650,15 +2444,15 @@
   ]
  },
  {
-  "name": "Archived Clean",
+  "name": "Archived App",
   "facts": {
-   "project": "Archived Clean",
+   "project": "Archived App",
    "risk_level": "High",
    "score": 50,
    "packages_installed": 40,
-   "known_flaws": 0,
+   "known_flaws": 1,
    "critical": 0,
-   "high": 0,
+   "high": 1,
    "known_exploited": 0,
    "archived": true,
    "risks": [
@@ -2667,35 +2461,50 @@
      "kind": "archived",
      "title": "The project is archived",
      "detail": "Its code is read-only, so newly found flaws are unlikely to be fixed."
+    },
+    {
+     "id": "R2",
+     "kind": "flaws",
+     "title": "1 known flaw in xmlkit",
+     "detail": "Stack overflow on nested tags",
+     "about": "A deeply nested document makes the parser run out of stack and crash. Fixed in 2.1.",
+     "count": 1,
+     "critical": 0,
+     "known_exploited": 0,
+     "own": false,
+     "package": "xmlkit",
+     "with_fix": 1,
+     "fix": "all"
     }
-   ]
+   ],
+   "exploit_chance": "about 1%"
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "0c74219c1367c10c",
-   "written": "2026-12-29",
+   "key": "6e5688d4a8660cfa",
+   "written": "2026-12-30",
    "why": {
-    "R1": "Because this project is archived, its code cannot be updated. Any security flaws discovered in the future likely cannot be fixed by the maintainers."
+    "R2": "A specially prepared document could cause the xmlkit component to crash. This occurs when the component processes deeply nested data."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Identify alternative software options that are currently maintained."
+      "do": "Begin identifying an alternative to Archived App because it is no longer maintained."
      }
     ],
     "60": [
      {
-      "risk": "R1",
-      "do": "Plan a transition away from this project to a supported solution."
+      "risk": "R2",
+      "do": "Limit the use of xmlkit to process data from internal or trusted sources only."
      }
     ],
     "90": [
      {
-      "risk": "R1",
-      "do": "General: Review this briefing to ensure understanding of the dependency risks."
+      "risk": "general",
+      "do": "Review the security briefing again to ensure migration away from the archived project is on track."
      }
     ]
    }
@@ -2703,32 +2512,104 @@
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
+    "reviewer": null,
+    "problems": [
+     "the first 30-day action isn't about the top risk",
+     "expects a new release, but the project is archived"
+    ],
+    "draft": {
+     "risks": [
+      {
+       "id": "R2",
+       "why": "A specially formatted document could cause the xmlkit component to crash. This occurs when the component encounters deeply nested data."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R2",
+        "do": "Contact the project maintainers to ask for a release that includes the xmlkit update."
+       }
+      ],
+      "60": [
+       {
+        "risk": "R2",
+        "do": "Limit the processing of untrusted data through xmlkit until an updated release is available."
+       }
+      ],
+      "90": [
+       {
+        "risk": "R2",
+        "do": "Begin planning to move to an alternative project because this one is no longer maintained."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "reviewer": null,
+    "problems": [
+     "the first 30-day action isn't about the top risk",
+     "expects a new release, but the project is archived"
+    ],
+    "draft": {
+     "risks": [
+      {
+       "id": "R2",
+       "why": "A specially formatted document could cause the xmlkit component to crash. This occurs when the component encounters deeply nested data."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R2",
+        "do": "Isolate the xmlkit component from untrusted inputs to prevent crashes."
+       }
+      ],
+      "60": [
+       {
+        "risk": "R2",
+        "do": "Evaluate alternative tools because the current project is archived and will not receive updates."
+       }
+      ],
+      "90": [
+       {
+        "risk": "R2",
+        "do": "Begin migration to an active replacement for this archived project."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3-flash-preview",
     "reviewer": "openai/gpt-oss-120b",
     "problems": [],
     "draft": {
      "risks": [
       {
-       "id": "R1",
-       "why": "Because this project is archived, its code cannot be updated. Any security flaws discovered in the future likely cannot be fixed by the maintainers."
+       "id": "R2",
+       "why": "A specially prepared document could cause the xmlkit component to crash. This occurs when the component processes deeply nested data."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Identify alternative software options that are currently maintained."
+        "do": "Begin identifying an alternative to Archived App because it is no longer maintained."
        }
       ],
       "60": [
        {
-        "risk": "R1",
-        "do": "Plan a transition away from this project to a supported solution."
+        "risk": "R2",
+        "do": "Limit the use of xmlkit to process data from internal or trusted sources only."
        }
       ],
       "90": [
        {
-        "risk": "R1",
-        "do": "General: Review this briefing to ensure understanding of the dependency risks."
+        "risk": "general",
+        "do": "Review the security briefing again to ensure migration away from the archived project is on track."
        }
       ]
      }
@@ -2776,70 +2657,108 @@
    "note": "These counts are confirmed flaws only. Sources disagree on 6 more.",
    "exploit_chance": "about 3%"
   },
-  "result": {
-   "by": "ai",
-   "model": "gemini-3.1-flash-lite",
-   "reviewer": "openai/gpt-oss-120b",
-   "key": "ddc56217de36c04b",
-   "written": "2026-12-29",
-   "why": {
-    "R1": "Six potential flaws exist, but sources disagree on whether this version is affected. No specific impact is described for these flaws.",
-    "R2": "The netlib component handles internet traffic incorrectly, which could allow attackers to bypass security checks by smuggling unauthorized requests."
-   },
-   "plan": {
-    "30": [
-     {
-      "risk": "R1",
-      "do": "Monitor for updates regarding the six unconfirmed flaws, as there is currently no information on whether they impact this version."
-     }
-    ],
-    "60": [
-     {
-      "risk": "R2",
-      "do": "Request that the project maintainers release an updated version of the application that includes the fix for the netlib component."
-     }
-    ],
-    "90": [
-     {
-      "risk": "general",
-      "do": "Review the company software dependency policy to improve how third-party components are vetted."
-     }
-    ]
-   }
-  },
+  "result": null,
   "attempts": [
    {
     "model": "gemini-3.1-flash-lite",
-    "reviewer": "openai/gpt-oss-120b",
-    "problems": [],
+    "reviewer": null,
+    "problems": [
+     "the first 30-day action isn't about the top risk"
+    ],
     "draft": {
      "risks": [
       {
-       "id": "R1",
-       "why": "Six potential flaws exist, but sources disagree on whether this version is affected. No specific impact is described for these flaws."
-      },
-      {
        "id": "R2",
-       "why": "The netlib component handles internet traffic incorrectly, which could allow attackers to bypass security checks by smuggling unauthorized requests."
+       "why": "The netlib component handles web requests in a way that could allow unauthorized parties to manipulate or smuggle data across the network connection."
       }
      ],
      "plan": {
       "30": [
        {
-        "risk": "R1",
-        "do": "Monitor for updates regarding the six unconfirmed flaws, as there is currently no information on whether they impact this version."
+        "risk": "R2",
+        "do": "Ask the maintainers of the Unsettled App project for an update that includes the fix for the netlib component."
        }
       ],
       "60": [
        {
         "risk": "R2",
-        "do": "Request that the project maintainers release an updated version of the application that includes the fix for the netlib component."
+        "do": "Review the project update status and consider alternative software if no new release appears."
        }
       ],
       "90": [
        {
         "risk": "general",
-        "do": "Review the company software dependency policy to improve how third-party components are vetted."
+        "do": "Revisit this briefing to check for new security guidance or updates."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "reviewer": null,
+    "problems": [
+     "the first 30-day action isn't about the top risk"
+    ],
+    "draft": {
+     "risks": [
+      {
+       "id": "R2",
+       "why": "This defect in how the netlib component processes network traffic could allow external parties to inject unauthorized requests into the communication stream."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R2",
+        "do": "Request an updated version of the Unsettled App from the project maintainers that includes the fix for the netlib component."
+       }
+      ],
+      "60": [
+       {
+        "risk": "R2",
+        "do": "Monitor for a new release of the Unsettled App that addresses the netlib flaw."
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Revisit this briefing to check for new security guidance or updates on available fixes."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "reviewer": null,
+    "problems": [
+     "the first 30-day action isn't about the top risk"
+    ],
+    "draft": {
+     "risks": [
+      {
+       "id": "R2",
+       "why": "This defect in how the netlib component processes network traffic could allow external parties to inject unauthorized requests into the communication stream."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R2",
+        "do": "Request an updated version of the Unsettled App from the project maintainers that includes the fix for the netlib component."
+       }
+      ],
+      "60": [
+       {
+        "risk": "R2",
+        "do": "Monitor for a new release of the Unsettled App that addresses the netlib flaw."
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Revisit this briefing to check for new security guidance or updates on available fixes."
        }
       ]
      }
@@ -2880,68 +2799,33 @@
    "by": "ai",
    "model": "gemini-3.1-flash-lite",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "e0761f9f933e80a0",
-   "written": "2026-12-29",
+   "key": "682b59b34ad6d2bf",
+   "written": "2026-12-30",
    "why": {
-    "R1": "The advisory for the imgtool package does not describe the specific effect of this critical flaw. No fix is available for this issue."
+    "R1": "The advisory does not describe the specific effect of this flaw in the imgtool package."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Limit the use of the imgtool component in business workflows to reduce potential exposure."
+      "do": "Limit the use of imgtool within the system."
      }
     ],
     "60": [
      {
       "risk": "R1",
-      "do": "Watch for a release of the project that includes a resolution for the imgtool flaw."
+      "do": "Monitor for any future alternative to imgtool."
      }
     ],
     "90": [
      {
-      "risk": "general",
-      "do": "Review the project risk briefing to identify any new developments or alternative options."
+      "risk": "R1",
+      "do": "Review this briefing to assess if new information is available."
      }
     ]
    }
   },
   "attempts": [
-   {
-    "model": "gemini-3.1-flash-lite",
-    "reviewer": null,
-    "problems": [
-     "suggests a fix for R1, but none exists"
-    ],
-    "draft": {
-     "risks": [
-      {
-       "id": "R1",
-       "why": "The advisory for the imgtool package does not describe the specific effect of this critical flaw. A fix is currently unavailable for this issue."
-      }
-     ],
-     "plan": {
-      "30": [
-       {
-        "risk": "R1",
-        "do": "Restrict the use of the imgtool package until a fix becomes available."
-       }
-      ],
-      "60": [
-       {
-        "risk": "R1",
-        "do": "Ask the maintainers of the project for updates on a resolution for imgtool."
-       }
-      ],
-      "90": [
-       {
-        "risk": "general",
-        "do": "Review this briefing to assess if the project or its dependencies have changed."
-       }
-      ]
-     }
-    }
-   },
    {
     "model": "gemini-3.1-flash-lite",
     "reviewer": "openai/gpt-oss-120b",
@@ -2950,26 +2834,26 @@
      "risks": [
       {
        "id": "R1",
-       "why": "The advisory for the imgtool package does not describe the specific effect of this critical flaw. No fix is available for this issue."
+       "why": "The advisory does not describe the specific effect of this flaw in the imgtool package."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Limit the use of the imgtool component in business workflows to reduce potential exposure."
+        "do": "Limit the use of imgtool within the system."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Watch for a release of the project that includes a resolution for the imgtool flaw."
+        "do": "Monitor for any future alternative to imgtool."
        }
       ],
       "90": [
        {
-        "risk": "general",
-        "do": "Review the project risk briefing to identify any new developments or alternative options."
+        "risk": "R1",
+        "do": "Review this briefing to assess if new information is available."
        }
       ]
      }
@@ -2978,13 +2862,13 @@
   ]
  },
  {
-  "name": "Weak Practices Only",
+  "name": "Weak Practices App",
   "facts": {
-   "project": "Weak Practices Only",
+   "project": "Weak Practices App",
    "risk_level": "Low",
-   "score": 14,
+   "score": 17,
    "packages_installed": 40,
-   "known_flaws": 0,
+   "known_flaws": 1,
    "critical": 0,
    "high": 0,
    "known_exploited": 0,
@@ -2992,38 +2876,53 @@
    "risks": [
     {
      "id": "R1",
+     "kind": "flaws",
+     "title": "1 known flaw in fontlib",
+     "detail": "Slow parsing of crafted fonts",
+     "about": "A crafted font file makes parsing take minutes of CPU time.",
+     "count": 1,
+     "critical": 0,
+     "known_exploited": 0,
+     "own": false,
+     "package": "fontlib",
+     "with_fix": 1,
+     "fix": "all"
+    },
+    {
+     "id": "R2",
      "kind": "practices",
      "title": "Weak security practices",
-     "detail": "Scored 0 out of 10 on: changes reviewed by a second person, releases signed, automated code scanning."
+     "detail": "Scored 0 out of 10, so missing or very weak: best-practice badge from OpenSSF, releases signed, automated code scanning."
     }
-   ]
+   ],
+   "exploit_chance": "under 1%"
   },
   "result": {
    "by": "ai",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3-flash-preview",
    "reviewer": "openai/gpt-oss-120b",
-   "key": "1dbb1f08f152e2d8",
-   "written": "2026-12-29",
+   "key": "5e92d4604724e21a",
+   "written": "2026-12-30",
    "why": {
-    "R1": "The project lacks security checks such as second-person code reviews, release signing, and automated scanning, which could allow errors or malicious changes to be introduced undetected."
+    "R1": "A specially prepared font file could cause the fontlib package to consume minutes of processing time during parsing."
    },
    "plan": {
     "30": [
      {
       "risk": "R1",
-      "do": "Implement internal review processes for any changes made to project configurations or integrations."
+      "do": "Ask the project maintainers for a release that includes the fix for the fontlib package."
      }
     ],
     "60": [
      {
-      "risk": "R1",
-      "do": "Evaluate alternative projects with more mature security practices."
+      "risk": "R2",
+      "do": "Pin a specific version of the project to ensure that any new releases are reviewed before use."
      }
     ],
     "90": [
      {
-      "risk": "R1",
-      "do": "Review this briefing to assess if the project's security posture has improved."
+      "risk": "general",
+      "do": "Review the briefing again."
      }
     ]
    }
@@ -3032,31 +2931,66 @@
    {
     "model": "gemini-3.1-flash-lite",
     "reviewer": "openai/gpt-oss-120b",
-    "problems": [],
+    "problems": [
+     "unsupported: \"The fontlib package could cause processing delays or system freezes if provided with a malicious font file.\" (The finding describes only slow parsing (minutes of CPU time), not system freezes; the claim of freezes is not supported.)"
+    ],
     "draft": {
      "risks": [
       {
        "id": "R1",
-       "why": "The project lacks security checks such as second-person code reviews, release signing, and automated scanning, which could allow errors or malicious changes to be introduced undetected."
+       "why": "The fontlib package could cause processing delays or system freezes if provided with a malicious font file."
       }
      ],
      "plan": {
       "30": [
        {
         "risk": "R1",
-        "do": "Implement internal review processes for any changes made to project configurations or integrations."
+        "do": "Ask the project maintainers for a release that includes the available fix for fontlib."
        }
       ],
       "60": [
        {
         "risk": "R1",
-        "do": "Evaluate alternative projects with more mature security practices."
+        "do": "Limit the types of font files the application is allowed to process until the update is applied."
        }
       ],
       "90": [
        {
         "risk": "R1",
-        "do": "Review this briefing to assess if the project's security posture has improved."
+        "do": "Review the briefing on the current security status of the project."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "reviewer": "openai/gpt-oss-120b",
+    "problems": [],
+    "draft": {
+     "risks": [
+      {
+       "id": "R1",
+       "why": "A specially prepared font file could cause the fontlib package to consume minutes of processing time during parsing."
+      }
+     ],
+     "plan": {
+      "30": [
+       {
+        "risk": "R1",
+        "do": "Ask the project maintainers for a release that includes the fix for the fontlib package."
+       }
+      ],
+      "60": [
+       {
+        "risk": "R2",
+        "do": "Pin a specific version of the project to ensure that any new releases are reviewed before use."
+       }
+      ],
+      "90": [
+       {
+        "risk": "general",
+        "do": "Review the briefing again."
        }
       ]
      }
