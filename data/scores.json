@@ -1,5 +1,5 @@
 {
- "scanned": "2026-12-29T20:42Z",
+ "scanned": "2026-12-30T01:56Z",
  "kev_version": "2026.12.29",
  "weights": {
   "vulnerabilities": 35,
@@ -8,6 +8,28 @@
   "maintenance": 15
  },
  "projects": [
+  {
+   "name": "Open WebUI",
+   "repo": "open-webui/open-webui",
+   "group": "Interfaces and workflow",
+   "basis": "release",
+   "score": 75,
+   "range": [
+    75,
+    75
+   ],
+   "band": "Critical",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 100,
+    "practices": 35.2,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0,
+   "unconfirmed": 0
+  },
   {
    "name": "Chroma",
    "repo": "chroma-core/chroma",
@@ -45,28 +67,6 @@
     "vulnerabilities": 100,
     "exploitation": 50.3,
     "practices": 32.8,
-    "maintenance": 0
-   },
-   "confidence": "High",
-   "confidence_points": 100,
-   "exact_share": 1.0,
-   "unconfirmed": 0
-  },
-  {
-   "name": "Open WebUI",
-   "repo": "open-webui/open-webui",
-   "group": "Interfaces and workflow",
-   "basis": "release",
-   "score": 51,
-   "range": [
-    51,
-    51
-   ],
-   "band": "High",
-   "parts": {
-    "vulnerabilities": 100,
-    "exploitation": 29.4,
-    "practices": 35.2,
     "maintenance": 0
    },
    "confidence": "High",
@@ -125,14 +125,14 @@
    "basis": "release",
    "score": null,
    "range": [
-    9,
-    50
+    10,
+    51
    ],
    "band": "Unknown",
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 46.8,
+    "practices": 47.9,
     "maintenance": 0
    },
    "confidence": "High",
@@ -167,15 +167,15 @@
    "repo": "langfuse/langfuse",
    "group": "Data and operations",
    "basis": "release",
-   "score": 18,
+   "score": 19,
    "range": [
-    18,
-    18
+    19,
+    19
    ],
    "band": "Low",
    "parts": {
-    "vulnerabilities": 35,
-    "exploitation": 7.8,
+    "vulnerabilities": 39,
+    "exploitation": 8.0,
     "practices": 15.0,
     "maintenance": 0
    },
@@ -451,9 +451,9 @@
  ],
  "sensitivity": {
   "top5": [
+   "Open WebUI",
    "Chroma",
    "n8n",
-   "Open WebUI",
    "AutoGen",
    "Milvus"
   ],
@@ -469,8 +469,7 @@
     "change": -10,
     "kept": 5,
     "band_changes": [
-     "Milvus",
-     "Open WebUI"
+     "Milvus"
     ]
    },
    {
@@ -478,8 +477,7 @@
     "change": 10,
     "kept": 5,
     "band_changes": [
-     "Milvus",
-     "Open WebUI"
+     "Milvus"
     ]
    },
    {
@@ -493,7 +491,6 @@
     "change": 10,
     "kept": 5,
     "band_changes": [
-     "Open WebUI",
      "Qdrant"
     ]
    },
@@ -510,8 +507,7 @@
     "change": 10,
     "kept": 5,
     "band_changes": [
-     "Milvus",
-     "Open WebUI"
+     "Milvus"
     ]
    },
    {

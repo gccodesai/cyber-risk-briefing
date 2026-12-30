@@ -19,17 +19,17 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T20:42Z",
+ "scanned": "2026-12-30T01:56Z",
  "errors": [],
  "info": {
   "full_name": "pytorch/pytorch",
-  "stars": 106553,
+  "stars": 106558,
   "archived": false,
   "last_commit": "2026-12-29T20:20:23Z",
   "days_since_commit": 0
  },
  "scorecard": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "score": 4.2,
   "source": "own run",
   "checks": {
@@ -57,10 +57,10 @@
  "source": null,
  "views": {
   "repo": {
-   "score": 26,
+   "score": 27,
    "band": "Moderate",
    "parts": {
-    "vulnerabilities": 37,
+    "vulnerabilities": 40,
     "exploitation": 3.8,
     "practices": 57.7,
     "maintenance": 0
@@ -215,6 +215,24 @@
      "url": "https://osv.dev/vulnerability/GHSA-6w46-j5rx-g56g",
      "kev": null,
      "epss": 0.00165
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162207",
+     "ids": [
+      "CVE-2026-162207",
+      "GHSA-p9q2-3w37-w9wr"
+     ],
+     "severity": "medium",
+     "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
+     "packages": [
+      "minimatch@11.0.9"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p9q2-3w37-w9wr",
+     "kev": null,
+     "epss": null
     },
     {
      "status": "affected",

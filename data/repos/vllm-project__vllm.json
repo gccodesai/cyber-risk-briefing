@@ -19,17 +19,17 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T20:42Z",
+ "scanned": "2026-12-30T01:56Z",
  "errors": [],
  "info": {
   "full_name": "vllm-project/vllm",
-  "stars": 99839,
+  "stars": 99842,
   "archived": false,
-  "last_commit": "2026-12-29T19:19:37Z",
+  "last_commit": "2026-12-30T01:35:27Z",
   "days_since_commit": 0
  },
  "scorecard": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "score": 6.2,
   "source": "own run",
   "checks": {
@@ -57,11 +57,11 @@
  "source": null,
  "views": {
   "repo": {
-   "score": 48,
-   "band": "Moderate",
+   "score": 75,
+   "band": "Critical",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 19.2,
+    "exploitation": 100,
     "practices": 37.7,
     "maintenance": 0
    },
@@ -69,6 +69,34 @@
    "dependencies": 1449,
    "exact": 1345,
    "vulnerabilities": [
+    {
+     "status": "affected",
+     "id": "CVE-2026-111497",
+     "ids": [
+      "BIT-brotli-2026-111497",
+      "BIT-dotnet-2026-111497",
+      "BIT-dotnet-sdk-2026-111497",
+      "BIT-node-2026-111497",
+      "BIT-node-min-2026-111497",
+      "BIT-powershell-2026-111497",
+      "CVE-2026-111497",
+      "GHSA-9v8h-qqgm-4m35",
+      "GHSA-c9gr-gmg4-2vqv",
+      "GO-2026-6888",
+      "PYSEC-2026-4322",
+      "PYSEC-2026-4323"
+     ],
+     "severity": "critical",
+     "summary": "Brotli: Out-of-bounds write in the Brotli decoder (\"Node2Shell\") also affects the PyPI Brotli package",
+     "packages": [
+      "pyarrow@25.0.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9v8h-qqgm-4m35",
+     "kev": "2026-10-27",
+     "epss": 0.99999
+    },
     {
      "status": "affected",
      "id": "CVE-2026-120506",
@@ -203,6 +231,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-119195",
+     "ids": [
+      "CVE-2026-119195",
+      "GHSA-9m75-vc3g-4x39"
+     ],
+     "severity": "high",
+     "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
+     "packages": [
+      "pyasn1@0.6.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9m75-vc3g-4x39",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-119196",
      "ids": [
       "CVE-2026-119196",
@@ -216,24 +262,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-2qm8-x737-gmw5",
-     "kev": null,
-     "epss": 0.0055
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-119194",
-     "ids": [
-      "CVE-2026-119194",
-      "GHSA-fm9c-5rcf-2q5p"
-     ],
-     "severity": "high",
-     "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
-     "packages": [
-      "pyasn1@0.6.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-fm9c-5rcf-2q5p",
      "kev": null,
      "epss": 0.0055
     },
@@ -257,19 +285,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-119195",
+     "id": "CVE-2026-119194",
      "ids": [
-      "CVE-2026-119195",
-      "GHSA-9m75-vc3g-4x39"
+      "CVE-2026-119194",
+      "GHSA-fm9c-5rcf-2q5p"
      ],
      "severity": "high",
-     "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
+     "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
      "packages": [
       "pyasn1@0.6.4"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9m75-vc3g-4x39",
+     "url": "https://osv.dev/vulnerability/GHSA-fm9c-5rcf-2q5p",
      "kev": null,
      "epss": 0.0055
     },
@@ -501,19 +529,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144338",
+     "id": "CVE-2026-144333",
      "ids": [
-      "CVE-2026-144338",
-      "GHSA-5qxg-3g64-7g62"
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
      ],
      "severity": "low",
-     "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
      "packages": [
       "filelock@4.2.6"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
      "kev": null,
      "epss": 0.00277
     },
@@ -537,6 +565,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-144338",
+     "ids": [
+      "CVE-2026-144338",
+      "GHSA-5qxg-3g64-7g62"
+     ],
+     "severity": "low",
+     "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+     "packages": [
+      "filelock@4.2.6"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-144336",
      "ids": [
       "CVE-2026-144336",
@@ -552,42 +598,6 @@
      "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
      "kev": null,
      "epss": 0.00277
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-144333",
-     "ids": [
-      "CVE-2026-144333",
-      "GHSA-f65c-c2qh-wf3m"
-     ],
-     "severity": "low",
-     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
-     "packages": [
-      "filelock@4.2.6"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-144383",
-     "ids": [
-      "CVE-2026-144383",
-      "GHSA-8gxc-gmm5-cjc4"
-     ],
-     "severity": "low",
-     "summary": "filelock: Failed async release can unlock under a later holder",
-     "packages": [
-      "filelock@4.2.6"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
-     "kev": null,
-     "epss": 0.0027
     },
     {
      "status": "affected",
@@ -609,21 +619,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144335",
+     "id": "CVE-2026-144383",
      "ids": [
-      "CVE-2026-144335",
-      "GHSA-cx2x-xp53-fq3w"
+      "CVE-2026-144383",
+      "GHSA-8gxc-gmm5-cjc4"
      ],
-     "severity": "medium",
-     "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+     "severity": "low",
+     "summary": "filelock: Failed async release can unlock under a later holder",
      "packages": [
       "filelock@4.2.6"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w",
+     "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4",
      "kev": null,
-     "epss": 0.00268
+     "epss": 0.0027
     },
     {
      "status": "affected",
@@ -640,6 +650,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+     "kev": null,
+     "epss": 0.00268
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144335",
+     "ids": [
+      "CVE-2026-144335",
+      "GHSA-cx2x-xp53-fq3w"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+     "packages": [
+      "filelock@4.2.6"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w",
      "kev": null,
      "epss": 0.00268
     },
@@ -753,24 +781,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144403",
-     "ids": [
-      "CVE-2026-144403",
-      "GHSA-6w8w-m5rc-xhvp"
-     ],
-     "severity": "low",
-     "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
-     "packages": [
-      "filelock@4.2.6"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp",
-     "kev": null,
-     "epss": 0.0023
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144393",
      "ids": [
       "CVE-2026-144393",
@@ -784,6 +794,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144403",
+     "ids": [
+      "CVE-2026-144403",
+      "GHSA-6w8w-m5rc-xhvp"
+     ],
+     "severity": "low",
+     "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+     "packages": [
+      "filelock@4.2.6"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp",
      "kev": null,
      "epss": 0.0023
     },
@@ -897,24 +925,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144386",
-     "ids": [
-      "CVE-2026-144386",
-      "GHSA-x3f4-g3q6-f985"
-     ],
-     "severity": "low",
-     "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
-     "packages": [
-      "filelock@4.2.6"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
-     "kev": null,
-     "epss": 0.00205
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144384",
      "ids": [
       "CVE-2026-144384",
@@ -933,21 +943,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144351",
+     "id": "CVE-2026-144386",
      "ids": [
-      "CVE-2026-144351",
-      "GHSA-69rv-9gxw-r2jh"
+      "CVE-2026-144386",
+      "GHSA-x3f4-g3q6-f985"
      ],
      "severity": "low",
-     "summary": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+     "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
      "packages": [
       "filelock@4.2.6"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-69rv-9gxw-r2jh",
+     "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
      "kev": null,
-     "epss": 0.00204
+     "epss": 0.00205
     },
     {
      "status": "affected",
@@ -964,6 +974,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144351",
+     "ids": [
+      "CVE-2026-144351",
+      "GHSA-69rv-9gxw-r2jh"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+     "packages": [
+      "filelock@4.2.6"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-69rv-9gxw-r2jh",
      "kev": null,
      "epss": 0.00204
     },

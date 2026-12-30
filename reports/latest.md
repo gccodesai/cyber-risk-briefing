@@ -1,6 +1,6 @@
 # Latest scan
 
-Scanned 2026-12-29T20:42Z · KEV catalog 2026.12.29
+Scanned 2026-12-30T01:56Z · KEV catalog 2026.12.29
 
 - **Data gate:** 20 of 20 projects reach Medium confidence or better (needs 15): **pass**
 - **Weight sensitivity:** at least 5 of the top 5 stay when any weight moves by 10 points (needs 4): **pass**
@@ -9,19 +9,19 @@ Scanned 2026-12-29T20:42Z · KEV catalog 2026.12.29
 
 | Project | Score | Band | Confidence | Vulns | Exploit | Practices | Maint. | Release | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| Open WebUI | 75 | Critical | High | 100 | 100 | 35 | 0 | 0.14.3 | practices: own scan |
 | Chroma | 57 | High | High | 100 | 26 | 52 | 25 | 1.5.9 | 4 open in the project itself |
 | n8n | 57 | High | High | 100 | 50 | 33 | 0 | 2.50.21 |  |
-| Open WebUI | 51 | High | High | 100 | 29 | 35 | 0 | 0.14.3 | practices: own scan |
 | AutoGen | 50 | High | High | 3 | 0 | 40 | 100 | 0.7.5 | archived |
 | Milvus | 50 | High | High | 100 | 8 | 62 | 0 | v3.0.8 |  |
-| Ollama | 9–50 | Unknown | High | 0 | 0 | 47 | 0 | v0.40.26 | practices: own scan, 9 unconfirmed flaws, so a range |
+| Ollama | 10–51 | Unknown | High | 0 | 0 | 48 | 0 | v0.40.26 | practices: own scan, 9 unconfirmed flaws, so a range |
 | Qdrant | 20 | Low | High | 26 | 0 | 57 | 0 | v1.21.0 | practices: own scan |
-| Langfuse | 18 | Low | High | 35 | 8 | 15 | 0 | v4.107.0 | practices: own scan |
+| Langfuse | 19 | Low | High | 39 | 8 | 15 | 0 | v4.107.0 | practices: own scan |
 | ComfyUI | 12 | Low | High | 3 | 0 | 54 | 0 | v0.50.0 | practices: own scan |
 | PyTorch | 12 | Low | High | 0 | 0 | 58 | 0 | 2.16.0 | practices: own scan |
 | MLflow | 11 | Low | High | 3 | 0 | 51 | 0 | 3.19.0 |  |
 | Gradio | 10 | Low | High | 3 | 0 | 46 | 0 | 6.34.0 |  |
-| LiteLLM | 10 | Low | High | 0 | 0 | 49 | 0 | 1.115.1 |  |
+| LiteLLM | 10 | Low | High | 0 | 0 | 49 | 0 | 1.116.0 |  |
 | vLLM | 10 | Low | High | 7 | 1 | 38 | 0 | 0.36.0 | practices: own scan |
 | LangChain | 9 | Low | High | 0 | 0 | 46 | 0 | 1.7.1 |  |
 | CrewAI | 8 | Low | High | 0 | 0 | 42 | 0 | 1.15.56 | practices: own scan |
@@ -54,40 +54,40 @@ Vulnerabilities are critical/high/medium/low.
 
 | Project | Repo: exact versions | Repo: vulns | Repo score | Release: deps | Release: vulns | Release score |
 |---|---|---|---|---|---|---|
-| Chroma | 3057/3234 | 31/178/208/43 | 78 | 84 | 3/4/1/0 | 57 |
-| n8n | 3755/4255 | 2/58/45/13 | 56 | 1843 | 4/59/50/8 | 57 |
-| Open WebUI | 1756/1756 | 11/67/73/35 | 75 | 243 | 3/13/6/0 | 51 |
-| AutoGen | 1677/1677 | 4/91/63/18 | 79 | 11 | 0/0/1/0 | 50 |
-| Milvus | 403/422 | 0/5/12/3 | 48 | 290 | 1/6/9/0 | 50 |
-| Ollama | 958/958 | 11/68/57/19 | 75 | 84 | 0/0/0/0 | ? |
+| Open WebUI | 1756/1756 | 12/67/79/36 | 75 | 243 | 4/13/6/0 | 75 |
+| Chroma | 3057/3234 | 31/178/217/44 | 78 | 84 | 3/4/1/0 | 57 |
+| n8n | 3755/4255 | 2/58/53/15 | 56 | 1843 | 4/59/57/9 | 57 |
+| AutoGen | 1677/1677 | 4/91/64/18 | 79 | 11 | 0/0/1/0 | 50 |
+| Milvus | 403/422 | 1/5/13/3 | 77 | 290 | 1/6/12/0 | 50 |
+| Ollama | 359/359 | 0/0/0/0 | 10 | 84 | 0/0/0/0 | ? |
 | Qdrant | 998/1060 | 0/3/19/27 | 49 | 891 | 0/2/2/0 | 20 |
-| Langfuse | 2758/2976 | 0/6/15/0 | 42 | 1489 | 0/2/5/0 | 18 |
+| Langfuse | 2758/2976 | 0/6/16/1 | 42 | 1489 | 0/2/6/1 | 19 |
 | ComfyUI | 6/41 | 0/0/0/0 | ? | 107 | 0/0/1/0 | 12 |
-| PyTorch | 217/257 | 0/2/5/2 | 26 | 29 | 0/0/0/0 | 12 |
-| MLflow | 5328/5551 | 51/354/303/93 | 75 | 86 | 0/0/1/0 | 11 |
-| Gradio | 1668/1852 | 14/131/103/48 | 75 | 52 | 0/0/1/0 | 10 |
-| LiteLLM | 2385/2482 | 8/45/73/32 | 60 | 61 | 0/0/0/0 | 10 |
-| vLLM | 1345/1449 | 1/13/14/28 | 48 | 200 | 0/0/2/1 | 10 |
+| PyTorch | 217/257 | 0/2/6/2 | 27 | 29 | 0/0/0/0 | 12 |
+| MLflow | 5328/5551 | 52/362/319/98 | 75 | 86 | 0/0/1/0 | 11 |
+| Gradio | 1668/1852 | 14/131/109/49 | 75 | 52 | 0/0/1/0 | 10 |
+| LiteLLM | 2385/2482 | 9/45/74/32 | 75 | 61 | 0/0/0/0 | 10 |
+| vLLM | 1345/1449 | 2/13/14/28 | 75 | 200 | 0/0/2/1 | 10 |
 | LangChain | 498/498 | 3/6/3/0 | 52 | 39 | 0/0/0/0 | 9 |
-| CrewAI | 543/653 | 10/36/28/25 | 58 | 64 | 0/0/0/0 | 8 |
-| LlamaIndex | 3035/3083 | 39/302/254/59 | 75 | 71 | 0/0/1/0 | 8 |
+| CrewAI | 543/653 | 11/36/28/25 | 75 | 64 | 0/0/0/0 | 8 |
+| LlamaIndex | 3035/3083 | 40/303/254/59 | 75 | 71 | 0/0/1/0 | 8 |
 | Transformers | 2/37 | 0/0/1/0 | ? | 33 | 0/0/0/0 | 8 |
-| Streamlit | 1689/1865 | 0/0/2/1 | 8 | 34 | 0/0/1/0 | 7 |
+| Streamlit | 1689/1865 | 1/0/4/2 | 75 | 34 | 0/0/1/0 | 7 |
 | TensorFlow | 99/169 | 0/1/2/1 | 10 | 31 | 0/0/0/0 | 3 |
 
 ## Weight sensitivity
 
-Top 5: Chroma, n8n, Open WebUI, AutoGen, Milvus
+Top 5: Open WebUI, Chroma, n8n, AutoGen, Milvus
 
 | Weight moved | Change | Top 5 kept | Projects that change band |
 |---|---|---|---|
 | vulnerabilities | +10 | 5 | none |
-| vulnerabilities | -10 | 5 | Milvus, Open WebUI |
-| exploitation | +10 | 5 | Milvus, Open WebUI |
+| vulnerabilities | -10 | 5 | Milvus |
+| exploitation | +10 | 5 | Milvus |
 | exploitation | -10 | 5 | none |
-| practices | +10 | 5 | Open WebUI, Qdrant |
+| practices | +10 | 5 | Qdrant |
 | practices | -10 | 5 | Milvus |
-| maintenance | +10 | 5 | Milvus, Open WebUI |
+| maintenance | +10 | 5 | Milvus |
 | maintenance | -10 | 5 | none |
 
 ## Collection problems

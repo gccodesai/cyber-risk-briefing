@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T20:42Z",
+ "scanned": "2026-12-30T01:56Z",
  "errors": [],
  "info": {
   "full_name": "milvus-io/milvus",
   "stars": 46969,
   "archived": false,
-  "last_commit": "2026-12-29T18:46:23Z",
+  "last_commit": "2026-12-30T01:48:22Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -58,11 +58,11 @@
  "source": null,
  "views": {
   "repo": {
-   "score": 48,
-   "band": "Moderate",
+   "score": 77,
+   "band": "Critical",
    "parts": {
-    "vulnerabilities": 89,
-    "exploitation": 15.0,
+    "vulnerabilities": 100,
+    "exploitation": 100,
     "practices": 61.9,
     "maintenance": 0
    },
@@ -70,6 +70,36 @@
    "dependencies": 422,
    "exact": 403,
    "vulnerabilities": [
+    {
+     "status": "affected",
+     "id": "CVE-2026-111497",
+     "ids": [
+      "BIT-brotli-2026-111497",
+      "BIT-dotnet-2026-111497",
+      "BIT-dotnet-sdk-2026-111497",
+      "BIT-node-2026-111497",
+      "BIT-node-min-2026-111497",
+      "BIT-powershell-2026-111497",
+      "CVE-2026-111497",
+      "GHSA-9v8h-qqgm-4m35",
+      "GHSA-c9gr-gmg4-2vqv",
+      "GO-2026-6888",
+      "PYSEC-2026-4322",
+      "PYSEC-2026-4323"
+     ],
+     "severity": "critical",
+     "summary": "Brotli: Out-of-bounds write in the Brotli decoder (\"Node2Shell\") also affects the PyPI Brotli package",
+     "packages": [
+      "pyarrow@14.0.1",
+      "pyarrow@21.0.0",
+      "pyarrow@23.0.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9v8h-qqgm-4m35",
+     "kev": "2026-10-27",
+     "epss": 0.99999
+    },
     {
      "status": "affected",
      "id": "CVE-2022-29526",
@@ -110,25 +140,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-97047",
-     "ids": [
-      "BIT-golang-2026-97047",
-      "CVE-2026-97047",
-      "GO-2026-7052"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
-     "packages": [
-      "golang.org/x/net@v0.58.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7052",
-     "kev": null,
-     "epss": 0.01254
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-97044",
      "ids": [
       "BIT-golang-2026-97044",
@@ -143,6 +154,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7051",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97047",
+     "ids": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047",
+      "GO-2026-7052"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7052",
      "kev": null,
      "epss": 0.01254
     },
@@ -448,6 +478,24 @@
      "url": "https://osv.dev/vulnerability/GO-2026-5024",
      "kev": null,
      "epss": 0.0015
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162186",
+     "ids": [
+      "CVE-2026-162186",
+      "GHSA-fjhj-hvgg-j937"
+     ],
+     "severity": "medium",
+     "summary": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports",
+     "packages": [
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.48.0"
+     ],
+     "fix": false,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fjhj-hvgg-j937",
+     "kev": null,
+     "epss": null
     }
    ]
   },
@@ -781,6 +829,68 @@
      "fix": false,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-5048",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162186",
+     "ids": [
+      "CVE-2026-162186",
+      "GHSA-fjhj-hvgg-j937"
+     ],
+     "severity": "medium",
+     "summary": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports",
+     "about": "A retryable OTLP response can make the exporter retry loop bypass RetryConfig.MaxElapsedTime . In current HTTP exporter releases, a parseable Retry-After value of at least 9,223,372,037 seconds, or a sufficiently distant HTTP date, becomes math.MaxInt64 as a time.Duration . The loop checks elapsed + throttle maxElapsedTime ; that addition overflows, so it starts an effectively 292-year wait instead of rejecting a delay beyond the retry budget. With OpenTelemetry Go v1.47.0's HTTP exporters, a synchronous trace export without a caller deadline can therefore block span.End() after one crafted response. This is a conditional availability issue in the SDK and its host application, not a vulnerability reachable through arbitrary telemetry input. The affected released Go module paths below all start with go.opentelemetry.io/otel/exporters/otlp/ . The first affected version is the first...",
+     "packages": [
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.45.0",
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.45.0",
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.45.0"
+     ],
+     "fix": false,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fjhj-hvgg-j937",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162188",
+     "ids": [
+      "CVE-2026-162188",
+      "GHSA-49pp-h3pg-v763"
+     ],
+     "severity": "medium",
+     "summary": "OpenTelemetry-Go: Malformed HTTP input can cause loss of unrelated spans in an OTLP export batch",
+     "about": "The OpenTelemetry Go OTLP exporters can place a string containing invalid UTF-8 into a protobuf string field. Protobuf marshaling then rejects the entire export request. In a reproduced trace configuration, an unauthenticated HTTP request supplies the malformed string through its User-Agent header. When the resulting span shares a batch with spans from other requests, none of the spans in that batch reach the collector. Repeated malformed requests can cause continuing trace loss while the application continues serving requests. The reporter reproduced this with go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0, OpenTelemetry Go SDK and OTLP/HTTP trace exporter v1.47.0, and a BatchSpanProcessor . The HTTP endpoint accepted requests without authentication. The attacker controls request metadata bytes, such as User-Agent ; they need no collector credentials, application...",
+     "packages": [
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.45.0",
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.45.0",
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.45.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-49pp-h3pg-v763",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162195",
+     "ids": [
+      "CVE-2026-162195",
+      "GHSA-g3pw-h497-xqr9"
+     ],
+     "severity": "medium",
+     "summary": "OpenTelemetry Go: Malformed OTLP exporter headers can disclose credentials in application logs",
+     "about": "During OTLP exporter configuration, malformed header settings can place credentials in diagnostic output. In otlploggrpc and otlploghttp , one malformed entry in OTEL EXPORTER OTLP HEADERS or OTEL EXPORTER OTLP LOGS HEADERS causes an error containing the entire raw header setting , including otherwise valid credential headers. The default OpenTelemetry error handler writes that error to stderr. The metric and trace exporters report the malformed entry or value, rather than the complete setting. The affected Go modules have the prefix go.opentelemetry.io/otel/exporters/otlp/ . The affected released versions are: Module suffix Affected versions --- --- otlplog/otlploggrpc 0.5.0 through 0.23.0 otlplog/otlploghttp 0.2.0-alpha through 0.23.0 otlpmetric/otlpmetricgrpc , otlpmetric/otlpmetrichttp 0.34.0 through 1.47.0 otlptrace/otlptracegrpc , otlptrace/otlptracehttp 1.11.2 through 1.47.0 The...",
+     "packages": [
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.45.0",
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.45.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g3pw-h497-xqr9",
      "kev": null,
      "epss": null
     },

@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T20:42Z",
+ "scanned": "2026-12-30T01:56Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
-  "stars": 62039,
+  "stars": 62041,
   "archived": true,
   "last_commit": "2026-11-12T10:19:33Z",
   "days_since_commit": 47
@@ -2314,24 +2314,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-67313",
-     "ids": [
-      "CVE-2026-67313",
-      "GHSA-42h9-826w-cgv3"
-     ],
-     "severity": "medium",
-     "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
-     "packages": [
-      "axios@1.9.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
-     "kev": null,
-     "epss": 0.00379
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-42038",
      "ids": [
       "CVE-2026-42038",
@@ -2345,6 +2327,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
+     "kev": null,
+     "epss": 0.00379
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-67313",
+     "ids": [
+      "CVE-2026-67313",
+      "GHSA-42h9-826w-cgv3"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
      "kev": null,
      "epss": 0.00379
     },
@@ -3040,24 +3040,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2025-68458",
-     "ids": [
-      "CVE-2025-68458",
-      "GHSA-8fgc-7cc6-rx7x"
-     ],
-     "severity": "low",
-     "summary": "webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior",
-     "packages": [
-      "webpack@5.98.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8fgc-7cc6-rx7x",
-     "kev": null,
-     "epss": 0.0023
-    },
-    {
-     "status": "affected",
      "id": "CVE-2025-68157",
      "ids": [
       "CVE-2025-68157",
@@ -3071,6 +3053,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-38r7-794h-5758",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2025-68458",
+     "ids": [
+      "CVE-2025-68458",
+      "GHSA-8fgc-7cc6-rx7x"
+     ],
+     "severity": "low",
+     "summary": "webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior",
+     "packages": [
+      "webpack@5.98.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8fgc-7cc6-rx7x",
      "kev": null,
      "epss": 0.0023
     },
@@ -3269,6 +3269,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5c6j-r48x-rmvq",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162117",
+     "ids": [
+      "CVE-2026-162117",
+      "GHSA-xmcr-vgrj-vxj8"
+     ],
+     "severity": "medium",
+     "summary": "UAParser.js: Polynomial ReDoS (Regular-Expression Denial-of-Service) in Naver and Archos detection",
+     "packages": [
+      "ua-parser-js@1.0.40"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xmcr-vgrj-vxj8",
      "kev": null,
      "epss": null
     }

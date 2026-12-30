@@ -3,15 +3,15 @@
  "repo": "langfuse/langfuse",
  "group": "Data and operations",
  "basis": "release",
- "score": 18,
+ "score": 19,
  "range": [
-  18,
-  18
+  19,
+  19
  ],
  "band": "Low",
  "parts": {
-  "vulnerabilities": 35,
-  "exploitation": 7.8,
+  "vulnerabilities": 39,
+  "exploitation": 8.0,
   "practices": 15.0,
   "maintenance": 0
  },
@@ -19,17 +19,17 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-29T20:42Z",
+ "scanned": "2026-12-30T01:56Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
-  "stars": 39191,
+  "stars": 39200,
   "archived": false,
-  "last_commit": "2026-12-29T17:55:15Z",
+  "last_commit": "2026-12-29T22:48:16Z",
   "days_since_commit": 0
  },
  "scorecard": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "score": 8.5,
   "source": "own run",
   "checks": {
@@ -65,7 +65,7 @@
    "band": "Moderate",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 13.0,
+    "exploitation": 13.2,
     "practices": 15.0,
     "maintenance": 0
    },
@@ -167,24 +167,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-145168",
-     "ids": [
-      "CVE-2026-145168",
-      "GHSA-qx47-vpjg-465w"
-     ],
-     "severity": "medium",
-     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
-     "packages": [
-      "domutils@3.2.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
-     "kev": null,
-     "epss": 0.01069
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-145166",
      "ids": [
       "CVE-2026-145166",
@@ -198,6 +180,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-145168",
+     "ids": [
+      "CVE-2026-145168",
+      "GHSA-qx47-vpjg-465w"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
      "kev": null,
      "epss": 0.01069
     },
@@ -329,6 +329,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-101915",
+     "ids": [
+      "CVE-2026-101915",
+      "GHSA-f596-whhp-79r4"
+     ],
+     "severity": "low",
+     "summary": "@grpc/grpc-js: The server transmits some error messages thrown by method handlers to the client in status messages",
+     "packages": [
+      "@grpc/grpc-js@1.14.5"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f596-whhp-79r4",
+     "kev": null,
+     "epss": 0.00251
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0343",
      "ids": [
       "GHSA-ppcp-v39w-8jq2",
@@ -347,19 +365,19 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0338",
+     "id": "CVE-2026-162207",
      "ids": [
-      "GHSA-465w-v9q3-7j98",
-      "RUSTSEC-2026-0338"
+      "CVE-2026-162207",
+      "GHSA-p9q2-3w37-w9wr"
      ],
-     "severity": null,
-     "summary": "Remote peer can panic quinn-proto with zero-length STREAM frames during unordered reads",
+     "severity": "medium",
+     "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
      "packages": [
-      "quinn-proto@0.11.17"
+      "minimatch@11.0.10"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0338",
+     "url": "https://osv.dev/vulnerability/GHSA-p9q2-3w37-w9wr",
      "kev": null,
      "epss": null
     },
@@ -383,6 +401,24 @@
     },
     {
      "status": "affected",
+     "id": "RUSTSEC-2026-0338",
+     "ids": [
+      "GHSA-465w-v9q3-7j98",
+      "RUSTSEC-2026-0338"
+     ],
+     "severity": null,
+     "summary": "Remote peer can panic quinn-proto with zero-length STREAM frames during unordered reads",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0338",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0524",
      "ids": [
       "GHSA-wppq-2f6r-wfvm",
@@ -396,6 +432,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0524",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0650",
+     "ids": [
+      "RUSTSEC-2026-0650"
+     ],
+     "severity": null,
+     "summary": "Parsing Value from untrusted input can overflow stack",
+     "packages": [
+      "serde_json@1.0.151"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
      "kev": null,
      "epss": null
     },
@@ -432,32 +485,15 @@
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
      "kev": null,
      "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0650",
-     "ids": [
-      "RUSTSEC-2026-0650"
-     ],
-     "severity": null,
-     "summary": "Parsing Value from untrusted input can overflow stack",
-     "packages": [
-      "serde_json@1.0.151"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
-     "kev": null,
-     "epss": null
     }
    ]
   },
   "release": {
-   "score": 18,
+   "score": 19,
    "band": "Low",
    "parts": {
-    "vulnerabilities": 35,
-    "exploitation": 7.8,
+    "vulnerabilities": 39,
+    "exploitation": 8.0,
     "practices": 15.0,
     "maintenance": 0
    },
@@ -524,25 +560,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-145168",
-     "ids": [
-      "CVE-2026-145168",
-      "GHSA-qx47-vpjg-465w"
-     ],
-     "severity": "medium",
-     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
-     "about": "Applications that search untrusted HTML or XML documents with domutils' find() or findAll() , or with the helpers built on find() ( filter() , getElements() , getElementsByTagName() , getElementsByClassName() and getElementsByTagType() ), are affected. These functions kept the child lists still to be searched on a stack that they grew and shrank at its front with unshift() and shift() , which moves every entry already on it, so searching a deeply nested document took time quadratic in its depth. 100,000 nested tags (300 KB) keep findAll() busy for about 2 seconds with domutils 4.0.2 on Node.js, blocking the event loop. = 3.1.0, <= 4.0.2 : getElementsByClassName() from 3.2.0, which added it, and the other functions from 3.1.0, which introduced these stacks. Fixed in 4.1.0, which grows and shrinks the stacks at their ends. Reject documents nested deeper than the application needs before...",
-     "packages": [
-      "domutils@3.2.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
-     "kev": null,
-     "epss": 0.01069
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-145166",
      "ids": [
       "CVE-2026-145166",
@@ -557,6 +574,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-145168",
+     "ids": [
+      "CVE-2026-145168",
+      "GHSA-qx47-vpjg-465w"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "about": "Applications that search untrusted HTML or XML documents with domutils' find() or findAll() , or with the helpers built on find() ( filter() , getElements() , getElementsByTagName() , getElementsByClassName() and getElementsByTagType() ), are affected. These functions kept the child lists still to be searched on a stack that they grew and shrank at its front with unshift() and shift() , which moves every entry already on it, so searching a deeply nested document took time quadratic in its depth. 100,000 nested tags (300 KB) keep findAll() busy for about 2 seconds with domutils 4.0.2 on Node.js, blocking the event loop. = 3.1.0, <= 4.0.2 : getElementsByClassName() from 3.2.0, which added it, and the other functions from 3.1.0, which introduced these stacks. Fixed in 4.1.0, which grows and shrinks the stacks at their ends. Reject documents nested deeper than the application needs before...",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
      "kev": null,
      "epss": 0.01069
     },
@@ -597,6 +633,44 @@
      "url": "https://osv.dev/vulnerability/GHSA-r9w7-75q6-r884",
      "kev": null,
      "epss": 0.00957
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-101915",
+     "ids": [
+      "CVE-2026-101915",
+      "GHSA-f596-whhp-79r4"
+     ],
+     "severity": "low",
+     "summary": "@grpc/grpc-js: The server transmits some error messages thrown by method handlers to the client in status messages",
+     "about": "If an application method handler crashes, the error message is included in the status message sent to the client. This can leak to the client any sensitive data that may be included in the error message. This impacts anyone using @grpc/grpc-js to run servers. Patches are available in versions 1.13.7 and 1.14.6. This can be avoided by using a top-level error handler in method handlers to strip out sensitive error information.",
+     "packages": [
+      "@grpc/grpc-js@1.14.5"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f596-whhp-79r4",
+     "kev": null,
+     "epss": 0.00251
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162207",
+     "ids": [
+      "CVE-2026-162207",
+      "GHSA-p9q2-3w37-w9wr"
+     ],
+     "severity": "medium",
+     "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
+     "about": "A single 6.5 KB pattern compiled with default options ( optimizationLevel: 1 , noext: false ) synchronously blocks the Node.js event loop for 3.76 s at M=40, d=8 ( 20,480 expanded rows, 40.7x slower than noext: true ). Because the expanded weight exceeds cacheMaxEntryWeight = 4,096 , the compiled matcher is not cached , so repeated top-level minimatch() calls pay the full stall every time ( call1=1369.8ms , call2=1336.0ms for M=40, d=7 ). Adding /{0,1} ( +6 bytes per increment of d ) doubles both row count and compile time while staying below braceExpandMax = 100,000 (e.g., d=10 is 6,541 bytes / 81,920 rows, projecting to ~15 s on the same hardware; M=80, d=9 is ~25 KB / 81,920 rows and scales superlinearly with M ). A small number of such patterns can stall a single-threaded Node.js service. Under default options ( optimizationLevel: 1 , noext: false ), Minimatch.mergeRows() recomputes...",
+     "packages": [
+      "minimatch@11.0.10"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p9q2-3w37-w9wr",
+     "kev": null,
+     "epss": null
     }
    ]
   }
