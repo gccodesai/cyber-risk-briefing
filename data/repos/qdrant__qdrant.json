@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-30T01:56Z",
+ "scanned": "2026-12-30T07:28Z",
  "errors": [],
  "info": {
   "full_name": "qdrant/qdrant",
-  "stars": 36234,
+  "stars": 36235,
   "archived": false,
   "last_commit": "2026-12-21T14:47:44Z",
   "days_since_commit": 8
@@ -107,24 +107,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144333",
-     "ids": [
-      "CVE-2026-144333",
-      "GHSA-f65c-c2qh-wf3m"
-     ],
-     "severity": "low",
-     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
-     "packages": [
-      "filelock@4.1.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144387",
      "ids": [
       "CVE-2026-144387",
@@ -138,24 +120,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-144338",
-     "ids": [
-      "CVE-2026-144338",
-      "GHSA-5qxg-3g64-7g62"
-     ],
-     "severity": "low",
-     "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
-     "packages": [
-      "filelock@4.1.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
      "kev": null,
      "epss": 0.00277
     },
@@ -179,21 +143,39 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144339",
+     "id": "CVE-2026-144333",
      "ids": [
-      "CVE-2026-144339",
-      "GHSA-57mc-wxv7-332q"
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
      ],
      "severity": "low",
-     "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
      "packages": [
       "filelock@4.1.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
      "kev": null,
-     "epss": 0.0027
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144338",
+     "ids": [
+      "CVE-2026-144338",
+      "GHSA-5qxg-3g64-7g62"
+     ],
+     "severity": "low",
+     "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
+     "kev": null,
+     "epss": 0.00277
     },
     {
      "status": "affected",
@@ -215,21 +197,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144334",
+     "id": "CVE-2026-144339",
      "ids": [
-      "CVE-2026-144334",
-      "GHSA-fmp2-7mgr-gp5h"
+      "CVE-2026-144339",
+      "GHSA-57mc-wxv7-332q"
      ],
-     "severity": "medium",
-     "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+     "severity": "low",
+     "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
      "packages": [
       "filelock@4.1.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+     "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q",
      "kev": null,
-     "epss": 0.00268
+     "epss": 0.0027
     },
     {
      "status": "affected",
@@ -246,6 +228,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w",
+     "kev": null,
+     "epss": 0.00268
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144334",
+     "ids": [
+      "CVE-2026-144334",
+      "GHSA-fmp2-7mgr-gp5h"
+     ],
+     "severity": "medium",
+     "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
      "kev": null,
      "epss": 0.00268
     },
@@ -882,23 +882,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0194",
-     "ids": [
-      "RUSTSEC-2026-0194"
-     ],
-     "severity": "high",
-     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
-     "packages": [
-      "quick-xml@0.26.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0195",
      "ids": [
       "RUSTSEC-2026-0195"
@@ -911,6 +894,23 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0195",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0194",
+     "ids": [
+      "RUSTSEC-2026-0194"
+     ],
+     "severity": "high",
+     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
+     "packages": [
+      "quick-xml@0.26.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
      "kev": null,
      "epss": null
     },
@@ -966,24 +966,6 @@
    "vulnerabilities": [
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0194",
-     "ids": [
-      "RUSTSEC-2026-0194"
-     ],
-     "severity": "high",
-     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
-     "about": "Any code that parses untrusted XML and iterates a start tag's attributes with the default duplicate check enabled can be made to spend CPU time quadratic in the number of attributes on a single tag. Because the check is pure computation with no .await /I/O, an I/O-based timeout on the consumer (for example a read or request timeout) cannot interrupt it while it runs. Measured cost of a single start tag, release build: Attributes on one tag Time --- --- 80,000 ~6 s 800,000 ~10 min The cost grows with the square of the attribute count, so a start tag of a few tens of megabytes can stall a parsing thread for hours. No memory is exhausted and the parser does not crash; the effect is CPU exhaustion on the thread doing the parsing: a single crafted start tag can pin a CPU core for minutes to hours, denying service to that worker. A deployment that places a wall-clock bound on parsing, or...",
-     "packages": [
-      "quick-xml@0.26.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0195",
      "ids": [
       "RUSTSEC-2026-0195"
@@ -997,6 +979,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0195",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0194",
+     "ids": [
+      "RUSTSEC-2026-0194"
+     ],
+     "severity": "high",
+     "summary": "Quadratic run time when checking a start tag for duplicate attribute names",
+     "about": "Any code that parses untrusted XML and iterates a start tag's attributes with the default duplicate check enabled can be made to spend CPU time quadratic in the number of attributes on a single tag. Because the check is pure computation with no .await /I/O, an I/O-based timeout on the consumer (for example a read or request timeout) cannot interrupt it while it runs. Measured cost of a single start tag, release build: Attributes on one tag Time --- --- 80,000 ~6 s 800,000 ~10 min The cost grows with the square of the attribute count, so a start tag of a few tens of megabytes can stall a parsing thread for hours. No memory is exhausted and the parser does not crash; the effect is CPU exhaustion on the thread doing the parsing: a single crafted start tag can pin a CPU core for minutes to hours, denying service to that worker. A deployment that places a wall-clock bound on parsing, or...",
+     "packages": [
+      "quick-xml@0.26.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0194",
      "kev": null,
      "epss": null
     },

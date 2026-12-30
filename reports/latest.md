@@ -1,6 +1,6 @@
 # Latest scan
 
-Scanned 2026-12-30T01:56Z · KEV catalog 2026.12.29
+Scanned 2026-12-30T07:28Z · KEV catalog 2026.12.29
 
 - **Data gate:** 20 of 20 projects reach Medium confidence or better (needs 15): **pass**
 - **Weight sensitivity:** at least 5 of the top 5 stay when any weight moves by 10 points (needs 4): **pass**

@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-30T01:56Z",
+ "scanned": "2026-12-30T07:28Z",
  "errors": [],
  "info": {
   "full_name": "milvus-io/milvus",
-  "stars": 46969,
+  "stars": 46970,
   "archived": false,
-  "last_commit": "2026-12-30T01:48:22Z",
+  "last_commit": "2026-12-30T06:26:23Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -535,26 +535,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-97047",
-     "ids": [
-      "BIT-golang-2026-97047",
-      "CVE-2026-97047",
-      "GO-2026-7052"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
-     "about": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
-     "packages": [
-      "golang.org/x/net@v0.60.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7052",
-     "kev": null,
-     "epss": 0.01254
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-97044",
      "ids": [
       "BIT-golang-2026-97044",
@@ -570,6 +550,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7051",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97047",
+     "ids": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047",
+      "GO-2026-7052"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "about": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+     "packages": [
+      "golang.org/x/net@v0.60.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7052",
      "kev": null,
      "epss": 0.01254
     },
@@ -834,27 +834,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162186",
-     "ids": [
-      "CVE-2026-162186",
-      "GHSA-fjhj-hvgg-j937"
-     ],
-     "severity": "medium",
-     "summary": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports",
-     "about": "A retryable OTLP response can make the exporter retry loop bypass RetryConfig.MaxElapsedTime . In current HTTP exporter releases, a parseable Retry-After value of at least 9,223,372,037 seconds, or a sufficiently distant HTTP date, becomes math.MaxInt64 as a time.Duration . The loop checks elapsed + throttle maxElapsedTime ; that addition overflows, so it starts an effectively 292-year wait instead of rejecting a delay beyond the retry budget. With OpenTelemetry Go v1.47.0's HTTP exporters, a synchronous trace export without a caller deadline can therefore block span.End() after one crafted response. This is a conditional availability issue in the SDK and its host application, not a vulnerability reachable through arbitrary telemetry input. The affected released Go module paths below all start with go.opentelemetry.io/otel/exporters/otlp/ . The first affected version is the first...",
-     "packages": [
-      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.45.0",
-      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.45.0",
-      "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.45.0"
-     ],
-     "fix": false,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-fjhj-hvgg-j937",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162188",
      "ids": [
       "CVE-2026-162188",
@@ -871,6 +850,27 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-49pp-h3pg-v763",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162186",
+     "ids": [
+      "CVE-2026-162186",
+      "GHSA-fjhj-hvgg-j937"
+     ],
+     "severity": "medium",
+     "summary": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports",
+     "about": "A retryable OTLP response can make the exporter retry loop bypass RetryConfig.MaxElapsedTime . In current HTTP exporter releases, a parseable Retry-After value of at least 9,223,372,037 seconds, or a sufficiently distant HTTP date, becomes math.MaxInt64 as a time.Duration . The loop checks elapsed + throttle maxElapsedTime ; that addition overflows, so it starts an effectively 292-year wait instead of rejecting a delay beyond the retry budget. With OpenTelemetry Go v1.47.0's HTTP exporters, a synchronous trace export without a caller deadline can therefore block span.End() after one crafted response. This is a conditional availability issue in the SDK and its host application, not a vulnerability reachable through arbitrary telemetry input. The affected released Go module paths below all start with go.opentelemetry.io/otel/exporters/otlp/ . The first affected version is the first...",
+     "packages": [
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.45.0",
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.45.0",
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.45.0"
+     ],
+     "fix": false,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fjhj-hvgg-j937",
      "kev": null,
      "epss": null
     },
