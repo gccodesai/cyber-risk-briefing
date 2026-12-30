@@ -135,3 +135,13 @@ test("private, missing and refused scans are given back", async (t) => {
     t.mock.restoreAll();
   }
 });
+
+test("the daily timer starts the portfolio scan, and says so when it can't", async (t) => {
+  const { env, calls } = setup(t);
+  await worker.scheduled({}, env);
+  assert.match(calls[0][0], /workflows\/scan\.yml\/dispatches$/);
+  assert.deepEqual(JSON.parse(calls[0][1].body), { ref: "main" });
+  t.mock.restoreAll();
+  await assert.rejects(worker.scheduled({}, setup(t, { dispatch: 401 }).env), /401/);
+  await assert.rejects(worker.scheduled({}, { ...env, GITHUB_TOKEN: undefined }), /not set/);
+});

@@ -1,7 +1,7 @@
 name: Portfolio scan
 on:
   schedule:
-    - cron: "23 7 * * *"  # daily; GitHub may start it late
+    - cron: "47 11 * * *"  # backup only: Cloudflare starts the daily scan at 07:23 UTC (worker/index.js)
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,7 +10,24 @@ permissions:
   contents: write
 concurrency: portfolio-scan
 jobs:
+  check:  # the backup does nothing when today's scan is already in
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.due.outputs.due }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: due
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          last=$(python3 -c 'import json; print(json.load(open("data/scores.json"))["scanned"][:10])')
+          if [ "$EVENT" = schedule ] && [ "$last" = "$(date -u +%F)" ]; then due=no; else due=yes; fi
+          echo "last scan $last, due: $due"
+          echo "due=$due" >> "$GITHUB_OUTPUT"
   scan:
+    needs: check
+    if: needs.check.outputs.due == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:

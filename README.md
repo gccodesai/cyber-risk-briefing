@@ -12,7 +12,7 @@ what to do first. An AI app prototype built to learn.
 | 1. Prove the data | Collects public security data for 20 AI projects, scores them, tests the scoring | ✅ [Report](reports/phase1.md) |
 | 2. Portfolio site | Portfolio and briefing pages, daily refresh, business questions | ✅ [Live](https://cyber-risk-briefing.gccodesai.workers.dev/) |
 | 3. AI write-up | Plain-language risk explanations and action plan, with guardrails and evals | Built; AI text stays off until the evals on real models are run and read |
-| 4. Any repo | Scans on request, with daily limits | Built and tested; needs a `GITHUB_TOKEN` secret in Cloudflare to switch on |
+| 4. Any repo | Scans on request, with daily limits | ✅ Live |
 
 ## How the score works
 
@@ -69,7 +69,8 @@ visitor -> Cloudflare Worker: checks the name, that the repo is public, and the 
 - Requested scans use the rule-written text, so they can't use up the AI quota.
 
 **To switch it on:** create a fine-grained GitHub token for this repository only, with **Actions: Read and write**, and add
-it in Cloudflare under the Worker's **Settings → Variables and Secrets** as a secret named `GITHUB_TOKEN`.
+it in Cloudflare under the Worker's **Settings → Variables and Secrets** as a secret named `GITHUB_TOKEN`. When the token
+expires, requested scans stop and the daily scan falls back to GitHub's schedule, so replace it in time.
 
 ## What phase 1 taught
 
@@ -101,7 +102,8 @@ If new commits don't start a build, give the **Cloudflare Workers and Pages** Gi
 
 ## Run it
 
-The scan runs daily at about 07:23 UTC (GitHub may start it late), or by hand with
+A Cloudflare timer starts the scan daily at 07:23 UTC, using the `GITHUB_TOKEN` secret. GitHub's own schedule is a backup
+that skips itself if the day's scan is done. To run it by hand, use
 **Actions → Portfolio scan → Run workflow**. It writes [`data/scores.json`](data/scores.json), one file per
 project in [`data/repos/`](data/repos) and the [report](reports/latest.md). The scores need no keys.
 

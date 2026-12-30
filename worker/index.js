@@ -1,4 +1,5 @@
-// Cloudflare Worker: serves the static site and handles scan requests for any public repo.
+// Cloudflare Worker: serves the static site, starts the daily scan on time (see "triggers" in
+// wrangler.jsonc), and handles scan requests for any public repo.
 //   GET  /api/scan            -> {on}            are requests switched on?
 //   GET  /api/scan?repo=a/b   -> {state, page?}  none | queued | done | failed
 //   POST /api/scan {repo}     -> starts a scan, within the daily limits
@@ -25,6 +26,9 @@ const github = (env, path, init = {}) => fetch(`${env.GITHUB_API || "https://api
   ...init, headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json",
     "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "cyber-risk-briefing" } });
 
+const dispatch = (env, workflow, inputs) => github(env, `/repos/${HOME}/actions/workflows/${workflow}/dispatches`, {
+  method: "POST", body: JSON.stringify({ ref: "main", ...(inputs && { inputs }) }) });
+
 async function start(request, env) {
   if (!env.GITHUB_TOKEN) return reply({ error: "off" }, 503);
   // Only this site's own pages may start scans. Other sites can't send this pair of headers unnoticed.
@@ -44,8 +48,7 @@ async function start(request, env) {
   if (!found?.ok) return undo("github", 502);
   if ((await found.json()).private) return undo("notfound", 404);
 
-  const sent = await github(env, `/repos/${HOME}/actions/workflows/request.yml/dispatches`, {
-    method: "POST", body: JSON.stringify({ ref: "main", inputs: { repo, id: got.id } }) }).catch(() => null);
+  const sent = await dispatch(env, "request.yml", { repo, id: got.id }).catch(() => null);
   if (!sent?.ok) {
     console.error(`GitHub refused to start the scan: ${sent?.status}`);
     return undo("github", 502);
@@ -67,6 +70,13 @@ async function finish(request, env) {
 }
 
 export default {
+  /** The daily scan. A failure is thrown so it shows up in Cloudflare; GitHub's own schedule is the backup. */
+  async scheduled(event, env) {
+    if (!env.GITHUB_TOKEN) throw new Error("GITHUB_TOKEN is not set, so the daily scan wasn't started");
+    const sent = await dispatch(env, "scan.yml");
+    if (!sent.ok) throw new Error(`GitHub refused to start the daily scan: ${sent.status}. Has the token expired?`);
+  },
+
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/scan" && request.method === "GET") {

@@ -15,6 +15,10 @@
     "bindings": [{ "name": "SCANS", "class_name": "Scans" }]
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Scans"] }],
+  // Starts the daily scan at 07:23 UTC. GitHub's own schedule can run hours late, so it is only a backup.
+  "triggers": {
+    "crons": ["23 7 * * *"]
+  },
   "observability": {
     "enabled": true
   }
