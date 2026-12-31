@@ -1,6 +1,6 @@
 {
- "scanned": "2026-12-30T07:28Z",
- "kev_version": "2026.12.29",
+ "scanned": "2026-12-31T01:51Z",
+ "kev_version": "2026.12.30",
  "weights": {
   "vulnerabilities": 35,
   "exploitation": 30,
@@ -31,6 +31,28 @@
    "unconfirmed": 0
   },
   {
+   "name": "n8n",
+   "repo": "n8n-io/n8n",
+   "group": "Interfaces and workflow",
+   "basis": "release",
+   "score": 58,
+   "range": [
+    58,
+    58
+   ],
+   "band": "High",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 54.1,
+    "practices": 32.8,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0,
+   "unconfirmed": 0
+  },
+  {
    "name": "Chroma",
    "repo": "chroma-core/chroma",
    "group": "Data and operations",
@@ -46,28 +68,6 @@
     "exploitation": 25.5,
     "practices": 52.3,
     "maintenance": 25
-   },
-   "confidence": "High",
-   "confidence_points": 100,
-   "exact_share": 1.0,
-   "unconfirmed": 0
-  },
-  {
-   "name": "n8n",
-   "repo": "n8n-io/n8n",
-   "group": "Interfaces and workflow",
-   "basis": "release",
-   "score": 57,
-   "range": [
-    57,
-    57
-   ],
-   "band": "High",
-   "parts": {
-    "vulnerabilities": 100,
-    "exploitation": 50.3,
-    "practices": 32.8,
-    "maintenance": 0
    },
    "confidence": "High",
    "confidence_points": 100,
@@ -109,8 +109,30 @@
    "band": "High",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 7.5,
+    "exploitation": 9.3,
     "practices": 61.9,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0,
+   "unconfirmed": 0
+  },
+  {
+   "name": "Langfuse",
+   "repo": "langfuse/langfuse",
+   "group": "Data and operations",
+   "basis": "release",
+   "score": 43,
+   "range": [
+    43,
+    43
+   ],
+   "band": "Moderate",
+   "parts": {
+    "vulnerabilities": 100,
+    "exploitation": 16.0,
+    "practices": 15.0,
     "maintenance": 0
    },
    "confidence": "High",
@@ -132,7 +154,7 @@
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 47.9,
+    "practices": 48.9,
     "maintenance": 0
    },
    "confidence": "High",
@@ -155,28 +177,6 @@
     "vulnerabilities": 26,
     "exploitation": 0,
     "practices": 56.8,
-    "maintenance": 0
-   },
-   "confidence": "High",
-   "confidence_points": 100,
-   "exact_share": 1.0,
-   "unconfirmed": 0
-  },
-  {
-   "name": "Langfuse",
-   "repo": "langfuse/langfuse",
-   "group": "Data and operations",
-   "basis": "release",
-   "score": 19,
-   "range": [
-    19,
-    19
-   ],
-   "band": "Low",
-   "parts": {
-    "vulnerabilities": 39,
-    "exploitation": 8.0,
-    "practices": 15.0,
     "maintenance": 0
    },
    "confidence": "High",
@@ -273,6 +273,28 @@
    "unconfirmed": 0
   },
   {
+   "name": "LangChain",
+   "repo": "langchain-ai/langchain",
+   "group": "App and agent frameworks",
+   "basis": "release",
+   "score": 10,
+   "range": [
+    10,
+    10
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": 47.6,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0,
+   "unconfirmed": 0
+  },
+  {
    "name": "LiteLLM",
    "repo": "BerriAI/litellm",
    "group": "App and agent frameworks",
@@ -309,28 +331,6 @@
     "vulnerabilities": 7,
     "exploitation": 0.8,
     "practices": 37.7,
-    "maintenance": 0
-   },
-   "confidence": "High",
-   "confidence_points": 100,
-   "exact_share": 1.0,
-   "unconfirmed": 0
-  },
-  {
-   "name": "LangChain",
-   "repo": "langchain-ai/langchain",
-   "group": "App and agent frameworks",
-   "basis": "release",
-   "score": 9,
-   "range": [
-    9,
-    9
-   ],
-   "band": "Low",
-   "parts": {
-    "vulnerabilities": 0,
-    "exploitation": 0,
-    "practices": 45.5,
     "maintenance": 0
    },
    "confidence": "High",
@@ -440,7 +440,7 @@
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 16.5,
+    "practices": 15.2,
     "maintenance": 0
    },
    "confidence": "High",
@@ -452,17 +452,19 @@
  "sensitivity": {
   "top5": [
    "Open WebUI",
-   "Chroma",
    "n8n",
-   "AutoGen",
-   "Milvus"
+   "Chroma",
+   "Milvus",
+   "AutoGen"
   ],
   "tests": [
    {
     "weight": "vulnerabilities",
     "change": 10,
-    "kept": 5,
-    "band_changes": []
+    "kept": 4,
+    "band_changes": [
+     "Langfuse"
+    ]
    },
    {
     "weight": "vulnerabilities",

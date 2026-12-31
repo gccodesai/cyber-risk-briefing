@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-30T07:28Z",
+ "scanned": "2026-12-31T01:51Z",
  "errors": [],
  "info": {
   "full_name": "streamlit/streamlit",
-  "stars": 47079,
+  "stars": 47103,
   "archived": false,
-  "last_commit": "2026-12-29T20:21:17Z",
+  "last_commit": "2026-12-30T23:03:35Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -58,45 +58,144 @@
  "source": null,
  "views": {
   "repo": {
-   "score": 75,
-   "band": "Critical",
+   "score": 21,
+   "band": "Low",
    "parts": {
-    "vulnerabilities": 39,
-    "exploitation": 100,
+    "vulnerabilities": 40,
+    "exploitation": 5.1,
     "practices": 28.5,
     "maintenance": 0
    },
    "confidence": "High",
-   "dependencies": 1865,
-   "exact": 1689,
+   "dependencies": 1863,
+   "exact": 1687,
    "vulnerabilities": [
     {
      "status": "affected",
-     "id": "CVE-2026-111497",
+     "id": "CVE-2026-162208",
      "ids": [
-      "BIT-brotli-2026-111497",
-      "BIT-dotnet-2026-111497",
-      "BIT-dotnet-sdk-2026-111497",
-      "BIT-node-2026-111497",
-      "BIT-node-min-2026-111497",
-      "BIT-powershell-2026-111497",
-      "CVE-2026-111497",
-      "GHSA-9v8h-qqgm-4m35",
-      "GHSA-c9gr-gmg4-2vqv",
-      "GO-2026-6888",
-      "PYSEC-2026-4322",
-      "PYSEC-2026-4323"
+      "CVE-2026-162208",
+      "GHSA-69rp-mmxg-f33g"
      ],
-     "severity": "critical",
-     "summary": "Brotli: Out-of-bounds write in the Brotli decoder (\"Node2Shell\") also affects the PyPI Brotli package",
+     "severity": "medium",
+     "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
      "packages": [
-      "pyarrow@23.0.1"
+      "@isaacs/nonrecursive-glob-match@1.1.0",
+      "minimatch@11.0.12"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9v8h-qqgm-4m35",
-     "kev": "2026-10-27",
-     "epss": 0.99999
+     "url": "https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g",
+     "kev": null,
+     "epss": 0.01011
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162207",
+     "ids": [
+      "CVE-2026-162207",
+      "GHSA-p9q2-3w37-w9wr"
+     ],
+     "severity": "medium",
+     "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
+     "packages": [
+      "minimatch@11.0.12"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p9q2-3w37-w9wr",
+     "kev": null,
+     "epss": 0.00707
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162209",
+     "ids": [
+      "CVE-2026-162209",
+      "GHSA-x3pc-7mcg-p4r2"
+     ],
+     "severity": "medium",
+     "summary": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+     "packages": [
+      "minimatch@11.0.12"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x3pc-7mcg-p4r2",
+     "kev": null,
+     "epss": 0.00693
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162250",
+     "ids": [
+      "CVE-2026-162250",
+      "GHSA-8862-65x6-997w"
+     ],
+     "severity": "high",
+     "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+     "packages": [
+      "ws@8.23.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+     "kev": null,
+     "epss": 0.00552
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162251",
+     "ids": [
+      "CVE-2026-162251",
+      "GHSA-25qv-j4h4-x525"
+     ],
+     "severity": "high",
+     "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
+     "packages": [
+      "ws@8.23.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+     "kev": null,
+     "epss": 0.00552
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162270",
+     "ids": [
+      "CVE-2026-162270",
+      "GHSA-ph72-6qx5-m2gq"
+     ],
+     "severity": "medium",
+     "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+     "packages": [
+      "glob@14.0.9"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-ph72-6qx5-m2gq",
+     "kev": null,
+     "epss": 0.00436
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162268",
+     "ids": [
+      "CVE-2026-162268",
+      "GHSA-w4g8-mp59-hhc3"
+     ],
+     "severity": "low",
+     "summary": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+     "packages": [
+      "glob@14.0.9"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+     "kev": null,
+     "epss": 0.00371
     },
     {
      "status": "affected",
@@ -152,60 +251,6 @@
      "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
      "kev": null,
      "epss": 0.00235
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162207",
-     "ids": [
-      "CVE-2026-162207",
-      "GHSA-p9q2-3w37-w9wr"
-     ],
-     "severity": "medium",
-     "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
-     "packages": [
-      "minimatch@11.0.12"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-p9q2-3w37-w9wr",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162009",
-     "ids": [
-      "CVE-2026-162009",
-      "GHSA-4fq2-59rh-c7cw"
-     ],
-     "severity": "medium",
-     "summary": "node-tar creates a symlink pointing outside the extraction directory on Linux and macOS",
-     "packages": [
-      "tar@8.1.6"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-4fq2-59rh-c7cw",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-161970",
-     "ids": [
-      "CVE-2026-161970",
-      "GHSA-q375-c72j-q2hj"
-     ],
-     "severity": "low",
-     "summary": "node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode()",
-     "packages": [
-      "tar@8.1.6"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-q375-c72j-q2hj",
-     "kev": null,
-     "epss": null
     }
    ]
   },

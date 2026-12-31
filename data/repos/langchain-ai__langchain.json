@@ -3,38 +3,38 @@
  "repo": "langchain-ai/langchain",
  "group": "App and agent frameworks",
  "basis": "release",
- "score": 9,
+ "score": 10,
  "range": [
-  9,
-  9
+  10,
+  10
  ],
  "band": "Low",
  "parts": {
   "vulnerabilities": 0,
   "exploitation": 0,
-  "practices": 45.5,
+  "practices": 47.6,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-30T07:28Z",
+ "scanned": "2026-12-31T01:51Z",
  "errors": [],
  "info": {
   "full_name": "langchain-ai/langchain",
-  "stars": 151344,
+  "stars": 151375,
   "archived": false,
   "last_commit": "2026-12-29T23:44:06Z",
-  "days_since_commit": 0
+  "days_since_commit": 1
  },
  "scorecard": {
-  "date": "2026-11-16",
-  "score": 5.9,
+  "date": "2026-12-28",
+  "score": 5.7,
   "source": "published",
   "checks": {
    "Maintained": 10,
-   "Code-Review": 5,
+   "Code-Review": 3,
    "Dangerous-Workflow": 10,
    "CII-Best-Practices": 0,
    "Token-Permissions": 0,
@@ -42,9 +42,9 @@
    "License": 10,
    "Pinned-Dependencies": 8,
    "Fuzzing": 0,
-   "Branch-Protection": 3,
    "Signed-Releases": 0,
    "Security-Policy": 9,
+   "Branch-Protection": 3,
    "Packaging": 10,
    "SAST": -1
   }
@@ -58,12 +58,12 @@
  "source": null,
  "views": {
   "repo": {
-   "score": 52,
+   "score": 53,
    "band": "High",
    "parts": {
     "vulnerabilities": 100,
     "exploitation": 26.9,
-    "practices": 45.5,
+    "practices": 47.6,
     "maintenance": 0
    },
    "confidence": "High",
@@ -297,12 +297,12 @@
    ]
   },
   "release": {
-   "score": 9,
+   "score": 10,
    "band": "Low",
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 45.5,
+    "practices": 47.6,
     "maintenance": 0
    },
    "confidence": "High",

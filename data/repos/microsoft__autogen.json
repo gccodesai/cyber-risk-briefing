@@ -19,14 +19,14 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-30T07:28Z",
+ "scanned": "2026-12-31T01:51Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
-  "stars": 62040,
+  "stars": 62031,
   "archived": true,
   "last_commit": "2026-11-12T10:19:33Z",
-  "days_since_commit": 47
+  "days_since_commit": 48
  },
  "scorecard": {
   "date": "2026-11-16",
@@ -62,7 +62,7 @@
    "band": "Critical",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 68.7,
+    "exploitation": 70.3,
     "practices": 40.4,
     "maintenance": 100
    },
@@ -452,6 +452,25 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-162278",
+     "ids": [
+      "CVE-2026-162278",
+      "GHSA-2xrw-5p2q-h55j"
+     ],
+     "severity": "high",
+     "summary": "js-yaml: Uncontrolled Resource Consumption",
+     "packages": [
+      "js-yaml@3.14.1",
+      "js-yaml@4.1.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2xrw-5p2q-h55j",
+     "kev": null,
+     "epss": 0.01059
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-134166",
      "ids": [
       "CVE-2026-134166",
@@ -557,6 +576,24 @@
      "url": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
      "kev": null,
      "epss": 0.00971
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162253",
+     "ids": [
+      "CVE-2026-162253",
+      "GHSA-rx28-c24h-x234"
+     ],
+     "severity": "high",
+     "summary": "ws: Memory exhaustion DoS via retained backing buffers",
+     "packages": [
+      "ws@8.17.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rx28-c24h-x234",
+     "kev": null,
+     "epss": 0.0097
     },
     {
      "status": "affected",
@@ -886,24 +923,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-2359",
-     "ids": [
-      "CVE-2026-2359",
-      "GHSA-v52c-386h-88mc"
-     ],
-     "severity": "high",
-     "summary": "Multer vulnerable to Denial of Service via resource exhaustion",
-     "packages": [
-      "multer@2.0.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
-     "kev": null,
-     "epss": 0.00727
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-3304",
      "ids": [
       "CVE-2026-3304",
@@ -917,6 +936,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
+     "kev": null,
+     "epss": 0.00727
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-2359",
+     "ids": [
+      "CVE-2026-2359",
+      "GHSA-v52c-386h-88mc"
+     ],
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via resource exhaustion",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
      "kev": null,
      "epss": 0.00727
     },
@@ -937,6 +974,24 @@
      "url": "https://osv.dev/vulnerability/GHSA-xpqw-6gx7-v673",
      "kev": null,
      "epss": 0.00718
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-6321",
+     "ids": [
+      "CVE-2026-6321",
+      "GHSA-q3j6-qgpj-74h6"
+     ],
+     "severity": "high",
+     "summary": "fast-uri vulnerable to path traversal via percent-encoded dot segments",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q3j6-qgpj-74h6",
+     "kev": null,
+     "epss": 0.00705
     },
     {
      "status": "affected",
@@ -1031,6 +1086,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-162252",
+     "ids": [
+      "CVE-2026-162252",
+      "GHSA-w7p6-25gg-jppr"
+     ],
+     "severity": "high",
+     "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
+     "packages": [
+      "ws@8.17.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w7p6-25gg-jppr",
+     "kev": null,
+     "epss": 0.00683
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-2391",
      "ids": [
       "CVE-2026-2391",
@@ -1064,24 +1137,6 @@
      "url": "https://osv.dev/vulnerability/GHSA-777c-7fjr-54vf",
      "kev": null,
      "epss": 0.00669
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-6321",
-     "ids": [
-      "CVE-2026-6321",
-      "GHSA-q3j6-qgpj-74h6"
-     ],
-     "severity": "high",
-     "summary": "fast-uri vulnerable to path traversal via percent-encoded dot segments",
-     "packages": [
-      "fast-uri@3.0.6"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-q3j6-qgpj-74h6",
-     "kev": null,
-     "epss": 0.0066
     },
     {
      "status": "affected",
@@ -1428,6 +1483,42 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-2883-xcg3-v3hh",
+     "kev": null,
+     "epss": 0.00552
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162250",
+     "ids": [
+      "CVE-2026-162250",
+      "GHSA-8862-65x6-997w"
+     ],
+     "severity": "high",
+     "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+     "packages": [
+      "ws@8.17.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+     "kev": null,
+     "epss": 0.00552
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162251",
+     "ids": [
+      "CVE-2026-162251",
+      "GHSA-25qv-j4h4-x525"
+     ],
+     "severity": "high",
+     "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
+     "packages": [
+      "ws@8.17.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
      "kev": null,
      "epss": 0.00552
     },
@@ -1909,6 +2000,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-162117",
+     "ids": [
+      "CVE-2026-162117",
+      "GHSA-xmcr-vgrj-vxj8"
+     ],
+     "severity": "medium",
+     "summary": "UAParser.js: Polynomial ReDoS (Regular-Expression Denial-of-Service) in Naver and Archos detection",
+     "packages": [
+      "ua-parser-js@1.0.40"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xmcr-vgrj-vxj8",
+     "kev": null,
+     "epss": 0.00452
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-69153",
      "ids": [
       "CVE-2026-69153",
@@ -1980,6 +2089,24 @@
      "url": "https://osv.dev/vulnerability/GHSA-q2hr-2g5m-vwhr",
      "kev": null,
      "epss": 0.00437
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162270",
+     "ids": [
+      "CVE-2026-162270",
+      "GHSA-ph72-6qx5-m2gq"
+     ],
+     "severity": "medium",
+     "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+     "packages": [
+      "glob@10.4.5"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-ph72-6qx5-m2gq",
+     "kev": null,
+     "epss": 0.00436
     },
     {
      "status": "affected",
@@ -2314,24 +2441,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-67313",
-     "ids": [
-      "CVE-2026-67313",
-      "GHSA-42h9-826w-cgv3"
-     ],
-     "severity": "medium",
-     "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
-     "packages": [
-      "axios@1.9.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
-     "kev": null,
-     "epss": 0.00379
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-42038",
      "ids": [
       "CVE-2026-42038",
@@ -2345,6 +2454,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
+     "kev": null,
+     "epss": 0.00379
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-67313",
+     "ids": [
+      "CVE-2026-67313",
+      "GHSA-42h9-826w-cgv3"
+     ],
+     "severity": "medium",
+     "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
      "kev": null,
      "epss": 0.00379
     },
@@ -2381,6 +2508,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xwg4-73v4-xw9w",
+     "kev": null,
+     "epss": 0.00371
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162268",
+     "ids": [
+      "CVE-2026-162268",
+      "GHSA-w4g8-mp59-hhc3"
+     ],
+     "severity": "low",
+     "summary": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+     "packages": [
+      "glob@10.4.5"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
      "kev": null,
      "epss": 0.00371
     },
@@ -3040,24 +3185,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2025-68458",
-     "ids": [
-      "CVE-2025-68458",
-      "GHSA-8fgc-7cc6-rx7x"
-     ],
-     "severity": "low",
-     "summary": "webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior",
-     "packages": [
-      "webpack@5.98.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8fgc-7cc6-rx7x",
-     "kev": null,
-     "epss": 0.0023
-    },
-    {
-     "status": "affected",
      "id": "CVE-2025-68157",
      "ids": [
       "CVE-2025-68157",
@@ -3071,6 +3198,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-38r7-794h-5758",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2025-68458",
+     "ids": [
+      "CVE-2025-68458",
+      "GHSA-8fgc-7cc6-rx7x"
+     ],
+     "severity": "low",
+     "summary": "webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior",
+     "packages": [
+      "webpack@5.98.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8fgc-7cc6-rx7x",
      "kev": null,
      "epss": 0.0023
     },
@@ -3269,24 +3414,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5c6j-r48x-rmvq",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162117",
-     "ids": [
-      "CVE-2026-162117",
-      "GHSA-xmcr-vgrj-vxj8"
-     ],
-     "severity": "medium",
-     "summary": "UAParser.js: Polynomial ReDoS (Regular-Expression Denial-of-Service) in Naver and Archos detection",
-     "packages": [
-      "ua-parser-js@1.0.40"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-xmcr-vgrj-vxj8",
      "kev": null,
      "epss": null
     }

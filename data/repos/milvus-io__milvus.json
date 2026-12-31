@@ -11,7 +11,7 @@
  "band": "High",
  "parts": {
   "vulnerabilities": 100,
-  "exploitation": 7.5,
+  "exploitation": 9.3,
   "practices": 61.9,
   "maintenance": 0
  },
@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-30T07:28Z",
+ "scanned": "2026-12-31T01:51Z",
  "errors": [],
  "info": {
   "full_name": "milvus-io/milvus",
-  "stars": 46970,
+  "stars": 46972,
   "archived": false,
-  "last_commit": "2026-12-30T06:26:23Z",
+  "last_commit": "2026-12-31T01:17:01Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -213,6 +213,24 @@
      "url": "https://osv.dev/vulnerability/GHSA-rgxp-2hwp-jwgg",
      "kev": null,
      "epss": 0.00848
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162186",
+     "ids": [
+      "CVE-2026-162186",
+      "GHSA-fjhj-hvgg-j937"
+     ],
+     "severity": "medium",
+     "summary": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports",
+     "packages": [
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.48.0"
+     ],
+     "fix": false,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fjhj-hvgg-j937",
+     "kev": null,
+     "epss": 0.00839
     },
     {
      "status": "affected",
@@ -478,24 +496,6 @@
      "url": "https://osv.dev/vulnerability/GO-2026-5024",
      "kev": null,
      "epss": 0.0015
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162186",
-     "ids": [
-      "CVE-2026-162186",
-      "GHSA-fjhj-hvgg-j937"
-     ],
-     "severity": "medium",
-     "summary": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports",
-     "packages": [
-      "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.48.0"
-     ],
-     "fix": false,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-fjhj-hvgg-j937",
-     "kev": null,
-     "epss": null
     }
    ]
   },
@@ -504,7 +504,7 @@
    "band": "High",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 7.5,
+    "exploitation": 9.3,
     "practices": 61.9,
     "maintenance": 0
    },
@@ -574,6 +574,27 @@
      "epss": 0.01254
     },
     {
+     "status": "affected",
+     "id": "CVE-2026-162188",
+     "ids": [
+      "CVE-2026-162188",
+      "GHSA-49pp-h3pg-v763"
+     ],
+     "severity": "medium",
+     "summary": "OpenTelemetry-Go: Malformed HTTP input can cause loss of unrelated spans in an OTLP export batch",
+     "about": "The OpenTelemetry Go OTLP exporters can place a string containing invalid UTF-8 into a protobuf string field. Protobuf marshaling then rejects the entire export request. In a reproduced trace configuration, an unauthenticated HTTP request supplies the malformed string through its User-Agent header. When the resulting span shares a batch with spans from other requests, none of the spans in that batch reach the collector. Repeated malformed requests can cause continuing trace loss while the application continues serving requests. The reporter reproduced this with go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0, OpenTelemetry Go SDK and OTLP/HTTP trace exporter v1.47.0, and a BatchSpanProcessor . The HTTP endpoint accepted requests without authentication. The attacker controls request metadata bytes, such as User-Agent ; they need no collector credentials, application...",
+     "packages": [
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.45.0",
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.45.0",
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.45.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-49pp-h3pg-v763",
+     "kev": null,
+     "epss": 0.00935
+    },
+    {
      "status": "fixed",
      "id": "CVE-2025-64513",
      "ids": [
@@ -593,6 +614,27 @@
      "url": "https://osv.dev/vulnerability/GO-2025-4114",
      "kev": null,
      "epss": 0.00911
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162186",
+     "ids": [
+      "CVE-2026-162186",
+      "GHSA-fjhj-hvgg-j937"
+     ],
+     "severity": "medium",
+     "summary": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports",
+     "about": "A retryable OTLP response can make the exporter retry loop bypass RetryConfig.MaxElapsedTime . In current HTTP exporter releases, a parseable Retry-After value of at least 9,223,372,037 seconds, or a sufficiently distant HTTP date, becomes math.MaxInt64 as a time.Duration . The loop checks elapsed + throttle maxElapsedTime ; that addition overflows, so it starts an effectively 292-year wait instead of rejecting a delay beyond the retry budget. With OpenTelemetry Go v1.47.0's HTTP exporters, a synchronous trace export without a caller deadline can therefore block span.End() after one crafted response. This is a conditional availability issue in the SDK and its host application, not a vulnerability reachable through arbitrary telemetry input. The affected released Go module paths below all start with go.opentelemetry.io/otel/exporters/otlp/ . The first affected version is the first...",
+     "packages": [
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.45.0",
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.45.0",
+      "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.45.0"
+     ],
+     "fix": false,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fjhj-hvgg-j937",
+     "kev": null,
+     "epss": 0.00839
     },
     {
      "status": "affected",
@@ -815,67 +857,6 @@
     },
     {
      "status": "affected",
-     "id": "GO-2026-5048",
-     "ids": [
-      "GHSA-mx64-mj3q-7prj",
-      "GO-2026-5048"
-     ],
-     "severity": "high",
-     "summary": "iskorotkov/avro: Denial-of-Service Vulnerability in Decoder",
-     "about": "The Avro map decoder accepted attacker-controlled block-element counts from the wire format and grew the destination map without enforcing an upper bound. The slice decoder already had Config.MaxSliceAllocSize for the equivalent attack against arrays; the map decoder had no analogous limit, so a producer could declare an arbitrarily large map (in one block, or chunked across many sub-limit blocks) and exhaust process memory until the OOM killer fired. The fix introduces Config.MaxMapAllocSize with cumulative enforcement across block boundaries. The new limit is opt-in : the field defaults to zero, which preserves the previous unbounded behavior for backward compatibility. Upgrading to v2.33.0 alone does not mitigate the issue \u2014 consumers of untrusted Avro data must explicitly set MaxMapAllocSize on their avro.Config . Avro maps are encoded as a sequence of blocks; each block declares a...",
-     "packages": [
-      "github.com/hamba/avro/v2@v2.29.0"
-     ],
-     "fix": false,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-5048",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162188",
-     "ids": [
-      "CVE-2026-162188",
-      "GHSA-49pp-h3pg-v763"
-     ],
-     "severity": "medium",
-     "summary": "OpenTelemetry-Go: Malformed HTTP input can cause loss of unrelated spans in an OTLP export batch",
-     "about": "The OpenTelemetry Go OTLP exporters can place a string containing invalid UTF-8 into a protobuf string field. Protobuf marshaling then rejects the entire export request. In a reproduced trace configuration, an unauthenticated HTTP request supplies the malformed string through its User-Agent header. When the resulting span shares a batch with spans from other requests, none of the spans in that batch reach the collector. Repeated malformed requests can cause continuing trace loss while the application continues serving requests. The reporter reproduced this with go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0, OpenTelemetry Go SDK and OTLP/HTTP trace exporter v1.47.0, and a BatchSpanProcessor . The HTTP endpoint accepted requests without authentication. The attacker controls request metadata bytes, such as User-Agent ; they need no collector credentials, application...",
-     "packages": [
-      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.45.0",
-      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.45.0",
-      "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.45.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-49pp-h3pg-v763",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162186",
-     "ids": [
-      "CVE-2026-162186",
-      "GHSA-fjhj-hvgg-j937"
-     ],
-     "severity": "medium",
-     "summary": "OpenTelemetry-Go: OTLP retry budget bypass on saturated throttle can block exports",
-     "about": "A retryable OTLP response can make the exporter retry loop bypass RetryConfig.MaxElapsedTime . In current HTTP exporter releases, a parseable Retry-After value of at least 9,223,372,037 seconds, or a sufficiently distant HTTP date, becomes math.MaxInt64 as a time.Duration . The loop checks elapsed + throttle maxElapsedTime ; that addition overflows, so it starts an effectively 292-year wait instead of rejecting a delay beyond the retry budget. With OpenTelemetry Go v1.47.0's HTTP exporters, a synchronous trace export without a caller deadline can therefore block span.End() after one crafted response. This is a conditional availability issue in the SDK and its host application, not a vulnerability reachable through arbitrary telemetry input. The affected released Go module paths below all start with go.opentelemetry.io/otel/exporters/otlp/ . The first affected version is the first...",
-     "packages": [
-      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.45.0",
-      "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.45.0",
-      "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.45.0"
-     ],
-     "fix": false,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-fjhj-hvgg-j937",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162195",
      "ids": [
       "CVE-2026-162195",
@@ -891,6 +872,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-g3pw-h497-xqr9",
+     "kev": null,
+     "epss": 0.00258
+    },
+    {
+     "status": "affected",
+     "id": "GO-2026-5048",
+     "ids": [
+      "GHSA-mx64-mj3q-7prj",
+      "GO-2026-5048"
+     ],
+     "severity": "high",
+     "summary": "iskorotkov/avro: Denial-of-Service Vulnerability in Decoder",
+     "about": "The Avro map decoder accepted attacker-controlled block-element counts from the wire format and grew the destination map without enforcing an upper bound. The slice decoder already had Config.MaxSliceAllocSize for the equivalent attack against arrays; the map decoder had no analogous limit, so a producer could declare an arbitrarily large map (in one block, or chunked across many sub-limit blocks) and exhaust process memory until the OOM killer fired. The fix introduces Config.MaxMapAllocSize with cumulative enforcement across block boundaries. The new limit is opt-in : the field defaults to zero, which preserves the previous unbounded behavior for backward compatibility. Upgrading to v2.33.0 alone does not mitigate the issue \u2014 consumers of untrusted Avro data must explicitly set MaxMapAllocSize on their avro.Config . Avro maps are encoded as a sequence of blocks; each block declares a...",
+     "packages": [
+      "github.com/hamba/avro/v2@v2.29.0"
+     ],
+     "fix": false,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-5048",
      "kev": null,
      "epss": null
     },
