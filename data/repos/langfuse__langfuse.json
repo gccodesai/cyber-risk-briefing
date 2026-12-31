@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-31T07:28Z",
+ "scanned": "2026-12-31T13:53Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
-  "stars": 39250,
+  "stars": 39260,
   "archived": false,
-  "last_commit": "2026-12-30T20:16:13Z",
+  "last_commit": "2026-12-31T13:36:05Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -61,11 +61,11 @@
  "source": null,
  "views": {
   "repo": {
-   "score": 43,
+   "score": 42,
    "band": "Moderate",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 17.6,
+    "exploitation": 14.3,
     "practices": 15.0,
     "maintenance": 0
    },
@@ -203,24 +203,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162278",
-     "ids": [
-      "CVE-2026-162278",
-      "GHSA-2xrw-5p2q-h55j"
-     ],
-     "severity": "high",
-     "summary": "js-yaml: Uncontrolled Resource Consumption",
-     "packages": [
-      "js-yaml@4.3.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-2xrw-5p2q-h55j",
-     "kev": null,
-     "epss": 0.01059
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-145158",
      "ids": [
       "CVE-2026-145158",
@@ -236,24 +218,6 @@
      "url": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
      "kev": null,
      "epss": 0.00971
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162253",
-     "ids": [
-      "CVE-2026-162253",
-      "GHSA-rx28-c24h-x234"
-     ],
-     "severity": "high",
-     "summary": "ws: Memory exhaustion DoS via retained backing buffers",
-     "packages": [
-      "ws@8.23.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-rx28-c24h-x234",
-     "kev": null,
-     "epss": 0.0097
     },
     {
      "status": "affected",
@@ -311,24 +275,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162252",
-     "ids": [
-      "CVE-2026-162252",
-      "GHSA-w7p6-25gg-jppr"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
-     "packages": [
-      "ws@8.23.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-w7p6-25gg-jppr",
-     "kev": null,
-     "epss": 0.00683
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-141401",
      "ids": [
       "CVE-2026-141401",
@@ -362,42 +308,6 @@
      "url": "https://osv.dev/vulnerability/GHSA-wp8c-jm64-5g84",
      "kev": null,
      "epss": 0.00637
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162250",
-     "ids": [
-      "CVE-2026-162250",
-      "GHSA-8862-65x6-997w"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
-     "packages": [
-      "ws@8.23.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
-     "kev": null,
-     "epss": 0.00552
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162251",
-     "ids": [
-      "CVE-2026-162251",
-      "GHSA-25qv-j4h4-x525"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
-     "packages": [
-      "ws@8.23.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
-     "kev": null,
-     "epss": 0.00552
     },
     {
      "status": "affected",
@@ -509,24 +419,6 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0523",
-     "ids": [
-      "GHSA-53rm-773f-4q8c",
-      "RUSTSEC-2026-0523"
-     ],
-     "severity": null,
-     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
-     "packages": [
-      "quinn-proto@0.11.17"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
      "id": "RUSTSEC-2026-0338",
      "ids": [
       "GHSA-465w-v9q3-7j98",
@@ -563,18 +455,36 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0650",
+     "id": "RUSTSEC-2026-0523",
      "ids": [
-      "RUSTSEC-2026-0650"
+      "GHSA-53rm-773f-4q8c",
+      "RUSTSEC-2026-0523"
      ],
      "severity": null,
-     "summary": "Parsing Value from untrusted input can overflow stack",
+     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
+     "id": "RUSTSEC-2026-0659",
+     "ids": [
+      "RUSTSEC-2026-0659"
+     ],
+     "severity": null,
+     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
      "packages": [
       "serde_json@1.0.151"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
      "kev": null,
      "epss": null
     },
@@ -597,18 +507,18 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0659",
+     "id": "RUSTSEC-2026-0650",
      "ids": [
-      "RUSTSEC-2026-0659"
+      "RUSTSEC-2026-0650"
      ],
      "severity": null,
-     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+     "summary": "Parsing Value from untrusted input can overflow stack",
      "packages": [
       "serde_json@1.0.151"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
      "kev": null,
      "epss": null
     }
