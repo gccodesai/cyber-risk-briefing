@@ -168,3 +168,13 @@ def test_saying_an_archived_project_gets_no_more_releases_is_allowed():
                      ("Plan a move, but watch for new releases.", False)]:
         draft["plan"] = {h: [{"risk": "R1", "do": text}] for h in w.HORIZONS}
         assert ("expects a new release, but the project is archived" not in w.check(draft, f)) == ok
+
+
+@pytest.mark.parametrize("text, ok", [("4 flaws could let an attacker use crafted keys to consume CPU.", False),
+                                      ("The package contains flaws that could crash it.", False),
+                                      ("The most serious flaw could let an attacker use crafted keys to consume CPU.", True),
+                                      ("An attacker could crash the service. No fix is available for these flaws.", True)])
+def test_one_advisory_is_not_stretched_over_a_group(text, ok):
+    f, draft = w.facts(PAGE), good(PAGE)
+    draft["risks"][1]["why"] = text
+    assert (not any("flaws together" in b for b in w.check(draft, f))) == ok

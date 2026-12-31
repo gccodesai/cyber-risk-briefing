@@ -20,7 +20,7 @@ from pathlib import Path
 
 from .llm import FallbackLLM, LLMClient, LLMError
 
-VERSION = 7  # raise it to rewrite everything after a change to the prompts or checks
+VERSION = 8  # raise it to rewrite everything after a change to the prompts or checks
 DRAFTS = 3
 HORIZONS = ("30", "60", "90")
 WRITERS = [
@@ -61,6 +61,8 @@ Rules:
 - For weak security practices, actions are things the reader's company can do itself, such as testing new
   versions before use or pinning a reviewed version.
 - "critical" is how many of that risk's flaws are critical. Don't call others critical.
+- When a risk covers several flaws, "about" and "detail" describe only the most serious one. Write about that one
+  ("the most serious flaw could ..."), never as if every flaw does the same. Don't give the count; the page shows it.
 - Use a number only to count flaws or packages, or when quoting an advisory. Leave the score out.
 - Every number must come from the findings. Don't add costs, dates, laws, company names or statistics.
 - Never call anything safe or secure.
@@ -170,6 +172,10 @@ COUNTED = re.compile(r"\s*%|\s*percent\b|\s+(of (the |these |its )?[\w,]+ )?((kn
 # "will not receive any more security updates or releases" is right to say about an archived project.
 NO_MORE = re.compile(r"\b(not|never|no longer) (receiv\w+|get\w*|have|be getting) ((any|more|further|new|security) )*(updates?|releases?|fixes)( or (updates?|releases?|fixes))?", re.I)
 
+# The model only sees the advisory of a group's top flaw, so it can't say what the others do.
+GROUP = re.compile(r"\b(flaws|vulnerabilities|issues)\b.*\b(could|can|may|might|allow|let|enable|cause|lead)\b|"
+                   r"\b(affects|involves|across|includes|contains) (all )?(\d+|" + "|".join(WORDS) + r")\b", re.I)
+
 
 def sentences(text):
     return re.split(r"(?<=[.!?])\s+", text)
@@ -255,6 +261,8 @@ def check(draft, f):
     for r in risks:
         risk = by_id.get(r["id"])
         bad += check_text(r["why"], f, risk)
+        if risk and risk.get("count", 1) > 1 and any(GROUP.search(s) for s in sentences(r["why"])):
+            bad.append(f"describes all {r['id']} flaws together, but the advisory covers only the most serious one: say what one flaw could do")
         if risk and risk.get("known_exploited") and not EXPLOITED.search(r["why"]):
             bad.append(f"doesn't say attackers are already exploiting {r['id']}")
     for h in HORIZONS:
