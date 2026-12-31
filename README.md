@@ -37,7 +37,7 @@ what to do first. An AI app prototype built to learn.
 Fixed rules set the score and write the summary. The AI does the part rules can't: it reads each advisory and explains,
 in plain language, what the flaw could do, then drafts a 30/60/90-day plan. Its text is published only after two checks:
 
-1. **Fixed rules** ([`briefing/writeup.py`](briefing/writeup.py)): every number and flaw ID must be in the findings, a flaw
+1. **Fixed rules** ([`briefing/writeup.py`](briefing/writeup.py)): every number and flaw ID must be in the findings and mean the same thing, a flaw
    being exploited must be called that, and it can't claim attacks, fixes, costs, laws or safety that the findings don't show.
 2. **A second model** from another provider looks for statements the findings don't support.
 

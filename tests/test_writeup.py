@@ -143,3 +143,28 @@ def test_archived_projects_get_no_talk_of_releases():
 
 def test_pages_without_flaws_need_no_ai():
     assert w.explains(PAGE) and not w.explains({**PAGE, "risks": [{"kind": "practices"}]})
+
+
+@pytest.mark.parametrize("text", ["Check if any of the 10 score metrics changed.", "Watch for the 2 fixed versions of tar.",
+                                  "Two scanners found this."])
+def test_a_number_cannot_be_given_a_new_meaning(text):
+    f = {**w.facts(PAGE), "score": 10}
+    f["risks"][1].update(with_fix=2, about="The h2 crate queues empty frames.")
+    assert any("something other than a count" in b for b in w.check_text(text, f, f["risks"][1]))
+
+
+@pytest.mark.parametrize("text", ["Only 2 of the 4 flaws have fixes.", "Ask for a release with the 2 available fixes.",
+                                  "Watch for a release of h2app that includes tar 0.4.16.", "Review the 84 installed packages."])
+def test_counts_and_quoted_versions_are_allowed(text):
+    f = w.facts(PAGE)
+    f["risks"][1].update(with_fix=2, about="Low severity. Patched in v0.4.16.")
+    assert w.check_text(text, f, f["risks"][1]) == []
+
+
+def test_saying_an_archived_project_gets_no_more_releases_is_allowed():
+    page = {**copy.deepcopy(PAGE), "archived": True}
+    f, draft = w.facts(page), good(PAGE)
+    for text, ok in [("Plan a move, because h2app is archived and will not receive any more updates or releases.", True),
+                     ("Plan a move, but watch for new releases.", False)]:
+        draft["plan"] = {h: [{"risk": "R1", "do": text}] for h in w.HORIZONS}
+        assert ("expects a new release, but the project is archived" not in w.check(draft, f)) == ok

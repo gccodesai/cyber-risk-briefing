@@ -20,7 +20,7 @@ from pathlib import Path
 
 from .llm import FallbackLLM, LLMClient, LLMError
 
-VERSION = 6  # raise it to rewrite everything after a change to the prompts or checks
+VERSION = 7  # raise it to rewrite everything after a change to the prompts or checks
 DRAFTS = 3
 HORIZONS = ("30", "60", "90")
 WRITERS = [
@@ -54,12 +54,14 @@ Rules:
 - If "fix" is "none", no fixed version exists: never say to update or patch. Suggest limiting exposure,
   watching for a fix, or planning an alternative. If "fix" is "some", say that only some have fixes.
 - If "own" is false, the flaw is in a package inside the project. The reader can't update that package. If a fix
-  exists, say to ask the maintainers for, or watch for, a release of the project that includes it.
+  exists, say to ask the maintainers for, or watch for, a release of the project that includes it. Never tell the
+  reader to change the project's own code or swap a package inside it.
 - If "archived" is true, no more releases are coming: never say to watch for or ask for one. Suggest limiting
   use or moving to an alternative.
 - For weak security practices, actions are things the reader's company can do itself, such as testing new
   versions before use or pinning a reviewed version.
 - "critical" is how many of that risk's flaws are critical. Don't call others critical.
+- Use a number only to count flaws or packages, or when quoting an advisory. Leave the score out.
 - Every number must come from the findings. Don't add costs, dates, laws, company names or statistics.
 - Never call anything safe or secure.
 - Plain words, no jargon, no markdown, no links. Under 30 words per sentence."""
@@ -160,6 +162,14 @@ VIA_RELEASE = re.compile(r"\b(releases?|includes?|including|incorporat\w*|integr
 WORLD = re.compile(r"\b(somewhere|anywhere|world\w*|global\w*)\b", re.I)
 EXPLOITED = re.compile(r"\b(already|currently|actively|being) (being )?exploit|\battackers are\b", re.I)
 
+NUMBER = re.compile(r"(?<![\w.])\d[\d,.]*|\b(?:" + "|".join(WORDS) + r")\b", re.I)
+# "3 flaws", "2 critical flaws", "2 of the 5 flaws", "1,489 installed packages", "8% chance"
+COUNTED = re.compile(r"\s*%|\s*percent\b|\s+(of (the |these |its )?[\w,]+ )?((known|critical|high|remaining|installed|open|severe|unfixed|other|available) ){0,2}"
+                     r"(flaws?|fixes|packages?|vulnerabilit(y|ies)|issues?)\b", re.I)
+
+# "will not receive any more security updates or releases" is right to say about an archived project.
+NO_MORE = re.compile(r"\b(not|never|no longer) (receiv\w+|get\w*|have|be getting) ((any|more|further|new|security) )*(updates?|releases?|fixes)( or (updates?|releases?|fixes))?", re.I)
+
 
 def sentences(text):
     return re.split(r"(?<=[.!?])\s+", text)
@@ -194,6 +204,11 @@ def check_text(text, f, risk=None):
         n = WORDS.get(n) or int(n.replace(",", ""))
         if n not in ({f["packages_installed"]} if noun == "packages" else counts):
             bad.append(f"says {n} {noun}, which doesn't match the findings")
+    # Any other number must be quoted from an advisory, so a score or a count can't be given a new meaning.
+    for m in NUMBER.finditer(plain):
+        n = m[0].lower().rstrip(",.")
+        if not COUNTED.match(plain[m.end():]) and not re.search(rf"(?<![\w.])v?{re.escape(n)}(?![\w]|\.\d)", details, re.I):
+            bad.append(f"uses the number {n} for something other than a count of flaws or packages")
     if f.get("note") and re.search(r"\b(no|zero|0|without|free of) (\w+ ){0,3}(flaws|issues|vulnerabilities|problems)\b", text, re.I):
         bad.append("says there are no flaws, but the data is missing or disputed")
     for s in sentences(text):
@@ -232,7 +247,7 @@ def check(draft, f):
     if any(t not in by_id and t != "general" for t in targets):
         bad.append("plan refers to an unknown risk")
     elif targets and targets[0] != "R1":
-        bad.append("the first 30-day action isn't about the top risk")
+        bad.append("the first 30-day action isn't about the top risk (its \"risk\" must be R1)")
     if targets.count("general") > 1:
         bad.append("plan has more than one general action")
     if any(len(t) > 320 for t in texts):
@@ -245,7 +260,7 @@ def check(draft, f):
     for h in HORIZONS:
         for s in steps[h]:
             bad += check_text(s["do"], f, by_id.get(s["risk"]))
-            if f["archived"] and re.search(r"\b(releases?|updates?|maintainers?|new versions?|fixes)\b", s["do"], re.I):
+            if f["archived"] and re.search(r"\b(releases?|updates?|maintainers?|new versions?|fixes)\b", NO_MORE.sub("", s["do"]), re.I):
                 bad.append("expects a new release, but the project is archived")
     return list(dict.fromkeys(bad))
 
