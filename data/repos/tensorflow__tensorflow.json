@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-31T01:51Z",
+ "scanned": "2026-12-31T07:28Z",
  "errors": [],
  "info": {
   "full_name": "tensorflow/tensorflow",
-  "stars": 200460,
+  "stars": 200470,
   "archived": false,
-  "last_commit": "2026-12-31T00:51:02Z",
+  "last_commit": "2026-12-31T06:28:11Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -33,24 +33,24 @@
   "score": 8.1,
   "source": "published",
   "checks": {
-   "Dependency-Update-Tool": 10,
-   "Code-Review": 9,
-   "Dangerous-Workflow": 10,
    "Maintained": 10,
+   "Code-Review": 9,
+   "Dependency-Update-Tool": 10,
+   "Dangerous-Workflow": 10,
+   "Packaging": -1,
    "Security-Policy": 10,
    "Token-Permissions": 9,
-   "Packaging": -1,
    "CII-Best-Practices": 5,
-   "Binary-Artifacts": 8,
-   "Signed-Releases": -1,
-   "License": 10,
-   "SAST": 10,
    "Branch-Protection": -1,
-   "CI-Tests": 10,
+   "License": 10,
+   "Signed-Releases": -1,
+   "Binary-Artifacts": 8,
    "Fuzzing": 10,
+   "SAST": 10,
+   "CI-Tests": 10,
    "Pinned-Dependencies": 1,
-   "Vulnerabilities": 0,
-   "Contributors": 10
+   "Contributors": 10,
+   "Vulnerabilities": 0
   }
  },
  "installs": {

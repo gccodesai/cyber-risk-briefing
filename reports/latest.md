@@ -1,6 +1,6 @@
 # Latest scan
 
-Scanned 2026-12-31T01:51Z · KEV catalog 2026.12.30
+Scanned 2026-12-31T07:28Z · KEV catalog 2026.12.30
 
 - **Data gate:** 20 of 20 projects reach Medium confidence or better (needs 15): **pass**
 - **Weight sensitivity:** at least 4 of the top 5 stay when any weight moves by 10 points (needs 4): **pass**
@@ -67,7 +67,7 @@ Vulnerabilities are critical/high/medium/low.
 | MLflow | 5342/5565 | 51/365/317/99 | 75 | 86 | 0/0/1/0 | 11 |
 | Gradio | 1668/1852 | 14/136/110/50 | 75 | 52 | 0/0/1/0 | 10 |
 | LangChain | 498/498 | 3/6/3/0 | 53 | 39 | 0/0/0/0 | 10 |
-| LiteLLM | 2388/2486 | 9/50/76/34 | 75 | 61 | 0/0/0/0 | 10 |
+| LiteLLM | 2390/2488 | 9/45/73/32 | 75 | 61 | 0/0/0/0 | 10 |
 | vLLM | 1344/1448 | 2/13/14/28 | 75 | 200 | 0/0/2/1 | 10 |
 | CrewAI | 543/653 | 11/36/28/25 | 75 | 64 | 0/0/0/0 | 8 |
 | LlamaIndex | 3035/3083 | 40/303/254/59 | 75 | 71 | 0/0/1/0 | 8 |
