@@ -3,15 +3,15 @@
  "repo": "langfuse/langfuse",
  "group": "Data and operations",
  "basis": "release",
- "score": 43,
+ "score": 22,
  "range": [
-  43,
-  43
+  22,
+  22
  ],
- "band": "Moderate",
+ "band": "Low",
  "parts": {
-  "vulnerabilities": 100,
-  "exploitation": 16.0,
+  "vulnerabilities": 45,
+  "exploitation": 9.2,
   "practices": 15.0,
   "maintenance": 0
  },
@@ -19,17 +19,17 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-31T13:53Z",
+ "scanned": "2027-01-01T07:28Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
-  "stars": 39260,
+  "stars": 39273,
   "archived": false,
-  "last_commit": "2026-12-31T13:36:05Z",
+  "last_commit": "2026-12-31T14:43:11Z",
   "days_since_commit": 0
  },
  "scorecard": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "score": 8.5,
   "source": "own run",
   "checks": {
@@ -56,7 +56,7 @@
    "worker"
   ]
  },
- "release_version": "v4.107.0",
+ "release_version": "v4.108.0",
  "installs_from": null,
  "source": null,
  "views": {
@@ -65,7 +65,7 @@
    "band": "Moderate",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 14.3,
+    "exploitation": 14.4,
     "practices": 15.0,
     "maintenance": 0
    },
@@ -361,7 +361,7 @@
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-ph72-6qx5-m2gq",
      "kev": null,
-     "epss": 0.00436
+     "epss": 0.00462
     },
     {
      "status": "affected",
@@ -473,18 +473,18 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0659",
+     "id": "RUSTSEC-2026-0650",
      "ids": [
-      "RUSTSEC-2026-0659"
+      "RUSTSEC-2026-0650"
      ],
      "severity": null,
-     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+     "summary": "Parsing Value from untrusted input can overflow stack",
      "packages": [
       "serde_json@1.0.151"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
      "kev": null,
      "epss": null
     },
@@ -507,35 +507,35 @@
     },
     {
      "status": "affected",
-     "id": "RUSTSEC-2026-0650",
+     "id": "RUSTSEC-2026-0659",
      "ids": [
-      "RUSTSEC-2026-0650"
+      "RUSTSEC-2026-0659"
      ],
      "severity": null,
-     "summary": "Parsing Value from untrusted input can overflow stack",
+     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
      "packages": [
       "serde_json@1.0.151"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650",
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
      "kev": null,
      "epss": null
     }
    ]
   },
   "release": {
-   "score": 43,
-   "band": "Moderate",
+   "score": 22,
+   "band": "Low",
    "parts": {
-    "vulnerabilities": 100,
-    "exploitation": 16.0,
+    "vulnerabilities": 45,
+    "exploitation": 9.2,
     "practices": 15.0,
     "maintenance": 0
    },
    "confidence": "High",
-   "dependencies": 1489,
-   "exact": 1489,
+   "dependencies": 1471,
+   "exact": 1471,
    "vulnerabilities": [
     {
      "status": "affected",
@@ -634,45 +634,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162278",
-     "ids": [
-      "CVE-2026-162278",
-      "GHSA-2xrw-5p2q-h55j"
-     ],
-     "severity": "high",
-     "summary": "js-yaml: Uncontrolled Resource Consumption",
-     "about": "Any service that parses attacker-controlled YAML with load / safeLoad on js-yaml 3.x or 4.x (CI config ingestion, manifest validation, translation or data pipelines) can be killed by a ~1 MB document. The crash is an uncatchable V8 fatal error, so it cannot be converted into a handled 4xx. CPU-only variants (smaller per-key joins) are also possible for sustained amplification (~500\u20131000x observed) without crashing. Availability only; no code execution, no data exposure. Unbounded CPU and memory amplification (quadratic in input size, leading to an uncatchable process crash) when loading a YAML document that uses alias fan-out inside complex (sequence) mapping keys. The key-normalization step stringifies such keys by joining the sequence, and the existing guard only rejects nested arrays, not repeated alias references inside a flat array. - Affected (default configuration): js-yaml 3.x...",
-     "packages": [
-      "js-yaml@4.3.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-2xrw-5p2q-h55j",
-     "kev": null,
-     "epss": 0.01059
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162208",
-     "ids": [
-      "CVE-2026-162208",
-      "GHSA-69rp-mmxg-f33g"
-     ],
-     "severity": "medium",
-     "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
-     "about": "Availability impact through persistent memory retention in applications that reuse affected matchers while processing untrusted strings. An application may use fixed extension patterns to classify or validate user-supplied names. Distinct Unicode characters accumulate in the internal transition maps across calls, consuming the process's available heap. Process termination was demonstrated in a disposable Node process with a 64 MiB heap limit. Actual impact depends on the application's memory budget, number of reused matchers, input restrictions and process isolation. A single fixed DFA has a finite character alphabet; the finding is a bypass of the intended cache budget, not mathematically infinite growth. No confidentiality or integrity impact was demonstrated. minimatch's matching engine retains attacker-controlled Unicode characters in its DFA transition cache across calls, bypassing...",
-     "packages": [
-      "@isaacs/nonrecursive-glob-match@1.1.0",
-      "minimatch@11.0.10"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g",
-     "kev": null,
-     "epss": 0.01011
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-145158",
      "ids": [
       "CVE-2026-145158",
@@ -692,25 +653,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162253",
-     "ids": [
-      "CVE-2026-162253",
-      "GHSA-rx28-c24h-x234"
-     ],
-     "severity": "high",
-     "summary": "ws: Memory exhaustion DoS via retained backing buffers",
-     "about": "A peer can send an incomplete message in fragments and force the other peer to retain a larger backing buffer for each fragment, of which only a few bytes count toward maxPayload , keeping those buffers alive until the message completes or memory is exhausted. The vulnerability was fixed in ws@8.23.2 ( and backported to ws@7.5.15 ( ws@6.2.8 ( and ws@5.2.9 ( Use the maxFragments option when possible to limit message fragmentation. Do not set it to 0 , as this removes the limit entirely. The vulnerability was responsibly disclosed by: - \u9673\u6631\u6607\uff08YuSheng Chen) - Chris Purcell (L3Digital LLC)",
-     "packages": [
-      "ws@8.23.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-rx28-c24h-x234",
-     "kev": null,
-     "epss": 0.0097
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-137058",
      "ids": [
       "CVE-2026-137058",
@@ -727,139 +669,6 @@
      "url": "https://osv.dev/vulnerability/GHSA-r9w7-75q6-r884",
      "kev": null,
      "epss": 0.00957
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162249",
-     "ids": [
-      "CVE-2026-162249",
-      "GHSA-2mvf-44v5-7m6v"
-     ],
-     "severity": "low",
-     "summary": "minimatch: Cache poisoning through `defaults()`: `optionsKey()`'s JSON key omits inherited options that `copyOptions()` passes to the matcher",
-     "about": "11.0.10 fixed GHSA-3924-r96c-gp9w by giving the matcher a null-prototype copy of the options. That closes the path where an object holding an own proto key goes to minimatch() directly. A function returned by minimatch.defaults() can still poison the module-global matcher cache. The attacker's options, from JSON.parse , pass through ext() first, and ext() turns their proto key into a real prototype. Then, when the options include one that optionsKey() keys as JSON, the key leaves out the inherited options while the cached matcher uses them. A later, independent caller that matches the same pattern with options giving the same key receives that matcher: for example, case-insensitive where it asked for case-sensitive. Like the original advisory, this does not modify Object.prototype . - optionsKey(o) walks for (const k in o) , which covers own and inherited keys. For a non-default...",
-     "packages": [
-      "minimatch@11.0.10"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-2mvf-44v5-7m6v",
-     "kev": null,
-     "epss": 0.0073
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162207",
-     "ids": [
-      "CVE-2026-162207",
-      "GHSA-p9q2-3w37-w9wr"
-     ],
-     "severity": "medium",
-     "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
-     "about": "A single 6.5 KB pattern compiled with default options ( optimizationLevel: 1 , noext: false ) synchronously blocks the Node.js event loop for 3.76 s at M=40, d=8 ( 20,480 expanded rows, 40.7x slower than noext: true ). Because the expanded weight exceeds cacheMaxEntryWeight = 4,096 , the compiled matcher is not cached , so repeated top-level minimatch() calls pay the full stall every time ( call1=1369.8ms , call2=1336.0ms for M=40, d=7 ). Adding /{0,1} ( +6 bytes per increment of d ) doubles both row count and compile time while staying below braceExpandMax = 100,000 (e.g., d=10 is 6,541 bytes / 81,920 rows, projecting to ~15 s on the same hardware; M=80, d=9 is ~25 KB / 81,920 rows and scales superlinearly with M ). A small number of such patterns can stall a single-threaded Node.js service. Under default options ( optimizationLevel: 1 , noext: false ), Minimatch.mergeRows() recomputes...",
-     "packages": [
-      "minimatch@11.0.10"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-p9q2-3w37-w9wr",
-     "kev": null,
-     "epss": 0.00707
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162209",
-     "ids": [
-      "CVE-2026-162209",
-      "GHSA-x3pc-7mcg-p4r2"
-     ],
-     "severity": "medium",
-     "summary": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
-     "about": "CVSS 3.1: 5.9 ( CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H ). CWE-400 (Uncontrolled Resource Consumption), CWE-770 (Allocation of Resources Without Limits or Throttling). The cache is module-global and shared by every minimatch() caller in the process. It is reachable whenever an application passes untrusted pattern strings to minimatch() with optimizationLevel: 2 ; that option is non-default, which matches the attack complexity selected above and the scoring of GHSA-hqmv-qgp3-jx75. A 144-byte input expands to 16,384 rows and retains roughly 50 MB of heap. In a 256 MB Node.js heap the sixth unique pattern terminates the process; hosts with 128 MB die on the third. Larger heaps only delay exhaustion, and the process loses all in-flight work when V8 aborts on OOM. No memory corruption or privilege escalation is involved. The top-level minimatch() function stores every compiled Minimatch...",
-     "packages": [
-      "minimatch@11.0.10"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-x3pc-7mcg-p4r2",
-     "kev": null,
-     "epss": 0.00693
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162252",
-     "ids": [
-      "CVE-2026-162252",
-      "GHSA-w7p6-25gg-jppr"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
-     "about": "A peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught TypeError . In vulnerable versions outside the 8.17.0 to 8.23.2 range, the issue can be prevented by disabling the permessage-deflate extension, which is already disabled by default on the server. The vulnerability was fixed in ws@8.23.2 ( and backported to ws@7.5.15 ( ws@6.2.8 ( and ws@5.2.9 ( The vulnerability was responsibly disclosed by: - Dickson Wu - Yidi Sprei",
-     "packages": [
-      "ws@8.23.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-w7p6-25gg-jppr",
-     "kev": null,
-     "epss": 0.00683
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162250",
-     "ids": [
-      "CVE-2026-162250",
-      "GHSA-8862-65x6-997w"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
-     "about": "When permessage-deflate is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, triggering gigabytes of work per frame, holding shared concurrency slots, and starving other connections and the process. In vulnerable versions the issue can be prevented by disabling the permessage-deflate extension. The vulnerability was fixed in ws@8.23.4 ( and backported to ws@7.5.16 ( ws@6.2.9 ( and ws@5.2.10 ( The vulnerability was responsibly disclosed by: - boy00720",
-     "packages": [
-      "ws@8.23.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
-     "kev": null,
-     "epss": 0.00552
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162251",
-     "ids": [
-      "CVE-2026-162251",
-      "GHSA-25qv-j4h4-x525"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
-     "about": "The event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack is easier to carry out over TLS because TLS records are decrypted and surfaced individually as chunks to the application layer regardless of TCP coalescing, allowing a large volume of tiny chunks (such as single-byte chunks) to be delivered reliably, though it can also be triggered over plain TCP, where it is impractical. Stalling the event loop is a denial of service. The following example runs on localhost , but moving the server to a public cloud provider to reproduce real-world network conditions produces the same results. In vulnerable versions, the issue can be mitigated by lowering the value of the maxBufferedChunks option, if available. The vulnerability was fixed in ws@8.23.4 ( and...",
-     "packages": [
-      "ws@8.23.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
-     "kev": null,
-     "epss": 0.00552
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162211",
-     "ids": [
-      "CVE-2026-162211",
-      "GHSA-49wm-jrhm-7jr8"
-     ],
-     "severity": "low",
-     "summary": "minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `\u00b1Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`",
-     "about": "A later, independent caller in the same process receives a matcher built from different option values, and a boolean match decision changes. In the demonstrated case, a path that the documented 200-section recursion cap rejects becomes accepted. maxGlobstarRecursion is a security limit \u2014 the matching code describes its over-limit behaviour as an \"intentional false negative, acceptable break in correctness for security\" \u2014 so the collision removes that limit for the victim. The braceExpandMax variant turns a victim's zero-expansion ( null ) setting into normal/unlimited expansion. The impact is limited to match-decision integrity for callers that use null or NaN for these options and the same pattern. There is no code execution, no data disclosure, no filesystem access, and no Object.prototype modification. The poisoned entry is process-global and persists until cache eviction....",
-     "packages": [
-      "minimatch@11.0.10"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-49wm-jrhm-7jr8",
-     "kev": null,
-     "epss": 0.00484
     },
     {
      "status": "affected",
@@ -897,7 +706,7 @@
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-ph72-6qx5-m2gq",
      "kev": null,
-     "epss": 0.00436
+     "epss": 0.00462
     },
     {
      "status": "affected",
@@ -917,25 +726,6 @@
      "url": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
      "kev": null,
      "epss": 0.00371
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-101915",
-     "ids": [
-      "CVE-2026-101915",
-      "GHSA-f596-whhp-79r4"
-     ],
-     "severity": "low",
-     "summary": "@grpc/grpc-js: The server transmits some error messages thrown by method handlers to the client in status messages",
-     "about": "If an application method handler crashes, the error message is included in the status message sent to the client. This can leak to the client any sensitive data that may be included in the error message. This impacts anyone using @grpc/grpc-js to run servers. Patches are available in versions 1.13.7 and 1.14.6. This can be avoided by using a top-level error handler in method handlers to strip out sensitive error information.",
-     "packages": [
-      "@grpc/grpc-js@1.14.5"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f596-whhp-79r4",
-     "kev": null,
-     "epss": 0.00304
     },
     {
      "status": "affected",

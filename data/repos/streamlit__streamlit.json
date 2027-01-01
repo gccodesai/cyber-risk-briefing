@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-31T13:53Z",
+ "scanned": "2027-01-01T07:28Z",
  "errors": [],
  "info": {
   "full_name": "streamlit/streamlit",
-  "stars": 47116,
+  "stars": 47126,
   "archived": false,
-  "last_commit": "2026-12-31T12:01:33Z",
+  "last_commit": "2026-12-31T18:03:37Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -58,11 +58,11 @@
  "source": null,
  "views": {
   "repo": {
-   "score": 21,
+   "score": 14,
    "band": "Low",
    "parts": {
-    "vulnerabilities": 40,
-    "exploitation": 5.1,
+    "vulnerabilities": 20,
+    "exploitation": 4.0,
     "practices": 28.5,
     "maintenance": 0
    },
@@ -127,42 +127,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162250",
-     "ids": [
-      "CVE-2026-162250",
-      "GHSA-8862-65x6-997w"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
-     "packages": [
-      "ws@8.23.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
-     "kev": null,
-     "epss": 0.00552
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162251",
-     "ids": [
-      "CVE-2026-162251",
-      "GHSA-25qv-j4h4-x525"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
-     "packages": [
-      "ws@8.23.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
-     "kev": null,
-     "epss": 0.00552
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162270",
      "ids": [
       "CVE-2026-162270",
@@ -177,7 +141,7 @@
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-ph72-6qx5-m2gq",
      "kev": null,
-     "epss": 0.00436
+     "epss": 0.00462
     },
     {
      "status": "affected",

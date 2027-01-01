@@ -11,7 +11,7 @@
  "band": "High",
  "parts": {
   "vulnerabilities": 100,
-  "exploitation": 9.3,
+  "exploitation": 9.4,
   "practices": 65.2,
   "maintenance": 0
  },
@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-31T13:53Z",
+ "scanned": "2027-01-01T07:28Z",
  "errors": [],
  "info": {
   "full_name": "milvus-io/milvus",
-  "stars": 46973,
+  "stars": 46972,
   "archived": false,
-  "last_commit": "2026-12-31T10:36:00Z",
+  "last_commit": "2026-12-31T14:54:58Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -140,25 +140,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-97044",
-     "ids": [
-      "BIT-golang-2026-97044",
-      "CVE-2026-97044",
-      "GO-2026-7051"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU consumption in IDNA processing in net/http",
-     "packages": [
-      "golang.org/x/net@v0.58.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7051",
-     "kev": null,
-     "epss": 0.01254
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-97047",
      "ids": [
       "BIT-golang-2026-97047",
@@ -173,6 +154,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7052",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97044",
+     "ids": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044",
+      "GO-2026-7051"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7051",
      "kev": null,
      "epss": 0.01254
     },
@@ -456,7 +456,7 @@
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xhgw-qwwf-pg32",
      "kev": null,
-     "epss": 0.00196
+     "epss": 0.00203
     },
     {
      "status": "affected",
@@ -504,7 +504,7 @@
    "band": "High",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 9.3,
+    "exploitation": 9.4,
     "practices": 65.2,
     "maintenance": 0
    },
@@ -535,26 +535,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-97044",
-     "ids": [
-      "BIT-golang-2026-97044",
-      "CVE-2026-97044",
-      "GO-2026-7051"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU consumption in IDNA processing in net/http",
-     "about": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
-     "packages": [
-      "golang.org/x/net@v0.60.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7051",
-     "kev": null,
-     "epss": 0.01254
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-97047",
      "ids": [
       "BIT-golang-2026-97047",
@@ -570,6 +550,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7052",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97044",
+     "ids": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044",
+      "GO-2026-7051"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "about": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+     "packages": [
+      "golang.org/x/net@v0.60.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7051",
      "kev": null,
      "epss": 0.01254
     },
@@ -638,6 +638,26 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-116587",
+     "ids": [
+      "CVE-2026-116587",
+      "GHSA-mgcc-cww5-fp2q",
+      "GO-2026-6810"
+     ],
+     "severity": "high",
+     "summary": "Go JOSE: DoS when parsing JWKs that contain RSA keys",
+     "about": "Denial of service vulnerability. Any application that uses go-jose to parse JWKs from untrusted sources is affected and should patch immediately. A crafted RSA key inside a JWK can cause operations that parse JWKs to consume excess CPU. go-jose does not check for bounds on RSA modulus and primes before validating them. Values are passed directly to crypto/rsa.PrivateKey.Validate() . On Go 1.24+, this takes cubic time complexity with respect to the RSA modulus and primes. This allows an attacker to supply a crafted JWK to consume excessive CPU. No special configuration of go-jose is required to reproduce this vulnerability. Reported by Yuval Saggie and Mor Weinberger (powered by Echo Frontier)",
+     "packages": [
+      "github.com/go-jose/go-jose/v4@v4.1.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mgcc-cww5-fp2q",
+     "kev": null,
+     "epss": 0.00655
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-46385",
      "ids": [
       "CVE-2026-46385",
@@ -655,26 +675,6 @@
      "url": "https://osv.dev/vulnerability/GO-2026-5046",
      "kev": null,
      "epss": 0.00625
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-116587",
-     "ids": [
-      "CVE-2026-116587",
-      "GHSA-mgcc-cww5-fp2q",
-      "GO-2026-6810"
-     ],
-     "severity": "high",
-     "summary": "Go JOSE: DoS when parsing JWKs that contain RSA keys",
-     "about": "Denial of service vulnerability. Any application that uses go-jose to parse JWKs from untrusted sources is affected and should patch immediately. A crafted RSA key inside a JWK can cause operations that parse JWKs to consume excess CPU. go-jose does not check for bounds on RSA modulus and primes before validating them. Values are passed directly to crypto/rsa.PrivateKey.Validate() . On Go 1.24+, this takes cubic time complexity with respect to the RSA modulus and primes. This allows an attacker to supply a crafted JWK to consume excessive CPU. No special configuration of go-jose is required to reproduce this vulnerability. Reported by Yuval Saggie and Mor Weinberger (powered by Echo Frontier)",
-     "packages": [
-      "github.com/go-jose/go-jose/v4@v4.1.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-mgcc-cww5-fp2q",
-     "kev": null,
-     "epss": 0.0061
     },
     {
      "status": "affected",

@@ -5,38 +5,38 @@
  "basis": "release",
  "score": null,
  "range": [
-  10,
-  51
+  9,
+  50
  ],
  "band": "Unknown",
  "parts": {
   "vulnerabilities": 0,
   "exploitation": 0,
-  "practices": 48.9,
+  "practices": 45.7,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 9,
- "scanned": "2026-12-31T13:53Z",
+ "scanned": "2027-01-01T07:28Z",
  "errors": [],
  "info": {
   "full_name": "ollama/ollama",
-  "stars": 192028,
+  "stars": 192083,
   "archived": false,
-  "last_commit": "2026-12-31T04:33:18Z",
+  "last_commit": "2027-01-01T02:46:23Z",
   "days_since_commit": 0
  },
  "scorecard": {
-  "date": "2026-12-31",
-  "score": 5.1,
+  "date": "2027-01-01",
+  "score": 5.4,
   "source": "own run",
   "checks": {
    "Binary-Artifacts": 10,
    "Branch-Protection": -1,
    "CII-Best-Practices": 0,
-   "Code-Review": 1,
+   "Code-Review": 4,
    "Dangerous-Workflow": 10,
    "Fuzzing": 10,
    "License": 10,
@@ -57,12 +57,12 @@
  "source": null,
  "views": {
   "repo": {
-   "score": 10,
+   "score": 9,
    "band": "Low",
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 48.9,
+    "practices": 45.7,
     "maintenance": 0
    },
    "confidence": "High",
@@ -76,7 +76,7 @@
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 48.9,
+    "practices": 45.7,
     "maintenance": 0
    },
    "confidence": "High",

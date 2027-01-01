@@ -1,6 +1,6 @@
 {
- "scanned": "2026-12-31T13:53Z",
- "kev_version": "2026.12.30",
+ "scanned": "2027-01-01T07:28Z",
+ "kev_version": "2026.12.31",
  "weights": {
   "vulnerabilities": 35,
   "exploitation": 30,
@@ -43,7 +43,7 @@
    "band": "High",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 54.1,
+    "exploitation": 54.2,
     "practices": 32.8,
     "maintenance": 0
    },
@@ -87,7 +87,7 @@
    "band": "High",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 9.3,
+    "exploitation": 9.4,
     "practices": 65.2,
     "maintenance": 0
    },
@@ -119,19 +119,41 @@
    "unconfirmed": 0
   },
   {
+   "name": "Ollama",
+   "repo": "ollama/ollama",
+   "group": "Model building and serving",
+   "basis": "release",
+   "score": null,
+   "range": [
+    9,
+    50
+   ],
+   "band": "Unknown",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": 45.7,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0,
+   "unconfirmed": 9
+  },
+  {
    "name": "Langfuse",
    "repo": "langfuse/langfuse",
    "group": "Data and operations",
    "basis": "release",
-   "score": 43,
+   "score": 22,
    "range": [
-    43,
-    43
+    22,
+    22
    ],
-   "band": "Moderate",
+   "band": "Low",
    "parts": {
-    "vulnerabilities": 100,
-    "exploitation": 16.0,
+    "vulnerabilities": 45,
+    "exploitation": 9.2,
     "practices": 15.0,
     "maintenance": 0
    },
@@ -139,28 +161,6 @@
    "confidence_points": 100,
    "exact_share": 1.0,
    "unconfirmed": 0
-  },
-  {
-   "name": "Ollama",
-   "repo": "ollama/ollama",
-   "group": "Model building and serving",
-   "basis": "release",
-   "score": null,
-   "range": [
-    10,
-    51
-   ],
-   "band": "Unknown",
-   "parts": {
-    "vulnerabilities": 0,
-    "exploitation": 0,
-    "practices": 48.9,
-    "maintenance": 0
-   },
-   "confidence": "High",
-   "confidence_points": 100,
-   "exact_share": 1.0,
-   "unconfirmed": 9
   },
   {
    "name": "Qdrant",
@@ -207,28 +207,6 @@
    "unconfirmed": 0
   },
   {
-   "name": "PyTorch",
-   "repo": "pytorch/pytorch",
-   "group": "Model building and serving",
-   "basis": "release",
-   "score": 12,
-   "range": [
-    12,
-    12
-   ],
-   "band": "Low",
-   "parts": {
-    "vulnerabilities": 0,
-    "exploitation": 0,
-    "practices": 57.7,
-    "maintenance": 0
-   },
-   "confidence": "High",
-   "confidence_points": 100,
-   "exact_share": 1.0,
-   "unconfirmed": 0
-  },
-  {
    "name": "MLflow",
    "repo": "mlflow/mlflow",
    "group": "Data and operations",
@@ -243,6 +221,28 @@
     "vulnerabilities": 3,
     "exploitation": 0.2,
     "practices": 50.7,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0,
+   "unconfirmed": 0
+  },
+  {
+   "name": "PyTorch",
+   "repo": "pytorch/pytorch",
+   "group": "Model building and serving",
+   "basis": "release",
+   "score": 11,
+   "range": [
+    11,
+    11
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": 56.8,
     "maintenance": 0
    },
    "confidence": "High",
@@ -461,7 +461,7 @@
    {
     "weight": "vulnerabilities",
     "change": 10,
-    "kept": 4,
+    "kept": 5,
     "band_changes": [
      "Langfuse"
     ]

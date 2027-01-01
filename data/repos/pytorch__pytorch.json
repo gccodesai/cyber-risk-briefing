@@ -3,40 +3,40 @@
  "repo": "pytorch/pytorch",
  "group": "Model building and serving",
  "basis": "release",
- "score": 12,
+ "score": 11,
  "range": [
-  12,
-  12
+  11,
+  11
  ],
  "band": "Low",
  "parts": {
   "vulnerabilities": 0,
   "exploitation": 0,
-  "practices": 57.7,
+  "practices": 56.8,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-31T13:53Z",
+ "scanned": "2027-01-01T07:28Z",
  "errors": [],
  "info": {
   "full_name": "pytorch/pytorch",
-  "stars": 106594,
+  "stars": 106608,
   "archived": false,
-  "last_commit": "2026-12-31T13:13:50Z",
+  "last_commit": "2027-01-01T06:13:30Z",
   "days_since_commit": 0
  },
  "scorecard": {
-  "date": "2026-12-31",
-  "score": 4.2,
+  "date": "2027-01-01",
+  "score": 4.3,
   "source": "own run",
   "checks": {
    "Binary-Artifacts": 9,
    "Branch-Protection": 3,
    "CII-Best-Practices": 2,
-   "Code-Review": 0,
+   "Code-Review": 1,
    "Dangerous-Workflow": 10,
    "Fuzzing": 0,
    "License": 9,
@@ -62,7 +62,7 @@
    "parts": {
     "vulnerabilities": 68,
     "exploitation": 8.2,
-    "practices": 57.7,
+    "practices": 56.8,
     "maintenance": 0
    },
    "confidence": "High",
@@ -216,24 +216,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162250",
-     "ids": [
-      "CVE-2026-162250",
-      "GHSA-8862-65x6-997w"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
-     "packages": [
-      "ws@8.23.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
-     "kev": null,
-     "epss": 0.00552
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162251",
      "ids": [
       "CVE-2026-162251",
@@ -247,6 +229,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+     "kev": null,
+     "epss": 0.00552
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162250",
+     "ids": [
+      "CVE-2026-162250",
+      "GHSA-8862-65x6-997w"
+     ],
+     "severity": "high",
+     "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+     "packages": [
+      "ws@8.23.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
      "kev": null,
      "epss": 0.00552
     },
@@ -364,12 +364,12 @@
    ]
   },
   "release": {
-   "score": 12,
+   "score": 11,
    "band": "Low",
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 57.7,
+    "practices": 56.8,
     "maintenance": 0
    },
    "confidence": "High",

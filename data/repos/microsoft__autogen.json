@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2026-12-31T13:53Z",
+ "scanned": "2027-01-01T07:28Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
-  "stars": 62032,
+  "stars": 62031,
   "archived": true,
   "last_commit": "2026-11-12T10:19:33Z",
   "days_since_commit": 49
@@ -923,24 +923,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-2359",
-     "ids": [
-      "CVE-2026-2359",
-      "GHSA-v52c-386h-88mc"
-     ],
-     "severity": "high",
-     "summary": "Multer vulnerable to Denial of Service via resource exhaustion",
-     "packages": [
-      "multer@2.0.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
-     "kev": null,
-     "epss": 0.00727
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-3304",
      "ids": [
       "CVE-2026-3304",
@@ -954,6 +936,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
+     "kev": null,
+     "epss": 0.00727
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-2359",
+     "ids": [
+      "CVE-2026-2359",
+      "GHSA-v52c-386h-88mc"
+     ],
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via resource exhaustion",
+     "packages": [
+      "multer@2.0.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
      "kev": null,
      "epss": 0.00727
     },
@@ -1377,6 +1377,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-6322",
+     "ids": [
+      "CVE-2026-6322",
+      "GHSA-v39h-62p7-jpjc"
+     ],
+     "severity": "high",
+     "summary": "fast-uri vulnerable to host confusion via percent-encoded authority delimiters",
+     "packages": [
+      "fast-uri@3.0.6"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v39h-62p7-jpjc",
+     "kev": null,
+     "epss": 0.00581
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-26996",
      "ids": [
       "CVE-2026-26996",
@@ -1488,24 +1506,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162251",
-     "ids": [
-      "CVE-2026-162251",
-      "GHSA-25qv-j4h4-x525"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
-     "packages": [
-      "ws@8.17.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
-     "kev": null,
-     "epss": 0.00552
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162250",
      "ids": [
       "CVE-2026-162250",
@@ -1524,21 +1524,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-6322",
+     "id": "CVE-2026-162251",
      "ids": [
-      "CVE-2026-6322",
-      "GHSA-v39h-62p7-jpjc"
+      "CVE-2026-162251",
+      "GHSA-25qv-j4h4-x525"
      ],
      "severity": "high",
-     "summary": "fast-uri vulnerable to host confusion via percent-encoded authority delimiters",
+     "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
      "packages": [
-      "fast-uri@3.0.6"
+      "ws@8.17.1"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-v39h-62p7-jpjc",
+     "url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
      "kev": null,
-     "epss": 0.00544
+     "epss": 0.00552
     },
     {
      "status": "affected",
@@ -1763,25 +1763,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-102278",
-     "ids": [
-      "CVE-2026-102278",
-      "GHSA-qhr7-859c-m2p7"
-     ],
-     "severity": "high",
-     "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
-     "packages": [
-      "brace-expansion@1.1.12",
-      "brace-expansion@2.0.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qhr7-859c-m2p7",
-     "kev": null,
-     "epss": 0.00491
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-102276",
      "ids": [
       "CVE-2026-102276",
@@ -1796,6 +1777,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6j4f-fj2g-mc7p",
+     "kev": null,
+     "epss": 0.00491
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-102278",
+     "ids": [
+      "CVE-2026-102278",
+      "GHSA-qhr7-859c-m2p7"
+     ],
+     "severity": "high",
+     "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qhr7-859c-m2p7",
      "kev": null,
      "epss": 0.00491
     },
@@ -1963,6 +1963,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-162270",
+     "ids": [
+      "CVE-2026-162270",
+      "GHSA-ph72-6qx5-m2gq"
+     ],
+     "severity": "medium",
+     "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+     "packages": [
+      "glob@10.4.5"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-ph72-6qx5-m2gq",
+     "kev": null,
+     "epss": 0.00462
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-17495",
      "ids": [
       "CVE-2026-17495",
@@ -2089,24 +2107,6 @@
      "url": "https://osv.dev/vulnerability/GHSA-q2hr-2g5m-vwhr",
      "kev": null,
      "epss": 0.00437
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162270",
-     "ids": [
-      "CVE-2026-162270",
-      "GHSA-ph72-6qx5-m2gq"
-     ],
-     "severity": "medium",
-     "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
-     "packages": [
-      "glob@10.4.5"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-ph72-6qx5-m2gq",
-     "kev": null,
-     "epss": 0.00436
     },
     {
      "status": "affected",
