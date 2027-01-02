@@ -19,17 +19,17 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2027-01-01T07:28Z",
+ "scanned": "2027-01-02T00:43Z",
  "errors": [],
  "info": {
   "full_name": "open-webui/open-webui",
-  "stars": 162631,
+  "stars": 162688,
   "archived": false,
   "last_commit": "2026-12-19T01:35:28Z",
   "days_since_commit": 13
  },
  "scorecard": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "score": 6.5,
   "source": "own run",
   "checks": {
@@ -318,24 +318,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-39365",
-     "ids": [
-      "CVE-2026-39365",
-      "GHSA-4w7w-66w2-5vf9"
-     ],
-     "severity": "medium",
-     "summary": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
-     "packages": [
-      "vite@5.4.21"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-4w7w-66w2-5vf9",
-     "kev": null,
-     "epss": 0.0107
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-145168",
      "ids": [
       "CVE-2026-145168",
@@ -387,6 +369,24 @@
      "url": "https://osv.dev/vulnerability/GHSA-2xrw-5p2q-h55j",
      "kev": null,
      "epss": 0.01059
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-39365",
+     "ids": [
+      "CVE-2026-39365",
+      "GHSA-4w7w-66w2-5vf9"
+     ],
+     "severity": "medium",
+     "summary": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+     "packages": [
+      "vite@5.4.21"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4w7w-66w2-5vf9",
+     "kev": null,
+     "epss": 0.01054
     },
     {
      "status": "affected",
@@ -556,24 +556,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140246",
-     "ids": [
-      "CVE-2026-140246",
-      "GHSA-hqgx-p3r3-2cfg"
-     ],
-     "severity": "high",
-     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140247",
      "ids": [
       "CVE-2026-140247",
@@ -592,6 +574,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140246",
+     "ids": [
+      "CVE-2026-140246",
+      "GHSA-hqgx-p3r3-2cfg"
+     ],
+     "severity": "high",
+     "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hqgx-p3r3-2cfg",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140244",
      "ids": [
       "CVE-2026-140244",
@@ -605,6 +605,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140248",
+     "ids": [
+      "CVE-2026-140248",
+      "GHSA-6wwr-g865-f46r"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
      "kev": null,
      "epss": 0.00929
     },
@@ -641,24 +659,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-3wwj-8j6r-q339",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140248",
-     "ids": [
-      "CVE-2026-140248",
-      "GHSA-6wwr-g865-f46r"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
      "kev": null,
      "epss": 0.00929
     },
@@ -736,24 +736,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140240",
-     "ids": [
-      "CVE-2026-140240",
-      "GHSA-7c32-79xj-j3jp"
-     ],
-     "severity": "high",
-     "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
-     "kev": null,
-     "epss": 0.00854
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140229",
      "ids": [
       "CVE-2026-140229",
@@ -767,6 +749,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
+     "kev": null,
+     "epss": 0.00854
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140240",
+     "ids": [
+      "CVE-2026-140240",
+      "GHSA-7c32-79xj-j3jp"
+     ],
+     "severity": "high",
+     "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7c32-79xj-j3jp",
      "kev": null,
      "epss": 0.00854
     },
@@ -827,6 +827,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-140235",
+     "ids": [
+      "CVE-2026-140235",
+      "GHSA-rgjp-p5j7-w36x"
+     ],
+     "severity": "high",
+     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-140119",
      "ids": [
       "CVE-2026-140119",
@@ -840,24 +858,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
-     "kev": null,
-     "epss": 0.00826
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140118",
-     "ids": [
-      "CVE-2026-140118",
-      "GHSA-343g-5v7x-x325"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
      "kev": null,
      "epss": 0.00826
     },
@@ -881,19 +881,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140235",
+     "id": "CVE-2026-140118",
      "ids": [
-      "CVE-2026-140235",
-      "GHSA-rgjp-p5j7-w36x"
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
      ],
      "severity": "high",
-     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
      "packages": [
       "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
      "kev": null,
      "epss": 0.00826
     },
@@ -1260,24 +1260,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162250",
-     "ids": [
-      "CVE-2026-162250",
-      "GHSA-8862-65x6-997w"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
-     "packages": [
-      "ws@8.21.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
-     "kev": null,
-     "epss": 0.00552
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162251",
      "ids": [
       "CVE-2026-162251",
@@ -1296,6 +1278,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-162250",
+     "ids": [
+      "CVE-2026-162250",
+      "GHSA-8862-65x6-997w"
+     ],
+     "severity": "high",
+     "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+     "packages": [
+      "ws@8.21.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+     "kev": null,
+     "epss": 0.00552
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-119194",
      "ids": [
       "CVE-2026-119194",
@@ -1309,24 +1309,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-fm9c-5rcf-2q5p",
-     "kev": null,
-     "epss": 0.0055
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-119197",
-     "ids": [
-      "CVE-2026-119197",
-      "GHSA-mm57-4v3p-rchx"
-     ],
-     "severity": "high",
-     "summary": "pyasn1 has quadratic-complexity denial of service in binary REAL decoding",
-     "packages": [
-      "pyasn1@0.6.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-mm57-4v3p-rchx",
      "kev": null,
      "epss": 0.0055
     },
@@ -1363,6 +1345,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9m75-vc3g-4x39",
+     "kev": null,
+     "epss": 0.0055
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-119197",
+     "ids": [
+      "CVE-2026-119197",
+      "GHSA-mm57-4v3p-rchx"
+     ],
+     "severity": "high",
+     "summary": "pyasn1 has quadratic-complexity denial of service in binary REAL decoding",
+     "packages": [
+      "pyasn1@0.6.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mm57-4v3p-rchx",
      "kev": null,
      "epss": 0.0055
     },
@@ -1772,25 +1772,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-59886",
-     "ids": [
-      "CVE-2026-59886",
-      "GHSA-hm4w-wwcw-mr6r",
-      "PYSEC-2026-3457"
-     ],
-     "severity": "high",
-     "summary": "pyasn1: Uncontrolled resource consumption when converting decoded REAL values",
-     "packages": [
-      "pyasn1@0.6.3"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-hm4w-wwcw-mr6r",
-     "kev": null,
-     "epss": 0.0044
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-59885",
      "ids": [
       "CVE-2026-59885",
@@ -1805,6 +1786,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8ppf-4f7h-5ppj",
+     "kev": null,
+     "epss": 0.0044
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-59886",
+     "ids": [
+      "CVE-2026-59886",
+      "GHSA-hm4w-wwcw-mr6r",
+      "PYSEC-2026-3457"
+     ],
+     "severity": "high",
+     "summary": "pyasn1: Uncontrolled resource consumption when converting decoded REAL values",
+     "packages": [
+      "pyasn1@0.6.3"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hm4w-wwcw-mr6r",
      "kev": null,
      "epss": 0.0044
     },
@@ -1959,24 +1959,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162095",
-     "ids": [
-      "CVE-2026-162095",
-      "GHSA-hjrx-998g-jwmr"
-     ],
-     "severity": "low",
-     "summary": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
-     "kev": null,
-     "epss": 0.0042
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162094",
      "ids": [
       "CVE-2026-162094",
@@ -1990,6 +1972,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+     "kev": null,
+     "epss": 0.0042
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162095",
+     "ids": [
+      "CVE-2026-162095",
+      "GHSA-hjrx-998g-jwmr"
+     ],
+     "severity": "low",
+     "summary": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
      "kev": null,
      "epss": 0.0042
     },
@@ -2400,24 +2400,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162093",
-     "ids": [
-      "CVE-2026-162093",
-      "GHSA-5vw7-xqq4-x9hg"
-     ],
-     "severity": "medium",
-     "summary": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
-     "kev": null,
-     "epss": 0.00286
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162101",
      "ids": [
       "CVE-2026-162101",
@@ -2431,6 +2413,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5mp5-f8vr-fwgg",
+     "kev": null,
+     "epss": 0.00286
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162093",
+     "ids": [
+      "CVE-2026-162093",
+      "GHSA-5vw7-xqq4-x9hg"
+     ],
+     "severity": "medium",
+     "summary": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
      "kev": null,
      "epss": 0.00286
     },
@@ -2490,42 +2490,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144336",
-     "ids": [
-      "CVE-2026-144336",
-      "GHSA-qg3h-xpfc-449f"
-     ],
-     "severity": "low",
-     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
-     "packages": [
-      "filelock@3.29.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-144333",
-     "ids": [
-      "CVE-2026-144333",
-      "GHSA-f65c-c2qh-wf3m"
-     ],
-     "severity": "low",
-     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
-     "packages": [
-      "filelock@3.29.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
-     "kev": null,
-     "epss": 0.00277
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144387",
      "ids": [
       "CVE-2026-144387",
@@ -2544,6 +2508,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-144336",
+     "ids": [
+      "CVE-2026-144336",
+      "GHSA-qg3h-xpfc-449f"
+     ],
+     "severity": "low",
+     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-144338",
      "ids": [
       "CVE-2026-144338",
@@ -2557,6 +2539,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144333",
+     "ids": [
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
+     ],
+     "severity": "low",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
      "kev": null,
      "epss": 0.00277
     },
@@ -2982,24 +2982,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144403",
-     "ids": [
-      "CVE-2026-144403",
-      "GHSA-6w8w-m5rc-xhvp"
-     ],
-     "severity": "low",
-     "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
-     "packages": [
-      "filelock@3.29.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp",
-     "kev": null,
-     "epss": 0.0023
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144393",
      "ids": [
       "CVE-2026-144393",
@@ -3013,6 +2995,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144403",
+     "ids": [
+      "CVE-2026-144403",
+      "GHSA-6w8w-m5rc-xhvp"
+     ],
+     "severity": "low",
+     "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp",
      "kev": null,
      "epss": 0.0023
     },
@@ -3163,24 +3163,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144384",
-     "ids": [
-      "CVE-2026-144384",
-      "GHSA-h4mc-mqxc-5vrm"
-     ],
-     "severity": "low",
-     "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
-     "packages": [
-      "filelock@3.29.4"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm",
-     "kev": null,
-     "epss": 0.00205
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144386",
      "ids": [
       "CVE-2026-144386",
@@ -3194,6 +3176,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985",
+     "kev": null,
+     "epss": 0.00205
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144384",
+     "ids": [
+      "CVE-2026-144384",
+      "GHSA-h4mc-mqxc-5vrm"
+     ],
+     "severity": "low",
+     "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+     "packages": [
+      "filelock@3.29.4"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm",
      "kev": null,
      "epss": 0.00205
     },
@@ -3688,6 +3688,23 @@
     },
     {
      "status": "affected",
+     "id": "RUSTSEC-2026-0659",
+     "ids": [
+      "RUSTSEC-2026-0659"
+     ],
+     "severity": null,
+     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+     "packages": [
+      "serde_json@1.0.154"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0650",
      "ids": [
       "RUSTSEC-2026-0650"
@@ -3717,23 +3734,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0659",
-     "ids": [
-      "RUSTSEC-2026-0659"
-     ],
-     "severity": null,
-     "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
-     "packages": [
-      "serde_json@1.0.154"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659",
      "kev": null,
      "epss": null
     }

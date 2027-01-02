@@ -3,40 +3,40 @@
  "repo": "pytorch/pytorch",
  "group": "Model building and serving",
  "basis": "release",
- "score": 11,
+ "score": 12,
  "range": [
-  11,
-  11
+  12,
+  12
  ],
  "band": "Low",
  "parts": {
   "vulnerabilities": 0,
   "exploitation": 0,
-  "practices": 56.8,
+  "practices": 57.7,
   "maintenance": 0
  },
  "confidence": "High",
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2027-01-01T07:28Z",
+ "scanned": "2027-01-02T00:43Z",
  "errors": [],
  "info": {
   "full_name": "pytorch/pytorch",
-  "stars": 106608,
+  "stars": 106637,
   "archived": false,
-  "last_commit": "2027-01-01T06:13:30Z",
+  "last_commit": "2027-01-01T23:08:34Z",
   "days_since_commit": 0
  },
  "scorecard": {
-  "date": "2027-01-01",
-  "score": 4.3,
+  "date": "2027-01-02",
+  "score": 4.2,
   "source": "own run",
   "checks": {
    "Binary-Artifacts": 9,
    "Branch-Protection": 3,
    "CII-Best-Practices": 2,
-   "Code-Review": 1,
+   "Code-Review": 0,
    "Dangerous-Workflow": 10,
    "Fuzzing": 0,
    "License": 9,
@@ -62,7 +62,7 @@
    "parts": {
     "vulnerabilities": 68,
     "exploitation": 8.2,
-    "practices": 56.8,
+    "practices": 57.7,
     "maintenance": 0
    },
    "confidence": "High",
@@ -216,24 +216,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162251",
-     "ids": [
-      "CVE-2026-162251",
-      "GHSA-25qv-j4h4-x525"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
-     "packages": [
-      "ws@8.23.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
-     "kev": null,
-     "epss": 0.00552
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162250",
      "ids": [
       "CVE-2026-162250",
@@ -247,6 +229,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+     "kev": null,
+     "epss": 0.00552
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162251",
+     "ids": [
+      "CVE-2026-162251",
+      "GHSA-25qv-j4h4-x525"
+     ],
+     "severity": "high",
+     "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
+     "packages": [
+      "ws@8.23.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
      "kev": null,
      "epss": 0.00552
     },
@@ -364,12 +364,12 @@
    ]
   },
   "release": {
-   "score": 11,
+   "score": 12,
    "band": "Low",
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 56.8,
+    "practices": 57.7,
     "maintenance": 0
    },
    "confidence": "High",

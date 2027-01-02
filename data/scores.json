@@ -1,5 +1,5 @@
 {
- "scanned": "2027-01-01T07:28Z",
+ "scanned": "2027-01-02T00:43Z",
  "kev_version": "2026.12.31",
  "weights": {
   "vulnerabilities": 35,
@@ -43,7 +43,7 @@
    "band": "High",
    "parts": {
     "vulnerabilities": 100,
-    "exploitation": 54.2,
+    "exploitation": 54.1,
     "practices": 32.8,
     "maintenance": 0
    },
@@ -132,7 +132,7 @@
    "parts": {
     "vulnerabilities": 0,
     "exploitation": 0,
-    "practices": 45.7,
+    "practices": 44.6,
     "maintenance": 0
    },
    "confidence": "High",
@@ -207,6 +207,28 @@
    "unconfirmed": 0
   },
   {
+   "name": "PyTorch",
+   "repo": "pytorch/pytorch",
+   "group": "Model building and serving",
+   "basis": "release",
+   "score": 12,
+   "range": [
+    12,
+    12
+   ],
+   "band": "Low",
+   "parts": {
+    "vulnerabilities": 0,
+    "exploitation": 0,
+    "practices": 57.7,
+    "maintenance": 0
+   },
+   "confidence": "High",
+   "confidence_points": 100,
+   "exact_share": 1.0,
+   "unconfirmed": 0
+  },
+  {
    "name": "MLflow",
    "repo": "mlflow/mlflow",
    "group": "Data and operations",
@@ -221,28 +243,6 @@
     "vulnerabilities": 3,
     "exploitation": 0.2,
     "practices": 50.7,
-    "maintenance": 0
-   },
-   "confidence": "High",
-   "confidence_points": 100,
-   "exact_share": 1.0,
-   "unconfirmed": 0
-  },
-  {
-   "name": "PyTorch",
-   "repo": "pytorch/pytorch",
-   "group": "Model building and serving",
-   "basis": "release",
-   "score": 11,
-   "range": [
-    11,
-    11
-   ],
-   "band": "Low",
-   "parts": {
-    "vulnerabilities": 0,
-    "exploitation": 0,
-    "practices": 56.8,
     "maintenance": 0
    },
    "confidence": "High",

@@ -19,14 +19,14 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2027-01-01T07:28Z",
+ "scanned": "2027-01-02T00:43Z",
  "errors": [],
  "info": {
   "full_name": "milvus-io/milvus",
-  "stars": 46972,
+  "stars": 46975,
   "archived": false,
   "last_commit": "2026-12-31T14:54:58Z",
-  "days_since_commit": 0
+  "days_since_commit": 1
  },
  "scorecard": {
   "date": "2026-12-28",
@@ -140,25 +140,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-97047",
-     "ids": [
-      "BIT-golang-2026-97047",
-      "CVE-2026-97047",
-      "GO-2026-7052"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
-     "packages": [
-      "golang.org/x/net@v0.58.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7052",
-     "kev": null,
-     "epss": 0.01254
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-97044",
      "ids": [
       "BIT-golang-2026-97044",
@@ -173,6 +154,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7051",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97047",
+     "ids": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047",
+      "GO-2026-7052"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7052",
      "kev": null,
      "epss": 0.01254
     },
@@ -535,26 +535,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-97047",
-     "ids": [
-      "BIT-golang-2026-97047",
-      "CVE-2026-97047",
-      "GO-2026-7052"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
-     "about": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
-     "packages": [
-      "golang.org/x/net@v0.60.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7052",
-     "kev": null,
-     "epss": 0.01254
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-97044",
      "ids": [
       "BIT-golang-2026-97044",
@@ -570,6 +550,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7051",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97047",
+     "ids": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047",
+      "GO-2026-7052"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "about": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+     "packages": [
+      "golang.org/x/net@v0.60.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7052",
      "kev": null,
      "epss": 0.01254
     },

@@ -19,14 +19,14 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2027-01-01T07:28Z",
+ "scanned": "2027-01-02T00:43Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
-  "stars": 62031,
+  "stars": 62034,
   "archived": true,
   "last_commit": "2026-11-12T10:19:33Z",
-  "days_since_commit": 49
+  "days_since_commit": 50
  },
  "scorecard": {
   "date": "2026-12-28",
@@ -869,6 +869,24 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-45736",
+     "ids": [
+      "CVE-2026-45736",
+      "GHSA-58qx-3vcg-4xpx"
+     ],
+     "severity": "medium",
+     "summary": "ws: Uninitialized memory disclosure",
+     "packages": [
+      "ws@8.17.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-58qx-3vcg-4xpx",
+     "kev": null,
+     "epss": 0.00746
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-42044",
      "ids": [
       "CVE-2026-42044",
@@ -905,21 +923,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-45736",
+     "id": "CVE-2026-2359",
      "ids": [
-      "CVE-2026-45736",
-      "GHSA-58qx-3vcg-4xpx"
+      "CVE-2026-2359",
+      "GHSA-v52c-386h-88mc"
      ],
-     "severity": "medium",
-     "summary": "ws: Uninitialized memory disclosure",
+     "severity": "high",
+     "summary": "Multer vulnerable to Denial of Service via resource exhaustion",
      "packages": [
-      "ws@8.17.1"
+      "multer@2.0.1"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-58qx-3vcg-4xpx",
+     "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
      "kev": null,
-     "epss": 0.0073
+     "epss": 0.00727
     },
     {
      "status": "affected",
@@ -936,24 +954,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xf7r-hgr6-v32p",
-     "kev": null,
-     "epss": 0.00727
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-2359",
-     "ids": [
-      "CVE-2026-2359",
-      "GHSA-v52c-386h-88mc"
-     ],
-     "severity": "high",
-     "summary": "Multer vulnerable to Denial of Service via resource exhaustion",
-     "packages": [
-      "multer@2.0.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-v52c-386h-88mc",
      "kev": null,
      "epss": 0.00727
     },
@@ -1506,24 +1506,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162250",
-     "ids": [
-      "CVE-2026-162250",
-      "GHSA-8862-65x6-997w"
-     ],
-     "severity": "high",
-     "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
-     "packages": [
-      "ws@8.17.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
-     "kev": null,
-     "epss": 0.00552
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162251",
      "ids": [
       "CVE-2026-162251",
@@ -1537,6 +1519,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+     "kev": null,
+     "epss": 0.00552
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162250",
+     "ids": [
+      "CVE-2026-162250",
+      "GHSA-8862-65x6-997w"
+     ],
+     "severity": "high",
+     "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+     "packages": [
+      "ws@8.17.1"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
      "kev": null,
      "epss": 0.00552
     },
@@ -1763,25 +1763,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-102276",
-     "ids": [
-      "CVE-2026-102276",
-      "GHSA-6j4f-fj2g-mc7p"
-     ],
-     "severity": "high",
-     "summary": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
-     "packages": [
-      "brace-expansion@1.1.12",
-      "brace-expansion@2.0.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-6j4f-fj2g-mc7p",
-     "kev": null,
-     "epss": 0.00491
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-102278",
      "ids": [
       "CVE-2026-102278",
@@ -1796,6 +1777,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-qhr7-859c-m2p7",
+     "kev": null,
+     "epss": 0.00491
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-102276",
+     "ids": [
+      "CVE-2026-102276",
+      "GHSA-6j4f-fj2g-mc7p"
+     ],
+     "severity": "high",
+     "summary": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6j4f-fj2g-mc7p",
      "kev": null,
      "epss": 0.00491
     },
@@ -2072,6 +2072,25 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2025-64718",
+     "ids": [
+      "CVE-2025-64718",
+      "GHSA-mh29-5h37-fv8m"
+     ],
+     "severity": "medium",
+     "summary": "js-yaml has prototype pollution in merge (<<)",
+     "packages": [
+      "js-yaml@3.14.1",
+      "js-yaml@4.1.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mh29-5h37-fv8m",
+     "kev": null,
+     "epss": 0.00444
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-41907",
      "ids": [
       "CVE-2026-41907",
@@ -2161,25 +2180,6 @@
      "url": "https://osv.dev/vulnerability/GHSA-535w-7cp7-47q4",
      "kev": null,
      "epss": 0.00428
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2025-64718",
-     "ids": [
-      "CVE-2025-64718",
-      "GHSA-mh29-5h37-fv8m"
-     ],
-     "severity": "medium",
-     "summary": "js-yaml has prototype pollution in merge (<<)",
-     "packages": [
-      "js-yaml@3.14.1",
-      "js-yaml@4.1.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-mh29-5h37-fv8m",
-     "kev": null,
-     "epss": 0.00423
     },
     {
      "status": "affected",
@@ -3185,24 +3185,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2025-68458",
-     "ids": [
-      "CVE-2025-68458",
-      "GHSA-8fgc-7cc6-rx7x"
-     ],
-     "severity": "low",
-     "summary": "webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior",
-     "packages": [
-      "webpack@5.98.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-8fgc-7cc6-rx7x",
-     "kev": null,
-     "epss": 0.0023
-    },
-    {
-     "status": "affected",
      "id": "CVE-2025-68157",
      "ids": [
       "CVE-2025-68157",
@@ -3216,6 +3198,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-38r7-794h-5758",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2025-68458",
+     "ids": [
+      "CVE-2025-68458",
+      "GHSA-8fgc-7cc6-rx7x"
+     ],
+     "severity": "low",
+     "summary": "webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior",
+     "packages": [
+      "webpack@5.98.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8fgc-7cc6-rx7x",
      "kev": null,
      "epss": 0.0023
     },

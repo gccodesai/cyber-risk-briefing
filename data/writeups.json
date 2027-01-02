@@ -1,0 +1,424 @@
+{
+ "chroma-core__chroma": {
+  "by": "ai",
+  "model": "gemini-3-flash-preview",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "288b9c145f0ace70",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "The most serious flaw could allow an attacker to run their own code on the server without logging in by sending a malicious request to specific collection endpoints.",
+   "R2": "The most serious flaw could cause memory errors when the orjson package handles complex nested data, because the system fails to check if enough space remains in the buffer."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Limit network access to Chroma database endpoints and restrict the use of the remote code setting until a fix is available."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R2",
+     "do": "Monitor for future Chroma releases that include updated versions of the orjson package to address the memory handling errors."
+    }
+   ],
+   "90": [
+    {
+     "risk": "R3",
+     "do": "Review the security briefing to evaluate if the lack of published flaw reporting and build access controls requires moving to an alternative project."
+    }
+   ]
+  }
+ },
+ "comfy-org__comfyui": {
+  "by": "ai",
+  "model": "gemini-3-flash-preview",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "0fa7bd9b41081a51",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "The software could crash if it processes a specially crafted TIFF image using certain math functions. This occurs because the underlying pillow package fails to handle specific invalid pixel values."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Limit the processing of images from untrusted sources in ComfyUI to prevent potential application crashes."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R1",
+     "do": "Monitor for future ComfyUI releases that incorporate a version of pillow with a fix for the image math error."
+    }
+   ],
+   "90": [
+    {
+     "risk": "R2",
+     "do": "Evaluate the stability of ComfyUI by performing internal tests to compensate for the lack of automated stress testing."
+    }
+   ]
+  }
+ },
+ "gradio-app__gradio": {
+  "by": "ai",
+  "model": "gemini-3.1-flash-lite",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "86eaaede1aea4b84",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "The most serious flaw could cause an application crash if it processes specific crafted image files. This happens when the underlying pillow software attempts a mathematical operation that fails."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Restrict the upload or processing of TIFF image files within the application to reduce exposure."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R1",
+     "do": "Monitor for updates to the pillow package, as no official fix currently exists for this issue."
+    }
+   ],
+   "90": [
+    {
+     "risk": "R1",
+     "do": "Evaluate alternative image processing libraries if this vulnerability remains unaddressed."
+    }
+   ]
+  }
+ },
+ "langfuse__langfuse": {
+  "by": "ai",
+  "model": "gemini-3.1-flash-lite",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "1976f544a2fe2e59",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "The most serious flaw could cause the application to crash by exhausting memory when processing specially crafted data feeds.",
+   "R2": "A user could provide a crafted schedule string that exhausts system memory, causing the host process to stop.",
+   "R3": "The most serious flaw could result in restricted files being exposed because exclusion settings are incorrectly ignored when reading file paths."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Ask the project maintainers for a release that updates the domutils package to prevent system crashes from data feeds."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R2",
+     "do": "Watch for a project release that includes an updated version of the cron-parser package to prevent memory exhaustion."
+    }
+   ],
+   "90": [
+    {
+     "risk": "R3",
+     "do": "Check if a newer version of the project includes a fix for the glob package file exclusion errors."
+    },
+    {
+     "risk": "general",
+     "do": "Review this security briefing to confirm progress on all pending items."
+    }
+   ]
+  }
+ },
+ "microsoft__autogen": {
+  "by": "ai",
+  "model": "gemini-3.1-flash-lite",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "cd24083bca893fb9",
+  "written": "2027-01-02",
+  "why": {
+   "R2": "The most serious flaw in the pillow package could crash the application. This could happen if the software processes a malicious image designed to trigger a mathematical error."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Begin planning to replace the AutoGen project, as it is archived and will not receive further updates."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R2",
+     "do": "Restrict the application from processing untrusted images because no fix exists for the pillow package."
+    }
+   ],
+   "90": [
+    {
+     "risk": "general",
+     "do": "Review this briefing to confirm the status of replacing the AutoGen project."
+    }
+   ]
+  }
+ },
+ "milvus-io__milvus": {
+  "by": "ai",
+  "model": "gemini-3.1-flash-lite",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "0ee1830b2a175a67",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "An attacker could bypass security filters by using a specific request header. This critical flaw currently has no fix.",
+   "R2": "The most serious flaw could allow an attacker to consume excessive processor power by submitting a crafted security key.",
+   "R3": "The most serious flaw could allow an unauthenticated attacker to exhaust processor resources by sending a malformed data payload."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Evaluate if external network filters can block the specific header used to bypass security controls in the gateway component."
+    },
+    {
+     "risk": "R1",
+     "do": "Monitor the Milvus project for any updates that address the critical gateway bypass flaw."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R2",
+     "do": "Ask the Milvus maintainers for a project release that includes the available fixes for the identity management package."
+    },
+    {
+     "risk": "R2",
+     "do": "Monitor the Milvus project for a release that incorporates the updated identity management package."
+    }
+   ],
+   "90": [
+    {
+     "risk": "R3",
+     "do": "Limit exposure to untrusted data inputs processed by the data decoding component."
+    },
+    {
+     "risk": "general",
+     "do": "Review this security briefing again to ensure all identified component risks are being managed."
+    }
+   ]
+  }
+ },
+ "mlflow__mlflow": {
+  "by": "ai",
+  "model": "gemini-3.1-flash-lite",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "050187e7e3fd6cd8",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "The most serious flaw could allow an attacker to crash the application by submitting a crafted image file. This happens when the underlying pillow software processes specific calculations on untrusted data."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Restrict the import of untrusted image files within the MLflow environment to prevent exposure to this processing error."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R1",
+     "do": "Monitor for any updates to the pillow package that might resolve this calculation error."
+    }
+   ],
+   "90": [
+    {
+     "risk": "general",
+     "do": "Review this briefing to assess if the project remains suitable for current business needs."
+    }
+   ]
+  }
+ },
+ "n8n-io__n8n": {
+  "by": "ai",
+  "model": "gemini-3.1-flash-lite",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "12e629516b61ae48",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "The most serious flaw could allow an attacker to make arbitrary requests to internal systems if they can influence form-data requests.",
+   "R2": "The most serious flaw could cause the application to crash and stop working when processing large or specifically nested RSS or Atom feeds.",
+   "R3": "The most serious flaw could allow an attacker to crash services and exhaust system resources by providing a malicious archive file."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Ask the project maintainers for a release that includes the necessary updates for form-data."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R2",
+     "do": "Watch for a new version of the project that includes updated domutils libraries to resolve processing issues."
+    }
+   ],
+   "90": [
+    {
+     "risk": "R3",
+     "do": "Check for project updates that incorporate the patched version of the tar package."
+    }
+   ]
+  }
+ },
+ "open-webui__open-webui": {
+  "by": "ai",
+  "model": "gemini-3.1-flash-lite",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "b406334d7b7da7db",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "The most serious flaw in the pyarrow dependency could allow attackers, who are already actively exploiting this, to run arbitrary code or crash the system using a specially crafted data stream. This occurs through a memory corruption vulnerability in the Brotli decoder.",
+   "R2": "The most serious flaw in the chromadb dependency could allow unauthenticated attackers to run arbitrary code on the server by sending a malicious request to the model repository endpoint.",
+   "R3": "The most serious flaw in the orjson dependency could allow an attacker to write data past the intended memory buffer limits during data processing, potentially causing the system to crash or behave unexpectedly."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Ask the Open WebUI maintainers for a release that includes updated pyarrow libraries."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R2",
+     "do": "Restrict network access to the server to limit exposure to the unpatched chromadb dependency."
+    },
+    {
+     "risk": "R3",
+     "do": "Monitor for updates to the Open WebUI project that resolve the orjson memory buffer issues."
+    }
+   ],
+   "90": [
+    {
+     "risk": "R1",
+     "do": "Review this briefing to ensure all recommended actions regarding dependencies are fully addressed."
+    }
+   ]
+  }
+ },
+ "qdrant__qdrant": {
+  "by": "ai",
+  "model": "gemini-3.1-flash-lite",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "079fd4168ea93494",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "The most serious flaw could allow an attacker to pin a CPU core for minutes to hours by submitting specially crafted XML input, denying service to that worker.",
+   "R2": "The most serious flaw could lead to out-of-bounds reads or writes if a specific error is triggered and handled improperly by the application.",
+   "R3": "The most serious flaw could lead to unbounded memory usage or system crashes if the system receives an unlimited number of empty data frames."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Request that project maintainers update the quick-xml package to resolve the CPU exhaustion issue."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R3",
+     "do": "Request that project maintainers update the h2 package to prevent memory exhaustion."
+    }
+   ],
+   "90": [
+    {
+     "risk": "R2",
+     "do": "Monitor for updates from project maintainers regarding the block-buffer package, as there is currently no fix available."
+    }
+   ]
+  }
+ },
+ "run-llama__llama_index": {
+  "by": "ai",
+  "model": "gemini-3.1-flash-lite",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "27f7b0594c1d3a1d",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "The most serious flaw could allow an attacker to crash the application. This happens if the system processes a specially crafted image file using specific mathematical operations."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Restrict the application from processing image files from untrusted sources to limit exposure to this issue."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R1",
+     "do": "Monitor for any updates to the Pillow package provided by the maintainers of the project."
+    }
+   ],
+   "90": [
+    {
+     "risk": "general",
+     "do": "Review this briefing again to determine if a permanent resolution for the dependency is available."
+    }
+   ]
+  }
+ },
+ "streamlit__streamlit": {
+  "by": "ai",
+  "model": "gemini-3.1-flash-lite",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "6533572ef5f4646a",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "The most serious flaw could allow an attacker to crash an application if they provide a specifically crafted image file containing specific numeric data."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Limit the types of image files that the Pillow package is permitted to process."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R1",
+     "do": "Plan to move to an alternative method for handling images as this flaw has no fix."
+    }
+   ],
+   "90": [
+    {
+     "risk": "general",
+     "do": "Review this briefing to assess if new risks have emerged."
+    }
+   ]
+  }
+ },
+ "vllm-project__vllm": {
+  "by": "ai",
+  "model": "gemini-3.1-flash-lite",
+  "reviewer": "openai/gpt-oss-120b",
+  "key": "6051d21449dc1fdd",
+  "written": "2027-01-02",
+  "why": {
+   "R1": "The most serious flaw could cause private configuration files intended to be excluded to be accidentally published publicly if the build environment uses macOS file systems.",
+   "R2": "The most serious flaw could allow an attacker to crash the application by submitting a specifically crafted image file."
+  },
+  "plan": {
+   "30": [
+    {
+     "risk": "R1",
+     "do": "Ask the maintainers of the project for a new release that includes the fix for setuptools."
+    }
+   ],
+   "60": [
+    {
+     "risk": "R2",
+     "do": "Limit exposure to the pillow package by isolating systems that process images from untrusted sources."
+    }
+   ],
+   "90": [
+    {
+     "risk": "R2",
+     "do": "Monitor for any new project releases or updates that address the pillow dependency."
+    }
+   ]
+  }
+ }
+}
