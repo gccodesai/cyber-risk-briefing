@@ -11,7 +11,7 @@ what to do first. An AI app prototype built to learn.
 |---|---|---|
 | 1. Prove the data | Collects public security data for 20 AI projects, scores them, tests the scoring | ✅ [Report](reports/phase1.md) |
 | 2. Portfolio site | Portfolio and briefing pages, daily refresh, business questions | ✅ [Live](https://cyber-risk-briefing.gccodesai.workers.dev/) |
-| 3. AI write-up | Plain-language risk explanations and action plan, with guardrails and evals | Built; AI text stays off until the evals on real models are run and read |
+| 3. AI write-up | Plain-language risk explanations and action plan, with guardrails and evals | Live since January 2, 2027 |
 | 4. Any repo | Scans on request, with daily limits | ✅ Live |
 
 ## How the score works
@@ -48,6 +48,12 @@ A rejected draft gets up to two corrections. If those fail too, the page shows t
 outsiders, so it is treated as data, and the evals include advisories that try to give the model instructions.
 
 **Evals** ([`evals/`](evals)): every project with flaws to explain plus 11 difficult cases, and planted errors that test the checks themselves, including mistakes a real model made.
+
+**How often it's wrong:** in the last test (January 1, 2027), reading every result found a mistake on 1 of 13 real project pages.
+It said a flaw applied only on Windows when it depends on a setting. The second model caught 17 of 18 planted errors.
+New text publishes automatically once it passes both checks, so expect an occasional mistake. Each page says what AI wrote
+and links to a way to report one. A write-up found to be wrong is listed in `data/held.json` and replaced by the rule-written text.
+
 Run with **Actions → Write-up evals**. The write-ups need two free keys as repository secrets: `GEMINI_API_KEY` and `GROQ_API_KEY`.
 
 ## Scan any repo

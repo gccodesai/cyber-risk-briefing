@@ -178,3 +178,10 @@ def test_one_advisory_is_not_stretched_over_a_group(text, ok):
     f, draft = w.facts(PAGE), good(PAGE)
     draft["risks"][1]["why"] = text
     assert (not any("flaws together" in b for b in w.check(draft, f))) == ok
+
+
+def test_a_held_write_up_is_not_shown(monkeypatch):
+    saved = {PAGE["slug"]: {"key": w.key(PAGE), "by": "ai"}}
+    assert w.current(PAGE, saved)
+    monkeypatch.setattr(w, "held", lambda root=None: {w.key(PAGE): "wrong condition"})
+    assert w.current(PAGE, saved) is None

@@ -20,6 +20,7 @@ from pathlib import Path
 
 from .llm import FallbackLLM, LLMClient, LLMError
 
+ROOT = Path(__file__).resolve().parent.parent
 VERSION = 8  # raise it to rewrite everything after a change to the prompts or checks
 DRAFTS = 3
 HORIZONS = ("30", "60", "90")
@@ -381,13 +382,21 @@ def approved(root):
     return path.exists() and json.loads(path.read_text())["version"] == VERSION
 
 
+def held(root=ROOT):
+    """Write-ups a person found wrong, by key. The page shows the rule-written text until its findings change."""
+    path = Path(root) / "data/held.json"
+    return json.loads(path.read_text()) if path.exists() else {}
+
+
 def current(page, saved):
     """The saved write-up, only if the findings are exactly the ones it was written from."""
     w = saved.get(page["slug"])
+    if w and w["key"] in held():
+        return None
     return {**w, "summary": page["summary"]} if w and w["key"] == key(page) else None
 
 
-def main(root=Path(__file__).resolve().parent.parent):
+def main(root=ROOT):
     from .site import export
     if not approved(root):
         print("AI text is off until the evals for this version have been read and approved.")
@@ -398,7 +407,7 @@ def main(root=Path(__file__).resolve().parent.parent):
     saved, failed = load(root), 0
     for path in sorted((root / "site/data/projects").glob("*.json")):
         page = json.loads(path.read_text())
-        if not explains(page) or current(page, saved):
+        if not explains(page) or current(page, saved) or key(page) in held(root):
             continue
         log = []
         try:
