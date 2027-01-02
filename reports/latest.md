@@ -1,6 +1,6 @@
 # Latest scan
 
-Scanned 2027-01-02T00:43Z · KEV catalog 2026.12.31
+Scanned 2027-01-02T07:28Z · KEV catalog 2026.12.31
 
 - **Data gate:** 20 of 20 projects reach Medium confidence or better (needs 15): **pass**
 - **Weight sensitivity:** at least 5 of the top 5 stay when any weight moves by 10 points (needs 4): **pass**
@@ -14,7 +14,7 @@ Scanned 2027-01-02T00:43Z · KEV catalog 2026.12.31
 | Chroma | 57 | High | High | 100 | 26 | 52 | 25 | 1.5.9 | 4 open in the project itself |
 | Milvus | 51 | High | High | 100 | 9 | 65 | 0 | v3.0.8 |  |
 | AutoGen | 50 | High | High | 3 | 0 | 45 | 100 | 0.7.5 | archived |
-| Ollama | 9–50 | Unknown | High | 0 | 0 | 45 | 0 | v0.40.26 | practices: own scan, 9 unconfirmed flaws, so a range |
+| Ollama | 9–50 | Unknown | High | 0 | 0 | 46 | 0 | v0.40.26 | practices: own scan, 9 unconfirmed flaws, so a range |
 | Langfuse | 22 | Low | High | 45 | 9 | 15 | 0 | v4.108.0 | practices: own scan |
 | Qdrant | 20 | Low | High | 26 | 0 | 57 | 0 | v1.21.0 | practices: own scan |
 | ComfyUI | 12 | Low | High | 3 | 0 | 54 | 0 | v0.50.0 | practices: own scan |

@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2027-01-02T00:43Z",
+ "scanned": "2027-01-02T07:28Z",
  "errors": [],
  "info": {
   "full_name": "qdrant/qdrant",
-  "stars": 36263,
+  "stars": 36259,
   "archived": false,
   "last_commit": "2026-12-21T14:47:44Z",
   "days_since_commit": 11
@@ -125,19 +125,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144336",
+     "id": "CVE-2026-144333",
      "ids": [
-      "CVE-2026-144336",
-      "GHSA-qg3h-xpfc-449f"
+      "CVE-2026-144333",
+      "GHSA-f65c-c2qh-wf3m"
      ],
      "severity": "low",
-     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
      "packages": [
       "filelock@4.1.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
+     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
      "kev": null,
      "epss": 0.00277
     },
@@ -161,19 +161,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144333",
+     "id": "CVE-2026-144336",
      "ids": [
-      "CVE-2026-144333",
-      "GHSA-f65c-c2qh-wf3m"
+      "CVE-2026-144336",
+      "GHSA-qg3h-xpfc-449f"
      ],
      "severity": "low",
-     "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+     "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
      "packages": [
       "filelock@4.1.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m",
+     "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f",
      "kev": null,
      "epss": 0.00277
     },
@@ -395,24 +395,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144393",
-     "ids": [
-      "CVE-2026-144393",
-      "GHSA-jw9g-h6rh-jp8v"
-     ],
-     "severity": "low",
-     "summary": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
-     "packages": [
-      "filelock@4.1.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v",
-     "kev": null,
-     "epss": 0.0023
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144403",
      "ids": [
       "CVE-2026-144403",
@@ -426,6 +408,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp",
+     "kev": null,
+     "epss": 0.0023
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144393",
+     "ids": [
+      "CVE-2026-144393",
+      "GHSA-jw9g-h6rh-jp8v"
+     ],
+     "severity": "low",
+     "summary": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v",
      "kev": null,
      "epss": 0.0023
     },
@@ -593,24 +593,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-144352",
-     "ids": [
-      "CVE-2026-144352",
-      "GHSA-v72p-9mx4-gh3c"
-     ],
-     "severity": "low",
-     "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
-     "packages": [
-      "filelock@4.1.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
-     "kev": null,
-     "epss": 0.00204
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-144385",
      "ids": [
       "CVE-2026-144385",
@@ -624,6 +606,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j",
+     "kev": null,
+     "epss": 0.00204
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-144352",
+     "ids": [
+      "CVE-2026-144352",
+      "GHSA-v72p-9mx4-gh3c"
+     ],
+     "severity": "low",
+     "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+     "packages": [
+      "filelock@4.1.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c",
      "kev": null,
      "epss": 0.00204
     },

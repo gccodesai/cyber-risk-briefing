@@ -19,13 +19,13 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2027-01-02T00:43Z",
+ "scanned": "2027-01-02T07:28Z",
  "errors": [],
  "info": {
   "full_name": "n8n-io/n8n",
-  "stars": 216242,
+  "stars": 216267,
   "archived": false,
-  "last_commit": "2027-01-01T16:50:16Z",
+  "last_commit": "2027-01-02T02:44:17Z",
   "days_since_commit": 0
  },
  "scorecard": {
@@ -313,24 +313,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140247",
-     "ids": [
-      "CVE-2026-140247",
-      "GHSA-gvrf-jx37-rjv5"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140246",
      "ids": [
       "CVE-2026-140246",
@@ -349,19 +331,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140244",
+     "id": "CVE-2026-140247",
      "ids": [
-      "CVE-2026-140244",
-      "GHSA-mhqm-9wj8-w7r4"
+      "CVE-2026-140247",
+      "GHSA-gvrf-jx37-rjv5"
      ],
      "severity": "high",
-     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
      "packages": [
       "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
+     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
      "kev": null,
      "epss": 0.00929
     },
@@ -380,6 +362,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140244",
+     "ids": [
+      "CVE-2026-140244",
+      "GHSA-mhqm-9wj8-w7r4"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
      "kev": null,
      "epss": 0.00929
     },
@@ -547,37 +547,19 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140235",
+     "id": "CVE-2026-140118",
      "ids": [
-      "CVE-2026-140235",
-      "GHSA-rgjp-p5j7-w36x"
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
      ],
      "severity": "high",
-     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
      "packages": [
       "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
-     "kev": null,
-     "epss": 0.00826
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140119",
-     "ids": [
-      "CVE-2026-140119",
-      "GHSA-5qxq-cgm8-6j7r"
-     ],
-     "severity": "high",
-     "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
      "kev": null,
      "epss": 0.00826
     },
@@ -601,19 +583,37 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140118",
+     "id": "CVE-2026-140119",
      "ids": [
-      "CVE-2026-140118",
-      "GHSA-343g-5v7x-x325"
+      "CVE-2026-140119",
+      "GHSA-5qxq-cgm8-6j7r"
      ],
      "severity": "high",
-     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
      "packages": [
       "tar@7.5.22"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "url": "https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140235",
+     "ids": [
+      "CVE-2026-140235",
+      "GHSA-rgjp-p5j7-w36x"
+     ],
+     "severity": "high",
+     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
      "kev": null,
      "epss": 0.00826
     },
@@ -711,6 +711,25 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-128129",
+     "ids": [
+      "CVE-2026-128129",
+      "GHSA-pw86-h8fm-j323",
+      "PYSEC-2026-4397"
+     ],
+     "severity": "high",
+     "summary": "AIOHTTP: Unbounded buffering of data received during an upgrade request",
+     "packages": [
+      "aiohttp@3.12.15"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pw86-h8fm-j323",
+     "kev": null,
+     "epss": 0.00704
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-128131",
      "ids": [
       "CVE-2026-128131",
@@ -744,25 +763,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-xgw8-8ccx-rmqh",
-     "kev": null,
-     "epss": 0.00704
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-128129",
-     "ids": [
-      "CVE-2026-128129",
-      "GHSA-pw86-h8fm-j323",
-      "PYSEC-2026-4397"
-     ],
-     "severity": "high",
-     "summary": "AIOHTTP: Unbounded buffering of data received during an upgrade request",
-     "packages": [
-      "aiohttp@3.12.15"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-pw86-h8fm-j323",
      "kev": null,
      "epss": 0.00704
     },
@@ -1548,24 +1548,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162094",
-     "ids": [
-      "CVE-2026-162094",
-      "GHSA-9pfw-68pj-348w"
-     ],
-     "severity": "low",
-     "summary": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
-     "kev": null,
-     "epss": 0.0042
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162095",
      "ids": [
       "CVE-2026-162095",
@@ -1579,6 +1561,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+     "kev": null,
+     "epss": 0.0042
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162094",
+     "ids": [
+      "CVE-2026-162094",
+      "GHSA-9pfw-68pj-348w"
+     ],
+     "severity": "low",
+     "summary": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
      "kev": null,
      "epss": 0.0042
     },
@@ -2090,24 +2090,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162101",
-     "ids": [
-      "CVE-2026-162101",
-      "GHSA-5mp5-f8vr-fwgg"
-     ],
-     "severity": "medium",
-     "summary": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
-     "packages": [
-      "tar@7.5.22"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5mp5-f8vr-fwgg",
-     "kev": null,
-     "epss": 0.00286
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162093",
      "ids": [
       "CVE-2026-162093",
@@ -2121,6 +2103,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+     "kev": null,
+     "epss": 0.00286
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162101",
+     "ids": [
+      "CVE-2026-162101",
+      "GHSA-5mp5-f8vr-fwgg"
+     ],
+     "severity": "medium",
+     "summary": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
+     "packages": [
+      "tar@7.5.22"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5mp5-f8vr-fwgg",
      "kev": null,
      "epss": 0.00286
     },
@@ -2199,25 +2199,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-54279",
-     "ids": [
-      "CVE-2026-54279",
-      "GHSA-2fqr-mr3j-6wp8",
-      "PYSEC-2026-2112"
-     ],
-     "severity": "high",
-     "summary": "aiohttp: Host-Only Cookies Become Domain Cookies After CookieJar Persistence",
-     "packages": [
-      "aiohttp@3.12.15"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-2fqr-mr3j-6wp8",
-     "kev": null,
-     "epss": 0.00279
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-54273",
      "ids": [
       "CVE-2026-54273",
@@ -2232,6 +2213,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-4fvr-rgm6-gqmc",
+     "kev": null,
+     "epss": 0.00279
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-54279",
+     "ids": [
+      "CVE-2026-54279",
+      "GHSA-2fqr-mr3j-6wp8",
+      "PYSEC-2026-2112"
+     ],
+     "severity": "high",
+     "summary": "aiohttp: Host-Only Cookies Become Domain Cookies After CookieJar Persistence",
+     "packages": [
+      "aiohttp@3.12.15"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2fqr-mr3j-6wp8",
      "kev": null,
      "epss": 0.00279
     },
@@ -2759,25 +2759,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-145168",
-     "ids": [
-      "CVE-2026-145168",
-      "GHSA-qx47-vpjg-465w"
-     ],
-     "severity": "medium",
-     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
-     "about": "Applications that search untrusted HTML or XML documents with domutils' find() or findAll() , or with the helpers built on find() ( filter() , getElements() , getElementsByTagName() , getElementsByClassName() and getElementsByTagType() ), are affected. These functions kept the child lists still to be searched on a stack that they grew and shrank at its front with unshift() and shift() , which moves every entry already on it, so searching a deeply nested document took time quadratic in its depth. 100,000 nested tags (300 KB) keep findAll() busy for about 2 seconds with domutils 4.0.2 on Node.js, blocking the event loop. = 3.1.0, <= 4.0.2 : getElementsByClassName() from 3.2.0, which added it, and the other functions from 3.1.0, which introduced these stacks. Fixed in 4.1.0, which grows and shrinks the stacks at their ends. Reject documents nested deeper than the application needs before...",
-     "packages": [
-      "domutils@3.2.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
-     "kev": null,
-     "epss": 0.01069
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-145166",
      "ids": [
       "CVE-2026-145166",
@@ -2793,6 +2774,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-145168",
+     "ids": [
+      "CVE-2026-145168",
+      "GHSA-qx47-vpjg-465w"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "about": "Applications that search untrusted HTML or XML documents with domutils' find() or findAll() , or with the helpers built on find() ( filter() , getElements() , getElementsByTagName() , getElementsByClassName() and getElementsByTagType() ), are affected. These functions kept the child lists still to be searched on a stack that they grew and shrank at its front with unshift() and shift() , which moves every entry already on it, so searching a deeply nested document took time quadratic in its depth. 100,000 nested tags (300 KB) keep findAll() busy for about 2 seconds with domutils 4.0.2 on Node.js, blocking the event loop. = 3.1.0, <= 4.0.2 : getElementsByClassName() from 3.2.0, which added it, and the other functions from 3.1.0, which introduced these stacks. Fixed in 4.1.0, which grows and shrinks the stacks at their ends. Reject documents nested deeper than the application needs before...",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
      "kev": null,
      "epss": 0.01069
     },
@@ -2894,26 +2894,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140247",
-     "ids": [
-      "CVE-2026-140247",
-      "GHSA-gvrf-jx37-rjv5"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-     "about": "An attacker-supplied tarball extracted with default options can plant symlinks inside the extraction directory that point to arbitrary files or directories outside it (any depth above the extraction root, controlled by the number of in-archive directories). Any subsequent read or write of the extracted tree by the application \u2014 serving files, reading a manifest, writing build output into an extracted folder \u2014 then reaches outside the root with the privileges of the extracting user. This is the same impact as GHSA-9ppj-qmqm-q256 and GHSA-8qq5-rm4j-mr97 (\"symlink poisoning\"), through a different bypass. Suggested CVSS 3.1: AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N (7.1), mirroring GHSA-83g3-92jg-28cx. With default options, tar.x() / Unpack / UnpackSync can be made to create SymbolicLink entries whose targets resolve outside the extraction directory, although the README states that \" Link and...",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
-     "kev": null,
-     "epss": 0.00929
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-140246",
      "ids": [
       "CVE-2026-140246",
@@ -2934,21 +2914,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140244",
+     "id": "CVE-2026-140247",
      "ids": [
-      "CVE-2026-140244",
-      "GHSA-mhqm-9wj8-w7r4"
+      "CVE-2026-140247",
+      "GHSA-gvrf-jx37-rjv5"
      ],
      "severity": "high",
-     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-     "about": "Hardlinks through s1/.. and writes through s2/ are still blocked. The result is a planted symlink pointing outside the extraction root. Anything that later reads, serves, copies or archives the extracted tree follows it, which gives arbitrary file read (for example package installers, build or CI systems, and archive previewers). Estimated CVSS 3.1 AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N (5.9). node-tar checks that a symlink's target stays inside cwd , but the check is lexical. It runs path.resolve(dirname, linkpath) , which collapses .. without following symlinks. Entry 1 s1 - . is accepted because its target is cwd. Entry 2 s2 - s1/../secret.txt resolves lexically to /secret.txt and is accepted too. On disk the kernel resolves s1 to cwd first and then applies .. , so s2 points to /../secret.txt , outside the extraction root. Repeating s1/ climbs further. node-tar rejects the direct form (...",
+     "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+     "about": "An attacker-supplied tarball extracted with default options can plant symlinks inside the extraction directory that point to arbitrary files or directories outside it (any depth above the extraction root, controlled by the number of in-archive directories). Any subsequent read or write of the extracted tree by the application \u2014 serving files, reading a manifest, writing build output into an extracted folder \u2014 then reaches outside the root with the privileges of the extracting user. This is the same impact as GHSA-9ppj-qmqm-q256 and GHSA-8qq5-rm4j-mr97 (\"symlink poisoning\"), through a different bypass. Suggested CVSS 3.1: AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N (7.1), mirroring GHSA-83g3-92jg-28cx. With default options, tar.x() / Unpack / UnpackSync can be made to create SymbolicLink entries whose targets resolve outside the extraction directory, although the README states that \" Link and...",
      "packages": [
       "tar@6.2.1",
       "tar@7.5.24"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
+     "url": "https://osv.dev/vulnerability/GHSA-gvrf-jx37-rjv5",
      "kev": null,
      "epss": 0.00929
     },
@@ -2968,6 +2948,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6wwr-g865-f46r",
+     "kev": null,
+     "epss": 0.00929
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140244",
+     "ids": [
+      "CVE-2026-140244",
+      "GHSA-mhqm-9wj8-w7r4"
+     ],
+     "severity": "high",
+     "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+     "about": "Hardlinks through s1/.. and writes through s2/ are still blocked. The result is a planted symlink pointing outside the extraction root. Anything that later reads, serves, copies or archives the extracted tree follows it, which gives arbitrary file read (for example package installers, build or CI systems, and archive previewers). Estimated CVSS 3.1 AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N (5.9). node-tar checks that a symlink's target stays inside cwd , but the check is lexical. It runs path.resolve(dirname, linkpath) , which collapses .. without following symlinks. Entry 1 s1 - . is accepted because its target is cwd. Entry 2 s2 - s1/../secret.txt resolves lexically to /secret.txt and is accepted too. On disk the kernel resolves s1 to cwd first and then applies .. , so s2 points to /../secret.txt , outside the extraction root. Repeating s1/ climbs further. node-tar rejects the direct form (...",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mhqm-9wj8-w7r4",
      "kev": null,
      "epss": 0.00929
     },
@@ -3206,20 +3206,40 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140235",
+     "id": "CVE-2026-140118",
      "ids": [
-      "CVE-2026-140235",
-      "GHSA-rgjp-p5j7-w36x"
+      "CVE-2026-140118",
+      "GHSA-343g-5v7x-x325"
      ],
      "severity": "high",
-     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
-     "about": "Integrity via cross-implementation divergence. A single attacker-controlled filename in a directory that a victim archives with any length-compliant packer (GNU tar, bsdtar, Python tarfile), later extracted or listed by a node-tar consumer, or simply a hand-crafted archive, makes node-tar assign an arbitrary path , size , linkpath , mode , uid / gid , or mtime to an entry that every compliant reader sees differently. This defeats name-based and attribute-based inspection and provides an injection route into the two issues above. In default extraction mode the effect is confined to the extraction root (path sanitisation still applies); with preservePaths the forged path may be absolute or contain .. . node-tar also cannot round-trip archives it writes itself when filenames contain newlines. node-tar parses POSIX pax extended headers by splitting the header body on every newline and...",
+     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "about": "Remote unauthenticated denial of service (CWE-407 algorithmic complexity + CWE-400 uncontrolled resource consumption). The O(n^2) work runs synchronously on the main thread inside the 'entry' handler (full event-loop freeze), then triggers an uncatchable process crash. Amplification is high (~42 KB input crashes default Node) and the crash cannot be caught by application-level handlers, so this is not a run-of-the-mill \"slow request\" DoS. Affects any service that extracts untrusted tar archives on the default async path: CI artifact/cache restore, package installers, upload/import processors. POSIX-only ( reserve() is a no-op on Windows, src/path-reservations.ts:53-55 ). tar 's asynchronous extract path ( tar.x , tar.extract , new Unpack() ) runs an uncapped, quadratic PathReservations.getDirs() over entry.linkpath . An attacker who supplies a tar archive with a deeply-nested link...",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "kev": null,
+     "epss": 0.00826
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-140241",
+     "ids": [
+      "CVE-2026-140241",
+      "GHSA-72fp-85cc-g945"
+     ],
+     "severity": "high",
+     "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+     "about": "Availability-only denial of service via process crash. Four attacker-controlled bytes, with no tar structure, kill any pipeline on an affected Node runtime that lists or extracts an attacker-supplied archive through node-tar's async file API, including npm-style package installation and CI artifact processing. The impact is conditional on the Node version: it is present on Node 18.x, 20.x, 21.x, 22.0-22.14, and 23.0-23.7 (Node 20 is an Active LTS line in wide production use) and inert on Node 22.15+ / 23.8+ / 24+. Unauthenticated, remote, no user interaction. An unauthenticated remote-input denial of service allows a four-byte file to crash any process that lists or extracts it with node-tar's asynchronous file API, on any Node runtime without native zlib zstd support (Node 18.x, 20.x, 21.x, 22.0-22.14, 23.0-23.7, all of which satisfy the package's declared engines: node = 18 )....",
      "packages": [
       "tar@7.5.24"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
+     "url": "https://osv.dev/vulnerability/GHSA-72fp-85cc-g945",
      "kev": null,
      "epss": 0.00826
     },
@@ -3245,40 +3265,20 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-140241",
+     "id": "CVE-2026-140235",
      "ids": [
-      "CVE-2026-140241",
-      "GHSA-72fp-85cc-g945"
+      "CVE-2026-140235",
+      "GHSA-rgjp-p5j7-w36x"
      ],
      "severity": "high",
-     "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
-     "about": "Availability-only denial of service via process crash. Four attacker-controlled bytes, with no tar structure, kill any pipeline on an affected Node runtime that lists or extracts an attacker-supplied archive through node-tar's async file API, including npm-style package installation and CI artifact processing. The impact is conditional on the Node version: it is present on Node 18.x, 20.x, 21.x, 22.0-22.14, and 23.0-23.7 (Node 20 is an Active LTS line in wide production use) and inert on Node 22.15+ / 23.8+ / 24+. Unauthenticated, remote, no user interaction. An unauthenticated remote-input denial of service allows a four-byte file to crash any process that lists or extracts it with node-tar's asynchronous file API, on any Node runtime without native zlib zstd support (Node 18.x, 20.x, 21.x, 22.0-22.14, 23.0-23.7, all of which satisfy the package's declared engines: node = 18 )....",
+     "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+     "about": "Integrity via cross-implementation divergence. A single attacker-controlled filename in a directory that a victim archives with any length-compliant packer (GNU tar, bsdtar, Python tarfile), later extracted or listed by a node-tar consumer, or simply a hand-crafted archive, makes node-tar assign an arbitrary path , size , linkpath , mode , uid / gid , or mtime to an entry that every compliant reader sees differently. This defeats name-based and attribute-based inspection and provides an injection route into the two issues above. In default extraction mode the effect is confined to the extraction root (path sanitisation still applies); with preservePaths the forged path may be absolute or contain .. . node-tar also cannot round-trip archives it writes itself when filenames contain newlines. node-tar parses POSIX pax extended headers by splitting the header body on every newline and...",
      "packages": [
       "tar@7.5.24"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-72fp-85cc-g945",
-     "kev": null,
-     "epss": 0.00826
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-140118",
-     "ids": [
-      "CVE-2026-140118",
-      "GHSA-343g-5v7x-x325"
-     ],
-     "severity": "high",
-     "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
-     "about": "Remote unauthenticated denial of service (CWE-407 algorithmic complexity + CWE-400 uncontrolled resource consumption). The O(n^2) work runs synchronously on the main thread inside the 'entry' handler (full event-loop freeze), then triggers an uncatchable process crash. Amplification is high (~42 KB input crashes default Node) and the crash cannot be caught by application-level handlers, so this is not a run-of-the-mill \"slow request\" DoS. Affects any service that extracts untrusted tar archives on the default async path: CI artifact/cache restore, package installers, upload/import processors. POSIX-only ( reserve() is a no-op on Windows, src/path-reservations.ts:53-55 ). tar 's asynchronous extract path ( tar.x , tar.extract , new Unpack() ) runs an uncapped, quadratic PathReservations.getDirs() over entry.linkpath . An attacker who supplies a tar archive with a deeply-nested link...",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-343g-5v7x-x325",
+     "url": "https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x",
      "kev": null,
      "epss": 0.00826
     },
@@ -3938,25 +3938,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-114141",
-     "ids": [
-      "CVE-2026-114141",
-      "GHSA-4qx8-w7c3-pj3p"
-     ],
-     "severity": "high",
-     "summary": "toml-node: Quadratic-complexity DoS via many array-of-tables headers in toml.parse()",
-     "about": "Node.js is single-threaded \u2014 this synchronous, multi-second-to-tens-of-seconds compile blocks the entire process event loop, standard uncontested Node.js behavior. The triggering document shape \u2014 flat top-level config keys plus one or more array-of-tables sections (e.g. a [db] settings block plus a [[servers]] list) \u2014 is unremarkable, common real-world TOML, not an edge case. No authentication or special access is required; only the ability to get one TOML string parsed by an application using this library. toml.parse() is vulnerable to a quadratic-complexity (O(n\u00b2)) denial-of-service via many array-of-tables ( [[name]] ) headers. addTableArray() in lib/compiler.js rescans two entire bookkeeping Sets on every [[name]] header without pruning unrelated or distinct entries, so a document containing n such headers costs O(n\u00b2) compiler work. A ~321KB document of 20,000 distinct-named...",
-     "packages": [
-      "toml@3.0.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-4qx8-w7c3-pj3p",
-     "kev": null,
-     "epss": 0.00473
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-114143",
      "ids": [
       "CVE-2026-114143",
@@ -3971,6 +3952,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-9j65-hcg3-gc64",
+     "kev": null,
+     "epss": 0.00473
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-114141",
+     "ids": [
+      "CVE-2026-114141",
+      "GHSA-4qx8-w7c3-pj3p"
+     ],
+     "severity": "high",
+     "summary": "toml-node: Quadratic-complexity DoS via many array-of-tables headers in toml.parse()",
+     "about": "Node.js is single-threaded \u2014 this synchronous, multi-second-to-tens-of-seconds compile blocks the entire process event loop, standard uncontested Node.js behavior. The triggering document shape \u2014 flat top-level config keys plus one or more array-of-tables sections (e.g. a [db] settings block plus a [[servers]] list) \u2014 is unremarkable, common real-world TOML, not an edge case. No authentication or special access is required; only the ability to get one TOML string parsed by an application using this library. toml.parse() is vulnerable to a quadratic-complexity (O(n\u00b2)) denial-of-service via many array-of-tables ( [[name]] ) headers. addTableArray() in lib/compiler.js rescans two entire bookkeeping Sets on every [[name]] header without pruning unrelated or distinct entries, so a document containing n such headers costs O(n\u00b2) compiler work. A ~321KB document of 20,000 distinct-named...",
+     "packages": [
+      "toml@3.0.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4qx8-w7c3-pj3p",
      "kev": null,
      "epss": 0.00473
     },
@@ -4234,26 +4234,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-162094",
-     "ids": [
-      "CVE-2026-162094",
-      "GHSA-9pfw-68pj-348w"
-     ],
-     "severity": "low",
-     "summary": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
-     "about": "Interpretation differential (CWE-436) between node-tar and GNU tar. A GNU-tar-based component writes LEADSPACE ; a node-tar/Python scanner records the ustar name hdrname . Affects a node-tar/Python-scanner GNU-extractor pipeline. Unauthenticated \u2014 the victim parses an untrusted tar. node-tar matches PAX record keys with an exact switch(k) after stripping only a SCHILY.(dev ino nlink) prefix; it never trims surrounding whitespace. A record 19 path=LEADSPACE\\n (key = \" path\" , leading space) matches no case and is ignored, so node-tar (and Python tarfile ) fall back to the ustar name, while GNU tar 1.35 trims the keyword and applies LEADSPACE . This is a clean entry-name differential between node-tar and GNU tar. src/pax.ts parseKVLine : const k = r.replace(/^SCHILY\\.(dev ino nlink)/, '$1') then switch (k) { case 'path': ... } . With a leading space the key is \" path\" , which matches no...",
-     "packages": [
-      "tar@6.2.1",
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
-     "kev": null,
-     "epss": 0.0042
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-162095",
      "ids": [
       "CVE-2026-162095",
@@ -4269,6 +4249,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+     "kev": null,
+     "epss": 0.0042
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-162094",
+     "ids": [
+      "CVE-2026-162094",
+      "GHSA-9pfw-68pj-348w"
+     ],
+     "severity": "low",
+     "summary": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
+     "about": "Interpretation differential (CWE-436) between node-tar and GNU tar. A GNU-tar-based component writes LEADSPACE ; a node-tar/Python scanner records the ustar name hdrname . Affects a node-tar/Python-scanner GNU-extractor pipeline. Unauthenticated \u2014 the victim parses an untrusted tar. node-tar matches PAX record keys with an exact switch(k) after stripping only a SCHILY.(dev ino nlink) prefix; it never trims surrounding whitespace. A record 19 path=LEADSPACE\\n (key = \" path\" , leading space) matches no case and is ignored, so node-tar (and Python tarfile ) fall back to the ustar name, while GNU tar 1.35 trims the keyword and applies LEADSPACE . This is a clean entry-name differential between node-tar and GNU tar. src/pax.ts parseKVLine : const k = r.replace(/^SCHILY\\.(dev ino nlink)/, '$1') then switch (k) { case 'path': ... } . With a leading space the key is \" path\" , which matches no...",
+     "packages": [
+      "tar@6.2.1",
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
      "kev": null,
      "epss": 0.0042
     },
@@ -4657,6 +4657,25 @@
     },
     {
      "status": "affected",
+     "id": "CVE-2026-162093",
+     "ids": [
+      "CVE-2026-162093",
+      "GHSA-5vw7-xqq4-x9hg"
+     ],
+     "severity": "medium",
+     "summary": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
+     "about": "CPU-exhaustion denial of service from untrusted archive bytes. Synchronous APIs block the event loop entirely; asynchronous APIs stall inside a single synchronous encode call. Memory stays bounded (1 MiB/entry meta cap), so this is availability-only (no RCE, no path escape). node-tar re-encodes tar entry headers without any bound on path length or depth. Header.encode() unconditionally calls splitPrefix() , whose component-splitting loop re-normalizes the entire growing path string on every iteration, giving O(N^2) CPU cost in the path length. A crafted archive containing one entry with an extreme-depth path (delivered via a GNU long-name meta entry, comfortably under the 1 MiB meta cap) forces this quadratic loop whenever the archive is re-packed. A 62 KB archive burns ~24 seconds of blocking CPU per retained entry; scaling the path toward the meta cap extrapolates to minutes-to-hours...",
+     "packages": [
+      "tar@7.5.24"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+     "kev": null,
+     "epss": 0.00286
+    },
+    {
+     "status": "affected",
      "id": "CVE-2026-162101",
      "ids": [
       "CVE-2026-162101",
@@ -4672,25 +4691,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5mp5-f8vr-fwgg",
-     "kev": null,
-     "epss": 0.00286
-    },
-    {
-     "status": "affected",
-     "id": "CVE-2026-162093",
-     "ids": [
-      "CVE-2026-162093",
-      "GHSA-5vw7-xqq4-x9hg"
-     ],
-     "severity": "medium",
-     "summary": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
-     "about": "CPU-exhaustion denial of service from untrusted archive bytes. Synchronous APIs block the event loop entirely; asynchronous APIs stall inside a single synchronous encode call. Memory stays bounded (1 MiB/entry meta cap), so this is availability-only (no RCE, no path escape). node-tar re-encodes tar entry headers without any bound on path length or depth. Header.encode() unconditionally calls splitPrefix() , whose component-splitting loop re-normalizes the entire growing path string on every iteration, giving O(N^2) CPU cost in the path length. A crafted archive containing one entry with an extreme-depth path (delivered via a GNU long-name meta entry, comfortably under the 1 MiB meta cap) forces this quadratic loop whenever the archive is re-packed. A 62 KB archive burns ~24 seconds of blocking CPU per retained entry; scaling the path toward the meta cap extrapolates to minutes-to-hours...",
-     "packages": [
-      "tar@7.5.24"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
      "kev": null,
      "epss": 0.00286
     },
@@ -4716,25 +4716,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-23950",
-     "ids": [
-      "CVE-2026-23950",
-      "GHSA-r6q2-hw4h-h46w"
-     ],
-     "severity": "high",
-     "summary": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
-     "about": "This is a Race Condition which enables Arbitrary File Overwrite . This vulnerability affects users and systems using node-tar on macOS (APFS/HFS+) . Because of using NFD Unicode normalization (in which \u00df and ss are different), conflicting paths do not have their order properly preserved under filesystems that ignore Unicode normalization (e.g., APFS (in which \u00df causes an inode collision with ss )). This enables an attacker to circumvent internal parallelization locks ( PathReservations ) using conflicting filenames within a malicious tar archive. --- TITLE : Race Condition in node-tar Path Reservations via Unicode Sharp-S (\u00df) Collisions on macOS APFS AUTHOR : Tom\u00e1s Illuminati A race condition vulnerability exists in node-tar (v7.5.3) this is to an incomplete handling of Unicode path collisions in the path-reservations system. On case-insensitive or normalization-insensitive filesystems...",
-     "packages": [
-      "tar@6.2.1"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-r6q2-hw4h-h46w",
-     "kev": null,
-     "epss": 0.00283
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-31802",
      "ids": [
       "CVE-2026-31802",
@@ -4754,22 +4735,22 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-121426",
+     "id": "CVE-2026-23950",
      "ids": [
-      "CVE-2026-121426",
-      "GHSA-85x2-q946-cp5h"
+      "CVE-2026-23950",
+      "GHSA-r6q2-hw4h-h46w"
      ],
-     "severity": "medium",
-     "summary": "Nodemailer: A \">\" inside a quoted local part ends an angle-addr early in addressparser, delivering to a domain the header does not name",
-     "about": "addressparser ends an angle-addr at the first it sees, including one inside a quoted local part, a comment or a domain literal. The domain is then read off the text in front of that . \"@good.com is the mailbox \"a@evil.com \"@good.com under RFC 5322, and Nodemailer read it as an address at evil.com . The unbracketed spelling of the same value was already read correctly. Affected: 3.0.0 through 10.1.3. The attacker controls the text of a recipient or sender address that an application passes to Nodemailer, for example a To value entered in a contact or invite form, or the header of an inbound message parsed with mailparser. No access to the application, its configuration or its credentials is needed. The value is a syntactically valid RFC 5322 address that conformant parsers accept without defects. An application lets users send invitations or notifications only to addresses at an allowed...",
+     "severity": "high",
+     "summary": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
+     "about": "This is a Race Condition which enables Arbitrary File Overwrite . This vulnerability affects users and systems using node-tar on macOS (APFS/HFS+) . Because of using NFD Unicode normalization (in which \u00df and ss are different), conflicting paths do not have their order properly preserved under filesystems that ignore Unicode normalization (e.g., APFS (in which \u00df causes an inode collision with ss )). This enables an attacker to circumvent internal parallelization locks ( PathReservations ) using conflicting filenames within a malicious tar archive. --- TITLE : Race Condition in node-tar Path Reservations via Unicode Sharp-S (\u00df) Collisions on macOS APFS AUTHOR : Tom\u00e1s Illuminati A race condition vulnerability exists in node-tar (v7.5.3) this is to an incomplete handling of Unicode path collisions in the path-reservations system. On case-insensitive or normalization-insensitive filesystems...",
      "packages": [
-      "nodemailer@7.0.13"
+      "tar@6.2.1"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-85x2-q946-cp5h",
+     "url": "https://osv.dev/vulnerability/GHSA-r6q2-hw4h-h46w",
      "kev": null,
-     "epss": 0.00277
+     "epss": 0.00283
     },
     {
      "status": "affected",
@@ -4787,6 +4768,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-m943-m63m-w62w",
+     "kev": null,
+     "epss": 0.00277
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-121426",
+     "ids": [
+      "CVE-2026-121426",
+      "GHSA-85x2-q946-cp5h"
+     ],
+     "severity": "medium",
+     "summary": "Nodemailer: A \">\" inside a quoted local part ends an angle-addr early in addressparser, delivering to a domain the header does not name",
+     "about": "addressparser ends an angle-addr at the first it sees, including one inside a quoted local part, a comment or a domain literal. The domain is then read off the text in front of that . \"@good.com is the mailbox \"a@evil.com \"@good.com under RFC 5322, and Nodemailer read it as an address at evil.com . The unbracketed spelling of the same value was already read correctly. Affected: 3.0.0 through 10.1.3. The attacker controls the text of a recipient or sender address that an application passes to Nodemailer, for example a To value entered in a contact or invite form, or the header of an inbound message parsed with mailparser. No access to the application, its configuration or its credentials is needed. The value is a syntactically valid RFC 5322 address that conformant parsers accept without defects. An application lets users send invitations or notifications only to addresses at an allowed...",
+     "packages": [
+      "nodemailer@7.0.13"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-85x2-q946-cp5h",
      "kev": null,
      "epss": 0.00277
     },

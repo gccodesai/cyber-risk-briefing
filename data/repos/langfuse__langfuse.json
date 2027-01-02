@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2027-01-02T00:43Z",
+ "scanned": "2027-01-02T07:28Z",
  "errors": [],
  "info": {
   "full_name": "langfuse/langfuse",
-  "stars": 39285,
+  "stars": 39291,
   "archived": false,
   "last_commit": "2026-12-31T14:43:11Z",
   "days_since_commit": 1
@@ -167,24 +167,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-145168",
-     "ids": [
-      "CVE-2026-145168",
-      "GHSA-qx47-vpjg-465w"
-     ],
-     "severity": "medium",
-     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
-     "packages": [
-      "domutils@3.2.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
-     "kev": null,
-     "epss": 0.01069
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-145166",
      "ids": [
       "CVE-2026-145166",
@@ -198,6 +180,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-145168",
+     "ids": [
+      "CVE-2026-145168",
+      "GHSA-qx47-vpjg-465w"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
      "kev": null,
      "epss": 0.01069
     },
@@ -419,6 +419,24 @@
     },
     {
      "status": "affected",
+     "id": "RUSTSEC-2026-0523",
+     "ids": [
+      "GHSA-53rm-773f-4q8c",
+      "RUSTSEC-2026-0523"
+     ],
+     "severity": null,
+     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
+     "packages": [
+      "quinn-proto@0.11.17"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
+     "kev": null,
+     "epss": null
+    },
+    {
+     "status": "affected",
      "id": "RUSTSEC-2026-0524",
      "ids": [
       "GHSA-wppq-2f6r-wfvm",
@@ -450,24 +468,6 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0338",
-     "kev": null,
-     "epss": null
-    },
-    {
-     "status": "affected",
-     "id": "RUSTSEC-2026-0523",
-     "ids": [
-      "GHSA-53rm-773f-4q8c",
-      "RUSTSEC-2026-0523"
-     ],
-     "severity": null,
-     "summary": "MAX_STREAM_DATA frame can open streams beyond the stream limit",
-     "packages": [
-      "quinn-proto@0.11.17"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0523",
      "kev": null,
      "epss": null
     },
@@ -596,25 +596,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-145168",
-     "ids": [
-      "CVE-2026-145168",
-      "GHSA-qx47-vpjg-465w"
-     ],
-     "severity": "medium",
-     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
-     "about": "Applications that search untrusted HTML or XML documents with domutils' find() or findAll() , or with the helpers built on find() ( filter() , getElements() , getElementsByTagName() , getElementsByClassName() and getElementsByTagType() ), are affected. These functions kept the child lists still to be searched on a stack that they grew and shrank at its front with unshift() and shift() , which moves every entry already on it, so searching a deeply nested document took time quadratic in its depth. 100,000 nested tags (300 KB) keep findAll() busy for about 2 seconds with domutils 4.0.2 on Node.js, blocking the event loop. = 3.1.0, <= 4.0.2 : getElementsByClassName() from 3.2.0, which added it, and the other functions from 3.1.0, which introduced these stacks. Fixed in 4.1.0, which grows and shrinks the stacks at their ends. Reject documents nested deeper than the application needs before...",
-     "packages": [
-      "domutils@3.2.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
-     "kev": null,
-     "epss": 0.01069
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-145166",
      "ids": [
       "CVE-2026-145166",
@@ -629,6 +610,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+     "kev": null,
+     "epss": 0.01069
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-145168",
+     "ids": [
+      "CVE-2026-145168",
+      "GHSA-qx47-vpjg-465w"
+     ],
+     "severity": "medium",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "about": "Applications that search untrusted HTML or XML documents with domutils' find() or findAll() , or with the helpers built on find() ( filter() , getElements() , getElementsByTagName() , getElementsByClassName() and getElementsByTagType() ), are affected. These functions kept the child lists still to be searched on a stack that they grew and shrank at its front with unshift() and shift() , which moves every entry already on it, so searching a deeply nested document took time quadratic in its depth. 100,000 nested tags (300 KB) keep findAll() busy for about 2 seconds with domutils 4.0.2 on Node.js, blocking the event loop. = 3.1.0, <= 4.0.2 : getElementsByClassName() from 3.2.0, which added it, and the other functions from 3.1.0, which introduced these stacks. Fixed in 4.1.0, which grows and shrinks the stacks at their ends. Reject documents nested deeper than the application needs before...",
+     "packages": [
+      "domutils@3.2.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
      "kev": null,
      "epss": 0.01069
     },

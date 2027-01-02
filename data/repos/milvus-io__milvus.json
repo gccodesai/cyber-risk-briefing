@@ -19,14 +19,14 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2027-01-02T00:43Z",
+ "scanned": "2027-01-02T07:28Z",
  "errors": [],
  "info": {
   "full_name": "milvus-io/milvus",
-  "stars": 46975,
+  "stars": 46972,
   "archived": false,
-  "last_commit": "2026-12-31T14:54:58Z",
-  "days_since_commit": 1
+  "last_commit": "2027-01-02T04:42:07Z",
+  "days_since_commit": 0
  },
  "scorecard": {
   "date": "2026-12-28",
@@ -140,25 +140,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-97044",
-     "ids": [
-      "BIT-golang-2026-97044",
-      "CVE-2026-97044",
-      "GO-2026-7051"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU consumption in IDNA processing in net/http",
-     "packages": [
-      "golang.org/x/net@v0.58.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7051",
-     "kev": null,
-     "epss": 0.01254
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-97047",
      "ids": [
       "BIT-golang-2026-97047",
@@ -173,6 +154,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7052",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97044",
+     "ids": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044",
+      "GO-2026-7051"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "packages": [
+      "golang.org/x/net@v0.58.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7051",
      "kev": null,
      "epss": 0.01254
     },
@@ -535,26 +535,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-97044",
-     "ids": [
-      "BIT-golang-2026-97044",
-      "CVE-2026-97044",
-      "GO-2026-7051"
-     ],
-     "severity": null,
-     "summary": "Excessive CPU consumption in IDNA processing in net/http",
-     "about": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
-     "packages": [
-      "golang.org/x/net@v0.60.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GO-2026-7051",
-     "kev": null,
-     "epss": 0.01254
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-97047",
      "ids": [
       "BIT-golang-2026-97047",
@@ -570,6 +550,26 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GO-2026-7052",
+     "kev": null,
+     "epss": 0.01254
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-97044",
+     "ids": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044",
+      "GO-2026-7051"
+     ],
+     "severity": null,
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "about": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+     "packages": [
+      "golang.org/x/net@v0.60.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GO-2026-7051",
      "kev": null,
      "epss": 0.01254
     },

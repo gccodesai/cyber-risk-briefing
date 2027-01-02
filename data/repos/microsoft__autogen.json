@@ -19,11 +19,11 @@
  "confidence_points": 100,
  "exact_share": 1.0,
  "unconfirmed": 0,
- "scanned": "2027-01-02T00:43Z",
+ "scanned": "2027-01-02T07:28Z",
  "errors": [],
  "info": {
   "full_name": "microsoft/autogen",
-  "stars": 62034,
+  "stars": 62035,
   "archived": true,
   "last_commit": "2026-11-12T10:19:33Z",
   "days_since_commit": 50
@@ -1763,25 +1763,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-102278",
-     "ids": [
-      "CVE-2026-102278",
-      "GHSA-qhr7-859c-m2p7"
-     ],
-     "severity": "high",
-     "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
-     "packages": [
-      "brace-expansion@1.1.12",
-      "brace-expansion@2.0.2"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-qhr7-859c-m2p7",
-     "kev": null,
-     "epss": 0.00491
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-102276",
      "ids": [
       "CVE-2026-102276",
@@ -1796,6 +1777,25 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-6j4f-fj2g-mc7p",
+     "kev": null,
+     "epss": 0.00491
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-102278",
+     "ids": [
+      "CVE-2026-102278",
+      "GHSA-qhr7-859c-m2p7"
+     ],
+     "severity": "high",
+     "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+     "packages": [
+      "brace-expansion@1.1.12",
+      "brace-expansion@2.0.2"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qhr7-859c-m2p7",
      "kev": null,
      "epss": 0.00491
     },
@@ -2405,24 +2405,6 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-42036",
-     "ids": [
-      "CVE-2026-42036",
-      "GHSA-vf2m-468p-8v99"
-     ],
-     "severity": "medium",
-     "summary": "Axios: HTTP adapter streamed responses bypass maxContentLength",
-     "packages": [
-      "axios@1.9.0"
-     ],
-     "fix": true,
-     "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-vf2m-468p-8v99",
-     "kev": null,
-     "epss": 0.00383
-    },
-    {
-     "status": "affected",
      "id": "CVE-2026-42034",
      "ids": [
       "CVE-2026-42034",
@@ -2441,21 +2423,21 @@
     },
     {
      "status": "affected",
-     "id": "CVE-2026-42038",
+     "id": "CVE-2026-42036",
      "ids": [
-      "CVE-2026-42038",
-      "GHSA-m7pr-hjqh-92cm"
+      "CVE-2026-42036",
+      "GHSA-vf2m-468p-8v99"
      ],
      "severity": "medium",
-     "summary": "Axios: no_proxy bypass via IP alias allows SSRF",
+     "summary": "Axios: HTTP adapter streamed responses bypass maxContentLength",
      "packages": [
       "axios@1.9.0"
      ],
      "fix": true,
      "own": false,
-     "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
+     "url": "https://osv.dev/vulnerability/GHSA-vf2m-468p-8v99",
      "kev": null,
-     "epss": 0.00379
+     "epss": 0.00383
     },
     {
      "status": "affected",
@@ -2472,6 +2454,24 @@
      "fix": true,
      "own": false,
      "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
+     "kev": null,
+     "epss": 0.00379
+    },
+    {
+     "status": "affected",
+     "id": "CVE-2026-42038",
+     "ids": [
+      "CVE-2026-42038",
+      "GHSA-m7pr-hjqh-92cm"
+     ],
+     "severity": "medium",
+     "summary": "Axios: no_proxy bypass via IP alias allows SSRF",
+     "packages": [
+      "axios@1.9.0"
+     ],
+     "fix": true,
+     "own": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm",
      "kev": null,
      "epss": 0.00379
     },
