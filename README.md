@@ -51,7 +51,8 @@ outsiders, so it is treated as data, and the evals include advisories that try t
 
 **How often it's wrong:** in the last test (January 1, 2027), reading every result found a mistake on 1 of 13 real project pages.
 It said a flaw applied only on Windows when it depends on a setting. The second model caught 17 of 18 planted errors.
-New text publishes automatically once it passes both checks, so expect an occasional mistake. Each page says what AI wrote
+In the first set published (January 2, 2027), 2 of 13 had a small mistake and were replaced by the rule-written text.
+New text publishes automatically once it passes both checks, so expect occasional mistakes. Each page says what AI wrote
 and links to a way to report one. A write-up found to be wrong is listed in `data/held.json` and replaced by the rule-written text.
 
 Run with **Actions → Write-up evals**. The write-ups need two free keys as repository secrets: `GEMINI_API_KEY` and `GROQ_API_KEY`.
